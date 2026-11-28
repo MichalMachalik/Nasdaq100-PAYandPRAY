@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "28. 11. 2026 23:03 CET",
+  "updatedAtPrague": "29. 11. 2026 00:01 CET",
   "marketStatus": "Cash NDX: víkend, uzavřeno. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -34,24 +34,20 @@
       ]
     },
     {
-      "title": "AMZN / ADBE | Black Friday: konečné online tržby USA 13,1 mld. USD (přibližně +11 % y/y) vs. odhad Adobe 12,9 mld. USD. Konečný údaj 28. 11., 15:07 CET.",
-      "time": "28. 11. 2026, 01:06",
-      "publishedAtPrague": "28. 11. 2026, 01:06",
+      "title": "AMZN / ADBE | Black Friday: online tržby USA 13,1 mld. USD (+11 % y/y) vs. odhad Adobe 12,9 mld. USD.",
+      "time": "28. 11. 2026, 15:07",
+      "publishedAtPrague": "28. 11. 2026, 15:07",
       "publicationTimeVerified": true,
       "kind": "continuing",
       "category": "macro",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/us-black-friday-online-sales-cross-13-billion-adobe-says-2026-11-28/",
+      "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
       "eventKey": "adobe-black-friday-online-spending-20261127",
       "ndxRelevant": true,
       "importanceScore": 60,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/us-black-friday-online-sales-cross-13-billion-adobe-says-2026-11-28/"
-        },
-        {
-          "label": "Reuters – konečný údaj",
           "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/"
         }
       ]
@@ -81,7 +77,7 @@
     "athReturnPercent": 16,
     "athReason": "Potřebný růst 17,34 %. Odhad beze změny; FFR, US10Y a export AI čipů zůstávají rizikem.",
     "downside": "−7 až −12 %",
-    "downsideReason": "Modelový 25. percentil koncové ceny; VXN 33,34 (2026-11-27).",
+    "downsideReason": "Modelový 25. percentil koncové ceny; VXN 33,34 (2026-11-27). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
@@ -98,6 +94,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "29. 11. 2026 00:01 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv. VXN 33,34; US10Y 4,94 %. Ekonomika ověřena 6/6; referenční NDX risk-modelu z 20. 11.",
+      "sourceLinks": [
+        {
+          "label": "Investing – NDX",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "YCharts – VXN",
+          "url": "https://ycharts.com/indices/%5EVXN/level"
+        },
+        {
+          "label": "U.S. Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+        }
+      ]
+    },
     {
       "time": "28. 11. 2026 23:03 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv. VXN 33,34; US10Y 4,94 %. Makro ověřeno 6/6.",
