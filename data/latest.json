@@ -119,7 +119,7 @@
   "archive": [
     {
       "time": "28. 11. 2026 18:55 CET",
-      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv. US10Y 4,94 % (27. 11.).",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv. US10Y 4,94 % (27. 11.). 7/7 zdrojových kontrol v 17:57–17:58 CET, TE 9/9, ekonomika 6/6. Referenční NDX risk-modelu z 20. 11.",
       "sourceLinks": [
         {
           "label": "Yahoo Finance NDX",
@@ -128,10 +128,6 @@
         {
           "label": "US Treasury",
           "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/"
         }
       ]
     },
@@ -5041,10 +5037,6 @@
     }
   ],
   "history": [
-    {
-      "time": "28. 11. 2026 18:55 CET",
-      "ndx": 26726.39
-    },
     {
       "time": "2026-11-09",
       "ndx": 27907.63
