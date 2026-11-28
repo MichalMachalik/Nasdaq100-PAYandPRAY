@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "28. 11. 2026 22:04 CET",
+  "updatedAtPrague": "28. 11. 2026 23:03 CET",
   "marketStatus": "Cash NDX: víkend, uzavřeno. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -98,6 +98,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "28. 11. 2026 23:03 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv. VXN 33,34; US10Y 4,94 %. Makro ověřeno 6/6.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance – NDX",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "YCharts – VXN",
+          "url": "https://ycharts.com/indices/%5EVXN/level"
+        },
+        {
+          "label": "U.S. Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+        }
+      ]
+    },
     {
       "time": "28. 11. 2026 22:04 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv. US10Y 4,94 %, VXN 33,34 (27. 11.). Sedm updaterů 21:30 CET, TE 9/9; ekonomika 6/6 nově ověřena. Referenční NDX risk-modelu z 20. 11.; breadth pouze StockCurry.",
