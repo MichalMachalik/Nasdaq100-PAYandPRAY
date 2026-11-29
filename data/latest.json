@@ -13,27 +13,7 @@
     "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (27. 11.; +9 bb)."
   },
   "driver": "SOX +4,7 %; MU +7,6 %, NVDA +0,8 % (27. 11., závěr). Nákupy AI akcií po předchozích výprodejích.",
-  "news": [
-    {
-      "title": "AMZN / ADBE | Black Friday: online tržby USA 13,1 mld. USD (+11 % y/y) vs. odhad Adobe 12,9 mld. USD.",
-      "time": "28. 11. 2026, 15:07",
-      "publishedAtPrague": "28. 11. 2026, 15:07",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
-      "eventKey": "adobe-black-friday-online-spending-20261127",
-      "ndxRelevant": true,
-      "importanceScore": 60,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/"
-        }
-      ]
-    }
-  ],
+  "news": [],
   "leaders": [
     {
       "ticker": "MU",
