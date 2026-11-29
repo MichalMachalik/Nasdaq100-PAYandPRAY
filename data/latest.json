@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "29. 11. 2026 08:57 CET",
+  "updatedAtPrague": "29. 11. 2026 10:04 CET",
   "marketStatus": "Cash NDX: víkend, uzavřeno. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -94,6 +94,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "29. 11. 2026 10:04 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv; 2 platné. VXN 33,34; US10Y 4,94 %. Ekonomika ověřena 6/6. USD/CZK 22,3275 (+0,13 %, 27. 11.) potvrzuje samostatná stránka TE; souhrn TE rozporný.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+        },
+        {
+          "label": "Trading Economics USD/CZK",
+          "url": "https://tradingeconomics.com/usdczk:cur"
+        }
+      ]
+    },
     {
       "time": "29. 11. 2026 08:57 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv; 2 platné. VXN 33,34; US10Y 4,94 %. Ekonomika ověřena 6/6. USD/CZK: rozporné údaje TE, ponechán snímek 08:08.",
@@ -6999,6 +7017,10 @@
     {
       "name": "Reuters – konečný údaj Adobe Black Friday",
       "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/"
+    },
+    {
+      "name": "Trading Economics – USD/CZK",
+      "url": "https://tradingeconomics.com/usdczk:cur"
     }
   ]
 }
