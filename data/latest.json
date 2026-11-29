@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "29. 11. 2026 22:05 CET",
+  "updatedAtPrague": "29. 11. 2026 22:59 CET",
   "marketStatus": "Cash NDX: víkend, uzavřeno. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -79,6 +79,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "29. 11. 2026 22:59 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv v dostupných zdrojích; exportní dohled NVDA pokračující téma. VXN 33,34; US10Y 4,94 %. Ekonomika 6/6; EU částečná kontrola, poslední úplná 21:21.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com · NDX",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "YCharts · VXN",
+          "url": "https://ycharts.com/indices/%5EVXN/level"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+        }
+      ]
+    },
     {
       "time": "29. 11. 2026 22:05 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv v dostupných zdrojích; exportní dohled nad AI čipy zůstává tématem. US10Y 4,94 % (27. 11.).",
@@ -7254,6 +7272,10 @@
     {
       "name": "ABC News – přepis",
       "url": "https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638"
+    },
+    {
+      "name": "BLS · prosincový kalendář",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
     }
   ]
 }
