@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "29. 11. 2026 20:57 CET",
+  "updatedAtPrague": "29. 11. 2026 22:05 CET",
   "marketStatus": "Cash NDX: víkend, uzavřeno. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -79,6 +79,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "29. 11. 2026 22:05 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv v dostupných zdrojích; exportní dohled nad AI čipy zůstává tématem. US10Y 4,94 % (27. 11.).",
+      "sourceLinks": [
+        {
+          "label": "YCharts · NDX",
+          "url": "https://ycharts.com/indices/%5ENDX/level"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+        },
+        {
+          "label": "Senate Banking Committee",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        }
+      ]
+    },
     {
       "time": "29. 11. 2026 20:57 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv v dostupných zdrojích; exportní dohled NVDA pokračující téma. VXN 33,34; US10Y 4,94 %. Logy 7 updaterů ověřeny z 20:32, TE 9/9, ekonomika 6/6. EU částečná kontrola; poslední úplná 19:20. Referenční NDX risk-modelu 20. 11.; breadth pouze StockCurry.",
