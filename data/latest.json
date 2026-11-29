@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "29. 11. 2026 14:55 CET",
+  "updatedAtPrague": "29. 11. 2026 16:06 CET",
   "marketStatus": "Cash NDX: víkend, uzavřeno. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -12,20 +12,20 @@
     "trend": "→ beze změny; bez nové cash seance",
     "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (27. 11.; +9 bb)."
   },
-  "driver": "SOX +4,7 %; MU +7,6 %, NVDA +0,8 % (27. 11., závěr). Nákupy AI akcií po předchozích výprodejích.",
+  "driver": "Nákupy AI akcií po předchozích výprodejích (27. 11.). AVGO +3,8 %, NVDA +0,8 %.",
   "news": [],
   "leaders": [
     {
-      "ticker": "MU",
-      "changePercent": 7.6,
+      "ticker": "AVGO",
+      "changePercent": 3.8,
       "impact": "Pozitivní; závěr 27. 11.",
-      "sourceUrl": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/"
+      "sourceUrl": "https://www.thetimes.com/business/companies-markets/article/ai-stocks-rebound-thanksgiving-vggmcsfjm"
     },
     {
       "ticker": "NVDA",
       "changePercent": 0.8,
       "impact": "Pozitivní; závěr 27. 11.",
-      "sourceUrl": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/"
+      "sourceUrl": "https://www.thetimes.com/business/companies-markets/article/ai-stocks-rebound-thanksgiving-vggmcsfjm"
     }
   ],
   "macro": "US10Y | 27. 11.: 4,94 % | 25. 11.: 4,85 % | +9 bb",
@@ -55,6 +55,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "29. 11. 2026 16:06 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv; 0 platných. VXN 33,34; US10Y 4,94 %. Zdrojové kontroly updaterů 15:18–15:19; ekonomika 6/6. Referenční NDX risk-modelu 2026-11-20; breadth pouze StockCurry.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com NDX",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+        }
+      ]
+    },
     {
       "time": "29. 11. 2026 14:55 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv; 1 platná. VXN 33,34; US10Y 4,94 %. Ekonomika ověřena 6/6; předchozí zdrojové kontroly 13:57–14:31. Referenční NDX risk-modelu 20. 11.; breadth pouze StockCurry.",
@@ -7076,6 +7094,14 @@
     {
       "name": "Reuters – Black Friday (Investing.com)",
       "url": "https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328"
+    },
+    {
+      "name": "Reuters – páteční trhy (Korea Times)",
+      "url": "https://www.koreatimes.co.kr/world/20261128/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+    },
+    {
+      "name": "The Times – závěr AI akcií",
+      "url": "https://www.thetimes.com/business/companies-markets/article/ai-stocks-rebound-thanksgiving-vggmcsfjm"
     }
   ]
 }
