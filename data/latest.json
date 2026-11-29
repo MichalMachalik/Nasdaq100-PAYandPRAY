@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "29. 11. 2026 03:57 CET",
+  "updatedAtPrague": "29. 11. 2026 04:58 CET",
   "marketStatus": "Cash NDX: víkend, uzavřeno. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -34,7 +34,7 @@
       ]
     },
     {
-      "title": "AMZN / ADBE | Black Friday: online tržby USA 13,1 mld. USD (+11 % y/y) vs. odhad Adobe 12,9 mld. USD.",
+      "title": "AMZN / ADBE | Black Friday: online tržby USA 13,1 mld. USD (+11,1 % y/y) vs. odhad Adobe 12,9 mld. USD.",
       "time": "28. 11. 2026, 15:07",
       "publishedAtPrague": "28. 11. 2026, 15:07",
       "publicationTimeVerified": true,
@@ -94,6 +94,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "29. 11. 2026 04:58 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv; 2 platné. VXN 33,34; US10Y 4,94 %. Ekonomika ověřena 6/6.",
+      "sourceLinks": [
+        {
+          "label": "Investing – NDX",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "Yahoo Finance – VXN",
+          "url": "https://finance.yahoo.com/quote/%5EVXN/"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+        }
+      ]
+    },
     {
       "time": "29. 11. 2026 03:57 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv; 2 platné. VXN 33,34; US10Y 4,94 %. Ekonomika ověřena 6/6.",
