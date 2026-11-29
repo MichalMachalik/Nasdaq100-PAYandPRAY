@@ -106,7 +106,7 @@ class DailySourceChecks(unittest.TestCase):
                 patch.object(oversold, "fetch_history", return_value={}), \
                 patch.object(oversold, "parse_daily_closes", return_value=history):
             oversold.main()
-        result = json.loads(self.out.read_text())
+        result = json.loads(self.out.read_text(encoding="utf-8"))
         checked = result.pop("checkedAtUtc")
         previous.pop("checkedAtUtc")
         self.assertEqual(result, previous)
@@ -115,6 +115,15 @@ class DailySourceChecks(unittest.TestCase):
     def test_unchanged_breadth_keeps_source_day_and_collection_time(self):
         html = """<table><tr><th>Date</th><th>Total Stocks</th><th>&gt; SMA50</th></tr>
         <tr><td>2026-11-20</td><td>101</td><td>31.68%</td></tr></table>"""
+        cash_session = {
+            "schemaVersion": 1,
+            "instrument": "^NDX",
+            "asOf": "2026-11-20",
+            "ndxClose": 25000.0,
+        }
+        (self.out.parent / "oversold.json").write_text(
+            json.dumps(cash_session), encoding="utf-8"
+        )
         members = self.out.parent / "ndx-constituents.json"
         symbols = ["T"+str(i) for i in range(101)]
         members.write_text(json.dumps({"index":"NDX","sourceUrl":"https://api.nasdaq.com/api/quote/list-type/nasdaq100",
@@ -127,7 +136,7 @@ class DailySourceChecks(unittest.TestCase):
         with patch.object(breadth, "OUT", self.out), patch.object(breadth, "datetime", Clock), \
                 patch.object(breadth, "fetch_stockcurry", return_value=html):
             breadth.main()
-        result = json.loads(self.out.read_text())
+        result = json.loads(self.out.read_text(encoding="utf-8"))
         checked = result.pop("checkedAtUtc")
         previous.pop("checkedAtUtc")
         self.assertEqual(result, previous)
@@ -209,7 +218,7 @@ class ScheduleAndDisplayChecks(unittest.TestCase):
                 self.assertEqual(minute, "*/5")
 
     def test_weekend_quote_is_visible_with_original_time_and_stale_label(self):
-        source = (ROOT / "index.html").read_text()
+        source = (ROOT / "index.html").read_text(encoding="utf-8")
         scripts = "\n".join(re.findall(r"<script[^>]*>([\s\S]*?)</script>", source))
         fixture = {"symbol": "NQ=F", "instrumentType": "FUTURES", "price": 25126.5,
                    "changePercent": -5.54, "quotedAtUtc": "2026-11-20T21:59:59Z",
