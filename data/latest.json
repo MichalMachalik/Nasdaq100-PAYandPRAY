@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "29. 11. 2026 12:05 CET",
+  "updatedAtPrague": "29. 11. 2026 13:06 CET",
   "marketStatus": "Cash NDX: víkend, uzavřeno. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -56,7 +56,7 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Potřebný růst 17,34 %. Odhad beze změny; FFR, US10Y a export AI čipů zůstávají rizikem.",
+    "athReason": "Potřebný růst 17,34 %. Odhad beze změny; rizika US10Y, FFR a export AI čipů.",
     "downside": "−7 až −12 %",
     "downsideReason": "Modelový 25. percentil koncové ceny; VXN 33,34 (2026-11-27). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
@@ -75,6 +75,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "29. 11. 2026 13:06 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv; 1 platná. VXN 33,34; US10Y 4,94 %. Ekonomika ověřena 6/6; sedm updaterů 12:06. USD/CZK: rozpor v souhrnu TE, instrumentová kotace potvrzena.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com NDX",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+        }
+      ]
+    },
     {
       "time": "29. 11. 2026 12:05 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv; 1 platná. VXN 33,34; US10Y 4,94 %. Ekonomika ověřena 6/6. Předchozí kontrola sedmi updaterů 11:55, po limitu 65 min; nová kontrola vyžádána.",
@@ -7038,6 +7056,10 @@
     {
       "name": "Trading Economics – USD/CZK",
       "url": "https://tradingeconomics.com/usdczk:cur"
+    },
+    {
+      "name": "Reuters – Black Friday (Investing.com)",
+      "url": "https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328"
     }
   ]
 }
