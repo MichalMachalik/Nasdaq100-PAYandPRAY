@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-11-29T18:20:51Z",
+  "checkedAtUtc": "2026-11-29T20:21:24Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -23,7 +23,7 @@
       "time": "29. 11. 2026, 06:00"
     },
     {
-      "title": "OPEC+ | Stávající těžební cíle beze změny; kvóty pro rok 2027 nebyly zveřejněny. Revize kapacit odložena; energetické náklady zůstávají relevantní pro HICP eurozóny.",
+      "title": "OPEC+ | Kvóty pro rok 2027 nezveřejněny; dle delegátů stávající cíle zachovány pro Q1. Další konzultace kapacit do konce března, rozhodnutí 6. 6. 2027 nebo dříve. Relevance: energie a HICP eurozóny.",
       "publishedAtPrague": "29. 11. 2026, 09:28",
       "time": "29. 11. 2026, 09:28",
       "publicationTimeVerified": true,
@@ -41,6 +41,10 @@
         {
           "label": "ECB · energetické náklady",
           "url": "https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html"
+        },
+        {
+          "label": "OPEC · rozhodnutí",
+          "url": "https://www.opec.org/pr-detail/628-29-november-2026.html"
         }
       ]
     },
