@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "29. 11. 2026 22:59 CET",
-  "marketStatus": "Cash NDX: víkend, uzavřeno. Poslední závěr 27. 11. 2026.",
+  "updatedAtPrague": "30. 11. 2026 00:03 CET",
+  "marketStatus": "Cash NDX: uzavřeno, před pondělní seancí. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
     "changePercent": 2.61,
@@ -34,6 +34,10 @@
         {
           "label": "Senate Banking Committee",
           "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "label": "AP · kongresový dohled",
+          "url": "https://apnews.com/article/nvidia-trump-affair-congress-jensen-huang-770bcfe4050976939bccb297a14ebb4b"
         }
       ]
     }
@@ -75,10 +79,28 @@
     }
   },
   "catalyst": {
-    "event": "JOLTS (říjen)",
-    "timePrague": "01. 12. 2026 16:00 CET"
+    "event": "Dallas Fed – výrobní průzkum (listopad)",
+    "timePrague": "30. 11. 2026 16:30 CET"
   },
   "archive": [
+    {
+      "time": "30. 11. 2026 00:03 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv v dostupných zdrojích; exportní dohled NVDA pokračující téma. VXN 33,34; US10Y 4,94 %. NQ=F po otevření bez nové doložené kotace.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com · NDX",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "Yahoo Finance · VXN",
+          "url": "https://finance.yahoo.com/quote/%5EVXN/?.tsrc=fin-srch&p=%5EVXN"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+        }
+      ]
+    },
     {
       "time": "29. 11. 2026 22:59 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv v dostupných zdrojích; exportní dohled NVDA pokračující téma. VXN 33,34; US10Y 4,94 %. Ekonomika 6/6; EU částečná kontrola, poslední úplná 21:21.",
@@ -7276,6 +7298,10 @@
     {
       "name": "BLS · prosincový kalendář",
       "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "name": "Dallas Fed – výrobní průzkum, termín 30. 11.",
+      "url": "https://www.dallasfed.org/research/surveys/tmos/"
     }
   ]
 }
