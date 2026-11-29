@@ -769,6 +769,11 @@ body :is(h1,h2,h3,p,div,span,small,strong,button,a,table,th,td,time,summary,labe
     <tbody id="quarterly-gdp"><tr><td colspan="4">Načítání…</td></tr></tbody>
   </table></div>
 </section>
+<section class="section" id="eu-news-section" aria-labelledby="eu-news-heading">
+  <h2 class="sectiontitle" id="eu-news-heading">TOP 10 zpráv EU</h2>
+  <div id="eu-news" class="empty">Načítání ověřených zpráv…</div>
+  <div class="market-meta"><span id="eu-news-time">Čeká na první kontrolu</span></div>
+</section>
 </main>
 <footer class="footer"><span>© 2026 Michal Machalik</span><a href="./LICENSE.txt" rel="license">Licence dashboardu</a></footer>
 </div>
@@ -888,7 +893,7 @@ const displayScenario=value=>String(value??'—').split(/\s*\(/u)[0].replace(/(^
 function link(url,label){try{let u=new URL(url);if(u.protocol!=='https:')return document.createTextNode(label);let a=document.createElement('a');a.href=u.href;a.textContent=label;a.rel='noopener noreferrer';a.target='_blank';return a}catch{return document.createTextNode(label)}}
 function rows(id,items,make){let root=$(id);if(!root)return;root.replaceChildren();if(!Array.isArray(items)||items.length===0){root.className='empty';root.textContent='Zatím bez zveřejněných údajů';return}root.className='';items.slice(0,15).forEach(x=>root.append(make(x)))}
 
-// Aktualni TOP 5: pouze poslednich osm hodin, potvrzeny cas publikace a vazba na NDX.
+// TOP 5 Nasdaq-100 a TOP 10 EU: společné 24hodinové okno a penalizace stáří.
 const NEWS_WINDOW_MS=24*60*60*1000;
 const NEWS_DECAY_REFERENCE_MS=24*60*60*1000;
 const NEWS_TIME_PENALTY_WEIGHT=0.78125;
@@ -932,10 +937,28 @@ function newsImportance(x){
   return Math.min(100,score);
 }
 let latestNews=[];
-function displayTopNews(){
-  const now=Date.now(),seen=new Set();
-  const fresh=latestNews.map(x=>{
-    const at=newsTimestamp(x),base=newsImportance(x),ageMs=now-at;
+let latestEuNews=[],euNewsCheckedAt='',euNewsAvailable=false,euNewsRequestFailed=false;
+function euNewsUrl(url){
+  try{
+    const parsed=new URL(url),host=parsed.hostname.toLowerCase();
+    return parsed.protocol==='https:'&&!parsed.username&&!parsed.password&&
+      !/(^|\.)(github\.com|github\.io|githubusercontent\.com|githubassets\.com)$/i.test(host)&&
+      !/(^|\.)gitlab\.com$/i.test(host);
+  }catch{return false;}
+}
+function euNewsImportance(x){
+  if(x?.euRelevant!==true||!Number.isInteger(x.importanceScore)||
+    x.importanceScore<40||x.importanceScore>100||
+    typeof x.title!=='string'||!x.title.trim()||
+    typeof x.eventKey!=='string'||!x.eventKey.trim()||
+    typeof x.source!=='string'||!x.source.trim()||!euNewsUrl(x.url)||
+    (Array.isArray(x.sourceLinks)&&x.sourceLinks.some(ref=>!euNewsUrl(ref?.url))))return -1;
+  return x.importanceScore;
+}
+function rankNews(items,limit,importance,now=Date.now()){
+  const seen=new Set(),seenUrls=new Set();
+  const fresh=items.filter(x=>x&&typeof x==='object').map(x=>{
+    const at=newsTimestamp(x),base=importance(x),ageMs=now-at;
     return {item:x,at,base,score:newsAdjustedScore(base,ageMs),ageMs};
   })
     .filter(x=>Number.isFinite(x.at)&&x.at<=now&&x.ageMs<=NEWS_WINDOW_MS&&x.base>=40)
@@ -943,11 +966,17 @@ function displayTopNews(){
   const top=[];
   for(const x of fresh){
     const key=x.item.eventKey||x.item.url||x.item.title;
-    if(seen.has(key))continue;
-    seen.add(key);top.push(x);
-    if(top.length===5)break;
+    if(seen.has(key)||(x.item.url&&seenUrls.has(x.item.url)))continue;
+    seen.add(key);
+    if(x.item.url)seenUrls.add(x.item.url);
+    top.push(x);
+    if(top.length===limit)break;
   }
-  rows('news',top,x=>{
+  return top;
+}
+function renderRankedNews(rootId,top,emptyText){
+  if(!$(rootId))return;
+  rows(rootId,top,x=>{
     const el=document.createElement('div');el.className='news';
     const stamp=document.createElement('time');
     stamp.textContent='Publikováno: '+x.item.publishedAtPrague+' Praha · Skóre '+x.score+'/100';
@@ -974,7 +1003,40 @@ function displayTopNews(){
     }
     return el;
   });
-  if(top.length===0){const el=$('news');el.className='empty';el.textContent='Bez relevantních zpráv za posledních 24 hodin.';}
+  if(top.length===0){const el=$(rootId);el.className='empty';el.textContent=emptyText;}
+}
+function displayTopNews(){
+  renderRankedNews('news',rankNews(latestNews,5,newsImportance),'Bez relevantních zpráv za posledních 24 hodin.');
+}
+function displayEuNews(){
+  const now=Date.now(),checked=Date.parse(euNewsCheckedAt);
+  const stale=!Number.isFinite(checked)||now-checked>65*60000||checked>now+120000;
+  const empty=!euNewsAvailable?'Zprávy EU zatím nedostupné.':
+    stale||euNewsRequestFailed?'Bez platných zpráv · novější zdrojová kontrola nedostupná.':
+    'Bez relevantních zpráv EU za posledních 24 hodin.';
+  renderRankedNews('eu-news',rankNews(latestEuNews,10,euNewsImportance,now),empty);
+  set('eu-news-time',Number.isFinite(checked)?
+    'Kontrola '+fmtShortPrague(euNewsCheckedAt)+' Praha'+(stale||euNewsRequestFailed?' · aktualizace opožděná':''):
+    'Čas poslední úspěšné kontroly nedostupný');
+}
+let euNewsLoading=false;
+async function loadEuNews(){
+  if(euNewsLoading)return;
+  euNewsLoading=true;
+  try{
+    const response=await fetch('./data/eu-news.json?t='+Date.now(),{cache:'no-store'});
+    if(!response.ok)throw Error('EU news unavailable');
+    const data=await response.json(),checked=Date.parse(data.checkedAtUtc);
+    if(data.schemaVersion!==1||data.id!=='eu-market-news'||!Array.isArray(data.news)||
+      data.news.length>40||!Number.isFinite(checked)||checked>Date.now()+120000)
+      throw Error('Invalid EU news snapshot');
+    if(euNewsAvailable&&checked<Date.parse(euNewsCheckedAt))throw Error('Older EU snapshot');
+    latestEuNews=data.news;
+    euNewsCheckedAt=data.checkedAtUtc;
+    euNewsAvailable=true;
+    euNewsRequestFailed=false;
+  }catch(err){euNewsRequestFailed=true;}
+  finally{euNewsLoading=false;displayEuNews();}
 }
 
 function render(d){d=d||{};set('updated',d.updatedAtPrague?safe(d.updatedAtPrague):'Čeká na data');let n=d.ndx||{};// Cash NDX zůstává výhradně ve zdrojovém reportu pro dlouhodobé odhady.
@@ -1506,11 +1568,12 @@ document.addEventListener('keydown',event=>{
     historyMenu.open=false;historyMenu.querySelector('summary')?.focus();
   }
 });
-function refreshAll(){load();loadFutures();loadTop10();loadMarkets();loadEconomy();}
+function refreshAll(){load();loadFutures();loadTop10();loadMarkets();loadEconomy();loadEuNews();}
 refreshAll();
 let lastDataCheck=Date.now();
 setInterval(()=>{
   displayTopNews();
+  displayEuNews();
   if(!document.hidden&&Date.now()-lastDataCheck>=180000){
     lastDataCheck=Date.now();refreshAll();
   }

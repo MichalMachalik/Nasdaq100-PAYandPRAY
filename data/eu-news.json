@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "eu-market-news",
+  "checkedAtUtc": "2026-11-29T13:52:11Z",
+  "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
+  "news": [
+    {
+      "title": "EU | Podle FT se zvažuje refinancování až 30 mld. EUR pandemického dluhu, aby se uvolnil prostor v rozpočtu EU na roky 2028–2034. Návrh není schválen.",
+      "publishedAtPrague": "29. 11. 2026, 06:00",
+      "publicationTimeVerified": true,
+      "category": "fiscal",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a",
+      "eventKey": "eu-pandemic-debt-rollover-budget-20261129",
+      "euRelevant": true,
+      "importanceScore": 86,
+      "sourceLinks": [
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a"
+        }
+      ],
+      "time": "29. 11. 2026, 06:00"
+    },
+    {
+      "title": "ESP | Parlamentní volby: spor o dostupnost bydlení a daňovou politiku. Podle předvolebních průzkumů může PP potřebovat koaličního partnera; evropské trhy sledují výsledek.",
+      "publishedAtPrague": "29. 11. 2026, 01:02",
+      "publicationTimeVerified": true,
+      "category": "fiscal",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/",
+      "eventKey": "spain-parliamentary-election-20261129",
+      "euRelevant": true,
+      "importanceScore": 72,
+      "sourceLinks": [
+        {
+          "label": "Reuters · volby",
+          "url": "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/"
+        },
+        {
+          "label": "Reuters · evropské trhy",
+          "url": "https://www.reuters.com/markets/europe/european-stocks-extend-recovery-tech-miners-advance-2026-11-27/"
+        }
+      ],
+      "time": "29. 11. 2026, 01:02"
+    },
+    {
+      "title": "EU AUTO | Komise navrhuje odložit zpřísnění výpočtu emisí vybraných plug-in hybridů do 1. 1. 2030. Týká se vozů s elektrickým dojezdem nejméně 80 km; návrh podléhá dalšímu schvalování.",
+      "publishedAtPrague": "28. 11. 2026, 15:35",
+      "publicationTimeVerified": true,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/climate-energy/eu-set-delay-plug-in-hybrid-emissions-rating-update-until-2030-2026-11-28/",
+      "eventKey": "eu-phev-utility-factor-proposal-20261128",
+      "euRelevant": true,
+      "importanceScore": 68,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/climate-energy/eu-set-delay-plug-in-hybrid-emissions-rating-update-until-2030-2026-11-28/"
+        }
+      ],
+      "time": "28. 11. 2026, 15:35"
+    }
+  ]
+}
