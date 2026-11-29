@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "29. 11. 2026 18:58 CET",
+  "updatedAtPrague": "29. 11. 2026 20:04 CET",
   "marketStatus": "Cash NDX: víkend, uzavřeno. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -55,6 +55,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "29. 11. 2026 20:04 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv v dostupných zdrojích. VXN 33,34; US10Y 4,94 %. Kontrola logů sedmi updaterů z 18:59, TE 9/9; ekonomika 6/6. EU částečná kontrola, poslední úplná 19:20. Referenční NDX risk-modelu 20. 11.; breadth pouze StockCurry.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX – FRED",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+        }
+      ]
+    },
     {
       "time": "29. 11. 2026 18:58 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv v dostupných zdrojích; 0 platných. VXN 33,34; US10Y 4,94 %. Sedm updaterů ověřeno 18:04–18:05; ekonomika 6/6. EU částečná kontrola, poslední úplná 17:22. Referenční NDX risk-modelu 20. 11.; breadth pouze StockCurry.",
@@ -7156,6 +7174,10 @@
     {
       "name": "The Times – závěr AI akcií",
       "url": "https://www.thetimes.com/business/companies-markets/article/ai-stocks-rebound-thanksgiving-vggmcsfjm"
+    },
+    {
+      "name": "Nasdaq NDX – FRED",
+      "url": "https://fred.stlouisfed.org/series/NASDAQ100"
     }
   ]
 }
