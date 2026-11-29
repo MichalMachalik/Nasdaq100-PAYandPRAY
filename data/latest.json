@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "29. 11. 2026 08:05 CET",
+  "updatedAtPrague": "29. 11. 2026 08:57 CET",
   "marketStatus": "Cash NDX: víkend, uzavřeno. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -94,6 +94,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "29. 11. 2026 08:57 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv; 2 platné. VXN 33,34; US10Y 4,94 %. Ekonomika ověřena 6/6. USD/CZK: rozporné údaje TE, ponechán snímek 08:08.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+        },
+        {
+          "label": "Trading Economics USD/CZK",
+          "url": "https://tradingeconomics.com/czech-republic/currency"
+        }
+      ]
+    },
     {
       "time": "29. 11. 2026 08:05 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv; 2 platné. VXN 33,34; US10Y 4,94 %. Ekonomika ověřena 6/6.",
