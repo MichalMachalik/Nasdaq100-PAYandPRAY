@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "29. 11. 2026 20:04 CET",
+  "updatedAtPrague": "29. 11. 2026 20:57 CET",
   "marketStatus": "Cash NDX: víkend, uzavřeno. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -15,25 +15,21 @@
   "driver": "Oživení AI akcií po výprodejích (27. 11.). SOX +4,7 %; NVDA +0,8 %; MU +7,6 %.",
   "news": [
     {
-      "title": "NVDA | McCaul navrhuje zapojit bezpečnostní orgány do licencování exportu AI čipů; Hassett hájí návrat CEO. Senátní slyšení 3. 12. v 16:00 CET.",
+      "title": "NVDA | McCaul navrhuje zapojit bezpečnostní orgány do licencování exportu AI čipů. Senátní slyšení 3. 12. v 16:00 CET.",
       "time": "29. 11. 2026, 15:56",
       "publishedAtPrague": "29. 11. 2026, 15:56",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai_regulation",
       "source": "ABC News",
-      "url": "https://abcnews.com/amp/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638",
+      "url": "https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638",
       "eventKey": "nvda-export-oversight-sunday-interviews-20261129",
       "ndxRelevant": true,
       "importanceScore": 65,
       "sourceLinks": [
         {
           "label": "ABC News",
-          "url": "https://abcnews.com/amp/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638"
-        },
-        {
-          "label": "CBS News",
-          "url": "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/"
+          "url": "https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638"
         },
         {
           "label": "Senate Banking Committee",
@@ -83,6 +79,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "29. 11. 2026 20:57 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv v dostupných zdrojích; exportní dohled NVDA pokračující téma. VXN 33,34; US10Y 4,94 %. Logy 7 updaterů ověřeny z 20:32, TE 9/9, ekonomika 6/6. EU částečná kontrola; poslední úplná 19:20. Referenční NDX risk-modelu 20. 11.; breadth pouze StockCurry.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX – FRED",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "ABC News",
+          "url": "https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+        }
+      ]
+    },
     {
       "time": "29. 11. 2026 20:04 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). NVDA: McCaul navrhuje bezpečnostní dohled nad exportními licencemi; slyšení 3. 12. VXN 33,34; US10Y 4,94 %. Kontrola logů sedmi updaterů z 18:59, TE 9/9; ekonomika 6/6. EU částečná kontrola 20:04, poslední úplná 19:20. Referenční NDX risk-modelu 20. 11.; breadth pouze StockCurry.",
@@ -7218,6 +7232,10 @@
     {
       "name": "Senate Banking Committee",
       "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    },
+    {
+      "name": "ABC News – přepis",
+      "url": "https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638"
     }
   ]
 }
