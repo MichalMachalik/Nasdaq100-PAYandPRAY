@@ -37,7 +37,11 @@ python scripts/prepare_site.py
 python -m unittest discover -s tests
 ```
 
-[Source scripts](scripts/) · [Data files](data/) · [MIT license](LICENSE)
+[Source scripts](scripts/) · [Data files](data/)
+
+### License
+
+The current dashboard’s original code, interface and documentation are covered by the [proprietary license](LICENSE.txt). Earlier MIT-licensed versions and third-party market data retain their respective terms.
 
 ---
 
@@ -80,4 +84,8 @@ python scripts/prepare_site.py
 python -m unittest discover -s tests
 ```
 
-[Zdrojové skripty](scripts/) · [Datové soubory](data/) · [Licence MIT](LICENSE)
+[Zdrojové skripty](scripts/) · [Datové soubory](data/)
+
+### Licence
+
+Původní kód, rozhraní a dokumentace aktuálního dashboardu podléhají [proprietární licenci](LICENSE.txt). Dříve vydané verze pod MIT a tržní data od externích poskytovatelů se řídí svými původními podmínkami.
