@@ -49,7 +49,7 @@
       ]
     },
     {
-      "title": "ESP | Reuters: Sánchez uznal volební porážku; průběžný součet PP a Vox přesahuje 176 mandátů. Vox prosazuje nižší daně; koalice dosud nesestavena.",
+      "title": "ESP | Při 92 % sečtených hlasů PP 134 a Vox 53 mandátů z 350; Sánchez uznal porážku. Vox prosazuje nižší daně; koalice dosud nesestavena.",
       "publishedAtPrague": "29. 11. 2026, 01:05",
       "publicationTimeVerified": true,
       "category": "fiscal",
@@ -107,6 +107,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/india/india-says-vws-claim-rivals-import-car-parts-same-way-is-misleading-2026-11-29/"
+        }
+      ]
+    },
+    {
+      "title": "Eurostar | Po incidentu na trati Lille–Brusel rozsáhlá omezení spojů. Z 10 nedělních odpoledních vlaků Paříž–Londýn bylo 8 zrušeno.",
+      "publishedAtPrague": "29. 11. 2026, 16:35",
+      "time": "29. 11. 2026, 16:35",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/eurostar-services-hit-by-widespread-cancellations-after-incident-lille-brussels-2026-11-29/",
+      "eventKey": "eurostar-lille-brussels-disruption-20261129",
+      "euRelevant": true,
+      "importanceScore": 42,
+      "category": "transport",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/eurostar-services-hit-by-widespread-cancellations-after-incident-lille-brussels-2026-11-29/"
         }
       ]
     }
