@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "eu-market-news",
-  "checkedAtUtc": "2026-11-29T13:52:11Z",
+  "checkedAtUtc": "2026-11-29T15:06:07Z",
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
@@ -43,24 +43,6 @@
         }
       ],
       "time": "29. 11. 2026, 01:02"
-    },
-    {
-      "title": "EU AUTO | Komise navrhuje odložit zpřísnění výpočtu emisí vybraných plug-in hybridů do 1. 1. 2030. Týká se vozů s elektrickým dojezdem nejméně 80 km; návrh podléhá dalšímu schvalování.",
-      "publishedAtPrague": "28. 11. 2026, 15:35",
-      "publicationTimeVerified": true,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/climate-energy/eu-set-delay-plug-in-hybrid-emissions-rating-update-until-2030-2026-11-28/",
-      "eventKey": "eu-phev-utility-factor-proposal-20261128",
-      "euRelevant": true,
-      "importanceScore": 68,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/climate-energy/eu-set-delay-plug-in-hybrid-emissions-rating-update-until-2030-2026-11-28/"
-        }
-      ],
-      "time": "28. 11. 2026, 15:35"
     }
   ]
 }
