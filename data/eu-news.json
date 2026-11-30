@@ -5,6 +5,104 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "title": "DE | Importní ceny říjen +12,2 % y/y vs. +10,4 % v září; +1,8 % m/m. Energie +77,9 % y/y; bez energií +6,1 % y/y. Exportní ceny +5,8 % y/y.",
+      "publishedAtPrague": "30. 11. 2026, 08:01",
+      "time": "30. 11. 2026, 08:01",
+      "publicationTimeVerified": true,
+      "source": "Destatis",
+      "url": "https://www.presseportal.de/pm/32102/6400119",
+      "eventKey": "de-import-export-prices-october-2026",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Destatis · tisková zpráva",
+          "url": "https://www.presseportal.de/pm/32102/6400119"
+        },
+        {
+          "label": "Destatis · statistika",
+          "url": "https://www.destatis.de/EN/Press/2026/11/PE26_414_614.html"
+        }
+      ]
+    },
+    {
+      "title": "DE | Regionální CPI listopad: Bavorsko 2,6 % y/y vs. 2,8 %, Severní Porýní-Vestfálsko 2,5 % vs. 2,7 %, Dolní Sasko 2,8 % vs. 2,9 %, Bádensko-Württembersko 2,5 % vs. 2,7 %. Celostátní HICP kons. 2,7 % vs. 2,8 %.",
+      "publishedAtPrague": "30. 11. 2026, 10:25",
+      "time": "30. 11. 2026, 10:25",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/",
+      "eventKey": "de-regional-cpi-november-2026",
+      "euRelevant": true,
+      "importanceScore": 75,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "ČR | Koalice chce do Vánoc dohodnout sektorové daně s účinností od 2028. Cíl snížit schodek státního rozpočtu o 60 mld. Kč; konkrétní sektory dosud neurčeny.",
+      "publishedAtPrague": "30. 11. 2026, 11:26",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/czech-finance-minister-aims-agree-additional-sector-taxes-by-year-end-2026-11-30/",
+      "eventKey": "cz-sector-tax-coalition-plan-20261130",
+      "importanceScore": 73,
+      "category": "fiscal",
+      "time": "30. 11. 2026, 11:26",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/czech-finance-minister-aims-agree-additional-sector-taxes-by-year-end-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "EU | Komise je připravena vymáhat unijní pravidla proti nepřiměřeným italským překážkám bankovních fúzí. Dvě řízení o režimu golden power pokračují; případ UniCredit/Banco BPM dosud nerozhodnut.",
+      "publishedAtPrague": "30. 11. 2026, 10:10",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/",
+      "eventKey": "eu-italy-golden-power-bank-merger-enforcement-20261130",
+      "importanceScore": 73,
+      "category": "regulation",
+      "time": "30. 11. 2026, 10:10",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "CLN | Dohoda o akvizici Ashland za 4,7 mld. USD v hotovosti. Prodej divize Adsorbents se sídlem v Mnichově za 957 mil. USD společnosti Minerals Technologies; plánované dokončení akvizice koncem 2027.",
+      "publishedAtPrague": "30. 11. 2026, 07:19",
+      "time": "30. 11. 2026, 07:19",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/clariant-buy-ashland-47-billion-deal-2026-11-30/",
+      "eventKey": "clariant-ashland-adsorbents-deals-20261130",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/clariant-buy-ashland-47-billion-deal-2026-11-30/"
+        },
+        {
+          "label": "Clariant · Adsorbents",
+          "url": "https://www.clariant.com/en/Business-Units/Additives-and-Adsorbents/Adsorbents-and-desiccants"
+        }
+      ]
+    },
+    {
       "title": "ECB | Futures implikují 95% pravděpodobnost prosincového zvýšení sazeb o 25 bb. EURO STOXX 50 futures +0,6 %, DAX futures +0,5 %.",
       "publishedAtPrague": "30. 11. 2026, 01:59",
       "time": "30. 11. 2026, 01:59",
@@ -19,6 +117,96 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "STOXX 600 | +0,6 % na 648 b. (09:04 CET); IBEX +1,5 %, banky +1,3 %, evropské technologie +1,2 %. ASML, Soitec, Infineon a Aixtron +3 až +4,6 %.",
+      "publishedAtPrague": "30. 11. 2026, 09:21",
+      "time": "30. 11. 2026, 09:21",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/",
+      "eventKey": "eu-equities-opening-rally-20261130",
+      "euRelevant": true,
+      "importanceScore": 72,
+      "category": "equities",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "IT | Důvěra firem listopad 93,9 vs. 96,5 v říjnu; nejníže od září 2025. Důvěra spotřebitelů 91,3 vs. 90,3; kons. 90,8.",
+      "publishedAtPrague": "30. 11. 2026, 10:19",
+      "time": "30. 11. 2026, 10:19",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/italy-consumers-more-upbeat-november-business-morale-slumps-2026-11-30/",
+      "eventKey": "it-business-consumer-confidence-november-2026",
+      "euRelevant": true,
+      "importanceScore": 65,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italy-consumers-more-upbeat-november-business-morale-slumps-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "DE | Reálné maloobchodní tržby říjen +0,5 % m/m, −2,1 % y/y. Září revidováno na −1,8 % m/m.",
+      "publishedAtPrague": "30. 11. 2026, 08:01",
+      "time": "30. 11. 2026, 08:01",
+      "publicationTimeVerified": true,
+      "source": "Destatis",
+      "url": "https://www.presseportal.de/pm/32102/6400120",
+      "eventKey": "de-retail-sales-october-2026",
+      "euRelevant": true,
+      "importanceScore": 65,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Destatis · tisková zpráva",
+          "url": "https://www.presseportal.de/pm/32102/6400120"
+        }
+      ]
+    },
+    {
+      "title": "Banky v Evropě a Asii | Everpure odhaduje růst výdajů na návrat citlivých dat pod vlastní kontrolu o 51 % ročně na průměrných 196 mil. USD na banku do roku 2029; podíl IT rozpočtu z 8,7 % na 13,24 %.",
+      "publishedAtPrague": "30. 11. 2026, 07:02",
+      "time": "30. 11. 2026, 07:02",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/",
+      "eventKey": "bank-data-repatriation-everpure-survey-20261130",
+      "euRelevant": true,
+      "importanceScore": 65,
+      "category": "technology",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "EU | Velkoobchodní benzín minulý týden klesl až na 775,75 USD/t, nejníže od 4. 3.; vyšší dodávky ropy, vysoká produkce rafinerií a sezónně slabší poptávka.",
+      "publishedAtPrague": "30. 11. 2026, 06:00",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1",
+      "eventKey": "eu-wholesale-gasoline-refinery-supply-20261130",
+      "importanceScore": 65,
+      "category": "energy",
+      "time": "30. 11. 2026, 06:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1"
         }
       ]
     },
@@ -45,20 +233,56 @@
       ]
     },
     {
-      "title": "Banky v Evropě a Asii | Everpure odhaduje růst výdajů na návrat citlivých dat pod vlastní kontrolu o 51 % ročně na průměrných 196 mil. USD na banku do roku 2029; podíl IT rozpočtu z 8,7 % na 13,24 %.",
-      "publishedAtPrague": "30. 11. 2026, 07:02",
-      "time": "30. 11. 2026, 07:02",
+      "title": "BYD | Podle zdrojů Reuters může dohoda o koupi závodu Ineos ve francouzském Hambachu vzniknout v lednu. Stávající kapacita 100 tis. vozů ročně; cíl zahájit výrobu do konce 2027. Jednání o zachování přibližně 900 pracovních míst.",
+      "publishedAtPrague": "30. 11. 2026, 07:03",
+      "time": "30. 11. 2026, 07:03",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/",
-      "eventKey": "bank-data-repatriation-everpure-survey-20261130",
+      "url": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/",
+      "eventKey": "byd-ineos-hambach-deal-details-20261130",
       "euRelevant": true,
-      "importanceScore": 65,
-      "category": "technology",
+      "importanceScore": 64,
+      "category": "corporate",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/"
+          "url": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "ACLN | Dohoda o koupi 100 % dánského DESMI za EV 545 mil. USD (3,725 mld. DKK). DESMI očekává tržby 2026 cca 300 mil. USD, provozní EBITA marži 12,5 %. Dokončení plánováno do Q3 2027.",
+      "time": "30. 11. 2026, 06:30",
+      "source": "Accelleron / EQS",
+      "url": "https://www.eqs-news.com/news/ad-hoc/accelleron-to-acquire-desmi-expanding-its-marine-product-and-service-offering/b7576fb2-70fb-45a7-a2ad-ec71ab933063_en",
+      "eventKey": "accelleron-desmi-acquisition-20261130",
+      "importanceScore": 60,
+      "category": "corporate",
+      "publishedAtPrague": "30. 11. 2026, 06:30",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Accelleron / EQS",
+          "url": "https://www.eqs-news.com/news/ad-hoc/accelleron-to-acquire-desmi-expanding-its-marine-product-and-service-offering/b7576fb2-70fb-45a7-a2ad-ec71ab933063_en"
+        }
+      ]
+    },
+    {
+      "title": "Generali | CEO Donnet v rozhovoru pro FT uvádí cíl zvýšit provozní zisk správy aktiv na přibližně 1 mld. EUR a spravovaná aktiva na 2 bil. EUR.",
+      "publishedAtPrague": "30. 11. 2026, 05:00",
+      "time": "30. 11. 2026, 05:00",
+      "publicationTimeVerified": true,
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/bc079208-3d05-409e-aa93-70f207c17699",
+      "eventKey": "generali-donnet-asset-management-interview-20261130",
+      "euRelevant": true,
+      "importanceScore": 60,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/bc079208-3d05-409e-aa93-70f207c17699"
         }
       ]
     },
@@ -89,20 +313,24 @@
       ]
     },
     {
-      "title": "Generali | CEO Donnet v rozhovoru pro FT uvádí cíl zvýšit provozní zisk správy aktiv na přibližně 1 mld. EUR a spravovaná aktiva na 2 bil. EUR.",
-      "publishedAtPrague": "30. 11. 2026, 05:00",
-      "time": "30. 11. 2026, 05:00",
-      "publicationTimeVerified": true,
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/bc079208-3d05-409e-aa93-70f207c17699",
-      "eventKey": "generali-donnet-asset-management-interview-20261130",
-      "euRelevant": true,
-      "importanceScore": 60,
+      "title": "FYB | Formycon uzavřel licenční dohodu s Cristália pro FYB206 (biosimilar pembrolizumabu) v Brazílii a dalších zemích Latinské Ameriky. Platba předem, milníkové platby a podíl na čistých tržbách; částky nezveřejněny.",
+      "time": "30. 11. 2026, 06:30",
+      "source": "Formycon / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/formycon-and-cristalia-partner-on-keytruda-biosimilar-candidate-fyb206-for-brazil-and-latin-america/9b68e455-f5f6-424e-b7e8-17afaa5de327_en",
+      "eventKey": "formycon-cristalia-fyb206-license-20261130",
+      "importanceScore": 51,
       "category": "corporate",
+      "publishedAtPrague": "30. 11. 2026, 06:30",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
       "sourceLinks": [
         {
-          "label": "Financial Times",
-          "url": "https://www.ft.com/content/bc079208-3d05-409e-aa93-70f207c17699"
+          "label": "Formycon / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/formycon-and-cristalia-partner-on-keytruda-biosimilar-candidate-fyb206-for-brazil-and-latin-america/9b68e455-f5f6-424e-b7e8-17afaa5de327_en"
+        },
+        {
+          "label": "Formycon IR",
+          "url": "https://www.formycon.com/en/blog/press-release/formycon-and-cristalia-partner-on-keytruda-biosimilar-candidate-fyb206-for-brazil-and-latin-america/"
         }
       ]
     },
@@ -125,6 +353,24 @@
       ]
     },
     {
+      "title": "FamiCord | 9M tržby 64,6 mil. EUR (−2,6 % y/y), EBITDA 6,8 mil. EUR (−21,5 %), provozní CF 5 mil. EUR (+45,4 %). Výhled 2026 potvrzen.",
+      "publishedAtPrague": "30. 11. 2026, 07:00",
+      "source": "FamiCord / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/famicord-increases-operating-cash-flow-and-recurring-payments-in-the-first-nine-months-of-2026/af8f58e0-035c-4e0d-99fc-5cd69be1422c_en",
+      "eventKey": "famicord-9m-2026-results",
+      "importanceScore": 44,
+      "category": "corporate",
+      "time": "30. 11. 2026, 07:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "FamiCord / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/famicord-increases-operating-cash-flow-and-recurring-payments-in-the-first-nine-months-of-2026/af8f58e0-035c-4e0d-99fc-5cd69be1422c_en"
+        }
+      ]
+    },
+    {
       "title": "Eurostar | Po incidentu na trati Lille–Brusel rozsáhlá omezení spojů. Z 10 nedělních odpoledních vlaků Paříž–Londýn bylo 8 zrušeno.",
       "publishedAtPrague": "29. 11. 2026, 16:35",
       "time": "29. 11. 2026, 16:35",
@@ -139,216 +385,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/eurostar-services-hit-by-widespread-cancellations-after-incident-lille-brussels-2026-11-29/"
-        }
-      ]
-    },
-    {
-      "title": "CLN | Dohoda o akvizici Ashland za 4,7 mld. USD v hotovosti. Prodej divize Adsorbents se sídlem v Mnichově za 957 mil. USD společnosti Minerals Technologies; plánované dokončení akvizice koncem 2027.",
-      "publishedAtPrague": "30. 11. 2026, 07:19",
-      "time": "30. 11. 2026, 07:19",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/clariant-buy-ashland-47-billion-deal-2026-11-30/",
-      "eventKey": "clariant-ashland-adsorbents-deals-20261130",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/clariant-buy-ashland-47-billion-deal-2026-11-30/"
-        },
-        {
-          "label": "Clariant · Adsorbents",
-          "url": "https://www.clariant.com/en/Business-Units/Additives-and-Adsorbents/Adsorbents-and-desiccants"
-        }
-      ]
-    },
-    {
-      "title": "DE | Reálné maloobchodní tržby říjen +0,5 % m/m, −2,1 % y/y. Září revidováno na −1,8 % m/m.",
-      "publishedAtPrague": "30. 11. 2026, 08:01",
-      "time": "30. 11. 2026, 08:01",
-      "publicationTimeVerified": true,
-      "source": "Destatis",
-      "url": "https://www.presseportal.de/pm/32102/6400120",
-      "eventKey": "de-retail-sales-october-2026",
-      "euRelevant": true,
-      "importanceScore": 65,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Destatis · tisková zpráva",
-          "url": "https://www.presseportal.de/pm/32102/6400120"
-        }
-      ]
-    },
-    {
-      "title": "DE | Importní ceny říjen +12,2 % y/y vs. +10,4 % v září; +1,8 % m/m. Energie +77,9 % y/y; bez energií +6,1 % y/y. Exportní ceny +5,8 % y/y.",
-      "publishedAtPrague": "30. 11. 2026, 08:01",
-      "time": "30. 11. 2026, 08:01",
-      "publicationTimeVerified": true,
-      "source": "Destatis",
-      "url": "https://www.presseportal.de/pm/32102/6400119",
-      "eventKey": "de-import-export-prices-october-2026",
-      "euRelevant": true,
-      "importanceScore": 76,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Destatis · tisková zpráva",
-          "url": "https://www.presseportal.de/pm/32102/6400119"
-        },
-        {
-          "label": "Destatis · statistika",
-          "url": "https://www.destatis.de/EN/Press/2026/11/PE26_414_614.html"
-        }
-      ]
-    },
-    {
-      "title": "STOXX 600 | +0,6 % na 648 b. (09:04 CET); IBEX +1,5 %, banky +1,3 %, evropské technologie +1,2 %. ASML, Soitec, Infineon a Aixtron +3 až +4,6 %.",
-      "publishedAtPrague": "30. 11. 2026, 09:21",
-      "time": "30. 11. 2026, 09:21",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/",
-      "eventKey": "eu-equities-opening-rally-20261130",
-      "euRelevant": true,
-      "importanceScore": 72,
-      "category": "equities",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "BYD | Podle zdrojů Reuters může dohoda o koupi závodu Ineos ve francouzském Hambachu vzniknout v lednu. Stávající kapacita 100 tis. vozů ročně; cíl zahájit výrobu do konce 2027. Jednání o zachování přibližně 900 pracovních míst.",
-      "publishedAtPrague": "30. 11. 2026, 07:03",
-      "time": "30. 11. 2026, 07:03",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/",
-      "eventKey": "byd-ineos-hambach-deal-details-20261130",
-      "euRelevant": true,
-      "importanceScore": 64,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "EU | Komise je připravena vymáhat unijní pravidla proti nepřiměřeným italským překážkám bankovních fúzí. Dvě řízení o režimu golden power pokračují; případ UniCredit/Banco BPM dosud nerozhodnut.",
-      "publishedAtPrague": "30. 11. 2026, 10:10",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/",
-      "eventKey": "eu-italy-golden-power-bank-merger-enforcement-20261130",
-      "importanceScore": 73,
-      "category": "regulation",
-      "time": "30. 11. 2026, 10:10",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "EU | Velkoobchodní benzín minulý týden klesl až na 775,75 USD/t, nejníže od 4. 3.; vyšší dodávky ropy, vysoká produkce rafinerií a sezónně slabší poptávka.",
-      "publishedAtPrague": "30. 11. 2026, 06:00",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1",
-      "eventKey": "eu-wholesale-gasoline-refinery-supply-20261130",
-      "importanceScore": 65,
-      "category": "energy",
-      "time": "30. 11. 2026, 06:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Financial Times",
-          "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1"
-        }
-      ]
-    },
-    {
-      "title": "IT | Důvěra firem listopad 93,9 vs. 96,5 v říjnu; nejníže od září 2025. Důvěra spotřebitelů 91,3 vs. 90,3; kons. 90,8.",
-      "publishedAtPrague": "30. 11. 2026, 10:19",
-      "time": "30. 11. 2026, 10:19",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/italy-consumers-more-upbeat-november-business-morale-slumps-2026-11-30/",
-      "eventKey": "it-business-consumer-confidence-november-2026",
-      "euRelevant": true,
-      "importanceScore": 65,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/italy-consumers-more-upbeat-november-business-morale-slumps-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "DE | Regionální CPI listopad: Bavorsko 2,6 % y/y vs. 2,8 %, Severní Porýní-Vestfálsko 2,5 % vs. 2,7 %, Dolní Sasko 2,8 % vs. 2,9 %, Bádensko-Württembersko 2,5 % vs. 2,7 %. Celostátní HICP kons. 2,7 % vs. 2,8 %.",
-      "publishedAtPrague": "30. 11. 2026, 10:25",
-      "time": "30. 11. 2026, 10:25",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/",
-      "eventKey": "de-regional-cpi-november-2026",
-      "euRelevant": true,
-      "importanceScore": 75,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "ACLN | Dohoda o koupi 100 % dánského DESMI za EV 545 mil. USD (3,725 mld. DKK). DESMI očekává tržby 2026 cca 300 mil. USD, provozní EBITA marži 12,5 %. Dokončení plánováno do Q3 2027.",
-      "time": "30. 11. 2026, 06:30",
-      "source": "Accelleron / EQS",
-      "url": "https://www.eqs-news.com/news/ad-hoc/accelleron-to-acquire-desmi-expanding-its-marine-product-and-service-offering/b7576fb2-70fb-45a7-a2ad-ec71ab933063_en",
-      "eventKey": "accelleron-desmi-acquisition-20261130",
-      "importanceScore": 60,
-      "category": "corporate",
-      "publishedAtPrague": "30. 11. 2026, 06:30",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Accelleron / EQS",
-          "url": "https://www.eqs-news.com/news/ad-hoc/accelleron-to-acquire-desmi-expanding-its-marine-product-and-service-offering/b7576fb2-70fb-45a7-a2ad-ec71ab933063_en"
-        }
-      ]
-    },
-    {
-      "title": "FYB | Formycon uzavřel licenční dohodu s Cristália pro FYB206 (biosimilar pembrolizumabu) v Brazílii a dalších zemích Latinské Ameriky. Platba předem, milníkové platby a podíl na čistých tržbách; částky nezveřejněny.",
-      "time": "30. 11. 2026, 06:30",
-      "source": "Formycon / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/formycon-and-cristalia-partner-on-keytruda-biosimilar-candidate-fyb206-for-brazil-and-latin-america/9b68e455-f5f6-424e-b7e8-17afaa5de327_en",
-      "eventKey": "formycon-cristalia-fyb206-license-20261130",
-      "importanceScore": 51,
-      "category": "corporate",
-      "publishedAtPrague": "30. 11. 2026, 06:30",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Formycon / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/formycon-and-cristalia-partner-on-keytruda-biosimilar-candidate-fyb206-for-brazil-and-latin-america/9b68e455-f5f6-424e-b7e8-17afaa5de327_en"
-        },
-        {
-          "label": "Formycon IR",
-          "url": "https://www.formycon.com/en/blog/press-release/formycon-and-cristalia-partner-on-keytruda-biosimilar-candidate-fyb206-for-brazil-and-latin-america/"
         }
       ]
     }
