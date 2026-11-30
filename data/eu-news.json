@@ -5,6 +5,28 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "title": "IT, ECB | Nezávazné stanovisko k rozpočtu 2027: zvýšení IRES bank o 3 p. b. může podle ECB oslabit kapitál a omezit úvěry. Plánované dodatečné příjmy z finančního sektoru 5,9 mld. EUR v roce 2027, 12 mld. EUR do 2029.",
+      "publishedAtPrague": "30. 11. 2026, 19:21",
+      "source": "Il Sole 24 Ore Radiocor / Borsa Italiana",
+      "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/prima-pagina/dettaglio/bce-prelievo-straordinario-sulle-banche-va-separato-da-risanamento-bilancio-nRC_30112026_1921_641164474.html",
+      "eventKey": "ecb-italy-bank-tax-opinion-20261130",
+      "importanceScore": 82,
+      "category": "fiscal",
+      "sourceLinks": [
+        {
+          "label": "Radiocor / Borsa Italiana",
+          "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/prima-pagina/dettaglio/bce-prelievo-straordinario-sulle-banche-va-separato-da-risanamento-bilancio-nRC_30112026_1921_641164474.html"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/ecb-warns-italy-about-risks-higher-bank-taxes-2026-11-30/"
+        }
+      ],
+      "time": "30. 11. 2026, 19:21",
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "title": "EU, ASML | EU podpořila Nizozemsko v odporu proti návrhu amerického MATCH Act, který by sjednotil vývozní omezení spojenců pro zařízení na výrobu čipů do Číny s pravidly USA. Návrh je v Kongresu.",
       "publishedAtPrague": "30. 11. 2026, 17:54",
       "time": "30. 11. 2026, 17:54",
@@ -117,28 +139,6 @@
       ]
     },
     {
-      "title": "ENI | FID Argentina LNG s YPF a XRG; podíl ENI 32 %, kapacita 12 mil. t/rok, první plyn plánován na 2030. Celkové investice projektu přes 50 mld. USD za dobu jeho životnosti.",
-      "publishedAtPrague": "30. 11. 2026, 15:00",
-      "time": "30. 11. 2026, 15:00",
-      "publicationTimeVerified": true,
-      "source": "Eni IR",
-      "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html",
-      "eventKey": "eni-ypf-xrg-argentina-lng-fid-20261130",
-      "euRelevant": true,
-      "importanceScore": 82,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Eni",
-          "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/argentina-lng-project-wins-final-nod-ypf-partners-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "DE | HICP listopad +2,7 % y/y vs. kons. +2,7 % a říjen +2,8 %; předběžný celostátní údaj.",
       "publishedAtPrague": "30. 11. 2026, 14:06",
       "source": "Reuters",
@@ -159,6 +159,28 @@
       "time": "30. 11. 2026, 14:06",
       "publicationTimeVerified": true,
       "euRelevant": true
+    },
+    {
+      "title": "ENI | FID Argentina LNG s YPF a XRG; podíl ENI 32 %, kapacita 12 mil. t/rok, první plyn plánován na 2030. Celkové investice projektu přes 50 mld. USD za dobu jeho životnosti.",
+      "publishedAtPrague": "30. 11. 2026, 15:00",
+      "time": "30. 11. 2026, 15:00",
+      "publicationTimeVerified": true,
+      "source": "Eni IR",
+      "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html",
+      "eventKey": "eni-ypf-xrg-argentina-lng-fid-20261130",
+      "euRelevant": true,
+      "importanceScore": 82,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Eni",
+          "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/argentina-lng-project-wins-final-nod-ypf-partners-2026-11-30/"
+        }
+      ]
     },
     {
       "title": "IT | EK schválila poslední tranši NGEU 28,4 mld. EUR; výplata do konce 2026. Celková alokace 194,4 mld. EUR; splněno 572 milníků a cílů.",
@@ -255,24 +277,6 @@
       ]
     },
     {
-      "title": "DE | Regionální CPI listopad: Bavorsko 2,6 % y/y vs. 2,8 %, Severní Porýní-Vestfálsko 2,5 % vs. 2,7 %, Dolní Sasko 2,8 % vs. 2,9 %, Bádensko-Württembersko 2,5 % vs. 2,7 %. Celostátní HICP kons. 2,7 % vs. 2,8 %.",
-      "publishedAtPrague": "30. 11. 2026, 10:25",
-      "time": "30. 11. 2026, 10:25",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/",
-      "eventKey": "de-regional-cpi-november-2026",
-      "euRelevant": true,
-      "importanceScore": 75,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "IT | Lombardie zpřísnila pravidla výstavby datacenter; vyšší poplatky za projekty na nezastavěné půdě. Od června přes 60 žádostí o souhrnném výkonu cca 11 GW.",
       "publishedAtPrague": "30. 11. 2026, 14:52",
       "time": "30. 11. 2026, 14:52",
@@ -309,42 +313,20 @@
       ]
     },
     {
-      "title": "EU | Komise je připravena vymáhat unijní pravidla proti nepřiměřeným italským překážkám bankovních fúzí. Dvě řízení o režimu golden power pokračují; případ UniCredit/Banco BPM dosud nerozhodnut.",
-      "publishedAtPrague": "30. 11. 2026, 10:10",
+      "title": "DE | Regionální CPI listopad: Bavorsko 2,6 % y/y vs. 2,8 %, Severní Porýní-Vestfálsko 2,5 % vs. 2,7 %, Dolní Sasko 2,8 % vs. 2,9 %, Bádensko-Württembersko 2,5 % vs. 2,7 %. Celostátní HICP kons. 2,7 % vs. 2,8 %.",
+      "publishedAtPrague": "30. 11. 2026, 10:25",
+      "time": "30. 11. 2026, 10:25",
+      "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/",
-      "eventKey": "eu-italy-golden-power-bank-merger-enforcement-20261130",
-      "importanceScore": 73,
-      "category": "regulation",
-      "time": "30. 11. 2026, 10:10",
-      "publicationTimeVerified": true,
+      "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/",
+      "eventKey": "de-regional-cpi-november-2026",
       "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "DE | Importní ceny říjen +12,2 % y/y vs. +10,4 % v září; +1,8 % m/m. Energie +77,9 % y/y; bez energií +6,1 % y/y. Exportní ceny +5,8 % y/y.",
-      "publishedAtPrague": "30. 11. 2026, 08:01",
-      "time": "30. 11. 2026, 08:01",
-      "publicationTimeVerified": true,
-      "source": "Destatis",
-      "url": "https://www.presseportal.de/pm/32102/6400119",
-      "eventKey": "de-import-export-prices-october-2026",
-      "euRelevant": true,
-      "importanceScore": 76,
+      "importanceScore": 75,
       "category": "macro",
       "sourceLinks": [
         {
-          "label": "Destatis · tisková zpráva",
-          "url": "https://www.presseportal.de/pm/32102/6400119"
-        },
-        {
-          "label": "Destatis · statistika",
-          "url": "https://www.destatis.de/EN/Press/2026/11/PE26_414_614.html"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/"
         }
       ]
     },
@@ -387,6 +369,68 @@
       "time": "30. 11. 2026, 12:31",
       "publicationTimeVerified": true,
       "euRelevant": true
+    },
+    {
+      "title": "MTX | Potvrzen výhled 2030: tržby 13–14 mld. EUR, upr. EBIT marže 14,5–15,5 %, FCF 1,3–1,5 mld. EUR. Cíl dividendového payout 40 % vs. 20 % za 2025; FCF 2026 550–600 mil. EUR.",
+      "publishedAtPrague": "30. 11. 2026, 11:02",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/mtu-signals-higher-shareholder-returns-gtf-cash-burden-nears-end-2026-11-30/",
+      "eventKey": "mtu-capital-markets-day-20261130",
+      "importanceScore": 71,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/mtu-signals-higher-shareholder-returns-gtf-cash-burden-nears-end-2026-11-30/"
+        },
+        {
+          "label": "MTU IR",
+          "url": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-capital-markets-day-future-engine-generations-drive-growth-to-2030-and-beyond/"
+        }
+      ],
+      "time": "30. 11. 2026, 11:02",
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "title": "EU | Komise je připravena vymáhat unijní pravidla proti nepřiměřeným italským překážkám bankovních fúzí. Dvě řízení o režimu golden power pokračují; případ UniCredit/Banco BPM dosud nerozhodnut.",
+      "publishedAtPrague": "30. 11. 2026, 10:10",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/",
+      "eventKey": "eu-italy-golden-power-bank-merger-enforcement-20261130",
+      "importanceScore": 73,
+      "category": "regulation",
+      "time": "30. 11. 2026, 10:10",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "DE | Importní ceny říjen +12,2 % y/y vs. +10,4 % v září; +1,8 % m/m. Energie +77,9 % y/y; bez energií +6,1 % y/y. Exportní ceny +5,8 % y/y.",
+      "publishedAtPrague": "30. 11. 2026, 08:01",
+      "time": "30. 11. 2026, 08:01",
+      "publicationTimeVerified": true,
+      "source": "Destatis",
+      "url": "https://www.presseportal.de/pm/32102/6400119",
+      "eventKey": "de-import-export-prices-october-2026",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Destatis · tisková zpráva",
+          "url": "https://www.presseportal.de/pm/32102/6400119"
+        },
+        {
+          "label": "Destatis · statistika",
+          "url": "https://www.destatis.de/EN/Press/2026/11/PE26_414_614.html"
+        }
+      ]
     },
     {
       "title": "META | EK oznámila závazky podle DSA: nahlášení obsahu dvěma kliknutími místo 11–20 a rozšířené odvolání. Maximální sankce podle DSA činí 6 % globálních ročních tržeb.",
@@ -447,6 +491,28 @@
       ]
     },
     {
+      "title": "VOW, ACN | Accenture získá 70 % německé IAV, Volkswagen ponechá 30 % (dosud 50 %). Rozšíření AI engineeringu do letectví, energetiky a obrany. Cena nezveřejněna; transakce podléhá schválení.",
+      "publishedAtPrague": "30. 11. 2026, 13:47",
+      "source": "Reuters / MarketScreener",
+      "url": "https://www.marketscreener.com/news/accenture-to-buy-majority-stake-in-volkswagen-s-iav-ce7851dedf89f123",
+      "eventKey": "vw-accenture-iav-majority-20261130",
+      "importanceScore": 65,
+      "category": "m_and_a",
+      "sourceLinks": [
+        {
+          "label": "Reuters / MarketScreener",
+          "url": "https://www.marketscreener.com/news/accenture-to-buy-majority-stake-in-volkswagen-s-iav-ce7851dedf89f123"
+        },
+        {
+          "label": "Accenture",
+          "url": "https://newsroom.accenture.com/news/2026/volkswagen-group-and-accenture-to-form-ai-driven-engineering-joint-venture"
+        }
+      ],
+      "time": "30. 11. 2026, 13:47",
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "title": "NL | Od 1. 1. 2027 vyčlení vláda 250 mil. EUR na financování inovativních scale-upů přes Invest-NL; cílové investice 10–100 mil. EUR. EK schválila podporu.",
       "publishedAtPrague": "30. 11. 2026, 13:45",
       "time": "30. 11. 2026, 13:45",
@@ -487,6 +553,28 @@
       ]
     },
     {
+      "title": "CLN | Dohoda o akvizici Ashland za 4,7 mld. USD v hotovosti. Prodej divize Adsorbents se sídlem v Mnichově za 957 mil. USD společnosti Minerals Technologies; plánované dokončení akvizice koncem 2027.",
+      "publishedAtPrague": "30. 11. 2026, 07:19",
+      "time": "30. 11. 2026, 07:19",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/clariant-buy-ashland-47-billion-deal-2026-11-30/",
+      "eventKey": "clariant-ashland-adsorbents-deals-20261130",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/clariant-buy-ashland-47-billion-deal-2026-11-30/"
+        },
+        {
+          "label": "Clariant · Adsorbents",
+          "url": "https://www.clariant.com/en/Business-Units/Additives-and-Adsorbents/Adsorbents-and-desiccants"
+        }
+      ]
+    },
+    {
       "title": "EU | Reuters zveřejnil memorandum USA z 23. 11. k CLOUD Act: diplomaté mají do 19. 12. otevřít otázku francouzské SecNumCloud a návrhu EU Cloud and AI Development Act.",
       "publishedAtPrague": "30. 11. 2026, 12:03",
       "time": "30. 11. 2026, 12:03",
@@ -509,24 +597,24 @@
       ]
     },
     {
-      "title": "CLN | Dohoda o akvizici Ashland za 4,7 mld. USD v hotovosti. Prodej divize Adsorbents se sídlem v Mnichově za 957 mil. USD společnosti Minerals Technologies; plánované dokončení akvizice koncem 2027.",
-      "publishedAtPrague": "30. 11. 2026, 07:19",
-      "time": "30. 11. 2026, 07:19",
-      "publicationTimeVerified": true,
+      "title": "SE | Riksbank: proticyklická kapitálová rezerva beze změny na 2 %. Rizika finanční stability zvýšená kvůli dlouhodobým sazbám, financování AI a kybernetickým hrozbám.",
+      "publishedAtPrague": "30. 11. 2026, 10:10",
       "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/clariant-buy-ashland-47-billion-deal-2026-11-30/",
-      "eventKey": "clariant-ashland-adsorbents-deals-20261130",
+      "url": "https://www.reuters.com/markets/europe/risks-swedens-financial-system-remain-elevated-riksbank-says-2026-11-30/",
+      "eventKey": "se-riksbank-financial-stability-buffer-20261130",
+      "importanceScore": 66,
+      "category": "monetary_policy",
+      "time": "30. 11. 2026, 10:10",
+      "publicationTimeVerified": true,
       "euRelevant": true,
-      "importanceScore": 73,
-      "category": "corporate",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/clariant-buy-ashland-47-billion-deal-2026-11-30/"
+          "url": "https://www.reuters.com/markets/europe/risks-swedens-financial-system-remain-elevated-riksbank-says-2026-11-30/"
         },
         {
-          "label": "Clariant · Adsorbents",
-          "url": "https://www.clariant.com/en/Business-Units/Additives-and-Adsorbents/Adsorbents-and-desiccants"
+          "label": "Riksbank",
+          "url": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/elevated-risks-to-financial-stability--important-to-strengthen-resilience-and-preparedness/"
         }
       ]
     },
@@ -581,28 +669,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/italy-consumers-more-upbeat-november-business-morale-slumps-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "SE | Riksbank: proticyklická kapitálová rezerva beze změny na 2 %. Rizika finanční stability zvýšená kvůli dlouhodobým sazbám, financování AI a kybernetickým hrozbám.",
-      "publishedAtPrague": "30. 11. 2026, 10:10",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/risks-swedens-financial-system-remain-elevated-riksbank-says-2026-11-30/",
-      "eventKey": "se-riksbank-financial-stability-buffer-20261130",
-      "importanceScore": 66,
-      "category": "monetary_policy",
-      "time": "30. 11. 2026, 10:10",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/risks-swedens-financial-system-remain-elevated-riksbank-says-2026-11-30/"
-        },
-        {
-          "label": "Riksbank",
-          "url": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/elevated-risks-to-financial-stability--important-to-strengthen-resilience-and-preparedness/"
         }
       ]
     },
@@ -669,28 +735,6 @@
       ]
     },
     {
-      "title": "MT | Dohoda o rekapitalizaci ArcelorMittal South Africa: IDC získá přibližně 78 %, MT ponechá přibližně 22 %; dokončení podléhá schválení.",
-      "publishedAtPrague": "30. 11. 2026, 08:00",
-      "source": "ArcelorMittal IR",
-      "url": "https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-transaction-with-idc-to-recapitalize-arcelormittal-south-africa-and-establish-idc-as-its-majority-shareholder",
-      "eventKey": "mt-amsa-idc-recapitalisation-20261130",
-      "importanceScore": 63,
-      "category": "m_and_a",
-      "sourceLinks": [
-        {
-          "label": "ArcelorMittal IR",
-          "url": "https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-transaction-with-idc-to-recapitalize-arcelormittal-south-africa-and-establish-idc-as-its-majority-shareholder"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/africa/state-backed-idc-makes-offer-buy-out-arcelormittal-south-africa-2026-11-30/"
-        }
-      ],
-      "time": "30. 11. 2026, 08:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "title": "Banky v Evropě a Asii | Everpure odhaduje růst výdajů na návrat citlivých dat pod vlastní kontrolu o 51 % ročně na průměrných 196 mil. USD na banku do roku 2029; podíl IT rozpočtu z 8,7 % na 13,24 %.",
       "publishedAtPrague": "30. 11. 2026, 07:02",
       "time": "30. 11. 2026, 07:02",
@@ -727,58 +771,26 @@
       ]
     },
     {
-      "title": "BYD | Podle zdrojů Reuters může dohoda o koupi závodu Ineos ve francouzském Hambachu vzniknout v lednu. Stávající kapacita 100 tis. vozů ročně; cíl zahájit výrobu do konce 2027. Jednání o zachování přibližně 900 pracovních míst.",
-      "publishedAtPrague": "30. 11. 2026, 07:03",
-      "time": "30. 11. 2026, 07:03",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/",
-      "eventKey": "byd-ineos-hambach-deal-details-20261130",
-      "euRelevant": true,
-      "importanceScore": 64,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "ELIS | Dohoda o akvizici 100 % Blycolin (NL), očekávané tržby 2026 cca 150 mil. EUR; 10 provozů v NL, DE a BE. Uzavření plánováno v Q1 2027, podmíněno schválením.",
-      "publishedAtPrague": "30. 11. 2026, 07:00",
-      "time": "30. 11. 2026, 07:00",
-      "publicationTimeVerified": true,
-      "source": "Elis / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/11/30/3411630/0/en/elis-announces-an-agreement-to-acquire-blycolin-a-european-textile-services-provider.html",
-      "eventKey": "elis-blycolin-acquisition-20261130",
-      "euRelevant": true,
+      "title": "MT | Dohoda o rekapitalizaci ArcelorMittal South Africa: IDC získá přibližně 78 %, MT ponechá přibližně 22 %; dokončení podléhá schválení.",
+      "publishedAtPrague": "30. 11. 2026, 08:00",
+      "source": "ArcelorMittal IR",
+      "url": "https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-transaction-with-idc-to-recapitalize-arcelormittal-south-africa-and-establish-idc-as-its-majority-shareholder",
+      "eventKey": "mt-amsa-idc-recapitalisation-20261130",
       "importanceScore": 63,
       "category": "m_and_a",
       "sourceLinks": [
         {
-          "label": "Elis / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3411630/0/en/elis-announces-an-agreement-to-acquire-blycolin-a-european-textile-services-provider.html"
-        }
-      ]
-    },
-    {
-      "title": "EU | Velkoobchodní benzín minulý týden klesl až na 775,75 USD/t, nejníže od 4. 3.; vyšší dodávky ropy, vysoká produkce rafinerií a sezónně slabší poptávka.",
-      "publishedAtPrague": "30. 11. 2026, 06:00",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1",
-      "eventKey": "eu-wholesale-gasoline-refinery-supply-20261130",
-      "importanceScore": 65,
-      "category": "energy",
-      "time": "30. 11. 2026, 06:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
+          "label": "ArcelorMittal IR",
+          "url": "https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-transaction-with-idc-to-recapitalize-arcelormittal-south-africa-and-establish-idc-as-its-majority-shareholder"
+        },
         {
-          "label": "Financial Times",
-          "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/africa/state-backed-idc-makes-offer-buy-out-arcelormittal-south-africa-2026-11-30/"
         }
-      ]
+      ],
+      "time": "30. 11. 2026, 08:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true
     }
   ]
 }
