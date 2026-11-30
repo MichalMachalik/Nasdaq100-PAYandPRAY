@@ -1,19 +1,38 @@
 {
-  "updatedAtPrague": "30. 11. 2026 15:00 CET",
-  "marketStatus": "Cash NDX: uzavřeno, před pondělní seancí. Poslední závěr 27. 11. 2026.",
+  "updatedAtPrague": "30. 11. 2026 15:55 CET",
+  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 30. 11. 2026.",
   "ndx": {
-    "value": 26726.39,
-    "changePercent": 2.61,
+    "value": 26983.31,
+    "changePercent": 0.96,
     "ath": 31361.37,
-    "asOf": "27. 11. 2026, 19:00 CET (závěr seance)"
+    "asOf": "30. 11. 2026, 15:39 CET (intraday)"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "srovnání nedostupné",
-    "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (27. 11.; +9 bb)."
+    "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (2026-11-27)."
   },
-  "driver": "Premarket NVDA −2,4 %, MU +4,5 % podle Reuters. Trh plně oceňuje prosincové zvýšení FFR o 25 bb.",
+  "driver": "AI akcie pokračují v oživení; NVDA rozšiřuje kontrolu exportu a umístění GPU.",
   "news": [
+    {
+      "title": "NVDA | Povinné Fleet Intelligence pro neamerické neocloudy; systém ověřuje identitu a umístění více než 100 tis. GPU. Nové bezpečnostní a compliance pozice.",
+      "time": "30. 11. 2026, 15:06",
+      "publishedAtPrague": "30. 11. 2026, 15:06",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
+      "eventKey": "nvda-fleet-intelligence-export-oversight-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 82,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/"
+        }
+      ]
+    },
     {
       "title": "NVDA | Gigabyte dohledala sériová čísla serverů s omezenými čipy Blackwell k dodávkám malajsijskému zákazníkovi z konce roku 2025. Akcie Gigabyte −6 % přibližně.",
       "time": "30. 11. 2026, 01:32",
@@ -206,20 +225,7 @@
       "kind": "continuing"
     }
   ],
-  "leaders": [
-    {
-      "ticker": "NVDA",
-      "changePercent": -2.4,
-      "impact": "Negativní; premarket 30. 11.",
-      "sourceUrl": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
-    },
-    {
-      "ticker": "MU",
-      "changePercent": 4.5,
-      "impact": "Pozitivní; premarket 30. 11.",
-      "sourceUrl": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
-    }
-  ],
+  "leaders": [],
   "macro": "US10Y | 27. 11.: 4,94 % | 25. 11.: 4,85 % | +9 bb",
   "regulation": null,
   "technical": {
@@ -228,7 +234,7 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Potřebný růst 17,34 %. Odhad beze změny; restriktivní FFR a rizika AI financování.",
+    "athReason": "Odhad beze změny; FFR a rizika AI financování. NDX pod MA50 poslední uzavřené seance.",
     "downside": "−7 až −12 %",
     "downsideReason": "Modelový 25. percentil koncové ceny; VXN 33,34 (2026-11-27). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
@@ -247,6 +253,24 @@
     "timePrague": "30. 11. 2026 16:30 CET"
   },
   "archive": [
+    {
+      "time": "30. 11. 2026 15:55 CET",
+      "summary": "NDX 26 983,31 b. (+0,96 %; 15:39). AI akcie pokračují v oživení. NVDA rozšiřuje kontrolu exportu GPU.",
+      "sourceLinks": [
+        {
+          "label": "Investing · cash NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters · NVDA",
+          "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/"
+        },
+        {
+          "label": "Reuters · trhy",
+          "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+        }
+      ]
+    },
     {
       "time": "30. 11. 2026 15:00 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %; 27. 11.). Premarket NVDA −2,4 %, MU +4,5 %. Prosincové zvýšení FFR o 25 bb plně oceněno.",
@@ -7788,6 +7812,14 @@
     {
       "name": "WSJ · TSLA/SPCX",
       "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"
+    },
+    {
+      "name": "Reuters · NVDA",
+      "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/"
+    },
+    {
+      "name": "Dallas Fed",
+      "url": "https://www.dallasfed.org/research/surveys/tmos"
     }
   ]
 }
