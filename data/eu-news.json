@@ -189,6 +189,46 @@
           "url": "https://www.clariant.com/en/Business-Units/Additives-and-Adsorbents/Adsorbents-and-desiccants"
         }
       ]
+    },
+    {
+      "title": "DE | Reálné maloobchodní tržby říjen +0,5 % m/m, −2,1 % y/y. Září revidováno na −1,8 % m/m.",
+      "publishedAtPrague": "30. 11. 2026, 08:01",
+      "time": "30. 11. 2026, 08:01",
+      "publicationTimeVerified": true,
+      "source": "Destatis",
+      "url": "https://www.presseportal.de/pm/32102/6400120",
+      "eventKey": "de-retail-sales-october-2026",
+      "euRelevant": true,
+      "importanceScore": 65,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Destatis · tisková zpráva",
+          "url": "https://www.presseportal.de/pm/32102/6400120"
+        }
+      ]
+    },
+    {
+      "title": "DE | Importní ceny říjen +12,2 % y/y vs. +10,4 % v září; +1,8 % m/m. Energie +77,9 % y/y; bez energií +6,1 % y/y. Exportní ceny +5,8 % y/y.",
+      "publishedAtPrague": "30. 11. 2026, 08:01",
+      "time": "30. 11. 2026, 08:01",
+      "publicationTimeVerified": true,
+      "source": "Destatis",
+      "url": "https://www.presseportal.de/pm/32102/6400119",
+      "eventKey": "de-import-export-prices-october-2026",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Destatis · tisková zpráva",
+          "url": "https://www.presseportal.de/pm/32102/6400119"
+        },
+        {
+          "label": "Destatis · statistika",
+          "url": "https://www.destatis.de/EN/Press/2026/11/PE26_414_614.html"
+        }
+      ]
     }
   ]
 }
