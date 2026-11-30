@@ -196,6 +196,25 @@
       "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "continuing"
+    },
+    {
+      "title": "AAPL | Siri AI uzavřela partnerství s vydavateli zpráv včetně AP, BBC a CNN; odpovědi obsahují odkazy na zdroje. Rozšířený přístup k serverovým modelům má být zpoplatněn.",
+      "publishedAtPrague": "30. 11. 2026, 16:38",
+      "time": "30. 11. 2026, 16:38",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/",
+      "eventKey": "aapl-siri-ai-publisher-partnerships-20261130",
+      "importanceScore": 67,
+      "category": "ai_product",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/"
+        }
+      ],
+      "ndxRelevant": true,
+      "kind": "new"
     }
   ],
   "leaders": [],
