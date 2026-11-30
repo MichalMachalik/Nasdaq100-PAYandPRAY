@@ -1,18 +1,18 @@
 {
-  "updatedAtPrague": "30. 11. 2026 20:02 CET",
+  "updatedAtPrague": "30. 11. 2026 20:58 CET",
   "marketStatus": "Cash NDX: otevřeno; intradenní kotace 30. 11. 2026.",
   "ndx": {
-    "value": 27105.22,
-    "changePercent": 1.42,
+    "value": 27089.12,
+    "changePercent": 1.36,
     "ath": 31361.37,
-    "asOf": "30. 11. 2026, 19:54 CET (intraday)"
+    "asOf": "30. 11. 2026, 20:53 CET (intraday)"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "srovnání nedostupné",
     "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (2026-11-27)."
   },
-  "driver": "NDX +1,42 % (19:54 CET); AVGO +5,02 % (20:00 CET). EU odmítá návrh MATCH Act na sjednocení exportních omezení čipových zařízení.",
+  "driver": "GOOGL +6,34 % (20:40 CET), AVGO +5,28 % (20:16 CET). Nvidia s partnery plánuje přes 200 tis. GPU v Izraeli do 2030.",
   "news": [
     {
       "title": "AMZN, MSFT | Podle zdrojů Reuters má EK označit AWS a Azure za gatekeepers podle DMA; rozhodnutí očekáváno v příštích týdnech. Povinnosti zahrnují interoperabilitu a přenositelnost dat.",
@@ -53,11 +53,30 @@
       ]
     },
     {
+      "title": "NVDA, NBIS | Nvidia s partnery plánuje do 2030 nasadit přes 200 tis. GPU v Izraeli; Nebius má nasmlouvanou kapacitu přes 200 MW. Cena projektu nezveřejněna.",
+      "publishedAtPrague": "30. 11. 2026, 18:01",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
+      "eventKey": "nvda-israel-ai-buildout-20261130",
+      "importanceScore": 77,
+      "category": "ai_infrastructure",
+      "time": "30. 11. 2026, 18:01",
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "AMAT, LRCX, KLAC | EU podpořila Nizozemsko v odporu proti návrhu MATCH Act na sjednocení spojeneckých exportních omezení zařízení na výrobu čipů do Číny s pravidly USA.",
       "publishedAtPrague": "30. 11. 2026, 17:54",
       "time": "30. 11. 2026, 17:54",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai_regulation",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/",
@@ -129,6 +148,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "AVGO, NVDA | Morgan Stanley přesunula preferenci v čipovém sektoru z NVDA na AVGO; cílová cena AVGO 505 USD (odhad analytika).",
+      "publishedAtPrague": "30. 11. 2026, 19:05",
+      "source": "MarketWatch / Dow Jones",
+      "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036",
+      "eventKey": "avgo-morgan-stanley-top-pick-20261130",
+      "importanceScore": 60,
+      "category": "analyst",
+      "time": "30. 11. 2026, 19:05",
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "sourceLinks": [
+        {
+          "label": "MarketWatch / Dow Jones",
+          "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036"
         }
       ]
     },
@@ -276,16 +314,16 @@
   ],
   "leaders": [
     {
-      "ticker": "AVGO",
-      "changePercent": 5.02,
-      "impact": "pozitivní; 20:00 CET",
-      "sourceUrl": "https://www.google.com/finance/quote/AVGO:NASDAQ"
+      "ticker": "GOOGL",
+      "changePercent": 6.34,
+      "impact": "pozitivní; 20:40 CET",
+      "sourceUrl": "https://www.marketwatch.com/investing/stock/googl"
     },
     {
-      "ticker": "NVDA",
-      "changePercent": 0.43,
-      "impact": "pozitivní; 19:41 CET",
-      "sourceUrl": "https://www.google.com/finance/quote/NVDA:NASDAQ"
+      "ticker": "AVGO",
+      "changePercent": 5.28,
+      "impact": "pozitivní; 20:16 CET",
+      "sourceUrl": "https://www.marketwatch.com/investing/stock/avgo"
     }
   ],
   "macro": "US10Y | 27. 11.: 4,94 % | 25. 11.: 4,85 % | +9 bb",
@@ -315,6 +353,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "30. 11. 2026 20:58 CET",
+      "summary": "NDX 27 089,12 b. (+1,36 %; 20:53 CET). GOOGL +6,34 % (20:40 CET). Nvidia s partnery plánuje přes 200 tis. GPU v Izraeli do 2030.",
+      "sourceLinks": [
+        {
+          "label": "Google Finance NDX",
+          "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
+        },
+        {
+          "label": "MarketWatch GOOGL",
+          "url": "https://www.marketwatch.com/investing/stock/googl"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
+        }
+      ]
+    },
     {
       "time": "30. 11. 2026 20:02 CET",
       "summary": "NDX 27 105,22 b. (+1,42 %; 19:54 CET). AVGO +5,02 % (20:00 CET). EU odmítá návrh MATCH Act na sjednocení exportních omezení čipových zařízení.",
@@ -6544,6 +6600,10 @@
     {
       "time": "30. 11. 2026 20:02 CET",
       "ndx": 27105.22
+    },
+    {
+      "time": "30. 11. 2026 20:58 CET",
+      "ndx": 27089.12
     }
   ],
   "sources": [
@@ -7986,6 +8046,22 @@
     {
       "name": "Reuters – MATCH Act",
       "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/"
+    },
+    {
+      "name": "MarketWatch GOOGL",
+      "url": "https://www.marketwatch.com/investing/stock/googl"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
+    },
+    {
+      "name": "MarketWatch AVGO",
+      "url": "https://www.marketwatch.com/investing/stock/avgo"
+    },
+    {
+      "name": "MarketWatch – preference AVGO",
+      "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036"
     }
   ]
 }
