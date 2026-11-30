@@ -141,6 +141,32 @@
           "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/"
         }
       ]
+    },
+    {
+      "title": "Brent | Lednový kontrakt −0,52 % na 94,94 USD/barel (02:29 CET); listopadový pokles přibližně 20 %. Vývoz ropy hlavních producentů Perského zálivu v září a říjnu kolem 15 mil. barelů denně.",
+      "publishedAtPrague": "30. 11. 2026, 02:43",
+      "time": "30. 11. 2026, 02:43",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/",
+      "eventKey": "brent-monthly-decline-gulf-export-flows-20261130",
+      "euRelevant": true,
+      "importanceScore": 60,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/oil-heads-first-monthly-loss-five-middle-east-exports-2026-11-30/"
+        },
+        {
+          "label": "ICE · Brent",
+          "url": "https://www.ice.com/products/219"
+        },
+        {
+          "label": "ECB · energetické náklady",
+          "url": "https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html"
+        }
+      ]
     }
   ]
 }
