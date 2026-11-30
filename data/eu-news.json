@@ -5,6 +5,24 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "title": "DE | HICP listopad +2,7 % y/y vs. kons. +2,7 % a říjen +2,8 %; předběžný celostátní údaj.",
+      "publishedAtPrague": "30. 11. 2026, 14:06",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/german-inflation-slows-slightly-november-2026-11-30/",
+      "eventKey": "de-national-hicp-november-2026",
+      "importanceScore": 84,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/german-inflation-slows-slightly-november-2026-11-30/"
+        }
+      ],
+      "time": "30. 11. 2026, 14:06",
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "title": "IT | EK schválila poslední tranši NGEU 28,4 mld. EUR; výplata do konce 2026. Celková alokace 194,4 mld. EUR; splněno 572 milníků a cílů.",
       "publishedAtPrague": "30. 11. 2026, 12:29",
       "time": "30. 11. 2026, 12:29",
@@ -361,6 +379,64 @@
       ]
     },
     {
+      "title": "MT | Dohoda o rekapitalizaci ArcelorMittal South Africa: IDC získá přibližně 78 %, MT ponechá přibližně 22 %; dokončení podléhá schválení.",
+      "publishedAtPrague": "30. 11. 2026, 08:00",
+      "source": "ArcelorMittal IR",
+      "url": "https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-transaction-with-idc-to-recapitalize-arcelormittal-south-africa-and-establish-idc-as-its-majority-shareholder",
+      "eventKey": "mt-amsa-idc-recapitalisation-20261130",
+      "importanceScore": 63,
+      "category": "m_and_a",
+      "sourceLinks": [
+        {
+          "label": "ArcelorMittal IR",
+          "url": "https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-transaction-with-idc-to-recapitalize-arcelormittal-south-africa-and-establish-idc-as-its-majority-shareholder"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/africa/state-backed-idc-makes-offer-buy-out-arcelormittal-south-africa-2026-11-30/"
+        }
+      ],
+      "time": "30. 11. 2026, 08:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "title": "EU | EK prodloužila termín rozhodnutí o akvizici brazilských niklových aktiv Anglo American společností MMG za 500 mil. USD z 21. 12. na 27. 1. 2027. Posuzuje závazky k dodávkám feroniklu evropským výrobcům oceli.",
+      "publishedAtPrague": "30. 11. 2026, 13:32",
+      "time": "30. 11. 2026, 13:32",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/",
+      "eventKey": "eu-mmg-anglo-nickel-merger-deadline-20261130",
+      "euRelevant": true,
+      "importanceScore": 61,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "BG | Předběžný CPI listopad +5,9 % y/y, +0,3 % m/m; HICP +6,0 % y/y, +0,2 % m/m.",
+      "publishedAtPrague": "30. 11. 2026, 10:00",
+      "time": "30. 11. 2026, 10:00",
+      "publicationTimeVerified": true,
+      "source": "NSI Bulgaria",
+      "url": "https://www.nsi.bg/press-release/inflaciya-i-indeksi-na-potrebitelskite-ceni-9358",
+      "eventKey": "bg-hicp-cpi-november-2026",
+      "euRelevant": true,
+      "importanceScore": 60,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "NSI Bulgaria",
+          "url": "https://www.nsi.bg/press-release/inflaciya-i-indeksi-na-potrebitelskite-ceni-9358"
+        }
+      ]
+    },
+    {
       "title": "ACLN | Dohoda o koupi 100 % dánského DESMI za EV 545 mil. USD (3,725 mld. DKK). DESMI očekává tržby 2026 cca 300 mil. USD, provozní EBITA marži 12,5 %. Dokončení plánováno do Q3 2027.",
       "time": "30. 11. 2026, 06:30",
       "source": "Accelleron / EQS",
@@ -497,64 +573,6 @@
           "url": "https://www.reuters.com/world/eurostar-services-hit-by-widespread-cancellations-after-incident-lille-brussels-2026-11-29/"
         }
       ]
-    },
-    {
-      "title": "EU | EK prodloužila termín rozhodnutí o akvizici brazilských niklových aktiv Anglo American společností MMG za 500 mil. USD z 21. 12. na 27. 1. 2027. Posuzuje závazky k dodávkám feroniklu evropským výrobcům oceli.",
-      "publishedAtPrague": "30. 11. 2026, 13:32",
-      "time": "30. 11. 2026, 13:32",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/",
-      "eventKey": "eu-mmg-anglo-nickel-merger-deadline-20261130",
-      "euRelevant": true,
-      "importanceScore": 61,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "DE | HICP listopad +2,7 % y/y vs. kons. +2,7 % a říjen +2,8 %; předběžný celostátní údaj.",
-      "publishedAtPrague": "30. 11. 2026, 14:06",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/german-inflation-slows-slightly-november-2026-11-30/",
-      "eventKey": "de-national-hicp-november-2026",
-      "importanceScore": 84,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/german-inflation-slows-slightly-november-2026-11-30/"
-        }
-      ],
-      "time": "30. 11. 2026, 14:06",
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "title": "MT | Dohoda o rekapitalizaci ArcelorMittal South Africa: IDC získá přibližně 78 %, MT ponechá přibližně 22 %; dokončení podléhá schválení.",
-      "publishedAtPrague": "30. 11. 2026, 08:00",
-      "source": "ArcelorMittal IR",
-      "url": "https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-transaction-with-idc-to-recapitalize-arcelormittal-south-africa-and-establish-idc-as-its-majority-shareholder",
-      "eventKey": "mt-amsa-idc-recapitalisation-20261130",
-      "importanceScore": 63,
-      "category": "m_and_a",
-      "sourceLinks": [
-        {
-          "label": "ArcelorMittal IR",
-          "url": "https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-transaction-with-idc-to-recapitalize-arcelormittal-south-africa-and-establish-idc-as-its-majority-shareholder"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/africa/state-backed-idc-makes-offer-buy-out-arcelormittal-south-africa-2026-11-30/"
-        }
-      ],
-      "time": "30. 11. 2026, 08:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true
     }
   ]
 }
