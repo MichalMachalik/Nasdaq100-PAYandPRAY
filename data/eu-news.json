@@ -515,6 +515,46 @@
           "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/"
         }
       ]
+    },
+    {
+      "title": "DE | HICP listopad +2,7 % y/y vs. kons. +2,7 % a říjen +2,8 %; předběžný celostátní údaj.",
+      "publishedAtPrague": "30. 11. 2026, 14:06",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/german-inflation-slows-slightly-november-2026-11-30/",
+      "eventKey": "de-national-hicp-november-2026",
+      "importanceScore": 84,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/german-inflation-slows-slightly-november-2026-11-30/"
+        }
+      ],
+      "time": "30. 11. 2026, 14:06",
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "title": "MT | Dohoda o rekapitalizaci ArcelorMittal South Africa: IDC získá přibližně 78 %, MT ponechá přibližně 22 %; dokončení podléhá schválení.",
+      "publishedAtPrague": "30. 11. 2026, 08:00",
+      "source": "ArcelorMittal IR",
+      "url": "https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-transaction-with-idc-to-recapitalize-arcelormittal-south-africa-and-establish-idc-as-its-majority-shareholder",
+      "eventKey": "mt-amsa-idc-recapitalisation-20261130",
+      "importanceScore": 63,
+      "category": "m_and_a",
+      "sourceLinks": [
+        {
+          "label": "ArcelorMittal IR",
+          "url": "https://corporate.arcelormittal.com/media/news/regulatory-news/arcelormittal-announces-transaction-with-idc-to-recapitalize-arcelormittal-south-africa-and-establish-idc-as-its-majority-shareholder"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/africa/state-backed-idc-makes-offer-buy-out-arcelormittal-south-africa-2026-11-30/"
+        }
+      ],
+      "time": "30. 11. 2026, 08:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true
     }
   ]
 }
