@@ -5,6 +5,24 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "title": "IT | HICP listopad +5,6 % y/y vs. kons. +5,6 % a říjen +5,6 %; −0,3 % m/m. Jádrový HICP +1,8 % y/y vs. +2,0 %.",
+      "publishedAtPrague": "30. 11. 2026, 11:28",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/italy-eu-harmonised-cpi-stable-56-yy-november-line-with-forecasts-2026-11-30/",
+      "eventKey": "it-hicp-november-2026",
+      "importanceScore": 79,
+      "category": "macro",
+      "time": "30. 11. 2026, 11:28",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italy-eu-harmonised-cpi-stable-56-yy-november-line-with-forecasts-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "DE | Importní ceny říjen +12,2 % y/y vs. +10,4 % v září; +1,8 % m/m. Energie +77,9 % y/y; bez energií +6,1 % y/y. Exportní ceny +5,8 % y/y.",
       "publishedAtPrague": "30. 11. 2026, 08:01",
       "time": "30. 11. 2026, 08:01",
@@ -135,6 +153,28 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "SE | Riksbank: proticyklická kapitálová rezerva beze změny na 2 %. Rizika finanční stability zvýšená kvůli dlouhodobým sazbám, financování AI a kybernetickým hrozbám.",
+      "publishedAtPrague": "30. 11. 2026, 10:10",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/risks-swedens-financial-system-remain-elevated-riksbank-says-2026-11-30/",
+      "eventKey": "se-riksbank-financial-stability-buffer-20261130",
+      "importanceScore": 66,
+      "category": "monetary_policy",
+      "time": "30. 11. 2026, 10:10",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/risks-swedens-financial-system-remain-elevated-riksbank-says-2026-11-30/"
+        },
+        {
+          "label": "Riksbank",
+          "url": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/elevated-risks-to-financial-stability--important-to-strengthen-resilience-and-preparedness/"
         }
       ]
     },
