@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "30. 11. 2026 04:04 CET",
+  "updatedAtPrague": "30. 11. 2026 04:58 CET",
   "marketStatus": "Cash NDX: uzavřeno, před pondělní seancí. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -12,8 +12,46 @@
     "trend": "→ beze změny; denní indikátory z poslední dokončené seance",
     "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (27. 11.; +9 bb)."
   },
-  "driver": "Asijské technologie pokračují v oživení po páteční seanci. Prosincové zvýšení FFR o 25 bb trh oceňuje s pravděpodobností 99 % dle Reuters.",
+  "driver": "Asijské technologie pokračují v oživení. Gigabyte dohledala původ serverů s omezenými čipy Blackwell k malajsijskému zákazníkovi; pokračuje dohled nad exportem NVDA.",
   "news": [
+    {
+      "title": "NVDA | Gigabyte dohledala sériová čísla serverů s omezenými čipy Blackwell k dodávkám malajsijskému zákazníkovi z konce roku 2025. Akcie Gigabyte −6 % přibližně.",
+      "time": "30. 11. 2026, 01:32",
+      "publishedAtPrague": "30. 11. 2026, 01:32",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/",
+      "eventKey": "gigabyte-nvidia-blackwell-malaysian-customer-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "FED | Trh oceňuje prosincové zvýšení FFR o 25 bb s pravděpodobností 99 %. Kons. NFP listopad +90 tis.; nezaměstnanost 4,1 %.",
+      "time": "30. 11. 2026, 01:59",
+      "publishedAtPrague": "30. 11. 2026, 01:59",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
+      "eventKey": "fed-december-hike-pricing-nfp-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 76,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/"
+        }
+      ]
+    },
     {
       "title": "NVDA | McCaul navrhuje zapojit bezpečnostní orgány do licencování exportu AI čipů. Senátní slyšení 3. 12. v 16:00 CET.",
       "time": "29. 11. 2026, 15:56",
@@ -38,25 +76,6 @@
         {
           "label": "AP · kongresový dohled",
           "url": "https://apnews.com/article/nvidia-trump-affair-congress-jensen-huang-770bcfe4050976939bccb297a14ebb4b"
-        }
-      ]
-    },
-    {
-      "title": "FED | Trh oceňuje prosincové zvýšení FFR o 25 bb s pravděpodobností 99 %. Kons. NFP listopad +90 tis.; nezaměstnanost 4,1 %.",
-      "time": "30. 11. 2026, 01:59",
-      "publishedAtPrague": "30. 11. 2026, 01:59",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
-      "eventKey": "fed-december-hike-pricing-nfp-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 76,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/"
         }
       ]
     }
@@ -102,6 +121,24 @@
     "timePrague": "30. 11. 2026 16:30 CET"
   },
   "archive": [
+    {
+      "time": "30. 11. 2026 04:58 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). VXN 33,34 (27. 11.). Gigabyte dohledala servery s omezenými čipy Blackwell k malajsijskému zákazníkovi.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq · NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Investing.com · VXN",
+          "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "Reuters · Gigabyte",
+          "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/"
+        }
+      ]
+    },
     {
       "time": "30. 11. 2026 04:04 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). VXN 33,34 (27. 11.). Bez nových kvalifikovaných zpráv NDX v dostupných zdrojích; tržní očekávání prosincového zvýšení FFR o 25 bb: 99 % dle Reuters.",
@@ -7401,6 +7438,10 @@
     {
       "name": "Reuters – tržní očekávání Fed 30. 11. 01:59 CET",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/"
+    },
+    {
+      "name": "Reuters – Gigabyte / NVDA 30. 11.",
+      "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/"
     }
   ]
 }
