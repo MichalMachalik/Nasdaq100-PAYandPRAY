@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "30. 11. 2026 03:04 CET",
+  "updatedAtPrague": "30. 11. 2026 04:04 CET",
   "marketStatus": "Cash NDX: uzavřeno, před pondělní seancí. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -12,7 +12,7 @@
     "trend": "→ beze změny; denní indikátory z poslední dokončené seance",
     "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (27. 11.; +9 bb)."
   },
-  "driver": "Oživení asijských akcií a AI sektoru. Trh oceňuje prosincové zvýšení FFR o 25 bb s pravděpodobností 99 %.",
+  "driver": "Asijské technologie pokračují v oživení po páteční seanci. Prosincové zvýšení FFR o 25 bb trh oceňuje s pravděpodobností 99 % dle Reuters.",
   "news": [
     {
       "title": "NVDA | McCaul navrhuje zapojit bezpečnostní orgány do licencování exportu AI čipů. Senátní slyšení 3. 12. v 16:00 CET.",
@@ -46,7 +46,7 @@
       "time": "30. 11. 2026, 01:59",
       "publishedAtPrague": "30. 11. 2026, 01:59",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "macro",
       "source": "Reuters",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
@@ -102,6 +102,24 @@
     "timePrague": "30. 11. 2026 16:30 CET"
   },
   "archive": [
+    {
+      "time": "30. 11. 2026 04:04 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). VXN 33,34 (27. 11.). Bez nových kvalifikovaných zpráv NDX v dostupných zdrojích; tržní očekávání prosincového zvýšení FFR o 25 bb: 99 % dle Reuters.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq · FRED",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Yahoo Finance · VXN",
+          "url": "https://finance.yahoo.com/quote/%5EVXN/"
+        },
+        {
+          "label": "Reuters · trhy",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/"
+        }
+      ]
+    },
     {
       "time": "30. 11. 2026 03:04 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). VXN 33,34 (27. 11.). Tržní očekávání prosincového zvýšení FFR o 25 bb: 99 % dle Reuters.",
