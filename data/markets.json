@@ -2,7 +2,6 @@
   "source": "Trading Economics",
   "partialRefresh": true,
   "retainedIds": [
-    "WTI",
     "Brent",
     "EUR/CZK"
   ],
@@ -17,12 +16,12 @@
     {
       "id": "WTI",
       "unit": "USD/bbl",
-      "price": 83.08,
-      "changePercent": -2.18,
-      "quoteDate": "Nov/27",
-      "quoteDateISO": "2026-11-27",
+      "price": 83.223,
+      "changePercent": 0.17,
+      "quoteDate": "Nov/30",
+      "quoteDateISO": "2026-11-30",
       "sourceUrl": "https://tradingeconomics.com/commodity/crude-oil",
-      "fetchedAtUtc": "2026-11-29T22:00:21.890402Z"
+      "fetchedAtUtc": "2026-11-30T01:04:42.880Z"
     },
     {
       "id": "Brent",
