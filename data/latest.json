@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "30. 11. 2026 01:05 CET",
+  "updatedAtPrague": "30. 11. 2026 02:05 CET",
   "marketStatus": "Cash NDX: uzavřeno, před pondělní seancí. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -9,7 +9,7 @@
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "srovnání nedostupné; předchozí živá futures kotace nedostupná",
+    "trend": "→ beze změny; srovnatelná šíře trhu a RSI z poslední seance",
     "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (27. 11.; +9 bb)."
   },
   "driver": "Oživení AI akcií po výprodejích (27. 11.). SOX +4,7 %; NVDA +0,8 %; MU +7,6 %.",
@@ -83,6 +83,24 @@
     "timePrague": "30. 11. 2026 16:30 CET"
   },
   "archive": [
+    {
+      "time": "30. 11. 2026 02:05 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). VXN 33,34 (27. 11.). NQZ26 26 956 b. (+0,71 %, 30. 11. 01:27 CET). Bez nových kvalifikovaných zpráv v dostupných zdrojích.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq · FRED",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Yahoo Finance · VXN",
+          "url": "https://finance.yahoo.com/quote/%5EVXN/components/"
+        },
+        {
+          "label": "Google Finance · NQZ26",
+          "url": "https://www.google.com/finance/quote/NQZ26:CME_EMINIS?hl=en"
+        }
+      ]
+    },
     {
       "time": "30. 11. 2026 01:05 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). VXN 33,34. NQZ26 26 940,50 b. (+0,66 %, 30. 11. 00:38 CET); bez nových kvalifikovaných zpráv v dostupných zdrojích.",
@@ -7320,6 +7338,10 @@
     {
       "name": "Dallas Fed – výrobní průzkum, termín 30. 11.",
       "url": "https://www.dallasfed.org/research/surveys/tmos/"
+    },
+    {
+      "name": "Yahoo Finance · VXN",
+      "url": "https://finance.yahoo.com/quote/%5EVXN/components/"
     }
   ]
 }
