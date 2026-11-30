@@ -85,6 +85,24 @@
       ]
     },
     {
+      "title": "IT | Federacciai: řada oceláren plánuje prodloužit odstávky výroby od začátku prosince až do 15. 1. kvůli vysokým cenám elektřiny a plynu; jednotlivé firmy neuvedeny.",
+      "publishedAtPrague": "30. 11. 2026, 14:39",
+      "time": "30. 11. 2026, 14:39",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/",
+      "eventKey": "it-steelmakers-energy-shutdown-20261130",
+      "euRelevant": true,
+      "importanceScore": 75,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "DE | Regionální CPI listopad: Bavorsko 2,6 % y/y vs. 2,8 %, Severní Porýní-Vestfálsko 2,5 % vs. 2,7 %, Dolní Sasko 2,8 % vs. 2,9 %, Bádensko-Württembersko 2,5 % vs. 2,7 %. Celostátní HICP kons. 2,7 % vs. 2,8 %.",
       "publishedAtPrague": "30. 11. 2026, 10:25",
       "time": "30. 11. 2026, 10:25",
@@ -215,6 +233,24 @@
         {
           "label": "Reuters · původní publikace (MarketScreener)",
           "url": "https://in.marketscreener.com/news/meta-makes-it-easier-to-report-illegal-content-avoids-eu-tech-fine-ce7851dedc89f121"
+        }
+      ]
+    },
+    {
+      "title": "IT | Lombardie zpřísnila pravidla výstavby datacenter; vyšší poplatky za projekty na nezastavěné půdě. Od června přes 60 žádostí o souhrnném výkonu cca 11 GW.",
+      "publishedAtPrague": "30. 11. 2026, 14:52",
+      "time": "30. 11. 2026, 14:52",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/",
+      "eventKey": "it-lombardy-data-centre-rules-20261130",
+      "euRelevant": true,
+      "importanceScore": 68,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/"
         }
       ]
     },
@@ -495,6 +531,24 @@
         {
           "label": "ECB · energetické náklady",
           "url": "https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html"
+        }
+      ]
+    },
+    {
+      "title": "EE | HDP Q3 +3,2 % y/y vs. předběžných +2,2 %. Spotřeba domácností +3,5 %, investice +13,8 % y/y.",
+      "publishedAtPrague": "30. 11. 2026, 07:00",
+      "time": "30. 11. 2026, 07:00",
+      "publicationTimeVerified": true,
+      "source": "Statistics Estonia",
+      "url": "https://www.stat.ee/en/news/the-economy-grew-by-32-in-the-third-quarter",
+      "eventKey": "ee-gdp-q3-2026-revision",
+      "euRelevant": true,
+      "importanceScore": 57,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Statistics Estonia",
+          "url": "https://www.stat.ee/en/news/the-economy-grew-by-32-in-the-third-quarter"
         }
       ]
     },
