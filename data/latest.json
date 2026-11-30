@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "30. 11. 2026 11:01 CET",
+  "updatedAtPrague": "30. 11. 2026 11:59 CET",
   "marketStatus": "Cash NDX: uzavřeno, před pondělní seancí. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -12,7 +12,7 @@
     "trend": "srovnání nedostupné",
     "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (27. 11.; +9 bb)."
   },
-  "driver": "NVDA tento týden čelí kongresovému dohledu. Trh oceňuje prosincové zvýšení FFR o 25 bb s pravděpodobností 99 % dle Reuters.",
+  "driver": "MU +4 % před otevřením. MCHP zvýšil Q3 výhled tržeb a plánuje vyčlenit DCS. Trh plně oceňuje prosincové zvýšení FFR o 25 bb.",
   "news": [
     {
       "title": "NVDA | Gigabyte dohledala sériová čísla serverů s omezenými čipy Blackwell k dodávkám malajsijskému zákazníkovi z konce roku 2025. Akcie Gigabyte −6 % přibližně.",
@@ -53,6 +53,29 @@
       ]
     },
     {
+      "title": "MCHP | Q3 výhled tržeb zvýšen na −1 až +1 % q/q (dříve −3 až +1 %). Plán vyčlenit DCS do PMC Solutions od 1. 4. 2027; IPO v horizontu 12–18 měsíců, podíl MCHP nejméně 80 %.",
+      "publishedAtPrague": "29. 11. 2026, 22:15",
+      "source": "Microchip / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/11/29/3411593/0/en/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter.html",
+      "eventKey": "mchp-dcs-separation-guidance-20261129",
+      "importanceScore": 72,
+      "category": "earnings",
+      "sourceLinks": [
+        {
+          "label": "Microchip / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/11/29/3411593/0/en/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter.html"
+        },
+        {
+          "label": "Microchip IR",
+          "url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter"
+        }
+      ],
+      "time": "29. 11. 2026, 22:15",
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
       "title": "MSFT, AMZN, GOOGL | Banky v Evropě a Asii plánují přesun vybraných dat z veřejných cloudů na suverénní infrastrukturu. Everpure odhaduje růst výdajů na repatriaci dat o 51 % ročně do roku 2029.",
       "time": "30. 11. 2026, 07:02",
       "publishedAtPrague": "30. 11. 2026, 07:02",
@@ -68,6 +91,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "META, GOOGL | Dle Reuters firmy emitují akcie k financování AI infrastruktury. Čistá emise akcií USA Q2 dosáhla 612,8 mld. USD vs. 205,1 mld. USD v Q1; historický údaj Fedu.",
+      "time": "30. 11. 2026, 07:02",
+      "publishedAtPrague": "30. 11. 2026, 07:02",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_financing",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/",
+      "eventKey": "ai-equity-supply-reuters-analysis-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 65,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/"
         }
       ]
     },
@@ -99,37 +141,37 @@
       ]
     },
     {
-      "title": "META, GOOGL | Dle Reuters firmy emitují akcie k financování AI infrastruktury. Čistá emise akcií USA Q2 dosáhla 612,8 mld. USD vs. 205,1 mld. USD v Q1; historický údaj Fedu.",
-      "time": "30. 11. 2026, 07:02",
-      "publishedAtPrague": "30. 11. 2026, 07:02",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_financing",
+      "title": "AMZN | AWS rozšiřuje Quick o tabulky, dokumenty a prezentace s AI agenty; nové oborové nástroje pro finance, telekomunikace, automotive a právní služby.",
+      "publishedAtPrague": "30. 11. 2026, 09:05",
       "source": "Reuters",
-      "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/",
-      "eventKey": "ai-equity-supply-reuters-analysis-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 65,
+      "url": "https://www.reuters.com/business/retail-consumer/amazons-aws-adds-tools-quick-productivity-software-rival-google-microsoft-2026-11-30/",
+      "eventKey": "aws-quick-agent-productivity-20261130",
+      "importanceScore": 62,
+      "category": "cloud",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/"
+          "url": "https://www.reuters.com/business/retail-consumer/amazons-aws-adds-tools-quick-productivity-software-rival-google-microsoft-2026-11-30/"
         }
-      ]
+      ],
+      "time": "30. 11. 2026, 09:05",
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
     }
   ],
   "leaders": [
     {
-      "ticker": "NVDA",
-      "changePercent": 0.8,
-      "impact": "Pozitivní; závěr 27. 11.",
-      "sourceUrl": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/"
+      "ticker": "MU",
+      "changePercent": 4,
+      "impact": "Pozitivní; premarket, Reuters 30. 11. 11:34 CET",
+      "sourceUrl": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
     },
     {
-      "ticker": "MU",
-      "changePercent": 7.6,
-      "impact": "Pozitivní; závěr 27. 11.",
-      "sourceUrl": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/"
+      "ticker": "MCHP",
+      "changePercent": 2.4,
+      "impact": "Pozitivní; premarket, Reuters 30. 11. 11:34 CET",
+      "sourceUrl": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
     }
   ],
   "macro": "US10Y | 27. 11.: 4,94 % | 25. 11.: 4,85 % | +9 bb",
@@ -155,10 +197,28 @@
     }
   },
   "catalyst": {
-    "event": "Dallas Fed – výrobní průzkum (listopad)",
-    "timePrague": "30. 11. 2026 16:30 CET"
+    "event": "MCHP – konferenční hovor k vyčlenění DCS a výhledu",
+    "timePrague": "30. 11. 2026 14:30 CET"
   },
   "archive": [
+    {
+      "time": "30. 11. 2026 11:59 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %; 27. 11.). MCHP zvýšil výhled tržeb Q3 na −1 až +1 % q/q a oznámil plán vyčlenit DCS. MU +4 % před otevřením; trh plně oceňuje zvýšení FFR o 25 bb v prosinci.",
+      "sourceLinks": [
+        {
+          "label": "NDX · Investing.com",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "Microchip IR",
+          "url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter"
+        },
+        {
+          "label": "Reuters · premarket",
+          "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+        }
+      ]
+    },
     {
       "time": "30. 11. 2026 11:01 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %; 27. 11.). Bez nové kvalifikované zprávy NDX v dostupných zdrojích; kongresový dohled NVDA pokračuje. US10Y 4,94 % (+9 bb; 27. 11.).",
@@ -7600,6 +7660,22 @@
     {
       "name": "Reuters – emise akcií a AI infrastruktura",
       "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/"
+    },
+    {
+      "name": "Microchip IR",
+      "url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter"
+    },
+    {
+      "name": "Microchip / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/11/29/3411593/0/en/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter.html"
+    },
+    {
+      "name": "Reuters · AWS Quick",
+      "url": "https://www.reuters.com/business/retail-consumer/amazons-aws-adds-tools-quick-productivity-software-rival-google-microsoft-2026-11-30/"
+    },
+    {
+      "name": "Reuters · premarket 30. 11.",
+      "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
     }
   ]
 }
