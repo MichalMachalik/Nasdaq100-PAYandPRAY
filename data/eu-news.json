@@ -5,32 +5,6 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "title": "OPEC+ | Kvóty pro rok 2027 nezveřejněny; dle delegátů stávající cíle zachovány pro Q1. Další konzultace kapacit do konce března, rozhodnutí 6. 6. 2027 nebo dříve. Relevance: energie a HICP eurozóny.",
-      "publishedAtPrague": "29. 11. 2026, 09:28",
-      "time": "29. 11. 2026, 09:28",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
-      "eventKey": "opec-output-capacity-meeting-20261129",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/"
-        },
-        {
-          "label": "ECB · energetické náklady",
-          "url": "https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html"
-        },
-        {
-          "label": "OPEC · rozhodnutí",
-          "url": "https://www.opec.org/pr-detail/2063628-29-november-2026.html"
-        }
-      ]
-    },
-    {
       "title": "ECB | Futures implikují 95% pravděpodobnost prosincového zvýšení sazeb o 25 bb. EURO STOXX 50 futures +0,6 %, DAX futures +0,5 %.",
       "publishedAtPrague": "30. 11. 2026, 01:59",
       "time": "30. 11. 2026, 01:59",
@@ -227,6 +201,42 @@
         {
           "label": "Destatis · statistika",
           "url": "https://www.destatis.de/EN/Press/2026/11/PE26_414_614.html"
+        }
+      ]
+    },
+    {
+      "title": "STOXX 600 | +0,6 % na 648 b. (09:04 CET); IBEX +1,5 %, banky +1,3 %, evropské technologie +1,2 %. ASML, Soitec, Infineon a Aixtron +3 až +4,6 %.",
+      "publishedAtPrague": "30. 11. 2026, 09:21",
+      "time": "30. 11. 2026, 09:21",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/",
+      "eventKey": "eu-equities-opening-rally-20261130",
+      "euRelevant": true,
+      "importanceScore": 72,
+      "category": "equities",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "BYD | Podle zdrojů Reuters může dohoda o koupi závodu Ineos ve francouzském Hambachu vzniknout v lednu. Stávající kapacita 100 tis. vozů ročně; cíl zahájit výrobu do konce 2027. Jednání o zachování přibližně 900 pracovních míst.",
+      "publishedAtPrague": "30. 11. 2026, 07:03",
+      "time": "30. 11. 2026, 07:03",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/",
+      "eventKey": "byd-ineos-hambach-deal-details-20261130",
+      "euRelevant": true,
+      "importanceScore": 64,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/"
         }
       ]
     }
