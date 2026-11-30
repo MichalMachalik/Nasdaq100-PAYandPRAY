@@ -5,6 +5,82 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "title": "AMZN, MSFT | Podle zdrojů Reuters má EK označit AWS a Azure za gatekeepers podle DMA; rozhodnutí očekáváno v příštích týdnech. Povinnosti zahrnují interoperabilitu a přenositelnost dat.",
+      "publishedAtPrague": "30. 11. 2026, 17:43",
+      "time": "30. 11. 2026, 17:43",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/",
+      "eventKey": "eu-dma-aws-azure-gatekeeper-20261130",
+      "euRelevant": true,
+      "importanceScore": 84,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "ECB | Lagarde: HDP 2026 pravděpodobně překoná zářijovou projekci; investice do AI, infrastruktury a obrany podporují růst. Vyšší energetické náklady tlumí marže, bez výrazné reakce mezd.",
+      "publishedAtPrague": "30. 11. 2026, 15:48",
+      "time": "30. 11. 2026, 15:48",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/euro-zone-firms-are-absorbing-higher-energy-costs-lagarde-says-2026-11-30/",
+      "eventKey": "ecb-lagarde-econ-energy-margins-20261130",
+      "euRelevant": true,
+      "importanceScore": 84,
+      "category": "monetary_policy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/euro-zone-firms-are-absorbing-higher-energy-costs-lagarde-says-2026-11-30/"
+        },
+        {
+          "label": "ECB",
+          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.bg.html"
+        }
+      ]
+    },
+    {
+      "title": "ECB | Lagarde: TPI je určen pro narušení fungování trhu, nikoli financování konkrétního státu; platí schválené podmínky způsobilosti. Francie je nesplňuje v plném rozsahu.",
+      "publishedAtPrague": "30. 11. 2026, 17:18",
+      "time": "30. 11. 2026, 17:18",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/lagarde-pushes-back-idea-helping-france-with-bond-scheme-2026-11-30/",
+      "eventKey": "ecb-lagarde-france-tpi-20261130",
+      "euRelevant": true,
+      "importanceScore": 80,
+      "category": "monetary_policy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/lagarde-pushes-back-idea-helping-france-with-bond-scheme-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "STM | Dohoda o investicích v Itálii cca 9,7 mld. EUR do 2034 a nejméně 2 500 pracovních místech; Catania 5,1 mld. EUR. Čeká na schválení zaměstnanci.",
+      "publishedAtPrague": "30. 11. 2026, 17:11",
+      "time": "30. 11. 2026, 17:11",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/stmicro-invest-97-billion-italy-by-2034-industry-ministry-says-2026-11-30/",
+      "eventKey": "stm-italy-investment-plan-20261130",
+      "euRelevant": true,
+      "importanceScore": 80,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/stmicro-invest-97-billion-italy-by-2034-industry-ministry-says-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "DE | HICP listopad +2,7 % y/y vs. kons. +2,7 % a říjen +2,8 %; předběžný celostátní údaj.",
       "publishedAtPrague": "30. 11. 2026, 14:06",
       "source": "Reuters",
@@ -49,24 +125,20 @@
       ]
     },
     {
-      "title": "ECB | Lagarde: HDP 2026 pravděpodobně překoná zářijovou projekci; investice do AI, infrastruktury a obrany podporují růst. Vyšší energetické náklady tlumí marže, bez výrazné reakce mezd.",
-      "publishedAtPrague": "30. 11. 2026, 15:48",
-      "time": "30. 11. 2026, 15:48",
+      "title": "IT | Federacciai: řada oceláren plánuje prodloužit odstávky výroby od začátku prosince až do 15. 1. kvůli vysokým cenám elektřiny a plynu; jednotlivé firmy neuvedeny.",
+      "publishedAtPrague": "30. 11. 2026, 14:39",
+      "time": "30. 11. 2026, 14:39",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/euro-zone-firms-are-absorbing-higher-energy-costs-lagarde-says-2026-11-30/",
-      "eventKey": "ecb-lagarde-econ-energy-margins-20261130",
+      "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/",
+      "eventKey": "it-steelmakers-energy-shutdown-20261130",
       "euRelevant": true,
-      "importanceScore": 84,
-      "category": "monetary_policy",
+      "importanceScore": 75,
+      "category": "energy",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/euro-zone-firms-are-absorbing-higher-energy-costs-lagarde-says-2026-11-30/"
-        },
-        {
-          "label": "ECB",
-          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.bg.html"
+          "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/"
         }
       ]
     },
@@ -85,6 +157,114 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/italy-eu-harmonised-cpi-stable-56-yy-november-line-with-forecasts-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "ENR | Rámcová zakázka na saúdskou přenosovou síť za 1,4 mld. EUR na 7 let; samostatná investice 140 mil. EUR do závodu v Dammámu, +130 pracovních míst.",
+      "publishedAtPrague": "30. 11. 2026, 13:01",
+      "time": "30. 11. 2026, 13:01",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/siemens-energy-lands-15-billion-saudi-power-grid-deal-expand-local-factory-2026-11-30/",
+      "eventKey": "siemens-energy-saudi-grid-order-20261130",
+      "euRelevant": true,
+      "importanceScore": 74,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/siemens-energy-lands-15-billion-saudi-power-grid-deal-expand-local-factory-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "IT | Lombardie zpřísnila pravidla výstavby datacenter; vyšší poplatky za projekty na nezastavěné půdě. Od června přes 60 žádostí o souhrnném výkonu cca 11 GW.",
+      "publishedAtPrague": "30. 11. 2026, 14:52",
+      "time": "30. 11. 2026, 14:52",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/",
+      "eventKey": "it-lombardy-data-centre-rules-20261130",
+      "euRelevant": true,
+      "importanceScore": 68,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "ČR | Koalice chce do Vánoc dohodnout sektorové daně s účinností od 2028. Cíl snížit schodek státního rozpočtu o 60 mld. Kč; konkrétní sektory dosud neurčeny.",
+      "publishedAtPrague": "30. 11. 2026, 11:26",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/czech-finance-minister-aims-agree-additional-sector-taxes-by-year-end-2026-11-30/",
+      "eventKey": "cz-sector-tax-coalition-plan-20261130",
+      "importanceScore": 73,
+      "category": "fiscal",
+      "time": "30. 11. 2026, 11:26",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/czech-finance-minister-aims-agree-additional-sector-taxes-by-year-end-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "DE | Regionální CPI listopad: Bavorsko 2,6 % y/y vs. 2,8 %, Severní Porýní-Vestfálsko 2,5 % vs. 2,7 %, Dolní Sasko 2,8 % vs. 2,9 %, Bádensko-Württembersko 2,5 % vs. 2,7 %. Celostátní HICP kons. 2,7 % vs. 2,8 %.",
+      "publishedAtPrague": "30. 11. 2026, 10:25",
+      "time": "30. 11. 2026, 10:25",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/",
+      "eventKey": "de-regional-cpi-november-2026",
+      "euRelevant": true,
+      "importanceScore": 75,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "eventKey": "eu-quantum-acquisition-screening-20261130",
+      "publishedAtPrague": "30. 11. 2026, 15:42",
+      "time": "30. 11. 2026, 15:42",
+      "title": "EU | Virkkunen vyzvala k prověřování akvizic kvantových firem. Návrh Quantum Act z 25. 11. omezuje veřejné zakázky na subjekty pod kontrolou EU nebo autorizované dodavatele.",
+      "url": "https://www.reuters.com/technology/eu-could-act-quantum-takeovers-virkkunen-says-2026-11-30/",
+      "importanceScore": 64,
+      "category": "regulation",
+      "source": "Reuters",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/eu-could-act-quantum-takeovers-virkkunen-says-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "EU | Komise je připravena vymáhat unijní pravidla proti nepřiměřeným italským překážkám bankovních fúzí. Dvě řízení o režimu golden power pokračují; případ UniCredit/Banco BPM dosud nerozhodnut.",
+      "publishedAtPrague": "30. 11. 2026, 10:10",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/",
+      "eventKey": "eu-italy-golden-power-bank-merger-enforcement-20261130",
+      "importanceScore": 73,
+      "category": "regulation",
+      "time": "30. 11. 2026, 10:10",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/"
         }
       ]
     },
@@ -111,74 +291,64 @@
       ]
     },
     {
-      "title": "IT | Federacciai: řada oceláren plánuje prodloužit odstávky výroby od začátku prosince až do 15. 1. kvůli vysokým cenám elektřiny a plynu; jednotlivé firmy neuvedeny.",
-      "publishedAtPrague": "30. 11. 2026, 14:39",
-      "time": "30. 11. 2026, 14:39",
+      "title": "META | EK oznámila závazky podle DSA: nahlášení obsahu dvěma kliknutími místo 11–20 a rozšířené odvolání. Maximální sankce podle DSA činí 6 % globálních ročních tržeb.",
+      "publishedAtPrague": "30. 11. 2026, 12:02",
+      "time": "30. 11. 2026, 12:02",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/",
-      "eventKey": "it-steelmakers-energy-shutdown-20261130",
+      "url": "https://www.reuters.com/business/meta-makes-it-easier-report-illegal-content-avoids-eu-tech-fine-2026-11-30/",
+      "eventKey": "meta-eu-dsa-reporting-commitments-20261130",
       "euRelevant": true,
-      "importanceScore": 75,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "DE | Regionální CPI listopad: Bavorsko 2,6 % y/y vs. 2,8 %, Severní Porýní-Vestfálsko 2,5 % vs. 2,7 %, Dolní Sasko 2,8 % vs. 2,9 %, Bádensko-Württembersko 2,5 % vs. 2,7 %. Celostátní HICP kons. 2,7 % vs. 2,8 %.",
-      "publishedAtPrague": "30. 11. 2026, 10:25",
-      "time": "30. 11. 2026, 10:25",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/",
-      "eventKey": "de-regional-cpi-november-2026",
-      "euRelevant": true,
-      "importanceScore": 75,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "ČR | Koalice chce do Vánoc dohodnout sektorové daně s účinností od 2028. Cíl snížit schodek státního rozpočtu o 60 mld. Kč; konkrétní sektory dosud neurčeny.",
-      "publishedAtPrague": "30. 11. 2026, 11:26",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/czech-finance-minister-aims-agree-additional-sector-taxes-by-year-end-2026-11-30/",
-      "eventKey": "cz-sector-tax-coalition-plan-20261130",
-      "importanceScore": 73,
-      "category": "fiscal",
-      "time": "30. 11. 2026, 11:26",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/czech-finance-minister-aims-agree-additional-sector-taxes-by-year-end-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "EU | Komise je připravena vymáhat unijní pravidla proti nepřiměřeným italským překážkám bankovních fúzí. Dvě řízení o režimu golden power pokračují; případ UniCredit/Banco BPM dosud nerozhodnut.",
-      "publishedAtPrague": "30. 11. 2026, 10:10",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/",
-      "eventKey": "eu-italy-golden-power-bank-merger-enforcement-20261130",
-      "importanceScore": 73,
+      "importanceScore": 69,
       "category": "regulation",
-      "time": "30. 11. 2026, 10:10",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/"
+          "url": "https://www.reuters.com/business/meta-makes-it-easier-report-illegal-content-avoids-eu-tech-fine-2026-11-30/"
+        },
+        {
+          "label": "Reuters · původní publikace (MarketScreener)",
+          "url": "https://in.marketscreener.com/news/meta-makes-it-easier-to-report-illegal-content-avoids-eu-tech-fine-ce7851dedc89f121"
+        }
+      ]
+    },
+    {
+      "title": "STOXX 600 | +0,6 % na 648 b. (09:04 CET); IBEX +1,5 %, banky +1,3 %, evropské technologie +1,2 %. ASML, Soitec, Infineon a Aixtron +3 až +4,6 %.",
+      "publishedAtPrague": "30. 11. 2026, 09:21",
+      "time": "30. 11. 2026, 09:21",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/",
+      "eventKey": "eu-equities-opening-rally-20261130",
+      "euRelevant": true,
+      "importanceScore": 72,
+      "category": "equities",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "MBG | Mercedes-Benz a Nissan prodají společný mexický závod COMPAS společnosti VinFast za celkem cca 370 mil. USD. Kapacita 200 tis. vozů ročně; dokončení očekáváno v Q1 2027 po schválení.",
+      "publishedAtPrague": "30. 11. 2026, 16:15",
+      "time": "30. 11. 2026, 16:15",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/autos-transportation/vinfast-gains-mexican-foothold-with-370-million-plant-deal-latin-america-push-2026-11-30/",
+      "eventKey": "mercedes-nissan-vinfast-compas-sale-20261130",
+      "euRelevant": true,
+      "importanceScore": 60,
+      "category": "m_and_a",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/vinfast-gains-mexican-foothold-with-370-million-plant-deal-latin-america-push-2026-11-30/"
+        },
+        {
+          "label": "SEC / VinFast 6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1913510/000118518526005682/vfs6k112826.htm"
         }
       ]
     },
@@ -205,78 +375,24 @@
       ]
     },
     {
-      "title": "ECB | Futures implikují 95% pravděpodobnost prosincového zvýšení sazeb o 25 bb. EURO STOXX 50 futures +0,6 %, DAX futures +0,5 %.",
-      "publishedAtPrague": "30. 11. 2026, 01:59",
-      "time": "30. 11. 2026, 01:59",
+      "title": "EU | Reuters zveřejnil memorandum USA z 23. 11. k CLOUD Act: diplomaté mají do 19. 12. otevřít otázku francouzské SecNumCloud a návrhu EU Cloud and AI Development Act.",
+      "publishedAtPrague": "30. 11. 2026, 12:03",
+      "time": "30. 11. 2026, 12:03",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
-      "eventKey": "ecb-december-hike-pricing-eu-futures-20261130",
+      "url": "https://www.reuters.com/legal/litigation/rubio-tells-diplomats-defend-us-data-access-law-concern-over-american-reach-2026-11-30/",
+      "eventKey": "us-cloud-act-eu-sovereignty-memo-20261130",
       "euRelevant": true,
-      "importanceScore": 73,
-      "category": "monetary_policy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "STOXX 600 | +0,6 % na 648 b. (09:04 CET); IBEX +1,5 %, banky +1,3 %, evropské technologie +1,2 %. ASML, Soitec, Infineon a Aixtron +3 až +4,6 %.",
-      "publishedAtPrague": "30. 11. 2026, 09:21",
-      "time": "30. 11. 2026, 09:21",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/",
-      "eventKey": "eu-equities-opening-rally-20261130",
-      "euRelevant": true,
-      "importanceScore": 72,
-      "category": "equities",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "META | EK oznámila závazky podle DSA: nahlášení obsahu dvěma kliknutími místo 11–20 a rozšířené odvolání. Maximální sankce podle DSA činí 6 % globálních ročních tržeb.",
-      "publishedAtPrague": "30. 11. 2026, 12:02",
-      "time": "30. 11. 2026, 12:02",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/meta-makes-it-easier-report-illegal-content-avoids-eu-tech-fine-2026-11-30/",
-      "eventKey": "meta-eu-dsa-reporting-commitments-20261130",
-      "euRelevant": true,
-      "importanceScore": 69,
+      "importanceScore": 65,
       "category": "regulation",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/meta-makes-it-easier-report-illegal-content-avoids-eu-tech-fine-2026-11-30/"
+          "url": "https://www.reuters.com/legal/litigation/rubio-tells-diplomats-defend-us-data-access-law-concern-over-american-reach-2026-11-30/"
         },
         {
           "label": "Reuters · původní publikace (MarketScreener)",
-          "url": "https://in.marketscreener.com/news/meta-makes-it-easier-to-report-illegal-content-avoids-eu-tech-fine-ce7851dedc89f121"
-        }
-      ]
-    },
-    {
-      "title": "IT | Lombardie zpřísnila pravidla výstavby datacenter; vyšší poplatky za projekty na nezastavěné půdě. Od června přes 60 žádostí o souhrnném výkonu cca 11 GW.",
-      "publishedAtPrague": "30. 11. 2026, 14:52",
-      "time": "30. 11. 2026, 14:52",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/",
-      "eventKey": "it-lombardy-data-centre-rules-20261130",
-      "euRelevant": true,
-      "importanceScore": 68,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/"
+          "url": "https://uk.marketscreener.com/news/rubio-tells-diplomats-to-defend-us-data-access-law-as-concern-over-american-reach-grows--ce7851dedc89f12d"
         }
       ]
     },
@@ -303,24 +419,38 @@
       ]
     },
     {
-      "title": "EU | Reuters zveřejnil memorandum USA z 23. 11. k CLOUD Act: diplomaté mají do 19. 12. otevřít otázku francouzské SecNumCloud a návrhu EU Cloud and AI Development Act.",
-      "publishedAtPrague": "30. 11. 2026, 12:03",
-      "time": "30. 11. 2026, 12:03",
+      "eventKey": "eu-industrial-ai-snabe-report-20261130",
+      "publishedAtPrague": "30. 11. 2026, 15:37",
+      "time": "30. 11. 2026, 15:37",
+      "title": "EU | Zmocněnec EK pro průmyslovou AI předložil doporučení zvýšit veřejné financování a sdílení průmyslových dat. Horizont pro urychlení adopce odhaduje na 12–18 měsíců; EK posoudí další kroky.",
+      "url": "https://www.reuters.com/business/eu-official-sounds-alarm-europes-ai-lag-says-it-has-only-12-18-months-catch-up-2026-11-30/",
+      "importanceScore": 58,
+      "category": "ai",
+      "source": "Reuters",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/eu-official-sounds-alarm-europes-ai-lag-says-it-has-only-12-18-months-catch-up-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "EU | EK prodloužila termín rozhodnutí o akvizici brazilských niklových aktiv Anglo American společností MMG za 500 mil. USD z 21. 12. na 27. 1. 2027. Posuzuje závazky k dodávkám feroniklu evropským výrobcům oceli.",
+      "publishedAtPrague": "30. 11. 2026, 13:32",
+      "time": "30. 11. 2026, 13:32",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/rubio-tells-diplomats-defend-us-data-access-law-concern-over-american-reach-2026-11-30/",
-      "eventKey": "us-cloud-act-eu-sovereignty-memo-20261130",
+      "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/",
+      "eventKey": "eu-mmg-anglo-nickel-merger-deadline-20261130",
       "euRelevant": true,
-      "importanceScore": 65,
+      "importanceScore": 61,
       "category": "regulation",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/rubio-tells-diplomats-defend-us-data-access-law-concern-over-american-reach-2026-11-30/"
-        },
-        {
-          "label": "Reuters · původní publikace (MarketScreener)",
-          "url": "https://uk.marketscreener.com/news/rubio-tells-diplomats-to-defend-us-data-access-law-as-concern-over-american-reach-grows--ce7851dedc89f12d"
+          "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/"
         }
       ]
     },
@@ -341,6 +471,24 @@
           "url": "https://www.reuters.com/markets/europe/italy-consumers-more-upbeat-november-business-morale-slumps-2026-11-30/"
         }
       ]
+    },
+    {
+      "title": "EU | Ukrajina podle zdrojů Reuters zvažuje železniční vývoz obilí přes Bělorusko do přístavů Litvy, Lotyšska a Estonska; dřívější odhad kapacity až 20 mil. t. Rozhodnutí ani termín nepotvrzeny.",
+      "publishedAtPrague": "30. 11. 2026, 16:12",
+      "time": "30. 11. 2026, 16:12",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/commodities/ukraine-considers-grain-transit-by-rail-through-belarus-baltic-sources-say-2026-11-30/",
+      "eventKey": "ukraine-baltic-grain-rail-plan-20261130",
+      "importanceScore": 55,
+      "category": "trade",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/commodities/ukraine-considers-grain-transit-by-rail-through-belarus-baltic-sources-say-2026-11-30/"
+        }
+      ],
+      "euRelevant": true
     },
     {
       "title": "DE | Reálné maloobchodní tržby říjen +0,5 % m/m vs. kons. +1,5 %; −2,1 % y/y. Září revidováno na −1,8 % m/m.",
@@ -369,96 +517,20 @@
       ]
     },
     {
-      "title": "Banky v Evropě a Asii | Everpure odhaduje růst výdajů na návrat citlivých dat pod vlastní kontrolu o 51 % ročně na průměrných 196 mil. USD na banku do roku 2029; podíl IT rozpočtu z 8,7 % na 13,24 %.",
-      "publishedAtPrague": "30. 11. 2026, 07:02",
-      "time": "30. 11. 2026, 07:02",
+      "title": "ECB | Futures implikují 95% pravděpodobnost prosincového zvýšení sazeb o 25 bb. EURO STOXX 50 futures +0,6 %, DAX futures +0,5 %.",
+      "publishedAtPrague": "30. 11. 2026, 01:59",
+      "time": "30. 11. 2026, 01:59",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/",
-      "eventKey": "bank-data-repatriation-everpure-survey-20261130",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
+      "eventKey": "ecb-december-hike-pricing-eu-futures-20261130",
       "euRelevant": true,
-      "importanceScore": 65,
-      "category": "technology",
+      "importanceScore": 73,
+      "category": "monetary_policy",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "EU | Velkoobchodní benzín minulý týden klesl až na 775,75 USD/t, nejníže od 4. 3.; vyšší dodávky ropy, vysoká produkce rafinerií a sezónně slabší poptávka.",
-      "publishedAtPrague": "30. 11. 2026, 06:00",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1",
-      "eventKey": "eu-wholesale-gasoline-refinery-supply-20261130",
-      "importanceScore": 65,
-      "category": "energy",
-      "time": "30. 11. 2026, 06:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Financial Times",
-          "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1"
-        }
-      ]
-    },
-    {
-      "title": "ESP | PP vyhrála volby; s Vox má podle výsledků 186 z 350 mandátů. PP prosazuje pomalejší zelenou transformaci, Vox nižší daně; koalice dosud nesestavena.",
-      "publishedAtPrague": "29. 11. 2026, 23:39",
-      "time": "29. 11. 2026, 23:39",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/europe-loses-its-loudest-left-wing-leader-spains-sanchez-defeated-2026-11-29/",
-      "eventKey": "spain-election-outcome-economic-policy-20261129",
-      "euRelevant": true,
-      "importanceScore": 65,
-      "category": "fiscal",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/europe-loses-its-loudest-left-wing-leader-spains-sanchez-defeated-2026-11-29/"
-        },
-        {
-          "label": "Reuters · výsledky a program",
-          "url": "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/"
-        }
-      ]
-    },
-    {
-      "eventKey": "eu-quantum-acquisition-screening-20261130",
-      "publishedAtPrague": "30. 11. 2026, 15:42",
-      "time": "30. 11. 2026, 15:42",
-      "title": "EU | Virkkunen vyzvala k prověřování akvizic kvantových firem. Návrh Quantum Act z 25. 11. omezuje veřejné zakázky na subjekty pod kontrolou EU nebo autorizované dodavatele.",
-      "url": "https://www.reuters.com/technology/eu-could-act-quantum-takeovers-virkkunen-says-2026-11-30/",
-      "importanceScore": 64,
-      "category": "regulation",
-      "source": "Reuters",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/eu-could-act-quantum-takeovers-virkkunen-says-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "BYD | Podle zdrojů Reuters může dohoda o koupi závodu Ineos ve francouzském Hambachu vzniknout v lednu. Stávající kapacita 100 tis. vozů ročně; cíl zahájit výrobu do konce 2027. Jednání o zachování přibližně 900 pracovních míst.",
-      "publishedAtPrague": "30. 11. 2026, 07:03",
-      "time": "30. 11. 2026, 07:03",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/",
-      "eventKey": "byd-ineos-hambach-deal-details-20261130",
-      "euRelevant": true,
-      "importanceScore": 64,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/"
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/"
         }
       ]
     },
@@ -485,20 +557,20 @@
       "euRelevant": true
     },
     {
-      "title": "EU | EK prodloužila termín rozhodnutí o akvizici brazilských niklových aktiv Anglo American společností MMG za 500 mil. USD z 21. 12. na 27. 1. 2027. Posuzuje závazky k dodávkám feroniklu evropským výrobcům oceli.",
-      "publishedAtPrague": "30. 11. 2026, 13:32",
-      "time": "30. 11. 2026, 13:32",
+      "title": "Banky v Evropě a Asii | Everpure odhaduje růst výdajů na návrat citlivých dat pod vlastní kontrolu o 51 % ročně na průměrných 196 mil. USD na banku do roku 2029; podíl IT rozpočtu z 8,7 % na 13,24 %.",
+      "publishedAtPrague": "30. 11. 2026, 07:02",
+      "time": "30. 11. 2026, 07:02",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/",
-      "eventKey": "eu-mmg-anglo-nickel-merger-deadline-20261130",
+      "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/",
+      "eventKey": "bank-data-repatriation-everpure-survey-20261130",
       "euRelevant": true,
-      "importanceScore": 61,
-      "category": "regulation",
+      "importanceScore": 65,
+      "category": "technology",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/"
+          "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/"
         }
       ]
     },
@@ -521,6 +593,42 @@
       ]
     },
     {
+      "title": "BYD | Podle zdrojů Reuters může dohoda o koupi závodu Ineos ve francouzském Hambachu vzniknout v lednu. Stávající kapacita 100 tis. vozů ročně; cíl zahájit výrobu do konce 2027. Jednání o zachování přibližně 900 pracovních míst.",
+      "publishedAtPrague": "30. 11. 2026, 07:03",
+      "time": "30. 11. 2026, 07:03",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/",
+      "eventKey": "byd-ineos-hambach-deal-details-20261130",
+      "euRelevant": true,
+      "importanceScore": 64,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/how-chinas-byd-laid-groundwork-first-european-car-plant-deal-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "EU | Velkoobchodní benzín minulý týden klesl až na 775,75 USD/t, nejníže od 4. 3.; vyšší dodávky ropy, vysoká produkce rafinerií a sezónně slabší poptávka.",
+      "publishedAtPrague": "30. 11. 2026, 06:00",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1",
+      "eventKey": "eu-wholesale-gasoline-refinery-supply-20261130",
+      "importanceScore": 65,
+      "category": "energy",
+      "time": "30. 11. 2026, 06:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1"
+        }
+      ]
+    },
+    {
       "title": "ACLN | Dohoda o koupi 100 % dánského DESMI za EV 545 mil. USD (3,725 mld. DKK). DESMI očekává tržby 2026 cca 300 mil. USD, provozní EBITA marži 12,5 %. Dokončení plánováno do Q3 2027.",
       "time": "30. 11. 2026, 06:30",
       "source": "Accelleron / EQS",
@@ -539,6 +647,24 @@
       ]
     },
     {
+      "title": "EE | HDP Q3 +3,2 % y/y vs. předběžných +2,2 %. Spotřeba domácností +3,5 %, investice +13,8 % y/y.",
+      "publishedAtPrague": "30. 11. 2026, 07:00",
+      "time": "30. 11. 2026, 07:00",
+      "publicationTimeVerified": true,
+      "source": "Statistics Estonia",
+      "url": "https://www.stat.ee/en/news/the-economy-grew-by-32-in-the-third-quarter",
+      "eventKey": "ee-gdp-q3-2026-revision",
+      "euRelevant": true,
+      "importanceScore": 57,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Statistics Estonia",
+          "url": "https://www.stat.ee/en/news/the-economy-grew-by-32-in-the-third-quarter"
+        }
+      ]
+    },
+    {
       "title": "Generali | CEO Donnet v rozhovoru pro FT uvádí cíl zvýšit provozní zisk správy aktiv na přibližně 1 mld. EUR a spravovaná aktiva na 2 bil. EUR.",
       "publishedAtPrague": "30. 11. 2026, 05:00",
       "time": "30. 11. 2026, 05:00",
@@ -553,6 +679,28 @@
         {
           "label": "Financial Times",
           "url": "https://www.ft.com/content/bc079208-3d05-409e-aa93-70f207c17699"
+        }
+      ]
+    },
+    {
+      "title": "ESP | PP vyhrála volby; s Vox má podle výsledků 186 z 350 mandátů. PP prosazuje pomalejší zelenou transformaci, Vox nižší daně; koalice dosud nesestavena.",
+      "publishedAtPrague": "29. 11. 2026, 23:39",
+      "time": "29. 11. 2026, 23:39",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/europe-loses-its-loudest-left-wing-leader-spains-sanchez-defeated-2026-11-29/",
+      "eventKey": "spain-election-outcome-economic-policy-20261129",
+      "euRelevant": true,
+      "importanceScore": 65,
+      "category": "fiscal",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/europe-loses-its-loudest-left-wing-leader-spains-sanchez-defeated-2026-11-29/"
+        },
+        {
+          "label": "Reuters · výsledky a program",
+          "url": "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/"
         }
       ]
     },
@@ -583,42 +731,6 @@
       ]
     },
     {
-      "eventKey": "eu-industrial-ai-snabe-report-20261130",
-      "publishedAtPrague": "30. 11. 2026, 15:37",
-      "time": "30. 11. 2026, 15:37",
-      "title": "EU | Zmocněnec EK pro průmyslovou AI předložil doporučení zvýšit veřejné financování a sdílení průmyslových dat. Horizont pro urychlení adopce odhaduje na 12–18 měsíců; EK posoudí další kroky.",
-      "url": "https://www.reuters.com/business/eu-official-sounds-alarm-europes-ai-lag-says-it-has-only-12-18-months-catch-up-2026-11-30/",
-      "importanceScore": 58,
-      "category": "ai",
-      "source": "Reuters",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/eu-official-sounds-alarm-europes-ai-lag-says-it-has-only-12-18-months-catch-up-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "EE | HDP Q3 +3,2 % y/y vs. předběžných +2,2 %. Spotřeba domácností +3,5 %, investice +13,8 % y/y.",
-      "publishedAtPrague": "30. 11. 2026, 07:00",
-      "time": "30. 11. 2026, 07:00",
-      "publicationTimeVerified": true,
-      "source": "Statistics Estonia",
-      "url": "https://www.stat.ee/en/news/the-economy-grew-by-32-in-the-third-quarter",
-      "eventKey": "ee-gdp-q3-2026-revision",
-      "euRelevant": true,
-      "importanceScore": 57,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Statistics Estonia",
-          "url": "https://www.stat.ee/en/news/the-economy-grew-by-32-in-the-third-quarter"
-        }
-      ]
-    },
-    {
       "title": "FYB | Formycon uzavřel licenční dohodu s Cristália pro FYB206 (biosimilar pembrolizumabu) v Brazílii a dalších zemích Latinské Ameriky. Platba předem, milníkové platby a podíl na čistých tržbách; částky nezveřejněny.",
       "time": "30. 11. 2026, 06:30",
       "source": "Formycon / EQS",
@@ -641,24 +753,6 @@
       ]
     },
     {
-      "title": "EUR/USD | −0,1 % na 1,0925 podle Reuters; bez výrazné bezprostřední reakce na výsledek španělských voleb.",
-      "publishedAtPrague": "30. 11. 2026, 02:44",
-      "time": "30. 11. 2026, 02:44",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/",
-      "eventKey": "eur-usd-asia-trading-spain-election-reaction-20261130",
-      "euRelevant": true,
-      "importanceScore": 45,
-      "category": "fx",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "FamiCord | 9M tržby 64,6 mil. EUR (−2,6 % y/y), EBITDA 6,8 mil. EUR (−21,5 %), provozní CF 5 mil. EUR (+45,4 %). Výhled 2026 potvrzen.",
       "publishedAtPrague": "30. 11. 2026, 07:00",
       "source": "FamiCord / EQS",
@@ -677,60 +771,20 @@
       ]
     },
     {
-      "title": "ENR | Rámcová zakázka na saúdskou přenosovou síť za 1,4 mld. EUR na 7 let; samostatná investice 140 mil. EUR do závodu v Dammámu, +130 pracovních míst.",
-      "publishedAtPrague": "30. 11. 2026, 13:01",
-      "time": "30. 11. 2026, 13:01",
+      "title": "EUR/USD | −0,1 % na 1,0925 podle Reuters; bez výrazné bezprostřední reakce na výsledek španělských voleb.",
+      "publishedAtPrague": "30. 11. 2026, 02:44",
+      "time": "30. 11. 2026, 02:44",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/siemens-energy-lands-15-billion-saudi-power-grid-deal-expand-local-factory-2026-11-30/",
-      "eventKey": "siemens-energy-saudi-grid-order-20261130",
+      "url": "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/",
+      "eventKey": "eur-usd-asia-trading-spain-election-reaction-20261130",
       "euRelevant": true,
-      "importanceScore": 74,
-      "category": "corporate",
+      "importanceScore": 45,
+      "category": "fx",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/siemens-energy-lands-15-billion-saudi-power-grid-deal-expand-local-factory-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "EU | Ukrajina podle zdrojů Reuters zvažuje železniční vývoz obilí přes Bělorusko do přístavů Litvy, Lotyšska a Estonska; dřívější odhad kapacity až 20 mil. t. Rozhodnutí ani termín nepotvrzeny.",
-      "publishedAtPrague": "30. 11. 2026, 16:12",
-      "time": "30. 11. 2026, 16:12",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/commodities/ukraine-considers-grain-transit-by-rail-through-belarus-baltic-sources-say-2026-11-30/",
-      "eventKey": "ukraine-baltic-grain-rail-plan-20261130",
-      "importanceScore": 55,
-      "category": "trade",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/commodities/ukraine-considers-grain-transit-by-rail-through-belarus-baltic-sources-say-2026-11-30/"
-        }
-      ],
-      "euRelevant": true
-    },
-    {
-      "title": "MBG | Mercedes-Benz a Nissan prodají společný mexický závod COMPAS společnosti VinFast za celkem cca 370 mil. USD. Kapacita 200 tis. vozů ročně; dokončení očekáváno v Q1 2027 po schválení.",
-      "publishedAtPrague": "30. 11. 2026, 16:15",
-      "time": "30. 11. 2026, 16:15",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/autos-transportation/vinfast-gains-mexican-foothold-with-370-million-plant-deal-latin-america-push-2026-11-30/",
-      "eventKey": "mercedes-nissan-vinfast-compas-sale-20261130",
-      "euRelevant": true,
-      "importanceScore": 60,
-      "category": "m_and_a",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/vinfast-gains-mexican-foothold-with-370-million-plant-deal-latin-america-push-2026-11-30/"
-        },
-        {
-          "label": "SEC / VinFast 6-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1913510/000118518526005682/vfs6k112826.htm"
+          "url": "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/"
         }
       ]
     }
