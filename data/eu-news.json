@@ -16,6 +16,10 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/german-inflation-slows-slightly-november-2026-11-30/"
+        },
+        {
+          "label": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
         }
       ],
       "time": "30. 11. 2026, 14:06",
@@ -45,7 +49,7 @@
       ]
     },
     {
-      "title": "ECB | Lagarde: firmy eurozóny absorbují vyšší energetické náklady v maržích. Dosud bez významné reakce mezd; produktivita tlumí růst jednotkových nákladů práce.",
+      "title": "ECB | Lagarde: HDP 2026 pravděpodobně překoná zářijovou projekci; investice do AI, infrastruktury a obrany podporují růst. Vyšší energetické náklady tlumí marže, bez výrazné reakce mezd.",
       "publishedAtPrague": "30. 11. 2026, 15:48",
       "time": "30. 11. 2026, 15:48",
       "publicationTimeVerified": true,
@@ -59,6 +63,10 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/finance/euro-zone-firms-are-absorbing-higher-energy-costs-lagarde-says-2026-11-30/"
+        },
+        {
+          "label": "ECB",
+          "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.bg.html"
         }
       ]
     },
@@ -353,6 +361,10 @@
         {
           "label": "Reuters · konsenzus",
           "url": "https://www.reuters.com/markets/europe/german-retail-sales-rise-less-than-expected-october-2026-11-30/"
+        },
+        {
+          "label": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_415_45212.html"
         }
       ]
     },
@@ -661,24 +673,6 @@
         {
           "label": "FamiCord / EQS",
           "url": "https://www.eqs-news.com/news/corporate/famicord-increases-operating-cash-flow-and-recurring-payments-in-the-first-nine-months-of-2026/af8f58e0-035c-4e0d-99fc-5cd69be1422c_en"
-        }
-      ]
-    },
-    {
-      "title": "Eurostar | Po incidentu na trati Lille–Brusel rozsáhlá omezení spojů. Z 10 nedělních odpoledních vlaků Paříž–Londýn bylo 8 zrušeno.",
-      "publishedAtPrague": "29. 11. 2026, 16:35",
-      "time": "29. 11. 2026, 16:35",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/eurostar-services-hit-by-widespread-cancellations-after-incident-lille-brussels-2026-11-29/",
-      "eventKey": "eurostar-lille-brussels-disruption-20261129",
-      "euRelevant": true,
-      "importanceScore": 42,
-      "category": "transport",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/eurostar-services-hit-by-widespread-cancellations-after-incident-lille-brussels-2026-11-29/"
         }
       ]
     },
