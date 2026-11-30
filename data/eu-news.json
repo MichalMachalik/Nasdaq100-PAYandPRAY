@@ -5,24 +5,6 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "title": "EU | Podle FT se zvažuje refinancování až 30 mld. EUR pandemického dluhu, aby se uvolnil prostor v rozpočtu EU na roky 2028–2034. Návrh není schválen.",
-      "publishedAtPrague": "29. 11. 2026, 06:00",
-      "publicationTimeVerified": true,
-      "category": "fiscal",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a",
-      "eventKey": "eu-pandemic-debt-rollover-budget-20261129",
-      "euRelevant": true,
-      "importanceScore": 86,
-      "sourceLinks": [
-        {
-          "label": "Financial Times",
-          "url": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a"
-        }
-      ],
-      "time": "29. 11. 2026, 06:00"
-    },
-    {
       "title": "OPEC+ | Kvóty pro rok 2027 nezveřejněny; dle delegátů stávající cíle zachovány pro Q1. Další konzultace kapacit do konce března, rozhodnutí 6. 6. 2027 nebo dříve. Relevance: energie a HICP eurozóny.",
       "publishedAtPrague": "29. 11. 2026, 09:28",
       "time": "29. 11. 2026, 09:28",
@@ -183,6 +165,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "Generali | CEO Donnet v rozhovoru pro FT uvádí cíl zvýšit provozní zisk správy aktiv na přibližně 1 mld. EUR a spravovaná aktiva na 2 bil. EUR.",
+      "publishedAtPrague": "30. 11. 2026, 05:00",
+      "time": "30. 11. 2026, 05:00",
+      "publicationTimeVerified": true,
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/bc079208-3d05-409e-aa93-70f207c17699",
+      "eventKey": "generali-donnet-asset-management-interview-20261130",
+      "euRelevant": true,
+      "importanceScore": 60,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/bc079208-3d05-409e-aa93-70f207c17699"
         }
       ]
     }
