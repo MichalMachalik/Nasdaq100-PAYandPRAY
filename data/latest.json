@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "30. 11. 2026 07:58 CET",
+  "updatedAtPrague": "30. 11. 2026 09:06 CET",
   "marketStatus": "Cash NDX: uzavřeno, před pondělní seancí. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -12,7 +12,7 @@
     "trend": "srovnání nedostupné",
     "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (27. 11.; +9 bb)."
   },
-  "driver": "Asijské technologie rostou; Nikkei +1,8 %, KOSPI +4,7 % dle Reuters. Trh oceňuje prosincové zvýšení FFR o 25 bb s pravděpodobností 99 %. NVDA: kongresový dohled nad exportem AI čipů.",
+  "driver": "META a GOOGL emitují akcie k financování AI infrastruktury. Čistá emise akcií USA Q2 612,8 mld. USD vs. 205,1 mld. USD v Q1.",
   "news": [
     {
       "title": "NVDA | Gigabyte dohledala sériová čísla serverů s omezenými čipy Blackwell k dodávkám malajsijskému zákazníkovi z konce roku 2025. Akcie Gigabyte −6 % přibližně.",
@@ -57,7 +57,7 @@
       "time": "30. 11. 2026, 07:02",
       "publishedAtPrague": "30. 11. 2026, 07:02",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "cloud",
       "source": "Reuters",
       "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/",
@@ -95,6 +95,25 @@
         {
           "label": "AP · kongresový dohled",
           "url": "https://apnews.com/article/nvidia-trump-affair-congress-jensen-huang-770bcfe4050976939bccb297a14ebb4b"
+        }
+      ]
+    },
+    {
+      "title": "META, GOOGL | Dle Reuters firmy emitují akcie k financování AI infrastruktury. Čistá emise akcií USA Q2 dosáhla 612,8 mld. USD vs. 205,1 mld. USD v Q1; historický údaj Fedu.",
+      "time": "30. 11. 2026, 07:02",
+      "publishedAtPrague": "30. 11. 2026, 07:02",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "ai_financing",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/",
+      "eventKey": "ai-equity-supply-reuters-analysis-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 65,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/"
         }
       ]
     }
@@ -140,6 +159,24 @@
     "timePrague": "30. 11. 2026 16:30 CET"
   },
   "archive": [
+    {
+      "time": "30. 11. 2026 09:06 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Reuters: čistá emise akcií USA Q2 612,8 mld. USD, Q1 205,1 mld. USD; META a GOOGL emitují akcie k financování AI infrastruktury. Nová časovaná kotace NQ=F nedostupná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq · FRED",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/"
+        },
+        {
+          "label": "U.S. Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
+        }
+      ]
+    },
     {
       "time": "30. 11. 2026 07:58 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Banky v Evropě a Asii plánují přesun citlivých dat na suverénní infrastrukturu; odhad Everpure: výdaje +51 % ročně do 2029. Nová časovaná kotace NQ=F nedostupná.",
@@ -7523,6 +7560,10 @@
     {
       "name": "Reuters · banky a cloud",
       "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/"
+    },
+    {
+      "name": "Reuters – emise akcií a AI infrastruktura",
+      "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/"
     }
   ]
 }
