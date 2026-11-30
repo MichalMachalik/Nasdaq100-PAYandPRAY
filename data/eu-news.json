@@ -275,6 +275,42 @@
           "url": "https://www.ft.com/content/4e71f1d6-d71d-4aeb-857b-d6c08861eec1"
         }
       ]
+    },
+    {
+      "title": "IT | Důvěra firem listopad 93,9 vs. 96,5 v říjnu; nejníže od září 2025. Důvěra spotřebitelů 91,3 vs. 90,3; kons. 90,8.",
+      "publishedAtPrague": "30. 11. 2026, 10:19",
+      "time": "30. 11. 2026, 10:19",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/italy-consumers-more-upbeat-november-business-morale-slumps-2026-11-30/",
+      "eventKey": "it-business-consumer-confidence-november-2026",
+      "euRelevant": true,
+      "importanceScore": 65,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italy-consumers-more-upbeat-november-business-morale-slumps-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "DE | Regionální CPI listopad: Bavorsko 2,6 % y/y vs. 2,8 %, Severní Porýní-Vestfálsko 2,5 % vs. 2,7 %, Dolní Sasko 2,8 % vs. 2,9 %, Bádensko-Württembersko 2,5 % vs. 2,7 %. Celostátní HICP kons. 2,7 % vs. 2,8 %.",
+      "publishedAtPrague": "30. 11. 2026, 10:25",
+      "time": "30. 11. 2026, 10:25",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/",
+      "eventKey": "de-regional-cpi-november-2026",
+      "euRelevant": true,
+      "importanceScore": 75,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/"
+        }
+      ]
     }
   ]
 }
