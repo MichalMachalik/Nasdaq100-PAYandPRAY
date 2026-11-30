@@ -1,25 +1,25 @@
 {
-  "updatedAtPrague": "30. 11. 2026 15:55 CET",
+  "updatedAtPrague": "30. 11. 2026 16:59 CET",
   "marketStatus": "Cash NDX: otevřeno; intradenní kotace 30. 11. 2026.",
   "ndx": {
-    "value": 26983.31,
-    "changePercent": 0.96,
+    "value": 26922.38,
+    "changePercent": 0.73,
     "ath": 31361.37,
-    "asOf": "30. 11. 2026, 15:39 CET (intraday)"
+    "asOf": "30. 11. 2026, 16:29 CET (intraday)"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "srovnání nedostupné",
     "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (2026-11-27)."
   },
-  "driver": "AI akcie pokračují v oživení; NVDA rozšiřuje kontrolu exportu a umístění GPU.",
+  "driver": "AI akcie pokračují v oživení; SOX +2,5 % po otevření, NVDA −1,2 % (Reuters).",
   "news": [
     {
       "title": "NVDA | Povinné Fleet Intelligence pro neamerické neocloudy; systém ověřuje identitu a umístění více než 100 tis. GPU. Nové bezpečnostní a compliance pozice.",
       "time": "30. 11. 2026, 15:06",
       "publishedAtPrague": "30. 11. 2026, 15:06",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai_regulation",
       "source": "Reuters",
       "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
@@ -179,33 +179,6 @@
       ]
     },
     {
-      "title": "NVDA | McCaul navrhuje zapojit bezpečnostní orgány do licencování exportu AI čipů. Senátní slyšení 3. 12. v 16:00 CET.",
-      "time": "29. 11. 2026, 15:56",
-      "publishedAtPrague": "29. 11. 2026, 15:56",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "ABC News",
-      "url": "https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638",
-      "eventKey": "nvda-export-oversight-sunday-interviews-20261129",
-      "ndxRelevant": true,
-      "importanceScore": 65,
-      "sourceLinks": [
-        {
-          "label": "ABC News",
-          "url": "https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638"
-        },
-        {
-          "label": "Senate Banking Committee",
-          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
-        },
-        {
-          "label": "AP · kongresový dohled",
-          "url": "https://apnews.com/article/nvidia-trump-affair-congress-jensen-huang-770bcfe4050976939bccb297a14ebb4b"
-        }
-      ]
-    },
-    {
       "title": "AMZN | AWS rozšiřuje Quick o tabulky, dokumenty a prezentace s AI agenty; nové oborové nástroje pro finance, telekomunikace, automotive a právní služby.",
       "publishedAtPrague": "30. 11. 2026, 09:05",
       "source": "Reuters",
@@ -226,7 +199,7 @@
     }
   ],
   "leaders": [],
-  "macro": "US10Y | 27. 11.: 4,94 % | 25. 11.: 4,85 % | +9 bb",
+  "macro": "Dallas Fed | listopad: 6,8 vs. říjen 13,4 | −6,6 b.; produkce 4,4 vs. 15,8 | −11,4 b. | US10Y 27. 11.: 4,94 % vs. 25. 11.: 4,85 % | +9 bb",
   "regulation": null,
   "technical": {
     "support": null,
@@ -249,10 +222,28 @@
     }
   },
   "catalyst": {
-    "event": "Dallas Fed – výrobní průzkum",
-    "timePrague": "30. 11. 2026 16:30 CET"
+    "event": "JOLTS říjen",
+    "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "30. 11. 2026 16:59 CET",
+      "summary": "NDX 26922,38 b. (+0,73 %, 16:29 CET); Dallas Fed listopad 6,8 vs. 13,4; produkce 4,4 vs. 15,8. MA50 breadth 47,5 %, RSI14 43,73, VXN 33,34 (27. 11.).",
+      "sourceLinks": [
+        {
+          "label": "Investing.com NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Dallas Fed",
+          "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2611"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+        }
+      ]
+    },
     {
       "time": "30. 11. 2026 15:55 CET",
       "summary": "NDX 26 983,31 b. (+0,96 %; 15:39). AI akcie pokračují v oživení. NVDA rozšiřuje kontrolu exportu GPU.",
@@ -6398,6 +6389,10 @@
     {
       "time": "27. 11. 2026 19:00 CET",
       "ndx": 26726.39
+    },
+    {
+      "time": "30. 11. 2026 16:59 CET",
+      "ndx": 26922.38
     }
   ],
   "sources": [
@@ -7820,6 +7815,14 @@
     {
       "name": "Dallas Fed",
       "url": "https://www.dallasfed.org/research/surveys/tmos"
+    },
+    {
+      "name": "Dallas Fed",
+      "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2611"
+    },
+    {
+      "name": "BLS JOLTS",
+      "url": "https://www.bls.gov/jlt/"
     }
   ]
 }
