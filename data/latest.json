@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "30. 11. 2026 04:58 CET",
+  "updatedAtPrague": "30. 11. 2026 06:03 CET",
   "marketStatus": "Cash NDX: uzavřeno, před pondělní seancí. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -9,17 +9,17 @@
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "→ beze změny; denní indikátory z poslední dokončené seance",
+    "trend": "srovnání nedostupné; nová časovaná futures kotace nepotvrzena",
     "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (27. 11.; +9 bb)."
   },
-  "driver": "Asijské technologie pokračují v oživení. Gigabyte dohledala původ serverů s omezenými čipy Blackwell k malajsijskému zákazníkovi; pokračuje dohled nad exportem NVDA.",
+  "driver": "Asijské technologie pokračují v oživení. Trh oceňuje prosincové zvýšení FFR o 25 bb s pravděpodobností 99 %; pokračuje dohled nad exportem AI čipů NVDA.",
   "news": [
     {
       "title": "NVDA | Gigabyte dohledala sériová čísla serverů s omezenými čipy Blackwell k dodávkám malajsijskému zákazníkovi z konce roku 2025. Akcie Gigabyte −6 % přibližně.",
       "time": "30. 11. 2026, 01:32",
       "publishedAtPrague": "30. 11. 2026, 01:32",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai_regulation",
       "source": "Reuters",
       "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/",
@@ -121,6 +121,24 @@
     "timePrague": "30. 11. 2026 16:30 CET"
   },
   "archive": [
+    {
+      "time": "30. 11. 2026 06:03 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). VXN 33,34 (27. 11.). Bez nových kvalifikovaných zpráv NDX v dostupných zdrojích; očekávání zvýšení FFR o 25 bb: 99 % dle Reuters.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance · cash NDX",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "YCharts · VXN",
+          "url": "https://ycharts.com/indices/%5EVXN/level"
+        },
+        {
+          "label": "Reuters · trhy",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/"
+        }
+      ]
+    },
     {
       "time": "30. 11. 2026 04:58 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). VXN 33,34 (27. 11.). Gigabyte dohledala servery s omezenými čipy Blackwell k malajsijskému zákazníkovi.",
