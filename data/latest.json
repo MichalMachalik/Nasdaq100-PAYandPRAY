@@ -1,25 +1,25 @@
 {
-  "updatedAtPrague": "30. 11. 2026 18:04 CET",
+  "updatedAtPrague": "30. 11. 2026 19:02 CET",
   "marketStatus": "Cash NDX: otevřeno; intradenní kotace 30. 11. 2026.",
   "ndx": {
-    "value": 26988.77,
-    "changePercent": 0.98,
+    "value": 27066.89,
+    "changePercent": 1.27,
     "ath": 31361.37,
-    "asOf": "30. 11. 2026, 17:54 CET (intraday)"
+    "asOf": "30. 11. 2026, 18:40 CET (intraday)"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "srovnání nedostupné",
     "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (2026-11-27)."
   },
-  "driver": "SOX +3 %; GOOGL, AMZN a ORCL +1 až +5,4 % podle Reuters. Pokračuje oživení AI akcií.",
+  "driver": "NDX +1,27 % (18:40 CET); pokračuje růst technologických akcií. Reuters: rostoucí objem kybernetických incidentů zvyšuje poptávku po bezpečnostních službách.",
   "news": [
     {
       "title": "AMZN, MSFT | Podle zdrojů Reuters má EK označit AWS a Azure za gatekeepers podle DMA; rozhodnutí očekáváno v příštích týdnech. Povinnosti zahrnují interoperabilitu a přenositelnost dat.",
       "time": "30. 11. 2026, 17:43",
       "publishedAtPrague": "30. 11. 2026, 17:43",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "regulation",
       "source": "Reuters",
       "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/",
@@ -95,6 +95,25 @@
       "kind": "continuing"
     },
     {
+      "title": "PANW, CSCO | Podle Reuters počet incidentů u Cisco v říjnu více než dvojnásobný proti průměru 2026; Palo Alto hlásí nedostatečnou kapacitu pro reakci na incidenty. Průzkum 16 bezpečnostních firem.",
+      "time": "30. 11. 2026, 12:04",
+      "publishedAtPrague": "30. 11. 2026, 12:04",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "cybersecurity",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
+      "eventKey": "cyber-ai-incident-response-demand-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 70,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "MSFT, AMZN, GOOGL | Reuters zveřejnil memorandum USA z 23. 11. k CLOUD Act: diplomaté mají do 19. 12. otevřít otázku francouzské SecNumCloud a návrhu EU Cloud and AI Development Act.",
       "time": "30. 11. 2026, 12:03",
       "publishedAtPrague": "30. 11. 2026, 12:03",
@@ -118,25 +137,6 @@
       ]
     },
     {
-      "title": "NVDA | Gigabyte dohledala sériová čísla serverů s omezenými čipy Blackwell k dodávkám malajsijskému zákazníkovi z konce roku 2025. Akcie Gigabyte −6 % přibližně.",
-      "time": "30. 11. 2026, 01:32",
-      "publishedAtPrague": "30. 11. 2026, 01:32",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/",
-      "eventKey": "gigabyte-nvidia-blackwell-malaysian-customer-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "FED | Trh oceňuje prosincové zvýšení FFR o 25 bb s pravděpodobností 99 %. Kons. NFP listopad +90 tis.; nezaměstnanost 4,1 %.",
       "time": "30. 11. 2026, 01:59",
       "publishedAtPrague": "30. 11. 2026, 01:59",
@@ -152,6 +152,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "NVDA | Gigabyte dohledala sériová čísla serverů s omezenými čipy Blackwell k dodávkám malajsijskému zákazníkovi z konce roku 2025. Akcie Gigabyte −6 % přibližně.",
+      "time": "30. 11. 2026, 01:32",
+      "publishedAtPrague": "30. 11. 2026, 01:32",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/",
+      "eventKey": "gigabyte-nvidia-blackwell-malaysian-customer-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/"
         }
       ]
     },
@@ -237,7 +256,7 @@
     }
   ],
   "leaders": [],
-  "macro": "Dallas Fed | listopad: 6,8 vs. říjen 13,4 | −6,6 b. | US10Y 27. 11.: 4,94 % vs. 25. 11.: 4,85 % | +9 bb",
+  "macro": "US10Y | 27. 11.: 4,94 % | 25. 11.: 4,85 % | +9 bb",
   "regulation": null,
   "technical": {
     "support": null,
@@ -245,7 +264,7 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Odhad beze změny; FFR a rizika AI financování. NDX pod MA50 poslední uzavřené seance.",
+    "athReason": "Odhad beze změny; NDX pod MA50 poslední uzavřené seance, zvýšený VXN.",
     "downside": "−7 až −12 %",
     "downsideReason": "Modelový 25. percentil koncové ceny; VXN 33,34 (2026-11-27). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
@@ -264,6 +283,20 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "30. 11. 2026 19:02 CET",
+      "summary": "NDX 27 066,89 b. (+1,27 %; 18:40 CET). Reuters: Cisco hlásí více než dvojnásobek říjnových bezpečnostních incidentů proti průměru 2026; Palo Alto hlásí kapacitní omezení.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/"
+        }
+      ]
+    },
     {
       "time": "30. 11. 2026 18:04 CET",
       "summary": "NDX 26 988,77 b. (+0,98 %; 17:54 CET). SOX +3 %. Reuters: EK připravuje zařazení AWS a Azure pod DMA.",
@@ -6453,6 +6486,10 @@
     {
       "time": "30. 11. 2026 18:04 CET",
       "ndx": 26988.77
+    },
+    {
+      "time": "30. 11. 2026 19:02 CET",
+      "ndx": 27066.89
     }
   ],
   "sources": [
@@ -7887,6 +7924,10 @@
     {
       "name": "Reuters – DMA",
       "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
+    },
+    {
+      "name": "Reuters – kybernetická bezpečnost",
+      "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/"
     }
   ]
 }
