@@ -1,18 +1,18 @@
 {
-  "updatedAtPrague": "30. 11. 2026 20:58 CET",
-  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 30. 11. 2026.",
+  "updatedAtPrague": "30. 11. 2026 22:00 CET",
+  "marketStatus": "Cash NDX: uzavřeno; poslední ověřená intradenní kotace, závěr 30. 11. dosud nepotvrzen.",
   "ndx": {
-    "value": 27089.12,
-    "changePercent": 1.36,
+    "value": 27059.18,
+    "changePercent": 1.25,
     "ath": 31361.37,
-    "asOf": "30. 11. 2026, 20:53 CET (intraday)"
+    "asOf": "30. 11. 2026, 21:58 CET (intraday)"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "srovnání nedostupné",
     "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (2026-11-27)."
   },
-  "driver": "GOOGL +6,34 % (20:40 CET), AVGO +5,28 % (20:16 CET). Nvidia s partnery plánuje přes 200 tis. GPU v Izraeli do 2030.",
+  "driver": "GOOGL +6,50 %, AVGO +5,06 % (21:37 CET). Pokračuje oživení AI akcií; bez nové kvalifikované události.",
   "news": [
     {
       "title": "AMZN, MSFT | Podle zdrojů Reuters má EK označit AWS a Azure za gatekeepers podle DMA; rozhodnutí očekáváno v příštích týdnech. Povinnosti zahrnují interoperabilitu a přenositelnost dat.",
@@ -63,7 +63,7 @@
       "time": "30. 11. 2026, 18:01",
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new",
+      "kind": "continuing",
       "sourceLinks": [
         {
           "label": "Reuters",
@@ -162,7 +162,7 @@
       "time": "30. 11. 2026, 19:05",
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new",
+      "kind": "continuing",
       "sourceLinks": [
         {
           "label": "MarketWatch / Dow Jones",
@@ -315,15 +315,15 @@
   "leaders": [
     {
       "ticker": "GOOGL",
-      "changePercent": 6.34,
-      "impact": "pozitivní; 20:40 CET",
-      "sourceUrl": "https://www.marketwatch.com/investing/stock/googl"
+      "changePercent": 6.5,
+      "impact": "pozitivní; 21:37 CET",
+      "sourceUrl": "https://www.google.com/finance/quote/GOOGL:NASDAQ"
     },
     {
       "ticker": "AVGO",
-      "changePercent": 5.28,
-      "impact": "pozitivní; 20:16 CET",
-      "sourceUrl": "https://www.marketwatch.com/investing/stock/avgo"
+      "changePercent": 5.06,
+      "impact": "pozitivní; 21:37 CET",
+      "sourceUrl": "https://www.google.com/finance/quote/AVGO:NASDAQ"
     }
   ],
   "macro": "US10Y | 27. 11.: 4,94 % | 25. 11.: 4,85 % | +9 bb",
@@ -353,6 +353,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "30. 11. 2026 22:00 CET",
+      "summary": "NDX 27 059,18 b. (+1,25 %; 21:58 CET, intraday). GOOGL +6,50 %, AVGO +5,06 % (21:37 CET). Bez nových kvalifikovaných zpráv NDX.",
+      "sourceLinks": [
+        {
+          "label": "Investing NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Google Finance GOOGL",
+          "url": "https://www.google.com/finance/quote/GOOGL:NASDAQ"
+        },
+        {
+          "label": "Google Finance AVGO",
+          "url": "https://www.google.com/finance/quote/AVGO:NASDAQ"
+        }
+      ]
+    },
     {
       "time": "30. 11. 2026 20:58 CET",
       "summary": "NDX 27 089,12 b. (+1,36 %; 20:53 CET). GOOGL +6,34 % (20:40 CET). Nvidia s partnery plánuje přes 200 tis. GPU v Izraeli do 2030.",
@@ -6604,6 +6622,10 @@
     {
       "time": "30. 11. 2026 20:58 CET",
       "ndx": 27089.12
+    },
+    {
+      "time": "30. 11. 2026 22:00 CET",
+      "ndx": 27059.18
     }
   ],
   "sources": [
@@ -8062,6 +8084,10 @@
     {
       "name": "MarketWatch – preference AVGO",
       "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036"
+    },
+    {
+      "name": "Google Finance GOOGL",
+      "url": "https://www.google.com/finance/quote/GOOGL:NASDAQ"
     }
   ]
 }
