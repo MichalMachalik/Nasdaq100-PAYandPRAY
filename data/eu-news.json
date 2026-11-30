@@ -27,24 +27,6 @@
       "euRelevant": true
     },
     {
-      "title": "EU, ASML | EU podpořila Nizozemsko v odporu proti návrhu amerického MATCH Act, který by sjednotil vývozní omezení spojenců pro zařízení na výrobu čipů do Číny s pravidly USA. Návrh je v Kongresu.",
-      "publishedAtPrague": "30. 11. 2026, 17:54",
-      "time": "30. 11. 2026, 17:54",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/",
-      "eventKey": "eu-nl-match-act-chip-controls-20261130",
-      "euRelevant": true,
-      "importanceScore": 84,
-      "category": "trade",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "IBE | Scottish Power předložila Ofgem plán investic do sítí za 10,4 mld. GBP v letech 2028–2033; cílem je navýšení kapacity pro nové přípojky o více než 40 %. Rozhodnutí regulátora očekáváno v roce 2027.",
       "publishedAtPrague": "30. 11. 2026, 22:14",
       "time": "30. 11. 2026, 22:14",
@@ -59,6 +41,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/iberdrolas-scottish-power-submits-104-billion-grid-upgrade-plan-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "EU, ASML | EU podpořila Nizozemsko v odporu proti návrhu amerického MATCH Act, který by sjednotil vývozní omezení spojenců pro zařízení na výrobu čipů do Číny s pravidly USA. Návrh je v Kongresu.",
+      "publishedAtPrague": "30. 11. 2026, 17:54",
+      "time": "30. 11. 2026, 17:54",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/",
+      "eventKey": "eu-nl-match-act-chip-controls-20261130",
+      "euRelevant": true,
+      "importanceScore": 84,
+      "category": "trade",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/"
         }
       ]
     },
@@ -397,6 +397,28 @@
       ]
     },
     {
+      "title": "MT | Dohoda o převodu kontroly v AMSA na IDC (cca 78 %); ArcelorMittal ponechá cca 22 %. Očekávané snížení čistého dluhu o 400 mil. USD, nepeněžní náklad 1,2 mld. USD při dekonsolidaci. Dokončení H1 2027 po schválení.",
+      "publishedAtPrague": "30. 11. 2026, 08:00",
+      "time": "30. 11. 2026, 08:00",
+      "publicationTimeVerified": true,
+      "source": "ArcelorMittal / SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000111/exhibit991113026.htm",
+      "eventKey": "mt-amsa-idc-recapitalization-20261130",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "mergers_acquisitions",
+      "sourceLinks": [
+        {
+          "label": "ArcelorMittal / SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000111/exhibit991113026.htm"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/finance/investing/arcelormittal-to-sell-majority-stake-in-south-african-unit-to-state-owned-idc-1468695c"
+        }
+      ]
+    },
+    {
       "title": "SK | EK předběžně uznala 52 z 55 milníků poslední žádosti o platbu NGEU za 647 mil. EUR. Zbývající tři milníky se dále posuzují.",
       "publishedAtPrague": "30. 11. 2026, 12:31",
       "source": "TASR",
@@ -481,6 +503,24 @@
       ]
     },
     {
+      "title": "BN | Danone dokončila nákup zbývajících 49 % australského mlékárenského JV se Saputo; podíl 100 % vs. 51 %. JV již bylo konsolidováno; cena nezveřejněna.",
+      "publishedAtPrague": "30. 11. 2026, 18:00",
+      "time": "30. 11. 2026, 18:00",
+      "publicationTimeVerified": true,
+      "source": "Danone IR / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412326/0/en/danone-takes-full-ownership-of-its-fresh-dairy-joint-venture-in-australia.html",
+      "eventKey": "danone-australia-dairy-jv-close-20261130",
+      "euRelevant": true,
+      "importanceScore": 60,
+      "category": "M&A",
+      "sourceLinks": [
+        {
+          "label": "Danone IR / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412326/0/en/danone-takes-full-ownership-of-its-fresh-dairy-joint-venture-in-australia.html"
+        }
+      ]
+    },
+    {
       "eventKey": "eu-quantum-acquisition-screening-20261130",
       "publishedAtPrague": "30. 11. 2026, 15:42",
       "time": "30. 11. 2026, 15:42",
@@ -543,6 +583,24 @@
       ]
     },
     {
+      "title": "STOXX 600 | Závěr 643,92 b., den téměř beze změny; listopad −0,4 %. STM a Aixtron +více než 3 %. IBEX po úvodním růstu uzavřel téměř beze změny.",
+      "publishedAtPrague": "30. 11. 2026, 09:21",
+      "time": "30. 11. 2026, 09:21",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/",
+      "eventKey": "eu-equities-opening-rally-20261130",
+      "euRelevant": true,
+      "importanceScore": 72,
+      "category": "equities",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "DK | Copenhagen Infrastructure Partners sjednala financování solárního a bateriového projektu La Alegría v Mexiku za 990 mil. USD; mezi pěti bankami BNP Paribas, Natixis a Santander. Provoz plánován na 2028.",
       "publishedAtPrague": "30. 11. 2026, 18:55",
       "time": "30. 11. 2026, 18:55",
@@ -557,24 +615,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/denmarks-cip-agrees-990-million-mexico-solar-financing-deal-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "BN | Danone dokončila nákup zbývajících 49 % australského mlékárenského JV se Saputo; podíl 100 % vs. 51 %. JV již bylo konsolidováno; cena nezveřejněna.",
-      "publishedAtPrague": "30. 11. 2026, 18:00",
-      "time": "30. 11. 2026, 18:00",
-      "publicationTimeVerified": true,
-      "source": "Danone IR / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412326/0/en/danone-takes-full-ownership-of-its-fresh-dairy-joint-venture-in-australia.html",
-      "eventKey": "danone-australia-dairy-jv-close-20261130",
-      "euRelevant": true,
-      "importanceScore": 60,
-      "category": "M&A",
-      "sourceLinks": [
-        {
-          "label": "Danone IR / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412326/0/en/danone-takes-full-ownership-of-its-fresh-dairy-joint-venture-in-australia.html"
         }
       ]
     },
@@ -619,20 +659,24 @@
       ]
     },
     {
-      "title": "STOXX 600 | Závěr 643,92 b., den téměř beze změny; listopad −0,4 %. STM a Aixtron +více než 3 %. IBEX po úvodním růstu uzavřel téměř beze změny.",
-      "publishedAtPrague": "30. 11. 2026, 09:21",
-      "time": "30. 11. 2026, 09:21",
+      "title": "MBG | Mercedes-Benz a Nissan prodají společný mexický závod COMPAS společnosti VinFast za celkem cca 370 mil. USD. Kapacita 200 tis. vozů ročně; dokončení očekáváno v Q1 2027 po schválení.",
+      "publishedAtPrague": "30. 11. 2026, 16:15",
+      "time": "30. 11. 2026, 16:15",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/",
-      "eventKey": "eu-equities-opening-rally-20261130",
+      "url": "https://www.reuters.com/business/autos-transportation/vinfast-gains-mexican-foothold-with-370-million-plant-deal-latin-america-push-2026-11-30/",
+      "eventKey": "mercedes-nissan-vinfast-compas-sale-20261130",
       "euRelevant": true,
-      "importanceScore": 72,
-      "category": "equities",
+      "importanceScore": 60,
+      "category": "m_and_a",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/"
+          "url": "https://www.reuters.com/business/autos-transportation/vinfast-gains-mexican-foothold-with-370-million-plant-deal-latin-america-push-2026-11-30/"
+        },
+        {
+          "label": "SEC / VinFast 6-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/1913510/000118518526005682/vfs6k112826.htm"
         }
       ]
     },
@@ -659,28 +703,6 @@
       ]
     },
     {
-      "title": "MBG | Mercedes-Benz a Nissan prodají společný mexický závod COMPAS společnosti VinFast za celkem cca 370 mil. USD. Kapacita 200 tis. vozů ročně; dokončení očekáváno v Q1 2027 po schválení.",
-      "publishedAtPrague": "30. 11. 2026, 16:15",
-      "time": "30. 11. 2026, 16:15",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/autos-transportation/vinfast-gains-mexican-foothold-with-370-million-plant-deal-latin-america-push-2026-11-30/",
-      "eventKey": "mercedes-nissan-vinfast-compas-sale-20261130",
-      "euRelevant": true,
-      "importanceScore": 60,
-      "category": "m_and_a",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/vinfast-gains-mexican-foothold-with-370-million-plant-deal-latin-america-push-2026-11-30/"
-        },
-        {
-          "label": "SEC / VinFast 6-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/1913510/000118518526005682/vfs6k112826.htm"
-        }
-      ]
-    },
-    {
       "title": "EU | Reuters zveřejnil memorandum USA z 23. 11. k CLOUD Act: diplomaté mají do 19. 12. otevřít otázku francouzské SecNumCloud a návrhu EU Cloud and AI Development Act.",
       "publishedAtPrague": "30. 11. 2026, 12:03",
       "time": "30. 11. 2026, 12:03",
@@ -699,6 +721,24 @@
         {
           "label": "Reuters · původní publikace (MarketScreener)",
           "url": "https://uk.marketscreener.com/news/rubio-tells-diplomats-to-defend-us-data-access-law-as-concern-over-american-reach-grows--ce7851dedc89f12d"
+        }
+      ]
+    },
+    {
+      "title": "EU | EK prodloužila termín rozhodnutí o akvizici brazilských niklových aktiv Anglo American společností MMG za 500 mil. USD z 21. 12. na 27. 1. 2027. Posuzuje závazky k dodávkám feroniklu evropským výrobcům oceli.",
+      "publishedAtPrague": "30. 11. 2026, 13:32",
+      "time": "30. 11. 2026, 13:32",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/",
+      "eventKey": "eu-mmg-anglo-nickel-merger-deadline-20261130",
+      "euRelevant": true,
+      "importanceScore": 61,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/"
         }
       ]
     },
@@ -743,24 +783,6 @@
       ]
     },
     {
-      "title": "EU | EK prodloužila termín rozhodnutí o akvizici brazilských niklových aktiv Anglo American společností MMG za 500 mil. USD z 21. 12. na 27. 1. 2027. Posuzuje závazky k dodávkám feroniklu evropským výrobcům oceli.",
-      "publishedAtPrague": "30. 11. 2026, 13:32",
-      "time": "30. 11. 2026, 13:32",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/",
-      "eventKey": "eu-mmg-anglo-nickel-merger-deadline-20261130",
-      "euRelevant": true,
-      "importanceScore": 61,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "IT | Důvěra firem listopad 93,9 vs. 96,5 v říjnu; nejníže od září 2025. Důvěra spotřebitelů 91,3 vs. 90,3; kons. 90,8.",
       "publishedAtPrague": "30. 11. 2026, 10:19",
       "time": "30. 11. 2026, 10:19",
@@ -777,24 +799,6 @@
           "url": "https://www.reuters.com/markets/europe/italy-consumers-more-upbeat-november-business-morale-slumps-2026-11-30/"
         }
       ]
-    },
-    {
-      "title": "EU | Ukrajina podle zdrojů Reuters zvažuje železniční vývoz obilí přes Bělorusko do přístavů Litvy, Lotyšska a Estonska; dřívější odhad kapacity až 20 mil. t. Rozhodnutí ani termín nepotvrzeny.",
-      "publishedAtPrague": "30. 11. 2026, 16:12",
-      "time": "30. 11. 2026, 16:12",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/commodities/ukraine-considers-grain-transit-by-rail-through-belarus-baltic-sources-say-2026-11-30/",
-      "eventKey": "ukraine-baltic-grain-rail-plan-20261130",
-      "importanceScore": 55,
-      "category": "trade",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/commodities/ukraine-considers-grain-transit-by-rail-through-belarus-baltic-sources-say-2026-11-30/"
-        }
-      ],
-      "euRelevant": true
     }
   ]
 }
