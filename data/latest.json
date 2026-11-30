@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "30. 11. 2026 12:59 CET",
+  "updatedAtPrague": "30. 11. 2026 14:00 CET",
   "marketStatus": "Cash NDX: uzavřeno, před pondělní seancí. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -12,7 +12,7 @@
     "trend": "srovnání nedostupné",
     "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (27. 11.; +9 bb)."
   },
-  "driver": "Premarket MU +4 %, AVGO přes +1,8 % podle Reuters (11:34 CET). Trh plně oceňuje prosincové zvýšení FFR o 25 bb.",
+  "driver": "Premarket NVDA −2,2 %, MU +3,8 % podle Reuters. Trh plně oceňuje prosincové zvýšení FFR o 25 bb.",
   "news": [
     {
       "title": "NVDA | Gigabyte dohledala sériová čísla serverů s omezenými čipy Blackwell k dodávkám malajsijskému zákazníkovi z konce roku 2025. Akcie Gigabyte −6 % přibližně.",
@@ -57,7 +57,7 @@
       "time": "30. 11. 2026, 12:02",
       "publishedAtPrague": "30. 11. 2026, 12:02",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "regulation",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/meta-makes-it-easier-report-illegal-content-avoids-eu-tech-fine-2026-11-30/",
@@ -103,7 +103,7 @@
       "time": "30. 11. 2026, 12:03",
       "publishedAtPrague": "30. 11. 2026, 12:03",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "cloud",
       "source": "Reuters",
       "url": "https://www.reuters.com/legal/litigation/rubio-tells-diplomats-defend-us-data-access-law-concern-over-american-reach-2026-11-30/",
@@ -208,9 +208,15 @@
   ],
   "leaders": [
     {
+      "ticker": "NVDA",
+      "changePercent": -2.2,
+      "impact": "Negativní; premarket, Reuters 30. 11.",
+      "sourceUrl": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+    },
+    {
       "ticker": "MU",
-      "changePercent": 4,
-      "impact": "Pozitivní; premarket, Reuters 30. 11. 11:34 CET",
+      "changePercent": 3.8,
+      "impact": "Pozitivní; premarket, Reuters 30. 11.",
       "sourceUrl": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
     }
   ],
@@ -241,6 +247,24 @@
     "timePrague": "30. 11. 2026 14:30 CET"
   },
   "archive": [
+    {
+      "time": "30. 11. 2026 14:00 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %; 27. 11.). Premarket NVDA −2,2 %, MU +3,8 %. WSJ: TSLA a SPCX jednají o akciové fúzi; dohoda dosud neoznámena.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq · NDX",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters · premarket",
+          "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"
+        }
+      ]
+    },
     {
       "time": "30. 11. 2026 12:59 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %; 27. 11.). META: závazky podle DSA. Reuters zveřejnil memorandum USA k CLOUD Act a evropským cloudovým pravidlům.",
@@ -7742,6 +7766,10 @@
     {
       "name": "Reuters",
       "url": "https://www.reuters.com/legal/litigation/rubio-tells-diplomats-defend-us-data-access-law-concern-over-american-reach-2026-11-30/"
+    },
+    {
+      "name": "WSJ · TSLA/SPCX",
+      "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"
     }
   ]
 }
