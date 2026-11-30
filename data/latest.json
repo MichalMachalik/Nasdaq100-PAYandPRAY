@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "30. 11. 2026 07:04 CET",
+  "updatedAtPrague": "30. 11. 2026 07:58 CET",
   "marketStatus": "Cash NDX: uzavřeno, před pondělní seancí. Poslední závěr 27. 11. 2026.",
   "ndx": {
     "value": 26726.39,
@@ -12,7 +12,7 @@
     "trend": "srovnání nedostupné",
     "reason": "MA50 breadth 47,5 % (2026-11-27; StockCurry). RSI14 43,73 (2026-11-27). VXN 33,34 (2026-11-27). US10Y 4,94 % (27. 11.; +9 bb)."
   },
-  "driver": "Asijské technologie pokračují v oživení. Trh oceňuje prosincové zvýšení FFR o 25 bb s pravděpodobností 99 %. NVDA: vývojářská konference ve Washingtonu a kongresový dohled nad exportem AI čipů.",
+  "driver": "Asijské technologie rostou; Nikkei +1,8 %, KOSPI +4,7 % dle Reuters. Trh oceňuje prosincové zvýšení FFR o 25 bb s pravděpodobností 99 %. NVDA: kongresový dohled nad exportem AI čipů.",
   "news": [
     {
       "title": "NVDA | Gigabyte dohledala sériová čísla serverů s omezenými čipy Blackwell k dodávkám malajsijskému zákazníkovi z konce roku 2025. Akcie Gigabyte −6 % přibližně.",
@@ -49,6 +49,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "MSFT, AMZN, GOOGL | Banky v Evropě a Asii plánují přesun vybraných dat z veřejných cloudů na suverénní infrastrukturu. Everpure odhaduje růst výdajů na repatriaci dat o 51 % ročně do roku 2029.",
+      "time": "30. 11. 2026, 07:02",
+      "publishedAtPrague": "30. 11. 2026, 07:02",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "cloud",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/",
+      "eventKey": "bank-data-repatriation-everpure-survey-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 68,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/"
         }
       ]
     },
@@ -121,6 +140,24 @@
     "timePrague": "30. 11. 2026 16:30 CET"
   },
   "archive": [
+    {
+      "time": "30. 11. 2026 07:58 CET",
+      "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Banky v Evropě a Asii plánují přesun citlivých dat na suverénní infrastrukturu; odhad Everpure: výdaje +51 % ročně do 2029. Nová časovaná kotace NQ=F nedostupná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/History/NDX"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/"
+        },
+        {
+          "label": "Reuters · trhy",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/"
+        }
+      ]
+    },
     {
       "time": "30. 11. 2026 07:04 CET",
       "summary": "NDX 26 726,39 b. (+2,61 %, závěr 27. 11.). Bez nových kvalifikovaných zpráv NDX v dostupných zdrojích. NVDA: konference ve Washingtonu; očekávání zvýšení FFR o 25 bb: 99 %.",
@@ -7482,6 +7519,10 @@
     {
       "name": "Reuters · ranní přehled 30. 11.",
       "url": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-11-30/"
+    },
+    {
+      "name": "Reuters · banky a cloud",
+      "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/"
     }
   ]
 }
