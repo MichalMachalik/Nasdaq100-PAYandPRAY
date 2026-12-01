@@ -5,24 +5,6 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "title": "ICEYE, AVI | Podle Reuters je ICEYE otevřena účasti italského státu nebo Leonardo na akvizici Avio za 2 mld. EUR; nabídka podmíněna získáním nejméně 66,7 % akcií.",
-      "publishedAtPrague": "01. 12. 2026, 18:00",
-      "time": "01. 12. 2026, 18:00",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/",
-      "eventKey": "iceye-avio-italian-state-role-20261201",
-      "euRelevant": true,
-      "importanceScore": 76,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "Eurozóna | HICP listopad (flash) +3,7 % y/y vs. kons. +3,9 % a říjen +4,0 %; −0,6 % m/m. Jádrový HICP (bez energií, potravin, alkoholu a tabáku) +2,4 % y/y vs. +2,6 %. Energie +18,1 % vs. +21,0 %; služby +3,1 % vs. +3,3 %.",
       "publishedAtPrague": "01. 12. 2026, 11:11",
       "time": "01. 12. 2026, 11:11",
@@ -45,6 +27,24 @@
         {
           "label": "Financial Times",
           "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128"
+        }
+      ]
+    },
+    {
+      "title": "ICEYE, AVI | Podle Reuters je ICEYE otevřena účasti italského státu nebo Leonardo na akvizici Avio za 2 mld. EUR; nabídka podmíněna získáním nejméně 66,7 % akcií.",
+      "publishedAtPrague": "01. 12. 2026, 18:00",
+      "time": "01. 12. 2026, 18:00",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/",
+      "eventKey": "iceye-avio-italian-state-role-20261201",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/"
         }
       ]
     },
@@ -327,6 +327,24 @@
       ]
     },
     {
+      "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
+      "publishedAtPrague": "01. 12. 2026, 10:18",
+      "time": "01. 12. 2026, 10:18",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/",
+      "eventKey": "it-gdp-q3-revision-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "TTE, RWE | Dokončena výměna podílů ve třech německých offshore projektech o celkové kapacitě 5 GW. TTE 60 %, RWE 40 %; investiční rozhodnutí od 2028, první provoz plánován na 2032.",
       "publishedAtPrague": "01. 12. 2026, 08:21",
       "source": "Reuters / MarketScreener",
@@ -385,24 +403,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/spanish-pharma-company-grifols-says-it-wont-renew-ceos-term-next-year-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
-      "publishedAtPrague": "01. 12. 2026, 10:18",
-      "time": "01. 12. 2026, 10:18",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/",
-      "eventKey": "it-gdp-q3-revision-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
         }
       ]
     },
@@ -639,6 +639,24 @@
       ]
     },
     {
+      "title": "SPM | Australský ACCC schválil plánovanou fúzi Saipem a Subsea7. Spojení energetických dodavatelů stále čeká na antimonopolní souhlas EU.",
+      "publishedAtPrague": "01. 12. 2026, 01:45",
+      "time": "01. 12. 2026, 01:45",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/",
+      "eventKey": "saipem-subsea7-accc-merger-approval-20261201",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "SU, VIE | Schneider Electric a Veolia uzavřely spolupráci v oblasti kapalinového chlazení AI datacenter; pilotní projekty před širším nasazením v roce 2027.",
       "publishedAtPrague": "01. 12. 2026, 10:00",
       "source": "Schneider Electric",
@@ -693,24 +711,6 @@
         {
           "label": "Quandela IR",
           "url": "https://www.quandela.com/about-us/newsroom/quandela-raises-130m-fault-tolerant-quantum-computing/"
-        }
-      ]
-    },
-    {
-      "title": "SPM | Australský ACCC schválil plánovanou fúzi Saipem a Subsea7. Spojení energetických dodavatelů stále čeká na antimonopolní souhlas EU.",
-      "publishedAtPrague": "01. 12. 2026, 01:45",
-      "time": "01. 12. 2026, 01:45",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/",
-      "eventKey": "saipem-subsea7-accc-merger-approval-20261201",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/"
         }
       ]
     },
