@@ -5,6 +5,24 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "title": "Eurozóna | PMI průmyslu listopad 53,0 vs. říjen 52,7 a flash 52,9; maximum za 54 měsíců. Dodací lhůty nejdelší od května.",
+      "publishedAtPrague": "01. 12. 2026, 10:08",
+      "time": "01. 12. 2026, 10:08",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/euro-zone-manufacturing-growth-4-12-year-high-november-supply-strains-push-up-2026-12-01/",
+      "eventKey": "ez-manufacturing-pmi-nov-2026",
+      "euRelevant": true,
+      "importanceScore": 84,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/euro-zone-manufacturing-growth-4-12-year-high-november-supply-strains-push-up-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "EU | Rada a EP dosáhly předběžné dohody o posílení CBAM a rozšíření na 417 navazujících výrobků od 1. 1. 2028.",
       "publishedAtPrague": "01. 12. 2026, 06:45",
       "time": "01. 12. 2026, 06:45",
@@ -23,6 +41,42 @@
         {
           "label": "Rada EU",
           "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/"
+        }
+      ]
+    },
+    {
+      "title": "DE | PMI průmyslu listopad 55,1 vs. říjen 54,2; maximum od března 2022. Zaměstnanost v průmyslu poprvé roste od poloviny 2023.",
+      "publishedAtPrague": "01. 12. 2026, 09:59",
+      "time": "01. 12. 2026, 09:59",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/german-manufacturing-steams-ahead-hiring-resumes-after-three-year-slump-pmi-2026-12-01/",
+      "eventKey": "de-manufacturing-pmi-nov-2026",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/german-manufacturing-steams-ahead-hiring-resumes-after-three-year-slump-pmi-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "FR | PMI průmyslu listopad 47,6 vs. říjen 49,5; nejhlubší kontrakce od února 2025.",
+      "publishedAtPrague": "01. 12. 2026, 09:55",
+      "time": "01. 12. 2026, 09:55",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/french-manufacturing-contracts-november-fastest-rate-since-february-2025-pmi-2026-12-01/",
+      "eventKey": "fr-manufacturing-pmi-nov-2026",
+      "euRelevant": true,
+      "importanceScore": 75,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/french-manufacturing-contracts-november-fastest-rate-since-february-2025-pmi-2026-12-01/"
         }
       ]
     },
@@ -67,6 +121,42 @@
       ]
     },
     {
+      "title": "IT | PMI průmyslu listopad 50,6 vs. kons. 49,8 a říjen 49,4; vstupní i výstupní ceny rostou nejrychleji za pět měsíců.",
+      "publishedAtPrague": "01. 12. 2026, 09:48",
+      "time": "01. 12. 2026, 09:48",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/",
+      "eventKey": "it-manufacturing-pmi-nov-2026",
+      "euRelevant": true,
+      "importanceScore": 70,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "eventKey": "eu-stoxx600-open-20261201",
+      "publishedAtPrague": "01. 12. 2026, 09:30",
+      "time": "01. 12. 2026, 09:30",
+      "importanceScore": 66,
+      "title": "STOXX 600 | 647,67 b. (+0,6 %) v 09:17 CET; banky eurozóny +1,2 %, energie +1,2 %, technologie −0,2 %.",
+      "url": "https://www.reuters.com/legal/legalindustry/european-shares-gain-strength-banks-commodity-shares-2026-12-01/",
+      "category": "markets",
+      "source": "Reuters",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/legalindustry/european-shares-gain-strength-banks-commodity-shares-2026-12-01/"
+        }
+      ]
+    },
+    {
       "eventKey": "es-manufacturing-pmi-nov-2026",
       "publishedAtPrague": "01. 12. 2026, 09:16",
       "time": "01. 12. 2026, 09:16",
@@ -99,24 +189,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "eventKey": "eu-stoxx600-open-20261201",
-      "publishedAtPrague": "01. 12. 2026, 09:30",
-      "time": "01. 12. 2026, 09:30",
-      "importanceScore": 66,
-      "title": "STOXX 600 | 647,67 b. (+0,6 %) v 09:17 CET; banky eurozóny +1,2 %, energie +1,2 %, technologie −0,2 %.",
-      "url": "https://www.reuters.com/legal/legalindustry/european-shares-gain-strength-banks-commodity-shares-2026-12-01/",
-      "category": "markets",
-      "source": "Reuters",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/legalindustry/european-shares-gain-strength-banks-commodity-shares-2026-12-01/"
         }
       ]
     },
@@ -215,24 +287,6 @@
       ]
     },
     {
-      "title": "IBE | Scottish Power předložila Ofgem plán investic do sítí za 10,4 mld. GBP v letech 2028–2033; cílem je navýšení kapacity pro nové přípojky o více než 40 %. Rozhodnutí regulátora očekáváno v roce 2027.",
-      "publishedAtPrague": "30. 11. 2026, 22:14",
-      "time": "30. 11. 2026, 22:14",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/iberdrolas-scottish-power-submits-104-billion-grid-upgrade-plan-2026-11-30/",
-      "eventKey": "ibe-scottish-power-grid-plan-20261130",
-      "euRelevant": true,
-      "importanceScore": 76,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/iberdrolas-scottish-power-submits-104-billion-grid-upgrade-plan-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "AMZN, MSFT | Podle zdrojů Reuters má EK označit AWS a Azure za gatekeepers podle DMA; rozhodnutí očekáváno v příštích týdnech. Povinnosti zahrnují interoperabilitu a přenositelnost dat.",
       "publishedAtPrague": "30. 11. 2026, 17:43",
       "time": "30. 11. 2026, 17:43",
@@ -247,6 +301,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "IBE | Scottish Power předložila Ofgem plán investic do sítí za 10,4 mld. GBP v letech 2028–2033; cílem je navýšení kapacity pro nové přípojky o více než 40 %. Rozhodnutí regulátora očekáváno v roce 2027.",
+      "publishedAtPrague": "30. 11. 2026, 22:14",
+      "time": "30. 11. 2026, 22:14",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/iberdrolas-scottish-power-submits-104-billion-grid-upgrade-plan-2026-11-30/",
+      "eventKey": "ibe-scottish-power-grid-plan-20261130",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/iberdrolas-scottish-power-submits-104-billion-grid-upgrade-plan-2026-11-30/"
         }
       ]
     },
@@ -309,50 +381,6 @@
       ]
     },
     {
-      "title": "GXI | Předčasné dokončení prodeje PPP fondům Apax k 30. 11.; společně s prodejem Centor oček. čistý příjem cca 1,4 mld. EUR. Čisté zadlužení vůči upr. EBITDA oček. 2,5–3,0× do konce FY2026; převod indické dceřiné firmy (cca 40 mil. EUR) dosud neuzavřen.",
-      "publishedAtPrague": "30. 11. 2026, 20:39",
-      "time": "30. 11. 2026, 20:39",
-      "publicationTimeVerified": true,
-      "source": "Gerresheimer / EQS",
-      "url": "https://www.eqs-news.com/news/ad-hoc/gerresheimer-ag-completes-sale-of-primary-packaging-plastics-business-before-the-end-of-financial-year-2026/e3a67b3c-f8fa-459c-a487-1806ea9f0f19_en",
-      "eventKey": "gxi-ppp-apax-closing-20261130",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Gerresheimer / EQS",
-          "url": "https://www.eqs-news.com/news/ad-hoc/gerresheimer-ag-completes-sale-of-primary-packaging-plastics-business-before-the-end-of-financial-year-2026/e3a67b3c-f8fa-459c-a487-1806ea9f0f19_en"
-        },
-        {
-          "label": "Gerresheimer IR",
-          "url": "https://www.gerresheimer.com/en/customer/company/news/detail/gerresheimer-successfully-completes-sale-of-primary-packaging-plastics-business-in-financial-year-2026"
-        }
-      ]
-    },
-    {
-      "title": "MC | LVMH jmenovala Damiena Bertranda CEO Louis Vuitton od 1. 1. 2027; Pietro Beccari zůstane předsedou značky a CEO LVMH Fashion Group. Louis Vuitton tvoří přibližně čtvrtinu tržeb a více než polovinu zisku LVMH.",
-      "publishedAtPrague": "30. 11. 2026, 17:58",
-      "time": "30. 11. 2026, 17:58",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/",
-      "eventKey": "lvmh-louis-vuitton-ceo-20261130",
-      "euRelevant": true,
-      "importanceScore": 77,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/"
-        },
-        {
-          "label": "LVMH IR",
-          "url": "https://www.lvmh.com/en/publications/announcement-regarding-louis-vuitton"
-        }
-      ]
-    },
-    {
       "title": "DE | Koalice se dohodla na energetickém balíčku: fixní výkupní tarify pro nové střešní FVE do 20 kW dalších 5 let; limity dodávek nových větrných a solárních zdrojů do sítě. V přetížených regionech omezení na 7 let. Čeká na schválení EK.",
       "publishedAtPrague": "30. 11. 2026, 17:09",
       "time": "30. 11. 2026, 17:09",
@@ -367,28 +395,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/germanys-coalition-strikes-deal-energy-package-solar-incentives-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "DSRB | Devět států podepsalo zakládací listinu obranné banky v Lucemburku; pět členů EU. Cílové financování 100 mld. EUR, počáteční závazky přes 4 mld. EUR.",
-      "publishedAtPrague": "30. 11. 2026, 16:41",
-      "time": "30. 11. 2026, 16:41",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/",
-      "eventKey": "dsrb-founding-charter-20261130",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "defence_financing",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/"
-        },
-        {
-          "label": "Vláda Lucemburska",
-          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html"
         }
       ]
     },
@@ -441,6 +447,50 @@
       "euRelevant": true
     },
     {
+      "title": "GXI | Předčasné dokončení prodeje PPP fondům Apax k 30. 11.; společně s prodejem Centor oček. čistý příjem cca 1,4 mld. EUR. Čisté zadlužení vůči upr. EBITDA oček. 2,5–3,0× do konce FY2026; převod indické dceřiné firmy (cca 40 mil. EUR) dosud neuzavřen.",
+      "publishedAtPrague": "30. 11. 2026, 20:39",
+      "time": "30. 11. 2026, 20:39",
+      "publicationTimeVerified": true,
+      "source": "Gerresheimer / EQS",
+      "url": "https://www.eqs-news.com/news/ad-hoc/gerresheimer-ag-completes-sale-of-primary-packaging-plastics-business-before-the-end-of-financial-year-2026/e3a67b3c-f8fa-459c-a487-1806ea9f0f19_en",
+      "eventKey": "gxi-ppp-apax-closing-20261130",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Gerresheimer / EQS",
+          "url": "https://www.eqs-news.com/news/ad-hoc/gerresheimer-ag-completes-sale-of-primary-packaging-plastics-business-before-the-end-of-financial-year-2026/e3a67b3c-f8fa-459c-a487-1806ea9f0f19_en"
+        },
+        {
+          "label": "Gerresheimer IR",
+          "url": "https://www.gerresheimer.com/en/customer/company/news/detail/gerresheimer-successfully-completes-sale-of-primary-packaging-plastics-business-in-financial-year-2026"
+        }
+      ]
+    },
+    {
+      "title": "MC | LVMH jmenovala Damiena Bertranda CEO Louis Vuitton od 1. 1. 2027; Pietro Beccari zůstane předsedou značky a CEO LVMH Fashion Group. Louis Vuitton tvoří přibližně čtvrtinu tržeb a více než polovinu zisku LVMH.",
+      "publishedAtPrague": "30. 11. 2026, 17:58",
+      "time": "30. 11. 2026, 17:58",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/",
+      "eventKey": "lvmh-louis-vuitton-ceo-20261130",
+      "euRelevant": true,
+      "importanceScore": 77,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/"
+        },
+        {
+          "label": "LVMH IR",
+          "url": "https://www.lvmh.com/en/publications/announcement-regarding-louis-vuitton"
+        }
+      ]
+    },
+    {
       "title": "FRVIA | Dokončen prodej divize Interiors fondům Apollo (EV 1,82 mld. EUR). Čistý dluh −1,1 mld. EUR; hotovost 1,2 mld. EUR na splátky dluhu. Oček. čistý dluh ke konci 2026 pod 4,5 mld. EUR.",
       "publishedAtPrague": "30. 11. 2026, 17:45",
       "source": "Forvia IR / GlobeNewswire",
@@ -457,6 +507,28 @@
       "time": "30. 11. 2026, 17:45",
       "publicationTimeVerified": true,
       "euRelevant": true
+    },
+    {
+      "title": "DSRB | Devět států podepsalo zakládací listinu obranné banky v Lucemburku; pět členů EU. Cílové financování 100 mld. EUR, počáteční závazky přes 4 mld. EUR.",
+      "publishedAtPrague": "30. 11. 2026, 16:41",
+      "time": "30. 11. 2026, 16:41",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/",
+      "eventKey": "dsrb-founding-charter-20261130",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "defence_financing",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/"
+        },
+        {
+          "label": "Vláda Lucemburska",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html"
+        }
+      ]
     },
     {
       "title": "IT | EK schválila poslední tranši NGEU 28,4 mld. EUR; výplata do konce 2026. Celková alokace 194,4 mld. EUR; splněno 572 milníků a cílů.",
@@ -587,24 +659,6 @@
       ]
     },
     {
-      "title": "EU | Virkkunen: při kontrole kvantových firem má rozhodovat skutečná rozhodovací pravomoc. Fond technologické suverenity 50 mld. EUR cílí na investice od 300 mil. EUR; Quantum Act je návrh.",
-      "time": "30. 11. 2026, 15:42",
-      "publishedAtPrague": "30. 11. 2026, 15:42",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/eu-could-act-quantum-takeovers-virkkunen-says-2026-11-30/",
-      "eventKey": "eu-quantum-control-virkkunen-20261130",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/eu-could-act-quantum-takeovers-virkkunen-says-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "IT | Federacciai: řada oceláren plánuje prodloužit odstávky výroby od začátku prosince až do 15. 1. kvůli vysokým cenám elektřiny a plynu; jednotlivé firmy neuvedeny.",
       "publishedAtPrague": "30. 11. 2026, 14:39",
       "time": "30. 11. 2026, 14:39",
@@ -663,6 +717,24 @@
       ]
     },
     {
+      "title": "EU | Virkkunen: při kontrole kvantových firem má rozhodovat skutečná rozhodovací pravomoc. Fond technologické suverenity 50 mld. EUR cílí na investice od 300 mil. EUR; Quantum Act je návrh.",
+      "time": "30. 11. 2026, 15:42",
+      "publishedAtPrague": "30. 11. 2026, 15:42",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/eu-could-act-quantum-takeovers-virkkunen-says-2026-11-30/",
+      "eventKey": "eu-quantum-control-virkkunen-20261130",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/eu-could-act-quantum-takeovers-virkkunen-says-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "IT | HICP listopad +5,6 % y/y vs. kons. +5,6 % a říjen +5,6 %; −0,3 % m/m. Jádrový HICP +1,8 % y/y vs. +2,0 %.",
       "publishedAtPrague": "30. 11. 2026, 11:28",
       "source": "Reuters",
@@ -677,68 +749,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/italy-eu-harmonised-cpi-stable-56-yy-november-line-with-forecasts-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "NL | Po souhlasu EK nizozemská vláda oznámila 250 mil. EUR na financování inovativních firem přes Invest-NL od 1. 1. 2027; cílové investice 10–100 mil. EUR. EK schválila režim podpory do 500 mil. EUR.",
-      "publishedAtPrague": "30. 11. 2026, 13:45",
-      "time": "30. 11. 2026, 13:45",
-      "publicationTimeVerified": true,
-      "source": "Rijksoverheid",
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/30/kwart-miljard-steun-voor-innovatieve-bedrijven",
-      "eventKey": "nl-invest-nl-blended-finance-state-aid-20261130",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "financing",
-      "sourceLinks": [
-        {
-          "label": "Rijksoverheid",
-          "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/30/kwart-miljard-steun-voor-innovatieve-bedrijven"
-        },
-        {
-          "label": "Evropská komise",
-          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2608"
-        }
-      ]
-    },
-    {
-      "title": "ENR | Rámcová zakázka na saúdskou přenosovou síť za 1,4 mld. EUR na 7 let; samostatná investice 140 mil. EUR do závodu v Dammámu, +130 pracovních míst.",
-      "publishedAtPrague": "30. 11. 2026, 13:01",
-      "time": "30. 11. 2026, 13:01",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/siemens-energy-lands-15-billion-saudi-power-grid-deal-expand-local-factory-2026-11-30/",
-      "eventKey": "siemens-energy-saudi-grid-order-20261130",
-      "euRelevant": true,
-      "importanceScore": 74,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/siemens-energy-lands-15-billion-saudi-power-grid-deal-expand-local-factory-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "IT, EU | EK je připravena použít právní nástroje proti neoprávněným překážkám bankovních fúzí v italském režimu golden power; dvě řízení pokračují. Termín ani výsledek nerozhodnut.",
-      "publishedAtPrague": "30. 11. 2026, 10:10",
-      "time": "30. 11. 2026, 10:10",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/",
-      "eventKey": "eu-it-golden-power-bank-merger-enforcement-20261130",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/"
-        },
-        {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/eu-use-every-tool-available-stop-italy-interfering-bank-mergers"
         }
       ]
     },
@@ -761,20 +771,24 @@
       ]
     },
     {
-      "title": "DK, TSLA | Registrace nových vozů Tesla v listopadu 750 (+40,5 % y/y).",
-      "time": "01. 12. 2026, 08:16",
-      "publishedAtPrague": "01. 12. 2026, 08:16",
+      "title": "NL | Po souhlasu EK nizozemská vláda oznámila 250 mil. EUR na financování inovativních firem přes Invest-NL od 1. 1. 2027; cílové investice 10–100 mil. EUR. EK schválila režim podpory do 500 mil. EUR.",
+      "publishedAtPrague": "30. 11. 2026, 13:45",
+      "time": "30. 11. 2026, 13:45",
       "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/",
-      "eventKey": "tsla-denmark-registrations-nov-2026",
+      "source": "Rijksoverheid",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/30/kwart-miljard-steun-voor-innovatieve-bedrijven",
+      "eventKey": "nl-invest-nl-blended-finance-state-aid-20261130",
       "euRelevant": true,
-      "importanceScore": 48,
-      "category": "automotive",
+      "importanceScore": 73,
+      "category": "financing",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/"
+          "label": "Rijksoverheid",
+          "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/30/kwart-miljard-steun-voor-innovatieve-bedrijven"
+        },
+        {
+          "label": "Evropská komise",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2608"
         }
       ]
     }
