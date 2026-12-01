@@ -1,38 +1,19 @@
 {
-  "updatedAtPrague": "01. 12. 2026 19:58 CET",
+  "updatedAtPrague": "01. 12. 2026 21:00 CET",
   "marketStatus": "Cash NDX: otevřeno; intradenní kotace.",
   "ndx": {
-    "value": 27444.48,
-    "changePercent": 1.4,
+    "value": 27517.34,
+    "changePercent": 1.67,
     "ath": 31361.37,
-    "asOf": "01. 12. 2026, 19:47 CET"
+    "asOf": "01. 12. 2026, 20:49 CET"
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "→ NDX téměř beze změny; NVDA slabší, AVGO silnější",
+    "trend": "↗ NDX i polovodiče posilují",
     "reason": "MA50 breadth 46,5 % (2026-11-30; StockCurry). RSI14 46,24 (2026-11-30). VXN 30,46 (2026-11-30). US10Y 4,93 % (2026-11-30)."
   },
-  "driver": "Polovodiče | NVDA +2,73 %, AVGO +5,99 % (19:31 CET). BlackRock zvýšil alokaci amerických akcií na overweight.",
+  "driver": "Polovodiče | NVDA +3,05 %, AVGO +6,20 % (20:43 CET). NRF: počet nakupujících během Cyber Week nad odhadem.",
   "news": [
-    {
-      "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
-      "time": "01. 12. 2026, 16:19",
-      "publishedAtPrague": "01. 12. 2026, 16:19",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
-      "eventKey": "nvda-cfo-growth-export-curbs-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 86,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
-        }
-      ]
-    },
     {
       "title": "AMZN | AWS představila otevřený model Ergo a inference čip Trainium3SR. Trainium4 plánován na H2 2027; dle AWS 10× výpočetní výkon Trainium3.",
       "time": "01. 12. 2026, 18:48",
@@ -49,6 +30,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
+      "time": "01. 12. 2026, 16:19",
+      "publishedAtPrague": "01. 12. 2026, 16:19",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
+      "eventKey": "nvda-cfo-growth-export-curbs-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
         }
       ]
     },
@@ -110,29 +110,6 @@
       ]
     },
     {
-      "title": "NVDA, CBRS | Víceletá spolupráce na AI inference: GB300 NVL72 pro prefill, Cerebras CS-3 pro decode; v roce 2027 Vera Rubin a CS-4/5. Nasazování u zákazníků zahájeno.",
-      "publishedAtPrague": "01. 12. 2026, 11:00",
-      "time": "01. 12. 2026, 11:00",
-      "publicationTimeVerified": true,
-      "source": "Cerebras / GlobeNewswire",
-      "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html",
-      "eventKey": "nvda-cerebras-inference-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 80,
-      "category": "ai_infrastructure",
-      "kind": "continuing",
-      "sourceLinks": [
-        {
-          "label": "Cerebras",
-          "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html"
-        },
-        {
-          "label": "NVIDIA",
-          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
-        }
-      ]
-    },
-    {
       "title": "USA | JOLTS říjen 7,739 mil. vs. září 7,525 mil. (+214 tis.); míra 4,6 % vs. 4,5 %. BLS hodnotí změnu jako nevýraznou.",
       "time": "01. 12. 2026, 16:00",
       "publishedAtPrague": "01. 12. 2026, 16:00",
@@ -152,6 +129,29 @@
         {
           "label": "BLS tabulka 1",
           "url": "https://www.bls.gov/news.release/jolts.t01.htm"
+        }
+      ]
+    },
+    {
+      "title": "NVDA, CBRS | Víceletá spolupráce na AI inference: GB300 NVL72 pro prefill, Cerebras CS-3 pro decode; v roce 2027 Vera Rubin a CS-4/5. Nasazování u zákazníků zahájeno.",
+      "publishedAtPrague": "01. 12. 2026, 11:00",
+      "time": "01. 12. 2026, 11:00",
+      "publicationTimeVerified": true,
+      "source": "Cerebras / GlobeNewswire",
+      "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html",
+      "eventKey": "nvda-cerebras-inference-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 80,
+      "category": "ai_infrastructure",
+      "kind": "continuing",
+      "sourceLinks": [
+        {
+          "label": "Cerebras",
+          "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html"
+        },
+        {
+          "label": "NVIDIA",
+          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
         }
       ]
     },
@@ -217,11 +217,30 @@
       ]
     },
     {
+      "title": "USA, AMZN, WMT | NRF: během Cyber Week nakupovalo cca 220 mil. zákazníků vs. odhad 182,7 mil. a loni 203 mil.; online 132 mil., průměrná útrata za sváteční nákupy 346,73 USD.",
+      "publishedAtPrague": "01. 12. 2026, 17:28",
+      "time": "01. 12. 2026, 17:28",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/about-220-million-shopped-during-cyber-week-this-year-trade-body-nrf-says-2026-12-01/",
+      "eventKey": "us-nrf-cyber-week-shoppers-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 65,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters / NRF",
+          "url": "https://www.reuters.com/world/us/about-220-million-shopped-during-cyber-week-this-year-trade-body-nrf-says-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "BlackRock Investment Institute | Výhled 2027: americké akcie zvýšeny z neutral na overweight po listopadové korekci technologií; očekává širší růst zisků díky adopci AI.",
       "time": "01. 12. 2026, 14:29",
       "publishedAtPrague": "01. 12. 2026, 14:29",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "markets",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/blackrock-investment-institute-upgrades-us-stocks-2027-2026-12-01/",
@@ -386,37 +405,18 @@
           "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/"
         }
       ]
-    },
-    {
-      "title": "TSLA | Dánsko: 750 registrací nových vozů v listopadu (+40,5 % y/y).",
-      "time": "01. 12. 2026, 08:16",
-      "publishedAtPrague": "01. 12. 2026, 08:16",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/",
-      "eventKey": "tsla-denmark-registrations-nov-2026",
-      "ndxRelevant": true,
-      "importanceScore": 48,
-      "category": "automotive",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/"
-        }
-      ],
-      "kind": "continuing"
     }
   ],
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": 2.73,
-      "impact": "Intradenně 19:31 CET"
+      "changePercent": 3.05,
+      "impact": "Intradenně 20:43 CET"
     },
     {
       "ticker": "AVGO",
-      "changePercent": 5.99,
-      "impact": "Intradenně 19:31 CET"
+      "changePercent": 6.2,
+      "impact": "Intradenně 20:43 CET"
     }
   ],
   "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
@@ -446,6 +446,24 @@
     "timePrague": "01. 12. 2026 22:30 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 21:00 CET",
+      "summary": "NDX 27 517,34 b. (+1,67 %; 20:49 CET); NVDA +3,05 %, AVGO +6,20 %. NRF: Cyber Week 220 mil. nakupujících vs. odhad 182,7 mil.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Investing.com komponenty",
+          "url": "https://www.investing.com/indices/nq-100-components"
+        },
+        {
+          "label": "Reuters / NRF",
+          "url": "https://www.reuters.com/world/us/about-220-million-shopped-during-cyber-week-this-year-trade-body-nrf-says-2026-12-01/"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 19:58 CET",
       "summary": "NDX 27 444,48 b. (+1,40 %; 19:47 CET); NVDA +2,73 %, AVGO +5,99 %. BlackRock zvýšil doporučenou alokaci USA na overweight.",
@@ -7161,6 +7179,10 @@
     {
       "time": "01. 12. 2026 19:58 CET",
       "ndx": 27444.48
+    },
+    {
+      "time": "01. 12. 2026 21:00 CET",
+      "ndx": 27517.34
     }
   ],
   "sources": [
@@ -8751,6 +8773,10 @@
     {
       "name": "Reuters NVDA",
       "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/"
+    },
+    {
+      "name": "Reuters / NRF",
+      "url": "https://www.reuters.com/world/us/about-220-million-shopped-during-cyber-week-this-year-trade-body-nrf-says-2026-12-01/"
     }
   ]
 }
