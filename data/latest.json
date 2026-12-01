@@ -1,18 +1,18 @@
 {
-  "updatedAtPrague": "01. 12. 2026 15:03 CET",
-  "marketStatus": "Cash NDX: uzavřeno; závěr 30. 11. 2026.",
+  "updatedAtPrague": "01. 12. 2026 16:04 CET",
+  "marketStatus": "Cash NDX: otevřeno; intradenní kotace.",
   "ndx": {
-    "value": 27065.43,
-    "changePercent": 1.27,
+    "value": 27385.41,
+    "changePercent": 1.18,
     "ath": 31361.37,
-    "asOf": "30. 11. 2026, 22:00 CET (závěr)"
+    "asOf": "01. 12. 2026, 15:58 CET"
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "→ beze změny denních indikátorů; cash uzavřen",
+    "trend": "↗ intradenní oživení; denní indikátory beze změny",
     "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 30,46 (30. 11.). US10Y 4,93 % (30. 11.)."
   },
-  "driver": "AMZN | Plán soukromé emise konvertibilních dluhopisů 13 mld. USD se splatností 2030, opce dalších 2 mld. USD. Část výnosu na capped calls, zbytek mj. na splátky dluhu, investice a CAPEX.",
+  "driver": "Čipový sektor | NVDA +3,24 %, AVGO +3,78 % (15:53 CET).",
   "news": [
     {
       "title": "AMZN | Plán soukromé emise konvertibilních dluhopisů 13 mld. USD se splatností 2030, opce dalších 2 mld. USD. Část výnosu na capped calls, zbytek mj. na splátky dluhu, investice a CAPEX.",
@@ -49,6 +49,29 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "USA | JOLTS říjen 7,739 mil. vs. září 7,525 mil. (+214 tis.); míra 4,6 % vs. 4,5 %. BLS hodnotí změnu jako nevýraznou.",
+      "time": "01. 12. 2026, 16:00",
+      "publishedAtPrague": "01. 12. 2026, 16:00",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "macro",
+      "source": "BLS",
+      "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
+      "eventKey": "us-jolts-oct-2026",
+      "ndxRelevant": true,
+      "importanceScore": 73,
+      "sourceLinks": [
+        {
+          "label": "BLS",
+          "url": "https://www.bls.gov/news.release/jolts.nr0.htm"
+        },
+        {
+          "label": "BLS tabulka 1",
+          "url": "https://www.bls.gov/news.release/jolts.t01.htm"
         }
       ]
     },
@@ -190,25 +213,6 @@
       ]
     },
     {
-      "title": "NVDA | Povinné Fleet Intelligence pro neamerické neocloudy; systém ověřuje identitu a umístění více než 100 tis. GPU. Nové bezpečnostní a compliance pozice.",
-      "time": "30. 11. 2026, 15:06",
-      "publishedAtPrague": "30. 11. 2026, 15:06",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/",
-      "eventKey": "nvda-fleet-intelligence-export-oversight-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 82,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "NVDA, NBIS | Nvidia s partnery plánuje do 2030 nasadit přes 200 tis. GPU v Izraeli; Nebius má nasmlouvanou kapacitu přes 200 MW. Cena projektu nezveřejněna.",
       "publishedAtPrague": "30. 11. 2026, 18:01",
       "source": "Reuters",
@@ -247,6 +251,25 @@
       ]
     },
     {
+      "title": "USA | Aktiva buffer ETF dosáhla v říjnu rekordních 79 mld. USD dle Morningstar Direct; poptávku po zajištění podporuje koncentrace akcií Big Tech.",
+      "time": "01. 12. 2026, 11:01",
+      "publishedAtPrague": "01. 12. 2026, 11:01",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "markets",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/",
+      "eventKey": "us-buffer-etf-tech-concentration-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 53,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "AMZN | AWS představil Project C2 pro automatizovanou detekci chyb v kódu. Podle AWS dosud nalezl cca 800 chyb ve 22 open-source projektech; přístup rozšířen na omezenou skupinu uživatelů.",
       "time": "01. 12. 2026, 04:32",
       "publishedAtPrague": "01. 12. 2026, 04:32",
@@ -281,25 +304,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "USA | Aktiva buffer ETF dosáhla v říjnu rekordních 79 mld. USD dle Morningstar Direct; poptávku po zajištění podporuje koncentrace akcií Big Tech.",
-      "time": "01. 12. 2026, 11:01",
-      "publishedAtPrague": "01. 12. 2026, 11:01",
-      "publicationTimeVerified": true,
-      "kind": "new",
-      "category": "markets",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/",
-      "eventKey": "us-buffer-etf-tech-concentration-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 53,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/"
         }
       ]
     },
@@ -364,16 +368,16 @@
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": 3.2,
-      "impact": "Premarket dle Reuters (1. 12.)"
+      "changePercent": 3.24,
+      "impact": "Intradenně 15:53 CET"
     },
     {
-      "ticker": "AMZN",
-      "changePercent": -1,
-      "impact": "Premarket dle Reuters (1. 12.)"
+      "ticker": "AVGO",
+      "changePercent": 3.78,
+      "impact": "Intradenně 15:53 CET"
     }
   ],
-  "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
+  "macro": "JOLTS | říjen 7,739 mil. | září 7,525 mil. | +214 tis.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -381,7 +385,7 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Odhad beze změny; NDX 6,54 % pod MA50 a VXN 30,46 (30. 11.).",
+    "athReason": "Subjektivní odhad beze změny; MA50 breadth 46,5 % a VXN 30,46 (30. 11.).",
     "downside": "−6 až −11 %",
     "downsideReason": "Modelový 25. percentil koncové ceny; VXN 30,46 (2026-11-30). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
@@ -396,10 +400,28 @@
     }
   },
   "catalyst": {
-    "event": "JOLTS říjen",
-    "timePrague": "01. 12. 2026 16:00 CET"
+    "event": "MRVL Q3 FY2027 konferenční hovor",
+    "timePrague": "01. 12. 2026 22:30 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 16:04 CET",
+      "summary": "NDX 27 385,41 b. (+1,18 %; 15:58 CET). JOLTS říjen 7,739 mil. vs. 7,525 mil. v září. NVDA +3,24 %, AVGO +3,78 % (15:53).",
+      "sourceLinks": [
+        {
+          "label": "Investing.com NDX",
+          "url": "https://www.investing.com/indices/nq-100-components"
+        },
+        {
+          "label": "BLS JOLTS",
+          "url": "https://www.bls.gov/news.release/jolts.nr0.htm"
+        },
+        {
+          "label": "BLS tabulka 1",
+          "url": "https://www.bls.gov/news.release/jolts.t01.htm"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 15:03 CET",
       "summary": "NDX 27 065,43 b. (+1,27 %, závěr 30. 11.). AMZN plánuje konvertibilní emisi 13 mld. USD a opci dalších 2 mld. USD.",
@@ -7005,6 +7027,10 @@
     {
       "time": "01. 12. 2026 12:02 CET",
       "ndx": 27065.43
+    },
+    {
+      "time": "01. 12. 2026 16:04 CET",
+      "ndx": 27385.41
     }
   ],
   "sources": [
@@ -8555,6 +8581,18 @@
     {
       "name": "Reuters premarket",
       "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/"
+    },
+    {
+      "name": "Investing.com NDX",
+      "url": "https://www.investing.com/indices/nq-100-components"
+    },
+    {
+      "name": "BLS JOLTS",
+      "url": "https://www.bls.gov/news.release/jolts.nr0.htm"
+    },
+    {
+      "name": "Marvell IR",
+      "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
     }
   ]
 }
