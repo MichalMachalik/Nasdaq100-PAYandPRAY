@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "01. 12. 2026 00:00 CET",
+  "updatedAtPrague": "01. 12. 2026 01:05 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 30. 11. 2026.",
   "ndx": {
     "value": 27065.43,
@@ -12,8 +12,27 @@
     "trend": "→ beze změny",
     "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 33,34 (27. 11.). US10Y 4,93 % (30. 11.)."
   },
-  "driver": "Adobe Analytics zvýšila odhad Cyber Monday na 15,2–15,7 mld. USD (+7 až +10 % y/y).",
+  "driver": "GOOGL +více než 7 %, AVGO přibližně +4 %; pokračující oživení AI akcií (závěr 30. 11.).",
   "news": [
+    {
+      "title": "SPCX | Podle Reuters s odkazem na Bloomberg počítá žádost o povolení texaského AI datacentra s palivovými články Bloom Energy o výkonu cca 4,3 GW. Potvrzená objednávka nezveřejněna.",
+      "time": "30. 11. 2026, 23:32",
+      "publishedAtPrague": "30. 11. 2026, 23:32",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "ai_infrastructure",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/",
+      "eventKey": "spcx-bloom-starbase-fuelcells-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/"
+        }
+      ]
+    },
     {
       "title": "AMZN, MSFT | Podle zdrojů Reuters má EK označit AWS a Azure za gatekeepers podle DMA; rozhodnutí očekáváno v příštích týdnech. Povinnosti zahrnují interoperabilitu a přenositelnost dat.",
       "time": "30. 11. 2026, 17:43",
@@ -95,7 +114,7 @@
       "time": "30. 11. 2026, 14:57",
       "publishedAtPrague": "30. 11. 2026, 14:57",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
@@ -227,7 +246,7 @@
       "ndxRelevant": true,
       "importanceScore": 65,
       "category": "consumer_demand",
-      "kind": "new",
+      "kind": "continuing",
       "sourceLinks": [
         {
           "label": "Reuters",
@@ -293,25 +312,6 @@
       ]
     },
     {
-      "title": "META, GOOGL | Dle Reuters firmy emitují akcie k financování AI infrastruktury. Čistá emise akcií USA Q2 dosáhla 612,8 mld. USD vs. 205,1 mld. USD v Q1; historický údaj Fedu.",
-      "time": "30. 11. 2026, 07:02",
-      "publishedAtPrague": "30. 11. 2026, 07:02",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_financing",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/",
-      "eventKey": "ai-equity-supply-reuters-analysis-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 65,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "AMZN | AWS rozšiřuje Quick o tabulky, dokumenty a prezentace s AI agenty; nové oborové nástroje pro finance, telekomunikace, automotive a právní služby.",
       "publishedAtPrague": "30. 11. 2026, 09:05",
       "source": "Reuters",
@@ -329,20 +329,39 @@
       "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "continuing"
+    },
+    {
+      "title": "META, GOOGL | Dle Reuters firmy emitují akcie k financování AI infrastruktury. Čistá emise akcií USA Q2 dosáhla 612,8 mld. USD vs. 205,1 mld. USD v Q1; historický údaj Fedu.",
+      "time": "30. 11. 2026, 07:02",
+      "publishedAtPrague": "30. 11. 2026, 07:02",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_financing",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/",
+      "eventKey": "ai-equity-supply-reuters-analysis-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 65,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/"
+        }
+      ]
     }
   ],
   "leaders": [
     {
-      "ticker": "AVGO",
-      "changePercent": 3.83,
-      "impact": "pozitivní; načteno 22:04 CET",
-      "sourceUrl": "https://companiesmarketcap.com/broadcom/marketcap/"
+      "ticker": "GOOG",
+      "changePercent": 7.1,
+      "impact": "pozitivní; načteno 01. 12. 00:03 CET, zdrojový čas kotace nedostupný",
+      "sourceUrl": "https://companiesmarketcap.com/alphabet-google/marketcap/"
     },
     {
-      "ticker": "NVDA",
-      "changePercent": 1.37,
-      "impact": "pozitivní; načteno 22:04 CET",
-      "sourceUrl": "https://companiesmarketcap.com/nvidia/marketcap/"
+      "ticker": "AVGO",
+      "changePercent": 3.83,
+      "impact": "pozitivní; načteno 01. 12. 00:03 CET, zdrojový čas kotace nedostupný",
+      "sourceUrl": "https://companiesmarketcap.com/broadcom/marketcap/"
     }
   ],
   "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
@@ -353,7 +372,7 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Odhad beze změny; NDX pod MA50 poslední uzavřené seance, zvýšený VXN.",
+    "athReason": "Odhad beze změny; NDX 6,54 % pod MA50 a VXN 33,34 (27. 11.).",
     "downside": "−7 až −12 %",
     "downsideReason": "Modelový 25. percentil koncové ceny; VXN 33,34 (2026-11-27). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
@@ -372,6 +391,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 01:05 CET",
+      "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). SPCX: v žádosti o povolení AI datacentra plánováno 4,3 GW palivových článků. US10Y 4,93 %.",
+      "sourceLinks": [
+        {
+          "label": "YCharts – NDX",
+          "url": "https://ycharts.com/indices/%5ENDX/level"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 00:00 CET",
       "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). Adobe Analytics: odhad Cyber Monday 15,2–15,7 mld. USD. US10Y 4,93 %.",
@@ -8169,6 +8206,10 @@
     {
       "name": "Reuters – Cyber Monday",
       "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/"
     }
   ]
 }
