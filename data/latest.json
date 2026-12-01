@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "01. 12. 2026 06:01 CET",
+  "updatedAtPrague": "01. 12. 2026 07:01 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 30. 11. 2026.",
   "ndx": {
     "value": 27065.43,
@@ -12,7 +12,7 @@
     "trend": "→ beze změny",
     "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 30,46 (30. 11.). US10Y 4,93 % (30. 11.)."
   },
-  "driver": "NDX +1,27 % (30. 11.); GOOG +7,10 %, AVGO +3,83 %.",
+  "driver": "NDX +1,27 % (30. 11.); Alphabet a čipový sektor rostly.",
   "news": [
     {
       "title": "SPCX | Podle Reuters s odkazem na Bloomberg počítá žádost o povolení texaského AI datacentra s palivovými články Bloom Energy o výkonu cca 4,3 GW. Potvrzená objednávka nezveřejněna.",
@@ -410,6 +410,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 07:01 CET",
+      "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). Oživení AI akcií. Bez nových kvalifikovaných zpráv v této kontrole. JOLTS 16:00 CET.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance NDX",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+        },
+        {
+          "label": "BLS",
+          "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 06:01 CET",
       "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). Adobe: Cyber Monday do 17:00 ET 8,7 mld. USD (+8,7 % y/y); odhad 15,2–15,6 mld. USD. JOLTS 1. 12. 16:00 CET.",
@@ -6849,6 +6867,10 @@
     {
       "time": "2026-11-30",
       "ndx": 27065.43
+    },
+    {
+      "time": "01. 12. 2026 07:01 CET",
+      "ndx": 27065.43
     }
   ],
   "sources": [
@@ -8347,6 +8369,10 @@
     {
       "name": "Reuters – výslech CEO NVDA",
       "url": "https://www.reuters.com/world/us/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-2026-11-30/"
+    },
+    {
+      "name": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
     }
   ]
 }
