@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "01. 12. 2026 12:02 CET",
+  "updatedAtPrague": "01. 12. 2026 12:58 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 30. 11. 2026.",
   "ndx": {
     "value": 27065.43,
@@ -9,10 +9,10 @@
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "→ beze změny denních indikátorů; aktuální intradenní srovnání nedostupné",
+    "trend": "→ beze změny denních indikátorů; cash uzavřen",
     "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 30,46 (30. 11.). US10Y 4,93 % (30. 11.)."
   },
-  "driver": "OpenAI | FT: obtíže s uzavřením financování 20 mld. USD při ocenění 1,25 bil. USD; původní cíl 30 mld. USD při 1,4 bil. USD.",
+  "driver": "Reuters | Aktiva buffer ETF v říjnu dosáhla 79 mld. USD; koncentrace Big Tech podporuje poptávku po zajištění.",
   "news": [
     {
       "title": "NVDA | Reuters: interní evidence Megaspeed zahrnuje 110 transakcí a smluvních schválení za 13,3 mld. USD (2024–2025); nejde o potvrzené tržby. Nvidia spolupracuje s kongresovým vyšetřováním.",
@@ -110,25 +110,6 @@
       ]
     },
     {
-      "title": "NVDA | Mluvčí zahraničního výboru Sněmovny potvrdil, že úterní výslech CEO Jensena Huanga před kongresovými výbory proběhne pod přísahou.",
-      "time": "30. 11. 2026, 23:16",
-      "publishedAtPrague": "30. 11. 2026, 23:16",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-2026-11-30/",
-      "eventKey": "nvda-huang-congress-interview-under-oath-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "AMZN, MSFT | Podle zdrojů Reuters má EK označit AWS a Azure za gatekeepers podle DMA; rozhodnutí očekáváno v příštích týdnech. Povinnosti zahrnují interoperabilitu a přenositelnost dat.",
       "time": "30. 11. 2026, 17:43",
       "publishedAtPrague": "30. 11. 2026, 17:43",
@@ -144,6 +125,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "NVDA | Mluvčí zahraničního výboru Sněmovny potvrdil, že úterní výslech CEO Jensena Huanga před kongresovými výbory proběhne pod přísahou.",
+      "time": "30. 11. 2026, 23:16",
+      "publishedAtPrague": "30. 11. 2026, 23:16",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-2026-11-30/",
+      "eventKey": "nvda-huang-congress-interview-under-oath-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-2026-11-30/"
         }
       ]
     },
@@ -224,25 +224,6 @@
       ]
     },
     {
-      "title": "SPCX | Podle Reuters s odkazem na Bloomberg SpaceX vyřazena ze softwarové části soutěže Golden Dome; nadále se účastní hardwarové části. Hodnota dotčených zakázek nezveřejněna.",
-      "time": "30. 11. 2026, 22:34",
-      "publishedAtPrague": "30. 11. 2026, 22:34",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "contracts",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/",
-      "eventKey": "spcx-golden-dome-software-competition-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 65,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "AMZN, GOOGL | Anthropic posunula pretraining dalšího AI modelu nejméně o šest týdnů na leden 2027 a zavádí 14denní odstup před použitím nového modelu k vývoji nástupce. Amazon a Alphabet jsou investory.",
       "time": "30. 11. 2026, 14:57",
       "publishedAtPrague": "30. 11. 2026, 14:57",
@@ -266,6 +247,44 @@
       ]
     },
     {
+      "title": "USA | Aktiva buffer ETF dosáhla v říjnu rekordních 79 mld. USD dle Morningstar Direct; poptávku po zajištění podporuje koncentrace akcií Big Tech.",
+      "time": "01. 12. 2026, 11:01",
+      "publishedAtPrague": "01. 12. 2026, 11:01",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "markets",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/",
+      "eventKey": "us-buffer-etf-tech-concentration-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 53,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "SPCX | Podle Reuters s odkazem na Bloomberg SpaceX vyřazena ze softwarové části soutěže Golden Dome; nadále se účastní hardwarové části. Hodnota dotčených zakázek nezveřejněna.",
+      "time": "30. 11. 2026, 22:34",
+      "publishedAtPrague": "30. 11. 2026, 22:34",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "contracts",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/",
+      "eventKey": "spcx-golden-dome-software-competition-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 65,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "AAPL | Siri AI uzavřela partnerství s vydavateli zpráv včetně AP, BBC a CNN; odpovědi obsahují odkazy na zdroje. Rozšířený přístup k serverovým modelům má být zpoplatněn.",
       "publishedAtPrague": "30. 11. 2026, 16:38",
       "time": "30. 11. 2026, 16:38",
@@ -285,44 +304,21 @@
       "kind": "continuing"
     },
     {
-      "title": "PANW, CSCO | Podle Reuters počet incidentů u Cisco v říjnu více než dvojnásobný proti průměru 2026; Palo Alto hlásí nedostatečnou kapacitu pro reakci na incidenty. Průzkum 16 bezpečnostních firem.",
-      "time": "30. 11. 2026, 12:04",
-      "publishedAtPrague": "30. 11. 2026, 12:04",
+      "title": "AVGO, NVDA | Morgan Stanley přesunula preferenci v čipovém sektoru z NVDA na AVGO; cílová cena AVGO 505 USD (odhad analytika).",
+      "publishedAtPrague": "30. 11. 2026, 19:05",
+      "source": "MarketWatch / Dow Jones",
+      "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036",
+      "eventKey": "avgo-morgan-stanley-top-pick-20261130",
+      "importanceScore": 60,
+      "category": "analyst",
+      "time": "30. 11. 2026, 19:05",
       "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "cybersecurity",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/",
-      "eventKey": "cyber-ai-incident-response-demand-20261130",
       "ndxRelevant": true,
-      "importanceScore": 70,
+      "kind": "continuing",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "MSFT, AMZN, GOOGL | Reuters zveřejnil memorandum USA z 23. 11. k CLOUD Act: diplomaté mají do 19. 12. otevřít otázku francouzské SecNumCloud a návrhu EU Cloud and AI Development Act.",
-      "time": "30. 11. 2026, 12:03",
-      "publishedAtPrague": "30. 11. 2026, 12:03",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "cloud",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/rubio-tells-diplomats-defend-us-data-access-law-concern-over-american-reach-2026-11-30/",
-      "eventKey": "us-cloud-act-eu-sovereignty-memo-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 68,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/rubio-tells-diplomats-defend-us-data-access-law-concern-over-american-reach-2026-11-30/"
-        },
-        {
-          "label": "Reuters · publikace (MarketScreener)",
-          "url": "https://uk.marketscreener.com/news/rubio-tells-diplomats-to-defend-us-data-access-law-as-concern-over-american-reach-grows--ce7851dedc89f12d"
+          "label": "MarketWatch / Dow Jones",
+          "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036"
         }
       ]
     },
@@ -363,25 +359,6 @@
         }
       ],
       "kind": "continuing"
-    },
-    {
-      "title": "AVGO, NVDA | Morgan Stanley přesunula preferenci v čipovém sektoru z NVDA na AVGO; cílová cena AVGO 505 USD (odhad analytika).",
-      "publishedAtPrague": "30. 11. 2026, 19:05",
-      "source": "MarketWatch / Dow Jones",
-      "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036",
-      "eventKey": "avgo-morgan-stanley-top-pick-20261130",
-      "importanceScore": 60,
-      "category": "analyst",
-      "time": "30. 11. 2026, 19:05",
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "sourceLinks": [
-        {
-          "label": "MarketWatch / Dow Jones",
-          "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036"
-        }
-      ]
     }
   ],
   "leaders": [
@@ -425,6 +402,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 12:58 CET",
+      "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). Aktiva buffer ETF v říjnu 79 mld. USD. US10Y 4,93 % (30. 11.).",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/"
+        },
+        {
+          "label": "U.S. Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 12:02 CET",
       "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). NVDA představila Kyber Galaxy pro orbitální AI datacentra; start plánován na 2027. FT: OpenAI obtížně uzavírá financování 20 mld. USD.",
@@ -8506,6 +8501,10 @@
     {
       "name": "FT – OpenAI financování",
       "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/"
     }
   ]
 }
