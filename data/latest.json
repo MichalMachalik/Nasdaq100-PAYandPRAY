@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "01. 12. 2026 07:01 CET",
+  "updatedAtPrague": "01. 12. 2026 08:02 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 30. 11. 2026.",
   "ndx": {
     "value": 27065.43,
@@ -12,8 +12,27 @@
     "trend": "→ beze změny",
     "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 30,46 (30. 11.). US10Y 4,93 % (30. 11.)."
   },
-  "driver": "NDX +1,27 % (30. 11.); Alphabet a čipový sektor rostly.",
+  "driver": "Société Générale zpřísňuje financování AI datacenter a očekává zpomalení poptávky.",
   "news": [
+    {
+      "title": "Société Générale zpřísňuje podmínky financování AI datacenter; letos poskytla 7,2 mld. EUR vs. 5,2 mld. EUR loni a očekává zpomalení poptávky.",
+      "publishedAtPrague": "01. 12. 2026, 07:08",
+      "time": "01. 12. 2026, 07:08",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/",
+      "eventKey": "socgen-ai-datacenter-financing-tightening-20261201",
+      "importanceScore": 72,
+      "category": "finance",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/"
+        }
+      ],
+      "ndxRelevant": true,
+      "kind": "new"
+    },
     {
       "title": "SPCX | Podle Reuters s odkazem na Bloomberg počítá žádost o povolení texaského AI datacentra s palivovými články Bloom Energy o výkonu cca 4,3 GW. Potvrzená objednávka nezveřejněna.",
       "time": "30. 11. 2026, 23:32",
@@ -251,6 +270,25 @@
       ]
     },
     {
+      "title": "AMZN, WMT, AAPL | Adobe: Cyber Monday do 17:00 ET 8,7 mld. USD (+8,7 % y/y); aktualizovaný odhad celého dne 15,2–15,6 mld. USD, pětidenní období až 48,6 mld. USD.",
+      "publishedAtPrague": "30. 11. 2026, 14:17",
+      "time": "30. 11. 2026, 14:17",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/",
+      "eventKey": "us-cyber-monday-adobe-forecast-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 65,
+      "category": "consumer_demand",
+      "kind": "continuing",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "MSFT, AMZN, GOOGL | Reuters zveřejnil memorandum USA z 23. 11. k CLOUD Act: diplomaté mají do 19. 12. otevřít otázku francouzské SecNumCloud a návrhu EU Cloud and AI Development Act.",
       "time": "30. 11. 2026, 12:03",
       "publishedAtPrague": "30. 11. 2026, 12:03",
@@ -289,63 +327,6 @@
         {
           "label": "MarketWatch / Dow Jones",
           "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036"
-        }
-      ]
-    },
-    {
-      "title": "AMZN, WMT, AAPL | Adobe: Cyber Monday do 17:00 ET 8,7 mld. USD (+8,7 % y/y); aktualizovaný odhad celého dne 15,2–15,6 mld. USD, pětidenní období až 48,6 mld. USD.",
-      "publishedAtPrague": "30. 11. 2026, 14:17",
-      "time": "30. 11. 2026, 14:17",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/",
-      "eventKey": "us-cyber-monday-adobe-forecast-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 65,
-      "category": "consumer_demand",
-      "kind": "continuing",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "MSFT, AMZN, GOOGL | Banky v Evropě a Asii plánují přesun vybraných dat z veřejných cloudů na suverénní infrastrukturu. Everpure odhaduje růst výdajů na repatriaci dat o 51 % ročně do roku 2029.",
-      "time": "30. 11. 2026, 07:02",
-      "publishedAtPrague": "30. 11. 2026, 07:02",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "cloud",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/",
-      "eventKey": "bank-data-repatriation-everpure-survey-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 68,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "META, GOOGL | Dle Reuters firmy emitují akcie k financování AI infrastruktury. Čistá emise akcií USA Q2 dosáhla 612,8 mld. USD vs. 205,1 mld. USD v Q1; historický údaj Fedu.",
-      "time": "30. 11. 2026, 07:02",
-      "publishedAtPrague": "30. 11. 2026, 07:02",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_financing",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/",
-      "eventKey": "ai-equity-supply-reuters-analysis-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 65,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/"
         }
       ]
     },
@@ -410,6 +391,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 08:02 CET",
+      "summary": "NDX 27 065,43 b. (+1,27 %, závěr 30. 11.). Société Générale zpřísňuje financování AI datacenter; US10Y 4,93 % (30. 11.).",
+      "sourceLinks": [
+        {
+          "label": "FRED / Nasdaq",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 07:01 CET",
       "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). Oživení AI akcií. Bez nových kvalifikovaných zpráv v této kontrole. JOLTS 16:00 CET.",
@@ -8373,6 +8372,10 @@
     {
       "name": "BLS",
       "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/"
     }
   ]
 }
