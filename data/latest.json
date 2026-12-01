@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "01. 12. 2026 01:05 CET",
+  "updatedAtPrague": "01. 12. 2026 02:03 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 30. 11. 2026.",
   "ndx": {
     "value": 27065.43,
@@ -12,14 +12,14 @@
     "trend": "→ beze změny",
     "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 33,34 (27. 11.). US10Y 4,93 % (30. 11.)."
   },
-  "driver": "GOOGL +více než 7 %, AVGO přibližně +4 %; pokračující oživení AI akcií (závěr 30. 11.).",
+  "driver": "NDX listopad −4,65 %; závěr 30. 11. +1,27 %. GOOG +7,10 %, AVGO +3,83 %.",
   "news": [
     {
       "title": "SPCX | Podle Reuters s odkazem na Bloomberg počítá žádost o povolení texaského AI datacentra s palivovými články Bloom Energy o výkonu cca 4,3 GW. Potvrzená objednávka nezveřejněna.",
       "time": "30. 11. 2026, 23:32",
       "publishedAtPrague": "30. 11. 2026, 23:32",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai_infrastructure",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/",
@@ -255,44 +255,6 @@
       ]
     },
     {
-      "title": "FED | Trh oceňuje prosincové zvýšení FFR o 25 bb s pravděpodobností 99 %. Kons. NFP listopad +90 tis.; nezaměstnanost 4,1 %.",
-      "time": "30. 11. 2026, 01:59",
-      "publishedAtPrague": "30. 11. 2026, 01:59",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/",
-      "eventKey": "fed-december-hike-pricing-nfp-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 76,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "NVDA | Gigabyte dohledala sériová čísla serverů s omezenými čipy Blackwell k dodávkám malajsijskému zákazníkovi z konce roku 2025. Akcie Gigabyte −6 % přibližně.",
-      "time": "30. 11. 2026, 01:32",
-      "publishedAtPrague": "30. 11. 2026, 01:32",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/",
-      "eventKey": "gigabyte-nvidia-blackwell-malaysian-customer-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "MSFT, AMZN, GOOGL | Banky v Evropě a Asii plánují přesun vybraných dat z veřejných cloudů na suverénní infrastrukturu. Everpure odhaduje růst výdajů na repatriaci dat o 51 % ročně do roku 2029.",
       "time": "30. 11. 2026, 07:02",
       "publishedAtPrague": "30. 11. 2026, 07:02",
@@ -354,14 +316,14 @@
     {
       "ticker": "GOOG",
       "changePercent": 7.1,
-      "impact": "pozitivní; načteno 01. 12. 00:03 CET, zdrojový čas kotace nedostupný",
-      "sourceUrl": "https://companiesmarketcap.com/alphabet-google/marketcap/"
+      "impact": "pozitivní; závěr 30. 11. 22:00 CET",
+      "sourceUrl": "https://finance.yahoo.com/quote/GOOG/history/"
     },
     {
       "ticker": "AVGO",
       "changePercent": 3.83,
-      "impact": "pozitivní; načteno 01. 12. 00:03 CET, zdrojový čas kotace nedostupný",
-      "sourceUrl": "https://companiesmarketcap.com/broadcom/marketcap/"
+      "impact": "pozitivní; závěr 30. 11. 22:00 CET",
+      "sourceUrl": "https://stockanalysis.com/stocks/avgo/"
     }
   ],
   "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
@@ -391,6 +353,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 02:03 CET",
+      "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.); listopad −4,65 %. Bez nových kvalifikovaných zpráv NDX při této kontrole. US10Y 4,93 %.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance NDX",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "FT",
+          "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 01:05 CET",
       "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). SPCX: v žádosti o povolení AI datacentra plánováno 4,3 GW palivových článků. US10Y 4,93 %.",
@@ -8210,6 +8190,14 @@
     {
       "name": "Reuters",
       "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/"
+    },
+    {
+      "name": "FT",
+      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a"
+    },
+    {
+      "name": "Yahoo Finance GOOG",
+      "url": "https://finance.yahoo.com/quote/GOOG/history/"
     }
   ]
 }
