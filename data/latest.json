@@ -1,25 +1,25 @@
 {
-  "updatedAtPrague": "01. 12. 2026 17:03 CET",
+  "updatedAtPrague": "01. 12. 2026 18:04 CET",
   "marketStatus": "Cash NDX: otevřeno; intradenní kotace.",
   "ndx": {
-    "value": 27407.31,
-    "changePercent": 1.26,
+    "value": 27358.04,
+    "changePercent": 1.08,
     "ath": 31361.37,
-    "asOf": "01. 12. 2026, 17:03 CET"
+    "asOf": "01. 12. 2026, 17:38 CET"
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "↗ mírné intradenní zlepšení; denní indikátory beze změny",
+    "trend": "↘ mírné intradenní oslabení NDX; čipy smíšené",
     "reason": "MA50 breadth 46,5 % (2026-11-30; StockCurry). RSI14 46,24 (2026-11-30). VXN 30,46 (2026-11-30). US10Y 4,93 % (2026-11-30)."
   },
-  "driver": "Čipový sektor | NVDA +4,09 % (17:01 CET), AVGO +4,81 % (16:59 CET). NVDA potvrzuje růstové plány.",
+  "driver": "Čipový sektor | NVDA +3,11 %, AVGO +5,40 % (17:33–17:34 CET). NVDA zveřejnila vyjádření pro Kongres.",
   "news": [
     {
       "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
       "time": "01. 12. 2026, 16:19",
       "publishedAtPrague": "01. 12. 2026, 16:19",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai",
       "source": "Reuters",
       "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
@@ -34,11 +34,30 @@
       ]
     },
     {
+      "title": "NVDA | CEO v písemném vyjádření pro Kongres uvádí, že firma dodržela exportní omezení USA a podle jeho informací Megaspeed nepřesměrovala čipy do Číny.",
+      "time": "01. 12. 2026, 17:12",
+      "publishedAtPrague": "01. 12. 2026, 17:12",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/",
+      "eventKey": "nvda-huang-congress-written-statement-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 82,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "AMZN | Plán soukromé emise konvertibilních dluhopisů 13 mld. USD se splatností 2030, opce dalších 2 mld. USD. Část výnosu na capped calls, zbytek mj. na splátky dluhu, investice a CAPEX.",
       "time": "01. 12. 2026, 14:52",
       "publishedAtPrague": "01. 12. 2026, 14:52",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "financing",
       "source": "Reuters",
       "url": "https://www.reuters.com/legal/transactional/amazon-aims-raise-13-billion-through-convertible-bonds-sale-2026-12-01/",
@@ -72,11 +91,34 @@
       ]
     },
     {
+      "title": "NVDA, CBRS | Víceletá spolupráce na AI inference: GB300 NVL72 pro prefill, Cerebras CS-3 pro decode; v roce 2027 Vera Rubin a CS-4/5. Nasazování u zákazníků zahájeno.",
+      "publishedAtPrague": "01. 12. 2026, 11:00",
+      "time": "01. 12. 2026, 11:00",
+      "publicationTimeVerified": true,
+      "source": "Cerebras / GlobeNewswire",
+      "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html",
+      "eventKey": "nvda-cerebras-inference-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 80,
+      "category": "ai_infrastructure",
+      "kind": "continuing",
+      "sourceLinks": [
+        {
+          "label": "Cerebras",
+          "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html"
+        },
+        {
+          "label": "NVIDIA",
+          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+        }
+      ]
+    },
+    {
       "title": "USA | JOLTS říjen 7,739 mil. vs. září 7,525 mil. (+214 tis.); míra 4,6 % vs. 4,5 %. BLS hodnotí změnu jako nevýraznou.",
       "time": "01. 12. 2026, 16:00",
       "publishedAtPrague": "01. 12. 2026, 16:00",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "macro",
       "source": "BLS",
       "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
@@ -95,34 +137,11 @@
       ]
     },
     {
-      "title": "NVDA, CBRS | Víceletá spolupráce na AI inference: GB300 NVL72 pro prefill, Cerebras CS-3 pro decode; v roce 2027 Vera Rubin a CS-4/5. Nasazování u zákazníků zahájeno.",
-      "publishedAtPrague": "01. 12. 2026, 11:00",
-      "time": "01. 12. 2026, 11:00",
-      "publicationTimeVerified": true,
-      "source": "Cerebras / GlobeNewswire",
-      "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html",
-      "eventKey": "nvda-cerebras-inference-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 80,
-      "category": "ai_infrastructure",
-      "kind": "new",
-      "sourceLinks": [
-        {
-          "label": "Cerebras",
-          "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html"
-        },
-        {
-          "label": "NVIDIA",
-          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
-        }
-      ]
-    },
-    {
       "title": "NDX | Odhad J.P. Morgan: zařazení ANT a vyřazení CRWV v prosincové rekonstituci; očekávaný nákup ANT 12,7 mld. USD, celkový objem rebalancování 83 mld. USD. Rozhodnutí Nasdaq dosud neoznámeno.",
       "time": "01. 12. 2026, 14:35",
       "publishedAtPrague": "01. 12. 2026, 14:35",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "index",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/anthropic-seen-joining-nasdaq-100-annual-reshuffle-jp-morgan-says-2026-12-01/",
@@ -141,7 +160,7 @@
       "time": "01. 12. 2026, 16:04",
       "publishedAtPrague": "01. 12. 2026, 16:04",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "macro",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/",
@@ -188,7 +207,7 @@
       "eventKey": "nvda-spcx-kyber-galaxy-20261201",
       "ndxRelevant": true,
       "importanceScore": 65,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai_infrastructure",
       "sourceLinks": [
         {
@@ -255,63 +274,6 @@
       ]
     },
     {
-      "title": "AMZN, MSFT | Podle zdrojů Reuters má EK označit AWS a Azure za gatekeepers podle DMA; rozhodnutí očekáváno v příštích týdnech. Povinnosti zahrnují interoperabilitu a přenositelnost dat.",
-      "time": "30. 11. 2026, 17:43",
-      "publishedAtPrague": "30. 11. 2026, 17:43",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/",
-      "eventKey": "eu-dma-aws-azure-gatekeeper-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 84,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "NVDA, NBIS | Nvidia s partnery plánuje do 2030 nasadit přes 200 tis. GPU v Izraeli; Nebius má nasmlouvanou kapacitu přes 200 MW. Cena projektu nezveřejněna.",
-      "publishedAtPrague": "30. 11. 2026, 18:01",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
-      "eventKey": "nvda-israel-ai-buildout-20261130",
-      "importanceScore": 77,
-      "category": "ai_infrastructure",
-      "time": "30. 11. 2026, 18:01",
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "AMAT, LRCX, KLAC | EU podpořila Nizozemsko v odporu proti návrhu MATCH Act na sjednocení spojeneckých exportních omezení zařízení na výrobu čipů do Číny s pravidly USA.",
-      "publishedAtPrague": "30. 11. 2026, 17:54",
-      "time": "30. 11. 2026, 17:54",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/",
-      "eventKey": "eu-nl-match-act-chip-controls-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 72,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "AMZN | AWS představil Project C2 pro automatizovanou detekci chyb v kódu. Podle AWS dosud nalezl cca 800 chyb ve 22 open-source projektech; přístup rozšířen na omezenou skupinu uživatelů.",
       "time": "01. 12. 2026, 04:32",
       "publishedAtPrague": "01. 12. 2026, 04:32",
@@ -335,7 +297,7 @@
       "time": "01. 12. 2026, 11:01",
       "publishedAtPrague": "01. 12. 2026, 11:01",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "markets",
       "source": "Reuters",
       "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/",
@@ -410,16 +372,16 @@
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": 4.09,
-      "impact": "Intradenně 17:01 CET"
+      "changePercent": 3.11,
+      "impact": "Intradenně 17:34 CET"
     },
     {
       "ticker": "AVGO",
-      "changePercent": 4.81,
-      "impact": "Intradenně 16:59 CET"
+      "changePercent": 5.4,
+      "impact": "Intradenně 17:33 CET"
     }
   ],
-  "macro": "ISM PMI | listopad 55,4 | kons. 55,0 | říjen 55,5 | −0,1 b.",
+  "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
   "regulation": null,
   "technical": {
     "support": null,
@@ -446,6 +408,24 @@
     "timePrague": "01. 12. 2026 22:30 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 18:04 CET",
+      "summary": "NDX 27 358,04 b. (+1,08 %; 17:38 CET); NVDA +3,11 %, AVGO +5,40 %. NVDA zveřejnila vyjádření k exportním omezením pro Kongres.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Investing.com komponenty",
+          "url": "https://www.investing.com/indices/nq-100-components"
+        },
+        {
+          "label": "Reuters NVDA",
+          "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 17:03 CET",
       "summary": "NDX 27 407,31 b. (+1,26 %); NVDA +4,09 %, AVGO +4,81 %. NVDA potvrzuje růstové plány. ISM PMI 55,4 vs. kons. 55,0.",
@@ -7095,6 +7075,10 @@
     {
       "time": "01. 12. 2026 17:03 CET",
       "ndx": 27407.31
+    },
+    {
+      "time": "01. 12. 2026 17:38 CET",
+      "ndx": 27358.04
     }
   ],
   "sources": [
@@ -8669,6 +8653,10 @@
     {
       "name": "Reuters NDX rebalancing",
       "url": "https://www.reuters.com/business/anthropic-seen-joining-nasdaq-100-annual-reshuffle-jp-morgan-says-2026-12-01/"
+    },
+    {
+      "name": "Reuters NVDA",
+      "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/"
     }
   ]
 }
