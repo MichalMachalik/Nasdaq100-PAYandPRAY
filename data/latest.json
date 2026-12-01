@@ -1,19 +1,38 @@
 {
-  "updatedAtPrague": "01. 12. 2026 21:00 CET",
-  "marketStatus": "Cash NDX: otevřeno; intradenní kotace.",
+  "updatedAtPrague": "01. 12. 2026 22:04 CET",
+  "marketStatus": "Cash NDX: uzavřeno; poslední ověřená intradenní kotace před závěrem.",
   "ndx": {
-    "value": 27517.34,
-    "changePercent": 1.67,
+    "value": 27514.92,
+    "changePercent": 1.66,
     "ath": 31361.37,
-    "asOf": "01. 12. 2026, 20:49 CET"
+    "asOf": "01. 12. 2026, 21:56 CET"
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "↗ NDX i polovodiče posilují",
+    "trend": "→ NDX oproti minulé kontrole téměř beze změny; polovodiče v plusu",
     "reason": "MA50 breadth 46,5 % (2026-11-30; StockCurry). RSI14 46,24 (2026-11-30). VXN 30,46 (2026-11-30). US10Y 4,93 % (2026-11-30)."
   },
-  "driver": "Polovodiče | NVDA +3,05 %, AVGO +6,20 % (20:43 CET). NRF: počet nakupujících během Cyber Week nad odhadem.",
+  "driver": "Polovodiče | NVDA +3,25 % (21:40 CET), AVGO +5,41 % (závěr). OpenAI podle The Information očekává cash burn 45 mld. USD v roce 2026.",
   "news": [
+    {
+      "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
+      "time": "01. 12. 2026, 16:19",
+      "publishedAtPrague": "01. 12. 2026, 16:19",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
+      "eventKey": "nvda-cfo-growth-export-curbs-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
+        }
+      ]
+    },
     {
       "title": "AMZN | AWS představila otevřený model Ergo a inference čip Trainium3SR. Trainium4 plánován na H2 2027; dle AWS 10× výpočetní výkon Trainium3.",
       "time": "01. 12. 2026, 18:48",
@@ -34,21 +53,21 @@
       ]
     },
     {
-      "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
-      "time": "01. 12. 2026, 16:19",
-      "publishedAtPrague": "01. 12. 2026, 16:19",
+      "title": "OpenAI podle The Information očekává cash burn 45 mld. USD za rok 2026.",
+      "publishedAtPrague": "01. 12. 2026, 20:12",
+      "time": "01. 12. 2026, 20:12",
       "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai",
       "source": "Reuters",
-      "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
-      "eventKey": "nvda-cfo-growth-export-curbs-20261201",
+      "url": "https://www.reuters.com/technology/openai-expects-cash-burn-surge-45-billion-2026-information-reports-2026-12-01/",
+      "eventKey": "openai-cash-burn-20261201",
+      "importanceScore": 79,
+      "category": "ai_financing",
+      "kind": "new",
       "ndxRelevant": true,
-      "importanceScore": 86,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
+          "url": "https://www.reuters.com/technology/openai-expects-cash-burn-surge-45-billion-2026-information-reports-2026-12-01/"
         }
       ]
     },
@@ -194,6 +213,25 @@
         {
           "label": "ISM – harmonogram",
           "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+        }
+      ]
+    },
+    {
+      "title": "AMZN potvrdil další redukci pracovních míst napříč divizemi; podle zdroje Reuters méně než 1 000 zaměstnanců.",
+      "publishedAtPrague": "01. 12. 2026, 21:16",
+      "time": "01. 12. 2026, 21:16",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/",
+      "eventKey": "amzn-corporate-job-cuts-20261201",
+      "importanceScore": 63,
+      "category": "corporate",
+      "kind": "new",
+      "ndxRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
         }
       ]
     },
@@ -367,56 +405,18 @@
           "url": "https://www.reuters.com/technology/amazons-aws-unveils-new-software-bugfinder-annual-conference-2026-12-01/"
         }
       ]
-    },
-    {
-      "title": "SPCX | Podle Reuters s odkazem na Bloomberg SpaceX vyřazena ze softwarové části soutěže Golden Dome; nadále se účastní hardwarové části. Hodnota dotčených zakázek nezveřejněna.",
-      "time": "30. 11. 2026, 22:34",
-      "publishedAtPrague": "30. 11. 2026, 22:34",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "contracts",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/",
-      "eventKey": "spcx-golden-dome-software-competition-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 65,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "USA | Aktiva buffer ETF dosáhla v říjnu rekordních 79 mld. USD dle Morningstar Direct; poptávku po zajištění podporuje koncentrace akcií Big Tech.",
-      "time": "01. 12. 2026, 11:01",
-      "publishedAtPrague": "01. 12. 2026, 11:01",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "markets",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/",
-      "eventKey": "us-buffer-etf-tech-concentration-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 53,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/"
-        }
-      ]
     }
   ],
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": 3.05,
-      "impact": "Intradenně 20:43 CET"
+      "changePercent": 3.25,
+      "impact": "Intradenně 21:40 CET"
     },
     {
       "ticker": "AVGO",
-      "changePercent": 6.2,
-      "impact": "Intradenně 20:43 CET"
+      "changePercent": 5.41,
+      "impact": "Závěr 1. 12."
     }
   ],
   "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
@@ -446,6 +446,24 @@
     "timePrague": "01. 12. 2026 22:30 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 22:04 CET",
+      "summary": "NDX 27 514,92 (+1,66 %) v 21:56 CET; cash závěr dosud nepotvrzen. OpenAI podle The Information očekává cash burn 45 mld. USD. AMZN potvrdil další redukci pracovních míst.",
+      "sourceLinks": [
+        {
+          "label": "NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/openai-expects-cash-burn-surge-45-billion-2026-information-reports-2026-12-01/"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 21:00 CET",
       "summary": "NDX 27 517,34 b. (+1,67 %; 20:49 CET); NVDA +3,05 %, AVGO +6,20 %. NRF: Cyber Week 220 mil. nakupujících vs. odhad 182,7 mil.",
@@ -7183,6 +7201,10 @@
     {
       "time": "01. 12. 2026 21:00 CET",
       "ndx": 27517.34
+    },
+    {
+      "time": "01. 12. 2026 22:04 CET",
+      "ndx": 27514.92
     }
   ],
   "sources": [
@@ -8777,6 +8799,14 @@
     {
       "name": "Reuters / NRF",
       "url": "https://www.reuters.com/world/us/about-220-million-shopped-during-cyber-week-this-year-trade-body-nrf-says-2026-12-01/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/technology/openai-expects-cash-burn-surge-45-billion-2026-information-reports-2026-12-01/"
     }
   ]
 }
