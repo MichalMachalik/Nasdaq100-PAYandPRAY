@@ -143,24 +143,6 @@
       ]
     },
     {
-      "title": "Société Générale zpřísňuje podmínky financování AI datacenter; letos poskytla 7,2 mld. EUR vs. 5,2 mld. EUR loni a očekává zpomalení poptávky.",
-      "publishedAtPrague": "01. 12. 2026, 07:08",
-      "time": "01. 12. 2026, 07:08",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/",
-      "eventKey": "socgen-ai-datacenter-financing-tightening-20261201",
-      "importanceScore": 79,
-      "category": "finance",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/"
-        }
-      ],
-      "euRelevant": true
-    },
-    {
       "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
       "publishedAtPrague": "01. 12. 2026, 10:18",
       "time": "01. 12. 2026, 10:18",
@@ -177,6 +159,50 @@
           "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
         }
       ]
+    },
+    {
+      "title": "TTE, RWE | Dokončena výměna podílů ve třech německých offshore projektech o celkové kapacitě 5 GW. TTE 60 %, RWE 40 %; investiční rozhodnutí od 2028, první provoz plánován na 2032.",
+      "publishedAtPrague": "01. 12. 2026, 08:21",
+      "source": "Reuters / MarketScreener",
+      "url": "https://au.marketscreener.com/news/totalenergies-rwe-to-merge-three-german-sites-for-5-gw-wind-hub-ce7851dfdb8bfe23",
+      "eventKey": "tte-rwe-german-offshore-wind-hub-20261201",
+      "importanceScore": 77,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters / MarketScreener (původní publikace)",
+          "url": "https://au.marketscreener.com/news/totalenergies-rwe-to-merge-three-german-sites-for-5-gw-wind-hub-ce7851dfdb8bfe23"
+        },
+        {
+          "label": "RWE",
+          "url": "https://www.rwe.com/en/press/rwe-offshore-wind-gmbh/2026-12-01-rwe-and-totalenergies-merge-three-sites-to-create-a-5-gw-offshore-wind-hub-in-germany/"
+        },
+        {
+          "label": "TotalEnergies",
+          "url": "https://totalenergies.com/newsroom/allemagne-totalenergies-et-rwe-fusionnent-trois-projets-pour-creer-un-cluster-eolien-en-mer-de-5-gw-533222/?lang=eng"
+        }
+      ],
+      "time": "01. 12. 2026, 08:21",
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "title": "Société Générale zpřísňuje podmínky financování AI datacenter; letos poskytla 7,2 mld. EUR vs. 5,2 mld. EUR loni a očekává zpomalení poptávky.",
+      "publishedAtPrague": "01. 12. 2026, 07:08",
+      "time": "01. 12. 2026, 07:08",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/",
+      "eventKey": "socgen-ai-datacenter-financing-tightening-20261201",
+      "importanceScore": 79,
+      "category": "finance",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/"
+        }
+      ],
+      "euRelevant": true
     },
     {
       "title": "EU–IN | EK řeší celní klasifikaci před podpisem FTA 16. 12.; plánované snížení cel na lihoviny ze 150 % na 75 %, riziko vyšší sazby u nebalených koncentrátů podle zkušeností UK–IN. Bez finálního řešení.",
@@ -273,24 +299,6 @@
       ]
     },
     {
-      "title": "SPM | Australský ACCC schválil plánovanou fúzi Saipem a Subsea7. Spojení energetických dodavatelů stále čeká na antimonopolní souhlas EU.",
-      "publishedAtPrague": "01. 12. 2026, 01:45",
-      "time": "01. 12. 2026, 01:45",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/",
-      "eventKey": "saipem-subsea7-accc-merger-approval-20261201",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "SU, VIE | Schneider Electric a Veolia uzavřely spolupráci v oblasti kapalinového chlazení AI datacenter; pilotní projekty před širším nasazením v roce 2027.",
       "publishedAtPrague": "01. 12. 2026, 10:00",
       "source": "Schneider Electric",
@@ -305,6 +313,42 @@
         {
           "label": "Schneider Electric",
           "url": "https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html"
+        }
+      ]
+    },
+    {
+      "eventKey": "es-manufacturing-pmi-nov-2026",
+      "publishedAtPrague": "01. 12. 2026, 09:16",
+      "time": "01. 12. 2026, 09:16",
+      "importanceScore": 67,
+      "title": "ES | PMI průmyslu listopad 52,3 vs. říjen 52,2; růst výroby tažen zásobami, nové objednávky jen mírně rostou.",
+      "url": "https://www.reuters.com/markets/europe/spain-manufacturing-pmi-edges-up-november-stockpiling-2026-12-01/",
+      "category": "macro",
+      "source": "Reuters",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/spain-manufacturing-pmi-edges-up-november-stockpiling-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "SPM | Australský ACCC schválil plánovanou fúzi Saipem a Subsea7. Spojení energetických dodavatelů stále čeká na antimonopolní souhlas EU.",
+      "publishedAtPrague": "01. 12. 2026, 01:45",
+      "time": "01. 12. 2026, 01:45",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/",
+      "eventKey": "saipem-subsea7-accc-merger-approval-20261201",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/"
         }
       ]
     },
@@ -327,20 +371,20 @@
       ]
     },
     {
-      "eventKey": "es-manufacturing-pmi-nov-2026",
-      "publishedAtPrague": "01. 12. 2026, 09:16",
-      "time": "01. 12. 2026, 09:16",
-      "importanceScore": 67,
-      "title": "ES | PMI průmyslu listopad 52,3 vs. říjen 52,2; růst výroby tažen zásobami, nové objednávky jen mírně rostou.",
-      "url": "https://www.reuters.com/markets/europe/spain-manufacturing-pmi-edges-up-november-stockpiling-2026-12-01/",
-      "category": "macro",
-      "source": "Reuters",
+      "title": "ACKB | Q3 trading update: silný výkon hlavních segmentů a oživení Growth Capital; potvrzen dosavadní výhled FY 2026.",
+      "source": "Ackermans & van Haaren / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html",
+      "eventKey": "ackb-q3-trading-update-20261201",
+      "importanceScore": 69,
+      "category": "earnings",
+      "publishedAtPrague": "01. 12. 2026, 07:00",
+      "time": "01. 12. 2026, 07:00",
       "publicationTimeVerified": true,
       "euRelevant": true,
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/spain-manufacturing-pmi-edges-up-november-stockpiling-2026-12-01/"
+          "label": "Ackermans & van Haaren / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html"
         }
       ]
     },
@@ -367,22 +411,26 @@
       ]
     },
     {
-      "title": "ACKB | Q3 trading update: silný výkon hlavních segmentů a oživení Growth Capital; potvrzen dosavadní výhled FY 2026.",
-      "source": "Ackermans & van Haaren / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html",
-      "eventKey": "ackb-q3-trading-update-20261201",
-      "importanceScore": 69,
-      "category": "earnings",
-      "publishedAtPrague": "01. 12. 2026, 07:00",
-      "time": "01. 12. 2026, 07:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
+      "title": "FR, DE | Quandela získala financování 130 mil. EUR na rozšíření výroby fotonických kvantových komponent; nová čistá výrobní hala v Mnichově plánována na polovinu 2027.",
+      "publishedAtPrague": "01. 12. 2026, 09:07",
+      "source": "Reuters / MarketScreener",
+      "url": "https://uk.marketscreener.com/news/quandela-raises-eur130-million-to-expand-quantum-chip-production-in-europe-ce7851dfdb8ffe21",
+      "eventKey": "quandela-quantum-funding-20261201",
+      "importanceScore": 62,
+      "category": "corporate",
       "sourceLinks": [
         {
-          "label": "Ackermans & van Haaren / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html"
+          "label": "Reuters / MarketScreener (původní publikace)",
+          "url": "https://uk.marketscreener.com/news/quandela-raises-eur130-million-to-expand-quantum-chip-production-in-europe-ce7851dfdb8ffe21"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/quandela-raises-130-million-expand-quantum-chip-production-europe-2026-12-01/"
         }
-      ]
+      ],
+      "time": "01. 12. 2026, 09:07",
+      "publicationTimeVerified": true,
+      "euRelevant": true
     },
     {
       "title": "FR, AFL | Dokončena akvizice GE SCF po regulatorních souhlasech. Nová platforma krytých dluhopisů AFL SCF; první benchmarková emise plánována na H2 2027, podmíněna souhlasy a tržní situací.",
@@ -559,6 +607,28 @@
       ]
     },
     {
+      "title": "P911 | Porsche Ventures vyčleněna do samostatné struktury; první kolo fondu s cílovou velikostí 150 mil. EUR přeupsáno. Zaměření na průmyslové technologie, energetiku a mobilitu.",
+      "publishedAtPrague": "01. 12. 2026, 09:52",
+      "source": "Reuters / MarketScreener",
+      "url": "https://www.marketscreener.com/news/porsche-launches-eur150-million-deep-tech-venture-capital-fund-ce7851dfda89f722",
+      "eventKey": "porsche-ventures-fund-20261201",
+      "importanceScore": 56,
+      "category": "finance",
+      "sourceLinks": [
+        {
+          "label": "Reuters / MarketScreener (původní publikace)",
+          "url": "https://www.marketscreener.com/news/porsche-launches-eur150-million-deep-tech-venture-capital-fund-ce7851dfda89f722"
+        },
+        {
+          "label": "Porsche",
+          "url": "https://newsroom.porsche.com/de/2026/unternehmen/porsche-ventures-II-43858.html"
+        }
+      ],
+      "time": "01. 12. 2026, 09:52",
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "title": "STM | Dohoda o investicích v Itálii cca 9,7 mld. EUR do 2034 a nejméně 2 500 pracovních místech; Catania 5,1 mld. EUR. Čeká na schválení zaměstnanci.",
       "publishedAtPrague": "30. 11. 2026, 17:11",
       "time": "30. 11. 2026, 17:11",
@@ -577,28 +647,6 @@
       ]
     },
     {
-      "title": "MC | LVMH jmenovala Damiena Bertranda CEO Louis Vuitton od 1. 1. 2027; Pietro Beccari zůstane předsedou značky a CEO LVMH Fashion Group. Louis Vuitton tvoří přibližně čtvrtinu tržeb a více než polovinu zisku LVMH.",
-      "publishedAtPrague": "30. 11. 2026, 17:58",
-      "time": "30. 11. 2026, 17:58",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/",
-      "eventKey": "lvmh-louis-vuitton-ceo-20261130",
-      "euRelevant": true,
-      "importanceScore": 77,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/"
-        },
-        {
-          "label": "LVMH IR",
-          "url": "https://www.lvmh.com/en/publications/announcement-regarding-louis-vuitton"
-        }
-      ]
-    },
-    {
       "title": "DE | Koalice se dohodla na energetickém balíčku: fixní výkupní tarify pro nové střešní FVE do 20 kW dalších 5 let; limity dodávek nových větrných a solárních zdrojů do sítě. V přetížených regionech omezení na 7 let. Čeká na schválení EK.",
       "publishedAtPrague": "30. 11. 2026, 17:09",
       "time": "30. 11. 2026, 17:09",
@@ -613,28 +661,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/germanys-coalition-strikes-deal-energy-package-solar-incentives-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "DSRB | Devět států podepsalo zakládací listinu obranné banky v Lucemburku; pět členů EU. Cílové financování 100 mld. EUR, počáteční závazky přes 4 mld. EUR.",
-      "publishedAtPrague": "30. 11. 2026, 16:41",
-      "time": "30. 11. 2026, 16:41",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/",
-      "eventKey": "dsrb-founding-charter-20261130",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "defence_financing",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/"
-        },
-        {
-          "label": "Vláda Lucemburska",
-          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html"
         }
       ]
     },
@@ -661,24 +687,6 @@
       ]
     },
     {
-      "title": "LHA | Lufthansa a odbory UFO uzavřely kolektivní mzdovou dohodu pro palubní personál; nucené propouštění vyloučeno do roku 2029.",
-      "publishedAtPrague": "01. 12. 2026, 11:12",
-      "time": "01. 12. 2026, 11:12",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/world-at-work/lufthansa-union-reach-wage-deal-cabin-crew-2026-12-01/",
-      "eventKey": "lha-ufo-cabin-wage-deal-20261201",
-      "euRelevant": true,
-      "importanceScore": 53,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/world-at-work/lufthansa-union-reach-wage-deal-cabin-crew-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "GXI | Předčasné dokončení prodeje PPP fondům Apax k 30. 11.; společně s prodejem Centor oček. čistý příjem cca 1,4 mld. EUR. Čisté zadlužení vůči upr. EBITDA oček. 2,5–3,0× do konce FY2026; převod indické dceřiné firmy (cca 40 mil. EUR) dosud neuzavřen.",
       "publishedAtPrague": "30. 11. 2026, 20:39",
       "time": "30. 11. 2026, 20:39",
@@ -701,6 +709,28 @@
       ]
     },
     {
+      "title": "MC | LVMH jmenovala Damiena Bertranda CEO Louis Vuitton od 1. 1. 2027; Pietro Beccari zůstane předsedou značky a CEO LVMH Fashion Group. Louis Vuitton tvoří přibližně čtvrtinu tržeb a více než polovinu zisku LVMH.",
+      "publishedAtPrague": "30. 11. 2026, 17:58",
+      "time": "30. 11. 2026, 17:58",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/",
+      "eventKey": "lvmh-louis-vuitton-ceo-20261130",
+      "euRelevant": true,
+      "importanceScore": 77,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/"
+        },
+        {
+          "label": "LVMH IR",
+          "url": "https://www.lvmh.com/en/publications/announcement-regarding-louis-vuitton"
+        }
+      ]
+    },
+    {
       "title": "FRVIA | Dokončen prodej divize Interiors fondům Apollo (EV 1,82 mld. EUR). Čistý dluh −1,1 mld. EUR; hotovost 1,2 mld. EUR na splátky dluhu. Oček. čistý dluh ke konci 2026 pod 4,5 mld. EUR.",
       "publishedAtPrague": "30. 11. 2026, 17:45",
       "source": "Forvia IR / GlobeNewswire",
@@ -719,44 +749,44 @@
       "euRelevant": true
     },
     {
-      "title": "URW | Westfield zavede v Evropě AI analýzu návštěvnosti obchodních center. Podle CEO růst nájemného u nových smluv letos +14 % vs. přibližně +10 % dříve.",
-      "publishedAtPrague": "01. 12. 2026, 10:43",
-      "time": "01. 12. 2026, 10:43",
+      "title": "DSRB | Devět států podepsalo zakládací listinu obranné banky v Lucemburku; pět členů EU. Cílové financování 100 mld. EUR, počáteční závazky přes 4 mld. EUR.",
+      "publishedAtPrague": "30. 11. 2026, 16:41",
+      "time": "30. 11. 2026, 16:41",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/mall-operator-westfield-use-cctv-data-shoppers-drive-growth-2026-12-01/",
-      "eventKey": "urw-westfield-ai-lease-data-20261201",
+      "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/",
+      "eventKey": "dsrb-founding-charter-20261130",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "defence_financing",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/"
+        },
+        {
+          "label": "Vláda Lucemburska",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html"
+        }
+      ]
+    },
+    {
+      "title": "LHA | Lufthansa a odbory UFO uzavřely kolektivní mzdovou dohodu pro palubní personál; nucené propouštění vyloučeno do roku 2029.",
+      "publishedAtPrague": "01. 12. 2026, 11:12",
+      "time": "01. 12. 2026, 11:12",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/world-at-work/lufthansa-union-reach-wage-deal-cabin-crew-2026-12-01/",
+      "eventKey": "lha-ufo-cabin-wage-deal-20261201",
       "euRelevant": true,
       "importanceScore": 53,
       "category": "corporate",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/mall-operator-westfield-use-cctv-data-shoppers-drive-growth-2026-12-01/"
+          "url": "https://www.reuters.com/business/world-at-work/lufthansa-union-reach-wage-deal-cabin-crew-2026-12-01/"
         }
       ]
-    },
-    {
-      "title": "MSCI, S&P DJI | Schváleny změny GICS: samostatná kategorie výroby polovodičů na zakázku, AI foundation modelů a solárních komponent v průmyslu. Sektorové indexy MSCI včetně EMU používají GICS; změny MSCI od 1. 3. 2028.",
-      "publishedAtPrague": "30. 11. 2026, 23:39",
-      "source": "S&P Dow Jones Indices / MSCI",
-      "url": "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html",
-      "eventKey": "gics-msci-sp-sector-reclassification-20261130",
-      "importanceScore": 65,
-      "category": "market_structure",
-      "sourceLinks": [
-        {
-          "label": "S&P DJI / MSCI – oznámení",
-          "url": "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html"
-        },
-        {
-          "label": "MSCI EMU",
-          "url": "https://www.msci.com/indexes/index/704852/msci-emu-cyclical-sectors-index"
-        }
-      ],
-      "time": "30. 11. 2026, 23:39",
-      "publicationTimeVerified": true,
-      "euRelevant": true
     }
   ]
 }
