@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "01. 12. 2026 08:02 CET",
+  "updatedAtPrague": "01. 12. 2026 09:03 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 30. 11. 2026.",
   "ndx": {
     "value": 27065.43,
@@ -9,10 +9,10 @@
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "→ beze změny",
+    "trend": "srovnání nedostupné",
     "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 30,46 (30. 11.). US10Y 4,93 % (30. 11.)."
   },
-  "driver": "Société Générale zpřísňuje financování AI datacenter a očekává zpomalení poptávky.",
+  "driver": "Listopadový export čipů Jižní Koreje +264,9 % y/y; poptávka po HBM a AI datacentrech.",
   "news": [
     {
       "title": "Société Générale zpřísňuje podmínky financování AI datacenter; letos poskytla 7,2 mld. EUR vs. 5,2 mld. EUR loni a očekává zpomalení poptávky.",
@@ -31,6 +31,25 @@
         }
       ],
       "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
+      "title": "Čipy | Jižní Korea: listopadový export polovodičů 62,98 mld. USD (+264,9 % y/y); rekordní poptávka po HBM a datacentrech. Celkový export +100,2 % vs. kons. +96,8 %.",
+      "time": "01. 12. 2026, 01:47",
+      "publishedAtPrague": "01. 12. 2026, 01:47",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-double-record-chip-boom-2026-12-01/",
+      "eventKey": "kr-chip-exports-nov-2026",
+      "ndxRelevant": true,
+      "importanceScore": 76,
+      "category": "semiconductors",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-double-record-chip-boom-2026-12-01/"
+        }
+      ],
       "kind": "new"
     },
     {
@@ -270,25 +289,6 @@
       ]
     },
     {
-      "title": "AMZN, WMT, AAPL | Adobe: Cyber Monday do 17:00 ET 8,7 mld. USD (+8,7 % y/y); aktualizovaný odhad celého dne 15,2–15,6 mld. USD, pětidenní období až 48,6 mld. USD.",
-      "publishedAtPrague": "30. 11. 2026, 14:17",
-      "time": "30. 11. 2026, 14:17",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/",
-      "eventKey": "us-cyber-monday-adobe-forecast-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 65,
-      "category": "consumer_demand",
-      "kind": "continuing",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "MSFT, AMZN, GOOGL | Reuters zveřejnil memorandum USA z 23. 11. k CLOUD Act: diplomaté mají do 19. 12. otevřít otázku francouzské SecNumCloud a návrhu EU Cloud and AI Development Act.",
       "time": "30. 11. 2026, 12:03",
       "publishedAtPrague": "30. 11. 2026, 12:03",
@@ -329,6 +329,44 @@
           "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036"
         }
       ]
+    },
+    {
+      "title": "AMZN, WMT, AAPL | Adobe: Cyber Monday do 17:00 ET 8,7 mld. USD (+8,7 % y/y); aktualizovaný odhad celého dne 15,2–15,6 mld. USD, pětidenní období až 48,6 mld. USD.",
+      "publishedAtPrague": "30. 11. 2026, 14:17",
+      "time": "30. 11. 2026, 14:17",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/",
+      "eventKey": "us-cyber-monday-adobe-forecast-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 65,
+      "category": "consumer_demand",
+      "kind": "continuing",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "TSLA | Dánsko: 750 registrací nových vozů v listopadu (+40,5 % y/y).",
+      "time": "01. 12. 2026, 08:16",
+      "publishedAtPrague": "01. 12. 2026, 08:16",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/",
+      "eventKey": "tsla-denmark-registrations-nov-2026",
+      "ndxRelevant": true,
+      "importanceScore": 48,
+      "category": "automotive",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/"
+        }
+      ],
+      "kind": "new"
     },
     {
       "title": "AMZN | AWS rozšiřuje Quick o tabulky, dokumenty a prezentace s AI agenty; nové oborové nástroje pro finance, telekomunikace, automotive a právní služby.",
@@ -391,6 +429,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 09:03 CET",
+      "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). Export polovodičů Jižní Koreje +264,9 % y/y; TSLA registrace Dánsko +40,5 % y/y.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance NDX",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "Reuters – čipy",
+          "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-double-record-chip-boom-2026-12-01/"
+        },
+        {
+          "label": "Reuters – TSLA",
+          "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 08:02 CET",
       "summary": "NDX 27 065,43 b. (+1,27 %, závěr 30. 11.). Société Générale zpřísňuje financování AI datacenter; US10Y 4,93 % (30. 11.).",
@@ -6870,6 +6926,10 @@
     {
       "time": "01. 12. 2026 07:01 CET",
       "ndx": 27065.43
+    },
+    {
+      "time": "01. 12. 2026 09:03 CET",
+      "ndx": 27065.43
     }
   ],
   "sources": [
@@ -8376,6 +8436,14 @@
     {
       "name": "Reuters",
       "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/"
+    },
+    {
+      "name": "Reuters – čipy",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-double-record-chip-boom-2026-12-01/"
+    },
+    {
+      "name": "Reuters – TSLA",
+      "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/"
     }
   ]
 }
