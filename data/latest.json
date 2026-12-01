@@ -1,19 +1,38 @@
 {
-  "updatedAtPrague": "01. 12. 2026 16:04 CET",
+  "updatedAtPrague": "01. 12. 2026 17:03 CET",
   "marketStatus": "Cash NDX: otevřeno; intradenní kotace.",
   "ndx": {
-    "value": 27385.41,
-    "changePercent": 1.18,
+    "value": 27407.31,
+    "changePercent": 1.26,
     "ath": 31361.37,
-    "asOf": "01. 12. 2026, 15:58 CET"
+    "asOf": "01. 12. 2026, 17:03 CET"
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "↗ intradenní oživení; denní indikátory beze změny",
-    "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 30,46 (30. 11.). US10Y 4,93 % (30. 11.)."
+    "trend": "↗ mírné intradenní zlepšení; denní indikátory beze změny",
+    "reason": "MA50 breadth 46,5 % (2026-11-30; StockCurry). RSI14 46,24 (2026-11-30). VXN 30,46 (2026-11-30). US10Y 4,93 % (2026-11-30)."
   },
-  "driver": "Čipový sektor | NVDA +3,24 %, AVGO +3,78 % (15:53 CET).",
+  "driver": "Čipový sektor | NVDA +4,09 % (17:01 CET), AVGO +4,81 % (16:59 CET). NVDA potvrzuje růstové plány.",
   "news": [
+    {
+      "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
+      "time": "01. 12. 2026, 16:19",
+      "publishedAtPrague": "01. 12. 2026, 16:19",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "ai",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
+      "eventKey": "nvda-cfo-growth-export-curbs-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
+        }
+      ]
+    },
     {
       "title": "AMZN | Plán soukromé emise konvertibilních dluhopisů 13 mld. USD se splatností 2030, opce dalších 2 mld. USD. Část výnosu na capped calls, zbytek mj. na splátky dluhu, investice a CAPEX.",
       "time": "01. 12. 2026, 14:52",
@@ -99,6 +118,48 @@
       ]
     },
     {
+      "title": "NDX | Odhad J.P. Morgan: zařazení ANT a vyřazení CRWV v prosincové rekonstituci; očekávaný nákup ANT 12,7 mld. USD, celkový objem rebalancování 83 mld. USD. Rozhodnutí Nasdaq dosud neoznámeno.",
+      "time": "01. 12. 2026, 14:35",
+      "publishedAtPrague": "01. 12. 2026, 14:35",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "index",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/anthropic-seen-joining-nasdaq-100-annual-reshuffle-jp-morgan-says-2026-12-01/",
+      "eventKey": "ndx-reconstitution-jpm-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 73,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/anthropic-seen-joining-nasdaq-100-annual-reshuffle-jp-morgan-says-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "USA | ISM PMI průmyslu listopad 55,4 vs. kons. 55,0 a říjen 55,5; nové objednávky 56,9, ceny 70,2 vs. 75,2.",
+      "time": "01. 12. 2026, 16:00",
+      "publishedAtPrague": "01. 12. 2026, 16:00",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "macro",
+      "source": "ISM / Reuters",
+      "url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/",
+      "eventKey": "us-ism-manufacturing-nov-2026",
+      "ndxRelevant": true,
+      "importanceScore": 70,
+      "sourceLinks": [
+        {
+          "label": "ISM – harmonogram",
+          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "Société Générale zpřísňuje podmínky financování AI datacenter; letos poskytla 7,2 mld. EUR vs. 5,2 mld. EUR loni a očekává zpomalení poptávky.",
       "publishedAtPrague": "01. 12. 2026, 07:08",
       "time": "01. 12. 2026, 07:08",
@@ -175,25 +236,6 @@
       ]
     },
     {
-      "title": "AMZN, MSFT | Podle zdrojů Reuters má EK označit AWS a Azure za gatekeepers podle DMA; rozhodnutí očekáváno v příštích týdnech. Povinnosti zahrnují interoperabilitu a přenositelnost dat.",
-      "time": "30. 11. 2026, 17:43",
-      "publishedAtPrague": "30. 11. 2026, 17:43",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/",
-      "eventKey": "eu-dma-aws-azure-gatekeeper-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 84,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "NVDA | Mluvčí zahraničního výboru Sněmovny potvrdil, že úterní výslech CEO Jensena Huanga před kongresovými výbory proběhne pod přísahou.",
       "time": "30. 11. 2026, 23:16",
       "publishedAtPrague": "30. 11. 2026, 23:16",
@@ -209,6 +251,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/us/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "AMZN, MSFT | Podle zdrojů Reuters má EK označit AWS a Azure za gatekeepers podle DMA; rozhodnutí očekáváno v příštích týdnech. Povinnosti zahrnují interoperabilitu a přenositelnost dat.",
+      "time": "30. 11. 2026, 17:43",
+      "publishedAtPrague": "30. 11. 2026, 17:43",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/",
+      "eventKey": "eu-dma-aws-azure-gatekeeper-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 84,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
         }
       ]
     },
@@ -251,25 +312,6 @@
       ]
     },
     {
-      "title": "USA | Aktiva buffer ETF dosáhla v říjnu rekordních 79 mld. USD dle Morningstar Direct; poptávku po zajištění podporuje koncentrace akcií Big Tech.",
-      "time": "01. 12. 2026, 11:01",
-      "publishedAtPrague": "01. 12. 2026, 11:01",
-      "publicationTimeVerified": true,
-      "kind": "new",
-      "category": "markets",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/",
-      "eventKey": "us-buffer-etf-tech-concentration-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 53,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "AMZN | AWS představil Project C2 pro automatizovanou detekci chyb v kódu. Podle AWS dosud nalezl cca 800 chyb ve 22 open-source projektech; přístup rozšířen na omezenou skupinu uživatelů.",
       "time": "01. 12. 2026, 04:32",
       "publishedAtPrague": "01. 12. 2026, 04:32",
@@ -285,6 +327,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/technology/amazons-aws-unveils-new-software-bugfinder-annual-conference-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "USA | Aktiva buffer ETF dosáhla v říjnu rekordních 79 mld. USD dle Morningstar Direct; poptávku po zajištění podporuje koncentrace akcií Big Tech.",
+      "time": "01. 12. 2026, 11:01",
+      "publishedAtPrague": "01. 12. 2026, 11:01",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "markets",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/",
+      "eventKey": "us-buffer-etf-tech-concentration-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 53,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/"
         }
       ]
     },
@@ -306,25 +367,6 @@
           "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/"
         }
       ]
-    },
-    {
-      "title": "AAPL | Siri AI uzavřela partnerství s vydavateli zpráv včetně AP, BBC a CNN; odpovědi obsahují odkazy na zdroje. Rozšířený přístup k serverovým modelům má být zpoplatněn.",
-      "publishedAtPrague": "30. 11. 2026, 16:38",
-      "time": "30. 11. 2026, 16:38",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/",
-      "eventKey": "aapl-siri-ai-publisher-partnerships-20261130",
-      "importanceScore": 67,
-      "category": "ai_product",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/apple-taps-news-publishers-power-responses-siri-ai-2026-11-30/"
-        }
-      ],
-      "ndxRelevant": true,
-      "kind": "continuing"
     },
     {
       "title": "AVGO, NVDA | Morgan Stanley přesunula preferenci v čipovém sektoru z NVDA na AVGO; cílová cena AVGO 505 USD (odhad analytika).",
@@ -368,16 +410,16 @@
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": 3.24,
-      "impact": "Intradenně 15:53 CET"
+      "changePercent": 4.09,
+      "impact": "Intradenně 17:01 CET"
     },
     {
       "ticker": "AVGO",
-      "changePercent": 3.78,
-      "impact": "Intradenně 15:53 CET"
+      "changePercent": 4.81,
+      "impact": "Intradenně 16:59 CET"
     }
   ],
-  "macro": "JOLTS | říjen 7,739 mil. | září 7,525 mil. | +214 tis.",
+  "macro": "ISM PMI | listopad 55,4 | kons. 55,0 | říjen 55,5 | −0,1 b.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -404,6 +446,24 @@
     "timePrague": "01. 12. 2026 22:30 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 17:03 CET",
+      "summary": "NDX 27 407,31 b. (+1,26 %); NVDA +4,09 %, AVGO +4,81 %. NVDA potvrzuje růstové plány. ISM PMI 55,4 vs. kons. 55,0.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com NDX",
+          "url": "https://www.investing.com/indices/nq-100-components"
+        },
+        {
+          "label": "Reuters NVDA",
+          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
+        },
+        {
+          "label": "Reuters ISM",
+          "url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 16:04 CET",
       "summary": "NDX 27 385,41 b. (+1,18 %; 15:58 CET). JOLTS říjen 7,739 mil. vs. 7,525 mil. v září. NVDA +3,24 %, AVGO +3,78 % (15:53).",
@@ -7031,6 +7091,10 @@
     {
       "time": "01. 12. 2026 16:04 CET",
       "ndx": 27385.41
+    },
+    {
+      "time": "01. 12. 2026 17:03 CET",
+      "ndx": 27407.31
     }
   ],
   "sources": [
@@ -8593,6 +8657,18 @@
     {
       "name": "Marvell IR",
       "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
+    },
+    {
+      "name": "Reuters NVDA",
+      "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
+    },
+    {
+      "name": "Reuters ISM",
+      "url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/"
+    },
+    {
+      "name": "Reuters NDX rebalancing",
+      "url": "https://www.reuters.com/business/anthropic-seen-joining-nasdaq-100-annual-reshuffle-jp-morgan-says-2026-12-01/"
     }
   ]
 }
