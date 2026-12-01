@@ -49,24 +49,6 @@
       ]
     },
     {
-      "title": "SPM | Podle zdrojů Reuters může fúze Saipem a Subsea7 získat souhlas EU po vyřešení soutěžních výhrad v Norsku. EK dosud nerozhodla.",
-      "publishedAtPrague": "01. 12. 2026, 17:29",
-      "time": "01. 12. 2026, 17:29",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/",
-      "eventKey": "saipem-subsea7-eu-antitrust-remedies-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "ECB | Claudia Buch: dopad ropného šoku na bilance bank se může projevit se zpožděním; podle analýzy ECB riziko selhání firem může kulminovat přibližně rok po šoku.",
       "publishedAtPrague": "01. 12. 2026, 15:14",
       "time": "01. 12. 2026, 15:14",
@@ -81,6 +63,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/finance/euro-zone-banks-may-have-yet-see-worst-oil-shock-ecb-says-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "SPM | Podle zdrojů Reuters může fúze Saipem a Subsea7 získat souhlas EU po vyřešení soutěžních výhrad v Norsku. EK dosud nerozhodla.",
+      "publishedAtPrague": "01. 12. 2026, 17:29",
+      "time": "01. 12. 2026, 17:29",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/",
+      "eventKey": "saipem-subsea7-eu-antitrust-remedies-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/"
         }
       ]
     },
@@ -327,24 +327,6 @@
       ]
     },
     {
-      "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
-      "publishedAtPrague": "01. 12. 2026, 10:18",
-      "time": "01. 12. 2026, 10:18",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/",
-      "eventKey": "it-gdp-q3-revision-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "TTE, RWE | Dokončena výměna podílů ve třech německých offshore projektech o celkové kapacitě 5 GW. TTE 60 %, RWE 40 %; investiční rozhodnutí od 2028, první provoz plánován na 2032.",
       "publishedAtPrague": "01. 12. 2026, 08:21",
       "source": "Reuters / MarketScreener",
@@ -387,6 +369,24 @@
         }
       ],
       "euRelevant": true
+    },
+    {
+      "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
+      "publishedAtPrague": "01. 12. 2026, 10:18",
+      "time": "01. 12. 2026, 10:18",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/",
+      "eventKey": "it-gdp-q3-revision-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
+        }
+      ]
     },
     {
       "title": "GRF | Grifols neprodlouží mandát CEO po 31. 3. 2027; výhled FY 2026 potvrzen.",
@@ -523,6 +523,24 @@
       ]
     },
     {
+      "title": "SAS | Norský soutěžní úřad se švédským protějškem prověřuje možnou nezákonnou koordinaci cen SAS a Norwegian Air. Prohledány kanceláře; porušení práva zatím nepotvrzeno.",
+      "publishedAtPrague": "01. 12. 2026, 12:22",
+      "time": "01. 12. 2026, 12:22",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/norway-competition-watchdog-raids-airlines-sas-norwegian-air-2026-12-01/",
+      "eventKey": "sas-norwegian-competition-probe-20261201",
+      "euRelevant": true,
+      "importanceScore": 66,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/norway-competition-watchdog-raids-airlines-sas-norwegian-air-2026-12-01/"
+        }
+      ]
+    },
+    {
       "eventKey": "eu-mss-2ghz-spectrum-council-position-20261201",
       "publishedAtPrague": "01. 12. 2026, 10:35",
       "time": "01. 12. 2026, 10:35",
@@ -621,42 +639,6 @@
       ]
     },
     {
-      "title": "SU, VIE | Schneider Electric a Veolia uzavřely spolupráci v oblasti kapalinového chlazení AI datacenter; pilotní projekty před širším nasazením v roce 2027.",
-      "publishedAtPrague": "01. 12. 2026, 10:00",
-      "source": "Schneider Electric",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html",
-      "eventKey": "schneider-veolia-liquid-cooling-20261201",
-      "importanceScore": 66,
-      "category": "ai_infrastructure",
-      "time": "01. 12. 2026, 10:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Schneider Electric",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html"
-        }
-      ]
-    },
-    {
-      "eventKey": "es-manufacturing-pmi-nov-2026",
-      "publishedAtPrague": "01. 12. 2026, 09:16",
-      "time": "01. 12. 2026, 09:16",
-      "importanceScore": 67,
-      "title": "ES | PMI průmyslu listopad 52,3 vs. říjen 52,2; růst výroby tažen zásobami, nové objednávky jen mírně rostou.",
-      "url": "https://www.reuters.com/markets/europe/spain-manufacturing-pmi-edges-up-november-stockpiling-2026-12-01/",
-      "category": "macro",
-      "source": "Reuters",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/spain-manufacturing-pmi-edges-up-november-stockpiling-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "SPM | Australský ACCC schválil plánovanou fúzi Saipem a Subsea7. Spojení energetických dodavatelů stále čeká na antimonopolní souhlas EU.",
       "publishedAtPrague": "01. 12. 2026, 01:45",
       "time": "01. 12. 2026, 01:45",
@@ -693,6 +675,42 @@
       ]
     },
     {
+      "title": "SU, VIE | Schneider Electric a Veolia uzavřely spolupráci v oblasti kapalinového chlazení AI datacenter; pilotní projekty před širším nasazením v roce 2027.",
+      "publishedAtPrague": "01. 12. 2026, 10:00",
+      "source": "Schneider Electric",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html",
+      "eventKey": "schneider-veolia-liquid-cooling-20261201",
+      "importanceScore": 66,
+      "category": "ai_infrastructure",
+      "time": "01. 12. 2026, 10:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Schneider Electric",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html"
+        }
+      ]
+    },
+    {
+      "eventKey": "es-manufacturing-pmi-nov-2026",
+      "publishedAtPrague": "01. 12. 2026, 09:16",
+      "time": "01. 12. 2026, 09:16",
+      "importanceScore": 67,
+      "title": "ES | PMI průmyslu listopad 52,3 vs. říjen 52,2; růst výroby tažen zásobami, nové objednávky jen mírně rostou.",
+      "url": "https://www.reuters.com/markets/europe/spain-manufacturing-pmi-edges-up-november-stockpiling-2026-12-01/",
+      "category": "macro",
+      "source": "Reuters",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/spain-manufacturing-pmi-edges-up-november-stockpiling-2026-12-01/"
+        }
+      ]
+    },
+    {
       "eventKey": "eu-stoxx600-open-20261201",
       "publishedAtPrague": "01. 12. 2026, 09:30",
       "time": "01. 12. 2026, 09:30",
@@ -711,24 +729,6 @@
         {
           "label": "Reuters (London South East, závěrečná verze)",
           "url": "https://www.lse.co.uk/news/banks-commodity-shares-lift-europes-stoxx-600-inflation-data-in-focus--t2f8m1mhjwplxlp.html"
-        }
-      ]
-    },
-    {
-      "title": "ACKB | Q3 trading update: silný výkon hlavních segmentů a oživení Growth Capital; potvrzen dosavadní výhled FY 2026.",
-      "source": "Ackermans & van Haaren / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html",
-      "eventKey": "ackb-q3-trading-update-20261201",
-      "importanceScore": 69,
-      "category": "earnings",
-      "publishedAtPrague": "01. 12. 2026, 07:00",
-      "time": "01. 12. 2026, 07:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Ackermans & van Haaren / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html"
         }
       ]
     },
@@ -755,20 +755,20 @@
       ]
     },
     {
-      "title": "AI | Air Liquide dokončila akvizici brazilské Lumiar Healthcare (cca 650 zaměstnanců) po bezpodmínečném souhlasu CADE; rozšíření domácí zdravotní péče v Brazílii a Uruguayi.",
-      "time": "01. 12. 2026, 08:45",
-      "source": "Air Liquide IR",
-      "url": "https://www.airliquide.com/group/press-releases-news/2026-12-01/air-liquide-completes-acquisition-lumiar-major-player-healthcare-brazil",
-      "eventKey": "airliquide-lumiar-closing-20261201",
-      "importanceScore": 64,
-      "category": "corporate",
-      "publishedAtPrague": "01. 12. 2026, 08:45",
+      "title": "ACKB | Q3 trading update: silný výkon hlavních segmentů a oživení Growth Capital; potvrzen dosavadní výhled FY 2026.",
+      "source": "Ackermans & van Haaren / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html",
+      "eventKey": "ackb-q3-trading-update-20261201",
+      "importanceScore": 69,
+      "category": "earnings",
+      "publishedAtPrague": "01. 12. 2026, 07:00",
+      "time": "01. 12. 2026, 07:00",
       "publicationTimeVerified": true,
       "euRelevant": true,
       "sourceLinks": [
         {
-          "label": "Air Liquide IR",
-          "url": "https://www.airliquide.com/group/press-releases-news/2026-12-01/air-liquide-completes-acquisition-lumiar-major-player-healthcare-brazil"
+          "label": "Ackermans & van Haaren / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html"
         }
       ]
     }
