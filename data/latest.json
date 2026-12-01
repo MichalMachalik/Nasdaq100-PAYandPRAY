@@ -1,38 +1,19 @@
 {
-  "updatedAtPrague": "01. 12. 2026 19:03 CET",
+  "updatedAtPrague": "01. 12. 2026 19:58 CET",
   "marketStatus": "Cash NDX: otevřeno; intradenní kotace.",
   "ndx": {
-    "value": 27441.16,
-    "changePercent": 1.39,
+    "value": 27444.48,
+    "changePercent": 1.4,
     "ath": 31361.37,
-    "asOf": "01. 12. 2026, 18:44 CET"
+    "asOf": "01. 12. 2026, 19:47 CET"
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "↗ intradenní posílení NDX a AVGO; NVDA mírně slabší",
+    "trend": "→ NDX téměř beze změny; NVDA slabší, AVGO silnější",
     "reason": "MA50 breadth 46,5 % (2026-11-30; StockCurry). RSI14 46,24 (2026-11-30). VXN 30,46 (2026-11-30). US10Y 4,93 % (2026-11-30)."
   },
-  "driver": "Polovodiče | NVDA +2,97 %, AVGO +5,91 % (18:38 CET). AWS představila Trainium3SR a model Ergo.",
+  "driver": "Polovodiče | NVDA +2,73 %, AVGO +5,99 % (19:31 CET). BlackRock zvýšil alokaci amerických akcií na overweight.",
   "news": [
-    {
-      "title": "AMZN | AWS představila otevřený model Ergo a inference čip Trainium3SR. Trainium4 plánován na H2 2027; dle AWS 10× výpočetní výkon Trainium3.",
-      "time": "01. 12. 2026, 18:48",
-      "publishedAtPrague": "01. 12. 2026, 18:48",
-      "publicationTimeVerified": true,
-      "kind": "new",
-      "category": "ai",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/",
-      "eventKey": "amzn-aws-ergo-trainium3sr-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 82,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
-        }
-      ]
-    },
     {
       "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
       "time": "01. 12. 2026, 16:19",
@@ -49,6 +30,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "AMZN | AWS představila otevřený model Ergo a inference čip Trainium3SR. Trainium4 plánován na H2 2027; dle AWS 10× výpočetní výkon Trainium3.",
+      "time": "01. 12. 2026, 18:48",
+      "publishedAtPrague": "01. 12. 2026, 18:48",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/",
+      "eventKey": "amzn-aws-ergo-trainium3sr-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 82,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
         }
       ]
     },
@@ -202,7 +202,7 @@
       "time": "01. 12. 2026, 18:40",
       "publishedAtPrague": "01. 12. 2026, 18:40",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/media-telecom/google-seeks-shorter-lead-times-infrastructure-buildout-2026-12-01/",
@@ -213,6 +213,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/media-telecom/google-seeks-shorter-lead-times-infrastructure-buildout-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "BlackRock Investment Institute | Výhled 2027: americké akcie zvýšeny z neutral na overweight po listopadové korekci technologií; očekává širší růst zisků díky adopci AI.",
+      "time": "01. 12. 2026, 14:29",
+      "publishedAtPrague": "01. 12. 2026, 14:29",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "markets",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/blackrock-investment-institute-upgrades-us-stocks-2027-2026-12-01/",
+      "eventKey": "blackrock-us-equities-overweight-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 65,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/blackrock-investment-institute-upgrades-us-stocks-2027-2026-12-01/"
         }
       ]
     },
@@ -236,25 +255,6 @@
       "kind": "continuing"
     },
     {
-      "title": "NVDA, SPCX | Představen Kyber Galaxy pro orbitální datacentra; rack Vera Rubin NVL72 přepracován na cca 500 kg, start plánován na 2027.",
-      "time": "01. 12. 2026, 11:03",
-      "publishedAtPrague": "01. 12. 2026, 11:03",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/",
-      "eventKey": "nvda-spcx-kyber-galaxy-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 65,
-      "kind": "continuing",
-      "category": "ai_infrastructure",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "Čipy | Jižní Korea: listopadový export polovodičů 62,98 mld. USD (+264,9 % y/y); rekordní poptávka po HBM a datacentrech. Celkový export +100,2 % vs. kons. +96,8 %.",
       "time": "01. 12. 2026, 01:47",
       "publishedAtPrague": "01. 12. 2026, 01:47",
@@ -272,6 +272,25 @@
         }
       ],
       "kind": "continuing"
+    },
+    {
+      "title": "NVDA, SPCX | Představen Kyber Galaxy pro orbitální datacentra; rack Vera Rubin NVL72 přepracován na cca 500 kg, start plánován na 2027.",
+      "time": "01. 12. 2026, 11:03",
+      "publishedAtPrague": "01. 12. 2026, 11:03",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/",
+      "eventKey": "nvda-spcx-kyber-galaxy-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 65,
+      "kind": "continuing",
+      "category": "ai_infrastructure",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/"
+        }
+      ]
     },
     {
       "title": "SPCX | Podle Reuters s odkazem na Bloomberg počítá žádost o povolení texaského AI datacentra s palivovými články Bloom Energy o výkonu cca 4,3 GW. Potvrzená objednávka nezveřejněna.",
@@ -369,25 +388,6 @@
       ]
     },
     {
-      "title": "AVGO, NVDA | Morgan Stanley přesunula preferenci v čipovém sektoru z NVDA na AVGO; cílová cena AVGO 505 USD (odhad analytika).",
-      "publishedAtPrague": "30. 11. 2026, 19:05",
-      "source": "MarketWatch / Dow Jones",
-      "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036",
-      "eventKey": "avgo-morgan-stanley-top-pick-20261130",
-      "importanceScore": 60,
-      "category": "analyst",
-      "time": "30. 11. 2026, 19:05",
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "sourceLinks": [
-        {
-          "label": "MarketWatch / Dow Jones",
-          "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036"
-        }
-      ]
-    },
-    {
       "title": "TSLA | Dánsko: 750 registrací nových vozů v listopadu (+40,5 % y/y).",
       "time": "01. 12. 2026, 08:16",
       "publishedAtPrague": "01. 12. 2026, 08:16",
@@ -410,13 +410,13 @@
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": 2.97,
-      "impact": "Intradenně 18:38 CET"
+      "changePercent": 2.73,
+      "impact": "Intradenně 19:31 CET"
     },
     {
       "ticker": "AVGO",
-      "changePercent": 5.91,
-      "impact": "Intradenně 18:38 CET"
+      "changePercent": 5.99,
+      "impact": "Intradenně 19:31 CET"
     }
   ],
   "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
@@ -446,6 +446,24 @@
     "timePrague": "01. 12. 2026 22:30 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 19:58 CET",
+      "summary": "NDX 27 444,48 b. (+1,40 %; 19:47 CET); NVDA +2,73 %, AVGO +5,99 %. BlackRock zvýšil doporučenou alokaci USA na overweight.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Investing.com komponenty",
+          "url": "https://www.investing.com/indices/nq-100-components"
+        },
+        {
+          "label": "Reuters BlackRock",
+          "url": "https://www.reuters.com/business/blackrock-investment-institute-upgrades-us-stocks-2027-2026-12-01/"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 19:03 CET",
       "summary": "NDX 27 441,16 b. (+1,39 %; 18:44 CET); NVDA +2,97 %, AVGO +5,91 %. AWS představila Ergo a Trainium3SR.",
@@ -7139,9 +7157,17 @@
     {
       "time": "01. 12. 2026 19:03 CET",
       "ndx": 27441.16
+    },
+    {
+      "time": "01. 12. 2026 19:58 CET",
+      "ndx": 27444.48
     }
   ],
   "sources": [
+    {
+      "name": "Reuters BlackRock",
+      "url": "https://www.reuters.com/business/blackrock-investment-institute-upgrades-us-stocks-2027-2026-12-01/"
+    },
     {
       "name": "Reuters Google",
       "url": "https://www.reuters.com/business/media-telecom/google-seeks-shorter-lead-times-infrastructure-buildout-2026-12-01/"
