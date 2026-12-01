@@ -5,6 +5,24 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "title": "SPM | Australský ACCC schválil plánovanou fúzi Saipem a Subsea7. Spojení energetických dodavatelů stále čeká na antimonopolní souhlas EU.",
+      "publishedAtPrague": "01. 12. 2026, 01:45",
+      "time": "01. 12. 2026, 01:45",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/",
+      "eventKey": "saipem-subsea7-accc-merger-approval-20261201",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "IT, ECB | Nezávazné stanovisko k rozpočtu 2027: zvýšení IRES bank o 3 p. b. může podle ECB oslabit kapitál a omezit úvěry. Plánované dodatečné příjmy z finančního sektoru 5,9 mld. EUR v roce 2027, 12 mld. EUR do 2029.",
       "publishedAtPrague": "30. 11. 2026, 19:21",
       "source": "Il Sole 24 Ore Radiocor / Borsa Italiana",
@@ -773,28 +791,6 @@
           "url": "https://in.marketscreener.com/news/meta-makes-it-easier-to-report-illegal-content-avoids-eu-tech-fine-ce7851dedc89f121"
         }
       ]
-    },
-    {
-      "title": "MTX | Potvrzen výhled 2030: tržby 13–14 mld. EUR, upr. EBIT marže 14,5–15,5 %, FCF 1,3–1,5 mld. EUR. Cíl dividendového payout 40 % vs. 20 % za 2025; FCF 2026 550–600 mil. EUR.",
-      "publishedAtPrague": "30. 11. 2026, 11:02",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/mtu-signals-higher-shareholder-returns-gtf-cash-burden-nears-end-2026-11-30/",
-      "eventKey": "mtu-capital-markets-day-20261130",
-      "importanceScore": 71,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/mtu-signals-higher-shareholder-returns-gtf-cash-burden-nears-end-2026-11-30/"
-        },
-        {
-          "label": "MTU IR",
-          "url": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-capital-markets-day-future-engine-generations-drive-growth-to-2030-and-beyond/"
-        }
-      ],
-      "time": "30. 11. 2026, 11:02",
-      "publicationTimeVerified": true,
-      "euRelevant": true
     }
   ]
 }
