@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "01. 12. 2026 14:04 CET",
+  "updatedAtPrague": "01. 12. 2026 15:03 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 30. 11. 2026.",
   "ndx": {
     "value": 27065.43,
@@ -12,8 +12,27 @@
     "trend": "→ beze změny denních indikátorů; cash uzavřen",
     "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 30,46 (30. 11.). US10Y 4,93 % (30. 11.)."
   },
-  "driver": "NVDA, CBRS | Víceletá spolupráce na AI inference: GB300 NVL72 pro prefill, Cerebras CS-3 pro decode; v roce 2027 Vera Rubin a CS-4/5. Nasazování u zákazníků zahájeno.",
+  "driver": "AMZN | Plán soukromé emise konvertibilních dluhopisů 13 mld. USD se splatností 2030, opce dalších 2 mld. USD. Část výnosu na capped calls, zbytek mj. na splátky dluhu, investice a CAPEX.",
   "news": [
+    {
+      "title": "AMZN | Plán soukromé emise konvertibilních dluhopisů 13 mld. USD se splatností 2030, opce dalších 2 mld. USD. Část výnosu na capped calls, zbytek mj. na splátky dluhu, investice a CAPEX.",
+      "time": "01. 12. 2026, 14:52",
+      "publishedAtPrague": "01. 12. 2026, 14:52",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "financing",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/amazon-aims-raise-13-billion-through-convertible-bonds-sale-2026-12-01/",
+      "eventKey": "amzn-convertible-notes-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 79,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/amazon-aims-raise-13-billion-through-convertible-bonds-sale-2026-12-01/"
+        }
+      ]
+    },
     {
       "title": "NVDA | Reuters: interní evidence Megaspeed zahrnuje 110 transakcí a smluvních schválení za 13,3 mld. USD (2024–2025); nejde o potvrzené tržby. Nvidia spolupracuje s kongresovým vyšetřováním.",
       "time": "01. 12. 2026, 09:11",
@@ -114,25 +133,6 @@
       "kind": "continuing"
     },
     {
-      "title": "AMZN, MSFT | Podle zdrojů Reuters má EK označit AWS a Azure za gatekeepers podle DMA; rozhodnutí očekáváno v příštích týdnech. Povinnosti zahrnují interoperabilitu a přenositelnost dat.",
-      "time": "30. 11. 2026, 17:43",
-      "publishedAtPrague": "30. 11. 2026, 17:43",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/",
-      "eventKey": "eu-dma-aws-azure-gatekeeper-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 84,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "SPCX | Podle Reuters s odkazem na Bloomberg počítá žádost o povolení texaského AI datacentra s palivovými články Bloom Energy o výkonu cca 4,3 GW. Potvrzená objednávka nezveřejněna.",
       "time": "30. 11. 2026, 23:32",
       "publishedAtPrague": "30. 11. 2026, 23:32",
@@ -148,6 +148,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "AMZN, MSFT | Podle zdrojů Reuters má EK označit AWS a Azure za gatekeepers podle DMA; rozhodnutí očekáváno v příštích týdnech. Povinnosti zahrnují interoperabilitu a přenositelnost dat.",
+      "time": "30. 11. 2026, 17:43",
+      "publishedAtPrague": "30. 11. 2026, 17:43",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/",
+      "eventKey": "eu-dma-aws-azure-gatekeeper-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 84,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
         }
       ]
     },
@@ -247,25 +266,21 @@
       ]
     },
     {
-      "title": "AMZN, GOOGL | Anthropic posunula pretraining dalšího AI modelu nejméně o šest týdnů na leden 2027 a zavádí 14denní odstup před použitím nového modelu k vývoji nástupce. Amazon a Alphabet jsou investory.",
-      "time": "30. 11. 2026, 14:57",
-      "publishedAtPrague": "30. 11. 2026, 14:57",
+      "title": "SPCX | Podle Reuters s odkazem na Bloomberg SpaceX vyřazena ze softwarové části soutěže Golden Dome; nadále se účastní hardwarové části. Hodnota dotčených zakázek nezveřejněna.",
+      "time": "30. 11. 2026, 22:34",
+      "publishedAtPrague": "30. 11. 2026, 22:34",
       "publicationTimeVerified": true,
       "kind": "continuing",
-      "category": "ai",
+      "category": "contracts",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/",
-      "eventKey": "anthropic-frontier-model-safety-delay-20261130",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/",
+      "eventKey": "spcx-golden-dome-software-competition-20261130",
       "ndxRelevant": true,
-      "importanceScore": 73,
+      "importanceScore": 65,
       "sourceLinks": [
         {
-          "label": "Reuters – oznámení",
-          "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
-        },
-        {
-          "label": "Reuters – investice",
-          "url": "https://www.reuters.com/business/google-plans-invest-up-40-billion-anthropic-bloomberg-news-reports-2026-04-24/"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/"
         }
       ]
     },
@@ -289,25 +304,6 @@
       ]
     },
     {
-      "title": "SPCX | Podle Reuters s odkazem na Bloomberg SpaceX vyřazena ze softwarové části soutěže Golden Dome; nadále se účastní hardwarové části. Hodnota dotčených zakázek nezveřejněna.",
-      "time": "30. 11. 2026, 22:34",
-      "publishedAtPrague": "30. 11. 2026, 22:34",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "contracts",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/",
-      "eventKey": "spcx-golden-dome-software-competition-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 65,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "AAPL | Siri AI uzavřela partnerství s vydavateli zpráv včetně AP, BBC a CNN; odpovědi obsahují odkazy na zdroje. Rozšířený přístup k serverovým modelům má být zpoplatněn.",
       "publishedAtPrague": "30. 11. 2026, 16:38",
       "time": "30. 11. 2026, 16:38",
@@ -325,25 +321,6 @@
       ],
       "ndxRelevant": true,
       "kind": "continuing"
-    },
-    {
-      "title": "AMZN, WMT, AAPL | Adobe: Cyber Monday do 17:00 ET 8,7 mld. USD (+8,7 % y/y); aktualizovaný odhad celého dne 15,2–15,6 mld. USD, pětidenní období až 48,6 mld. USD.",
-      "publishedAtPrague": "30. 11. 2026, 14:17",
-      "time": "30. 11. 2026, 14:17",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/",
-      "eventKey": "us-cyber-monday-adobe-forecast-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 65,
-      "category": "consumer_demand",
-      "kind": "continuing",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/"
-        }
-      ]
     },
     {
       "title": "AVGO, NVDA | Morgan Stanley přesunula preferenci v čipovém sektoru z NVDA na AVGO; cílová cena AVGO 505 USD (odhad analytika).",
@@ -387,8 +364,13 @@
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": 4.5,
-      "impact": "Premarket dle Reuters, 13:27 CET (čas článku)"
+      "changePercent": 3.2,
+      "impact": "Premarket dle Reuters (1. 12.)"
+    },
+    {
+      "ticker": "AMZN",
+      "changePercent": -1,
+      "impact": "Premarket dle Reuters (1. 12.)"
     }
   ],
   "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
@@ -418,6 +400,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 15:03 CET",
+      "summary": "NDX 27 065,43 b. (+1,27 %, závěr 30. 11.). AMZN plánuje konvertibilní emisi 13 mld. USD a opci dalších 2 mld. USD.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance NDX",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "Reuters AMZN",
+          "url": "https://www.reuters.com/legal/transactional/amazon-aims-raise-13-billion-through-convertible-bonds-sale-2026-12-01/"
+        },
+        {
+          "label": "Reuters premarket",
+          "url": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 14:04 CET",
       "summary": "NDX 27 065,43 b. (+1,27 %, závěr 30. 11.). NVDA a Cerebras oznámily víceletou spolupráci v AI inference.",
@@ -7008,6 +7008,14 @@
     }
   ],
   "sources": [
+    {
+      "name": "Reuters premarket",
+      "url": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/"
+    },
+    {
+      "name": "Reuters AMZN",
+      "url": "https://www.reuters.com/legal/transactional/amazon-aims-raise-13-billion-through-convertible-bonds-sale-2026-12-01/"
+    },
     {
       "name": "Reuters – Fed a AI",
       "url": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-12-01/"
