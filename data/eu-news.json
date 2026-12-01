@@ -45,6 +45,28 @@
       "euRelevant": true
     },
     {
+      "title": "ČR | HDP Q3 zpřesněn na +1,7 % y/y a +0,6 % q/q vs. předb. +1,6 % a +0,5 %. Zaměstnanost +1,4 % y/y.",
+      "publishedAtPrague": "01. 12. 2026, 09:00",
+      "time": "01. 12. 2026, 09:00",
+      "publicationTimeVerified": true,
+      "source": "ČSÚ",
+      "url": "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026",
+      "eventKey": "cz-gdp-q3-revision-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "ČSÚ – HDP Q3",
+          "url": "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026"
+        },
+        {
+          "label": "ČSÚ – čas publikace",
+          "url": "https://csu.gov.cz/poskytovani_rychlych_informaci"
+        }
+      ]
+    },
+    {
       "title": "SPM | Australský ACCC schválil plánovanou fúzi Saipem a Subsea7. Spojení energetických dodavatelů stále čeká na antimonopolní souhlas EU.",
       "publishedAtPrague": "01. 12. 2026, 01:45",
       "time": "01. 12. 2026, 01:45",
@@ -507,24 +529,6 @@
       ]
     },
     {
-      "title": "IT | Federacciai: řada oceláren plánuje prodloužit odstávky výroby od začátku prosince až do 15. 1. kvůli vysokým cenám elektřiny a plynu; jednotlivé firmy neuvedeny.",
-      "publishedAtPrague": "30. 11. 2026, 14:39",
-      "time": "30. 11. 2026, 14:39",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/",
-      "eventKey": "it-steelmakers-energy-shutdown-20261130",
-      "euRelevant": true,
-      "importanceScore": 75,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "VIG | Výhled EBT 2027: 1,50–1,55 mld. EUR včetně Nürnberger. Cíle 2028 zvýšeny: hrubé pojistné ≥24 mld. EUR, EBT ≥1,75 mld. EUR, combined ratio ≤91 %. Akcie ve Vídni +9,79 % (závěr 30. 11.).",
       "publishedAtPrague": "30. 11. 2026, 14:32",
       "time": "30. 11. 2026, 14:32",
@@ -605,6 +609,24 @@
       ]
     },
     {
+      "title": "IT | Federacciai: řada oceláren plánuje prodloužit odstávky výroby od začátku prosince až do 15. 1. kvůli vysokým cenám elektřiny a plynu; jednotlivé firmy neuvedeny.",
+      "publishedAtPrague": "30. 11. 2026, 14:39",
+      "time": "30. 11. 2026, 14:39",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/",
+      "eventKey": "it-steelmakers-energy-shutdown-20261130",
+      "euRelevant": true,
+      "importanceScore": 75,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "IT | HICP listopad +5,6 % y/y vs. kons. +5,6 % a říjen +5,6 %; −0,3 % m/m. Jádrový HICP +1,8 % y/y vs. +2,0 %.",
       "publishedAtPrague": "30. 11. 2026, 11:28",
       "source": "Reuters",
@@ -641,24 +663,6 @@
         {
           "label": "Reuters / Euronext",
           "url": "https://live.euronext.com/en/financial-news/eu-use-every-tool-available-stop-italy-interfering-bank-mergers"
-        }
-      ]
-    },
-    {
-      "title": "DE | Maloobchod říjen +0,5 % m/m vs. kons. +1,5 % a září −1,8 %. Nepotravinářské zboží +1,2 %, potraviny −0,4 %.",
-      "publishedAtPrague": "30. 11. 2026, 09:47",
-      "time": "30. 11. 2026, 09:47",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/german-retail-sales-rise-less-than-expected-october-2026-11-30/",
-      "eventKey": "de-retail-sales-october-2026",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/german-retail-sales-rise-less-than-expected-october-2026-11-30/"
         }
       ]
     },
@@ -717,6 +721,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/siemens-energy-lands-15-billion-saudi-power-grid-deal-expand-local-factory-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "DE | Maloobchod říjen +0,5 % m/m vs. kons. +1,5 % a září −1,8 %. Nepotravinářské zboží +1,2 %, potraviny −0,4 %.",
+      "publishedAtPrague": "30. 11. 2026, 09:47",
+      "time": "30. 11. 2026, 09:47",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/german-retail-sales-rise-less-than-expected-october-2026-11-30/",
+      "eventKey": "de-retail-sales-october-2026",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/german-retail-sales-rise-less-than-expected-october-2026-11-30/"
         }
       ]
     },
@@ -783,24 +805,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "NBIS | Nvidia uvádí přes 200 MW nasmlouvané kapacity Nebius v Izraeli; nasazení desítek tisíc GPU. Celý izraelský program partnerů má do 2030 přesáhnout 200 tis. GPU.",
-      "publishedAtPrague": "30. 11. 2026, 18:01",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
-      "eventKey": "nbis-israel-ai-capacity-20261130",
-      "importanceScore": 65,
-      "category": "corporate",
-      "time": "30. 11. 2026, 18:01",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
         }
       ]
     }
