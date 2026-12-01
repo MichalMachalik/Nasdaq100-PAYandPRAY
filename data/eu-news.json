@@ -107,6 +107,24 @@
       ]
     },
     {
+      "title": "NL | VodafoneZiggo dokončila prodej aktiv mobilních věží za 669 mil. EUR; výnos má snížit zadlužení před plánovaným uvedením Ziggo Group na burzu v Q2 2027.",
+      "publishedAtPrague": "01. 12. 2026, 13:00",
+      "time": "01. 12. 2026, 13:00",
+      "publicationTimeVerified": true,
+      "source": "Liberty Global IR",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412746/34554/en/liberty-global-completes-669-million-sale-of-vodafoneziggo-tower-assets.html",
+      "eventKey": "vodafoneziggo-tower-assets-sale-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Liberty Global IR",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412746/34554/en/liberty-global-completes-669-million-sale-of-vodafoneziggo-tower-assets.html"
+        }
+      ]
+    },
+    {
       "title": "DE | PMI průmyslu listopad 55,1 vs. říjen 54,2; maximum od března 2022. Zaměstnanost v průmyslu poprvé roste od poloviny 2023.",
       "publishedAtPrague": "01. 12. 2026, 09:59",
       "time": "01. 12. 2026, 09:59",
@@ -241,24 +259,6 @@
       ]
     },
     {
-      "title": "EU–IN | EK řeší celní klasifikaci před podpisem FTA 16. 12.; plánované snížení cel na lihoviny ze 150 % na 75 %, riziko vyšší sazby u nebalených koncentrátů podle zkušeností UK–IN. Bez finálního řešení.",
-      "publishedAtPrague": "01. 12. 2026, 10:44",
-      "time": "01. 12. 2026, 10:44",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/",
-      "eventKey": "eu-india-fta-customs-spirits-20261201",
-      "euRelevant": true,
-      "importanceScore": 70,
-      "category": "trade",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "ČR | HDP Q3 zpřesněn na +1,7 % y/y a +0,6 % q/q vs. předb. +1,6 % a +0,5 %. Zaměstnanost +1,4 % y/y.",
       "publishedAtPrague": "01. 12. 2026, 09:00",
       "time": "01. 12. 2026, 09:00",
@@ -321,20 +321,20 @@
       ]
     },
     {
-      "title": "IT | PMI průmyslu listopad 50,6 vs. kons. 49,8 a říjen 49,4; vstupní i výstupní ceny rostou nejrychleji za pět měsíců.",
-      "publishedAtPrague": "01. 12. 2026, 09:48",
-      "time": "01. 12. 2026, 09:48",
+      "title": "EU–IN | EK řeší celní klasifikaci před podpisem FTA 16. 12.; plánované snížení cel na lihoviny ze 150 % na 75 %, riziko vyšší sazby u nebalených koncentrátů podle zkušeností UK–IN. Bez finálního řešení.",
+      "publishedAtPrague": "01. 12. 2026, 10:44",
+      "time": "01. 12. 2026, 10:44",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/",
-      "eventKey": "it-manufacturing-pmi-nov-2026",
+      "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/",
+      "eventKey": "eu-india-fta-customs-spirits-20261201",
       "euRelevant": true,
       "importanceScore": 70,
-      "category": "macro",
+      "category": "trade",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/"
+          "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/"
         }
       ]
     },
@@ -357,6 +357,24 @@
         {
           "label": "Euronext – čas oznámení",
           "url": "https://live.euronext.com/en/listview/company-press-releases-by-mkt"
+        }
+      ]
+    },
+    {
+      "title": "IT | PMI průmyslu listopad 50,6 vs. kons. 49,8 a říjen 49,4; vstupní i výstupní ceny rostou nejrychleji za pět měsíců.",
+      "publishedAtPrague": "01. 12. 2026, 09:48",
+      "time": "01. 12. 2026, 09:48",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/",
+      "eventKey": "it-manufacturing-pmi-nov-2026",
+      "euRelevant": true,
+      "importanceScore": 70,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/"
         }
       ]
     },
@@ -643,6 +661,24 @@
       ]
     },
     {
+      "title": "R3NK | S&P zvýšila dlouhodobý rating RENK z BB na BB+ se stabilním výhledem; objem objednávek za 9M cca 1,7 mld. EUR (+34 % y/y), backlog 7,6 mld. EUR.",
+      "publishedAtPrague": "01. 12. 2026, 07:59",
+      "time": "01. 12. 2026, 07:59",
+      "publicationTimeVerified": true,
+      "source": "RENK IR",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412603/0/en/s-p-global-ratings-upgrades-renk-group-ag-to-bb-with-a-stable-outlook.html",
+      "eventKey": "renk-sp-rating-upgrade-20261201",
+      "euRelevant": true,
+      "importanceScore": 63,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "RENK IR",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412603/0/en/s-p-global-ratings-upgrades-renk-group-ag-to-bb-with-a-stable-outlook.html"
+        }
+      ]
+    },
+    {
       "title": "IBE | Scottish Power předložila Ofgem plán investic do sítí za 10,4 mld. GBP v letech 2028–2033; cílem je navýšení kapacity pro nové přípojky o více než 40 %. Rozhodnutí regulátora očekáváno v roce 2027.",
       "publishedAtPrague": "30. 11. 2026, 22:14",
       "time": "30. 11. 2026, 22:14",
@@ -657,24 +693,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/iberdrolas-scottish-power-submits-104-billion-grid-upgrade-plan-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "URW | Zavádí analytiku návštěvnosti obchodních center pro vyjednávání nájmů; dle CEO první využití platformy přispělo letos k růstu nájmů o 14 %. Nasazení začíná v Evropě.",
-      "publishedAtPrague": "01. 12. 2026, 10:43",
-      "time": "01. 12. 2026, 10:43",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/mall-operator-westfield-use-cctv-data-shoppers-drive-growth-2026-12-01/",
-      "eventKey": "urw-mall-data-rollout-20261201",
-      "euRelevant": true,
-      "importanceScore": 57,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/mall-operator-westfield-use-cctv-data-shoppers-drive-growth-2026-12-01/"
         }
       ]
     },
@@ -719,6 +737,24 @@
       ]
     },
     {
+      "title": "URW | Zavádí analytiku návštěvnosti obchodních center pro vyjednávání nájmů; dle CEO první využití platformy přispělo letos k růstu nájmů o 14 %. Nasazení začíná v Evropě.",
+      "publishedAtPrague": "01. 12. 2026, 10:43",
+      "time": "01. 12. 2026, 10:43",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/mall-operator-westfield-use-cctv-data-shoppers-drive-growth-2026-12-01/",
+      "eventKey": "urw-mall-data-rollout-20261201",
+      "euRelevant": true,
+      "importanceScore": 57,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/mall-operator-westfield-use-cctv-data-shoppers-drive-growth-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "EU | EK ukončila antimonopolní šetření Tohatsu po úpravě smluv a odstranění překážek pasivního prodeje distributorů v EHP do výhradních území.",
       "publishedAtPrague": "01. 12. 2026, 12:18",
       "time": "01. 12. 2026, 12:18",
@@ -733,42 +769,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/eu-antitrust-regulators-scrap-tohatsu-probe-after-changes-sales-practices-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "ECB | Lagarde: TPI je určen pro narušení fungování trhu, nikoli financování konkrétního státu; platí schválené podmínky způsobilosti. Francie je nesplňuje v plném rozsahu.",
-      "publishedAtPrague": "30. 11. 2026, 17:18",
-      "time": "30. 11. 2026, 17:18",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/lagarde-pushes-back-idea-helping-france-with-bond-scheme-2026-11-30/",
-      "eventKey": "ecb-lagarde-france-tpi-20261130",
-      "euRelevant": true,
-      "importanceScore": 80,
-      "category": "monetary_policy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/lagarde-pushes-back-idea-helping-france-with-bond-scheme-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "STM | Dohoda o investicích v Itálii cca 9,7 mld. EUR do 2034 a nejméně 2 500 pracovních místech; Catania 5,1 mld. EUR. Čeká na schválení zaměstnanci.",
-      "publishedAtPrague": "30. 11. 2026, 17:11",
-      "time": "30. 11. 2026, 17:11",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/stmicro-invest-97-billion-italy-by-2034-industry-ministry-says-2026-11-30/",
-      "eventKey": "stm-italy-investment-plan-20261130",
-      "euRelevant": true,
-      "importanceScore": 80,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/stmicro-invest-97-billion-italy-by-2034-industry-ministry-says-2026-11-30/"
         }
       ]
     }
