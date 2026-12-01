@@ -7,98 +7,98 @@
     "currencies": "https://tradingeconomics.com/currencies"
   },
   "timestampKind": "retrieval timestamp is separate from trading day",
-  "fetchedAtUtc": "2026-12-01T06:04:45.971706Z",
-  "fetchedAtPrague": "01. 12. 2026 07:04",
+  "fetchedAtUtc": "2026-12-01T07:04:10.421401Z",
+  "fetchedAtPrague": "01. 12. 2026 08:04",
   "quotes": [
     {
       "id": "WTI",
       "unit": "USD/bbl",
-      "price": 83.924,
-      "changePercent": 1.85,
+      "price": 83.906,
+      "changePercent": 1.83,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/commodity/crude-oil",
-      "fetchedAtUtc": "2026-12-01T06:04:45.971706Z"
+      "fetchedAtUtc": "2026-12-01T07:04:10.421401Z"
     },
     {
       "id": "Brent",
       "unit": "USD/bbl",
-      "price": 92.154,
-      "changePercent": 1.9,
+      "price": 92.036,
+      "changePercent": 1.76,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/commodity/brent-crude-oil",
-      "fetchedAtUtc": "2026-12-01T06:04:45.971706Z"
+      "fetchedAtUtc": "2026-12-01T07:04:10.421401Z"
     },
     {
       "id": "Natural Gas",
       "unit": "USD/MMBtu",
-      "price": 3.4238,
-      "changePercent": 1.21,
+      "price": 3.4345,
+      "changePercent": 1.52,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/commodity/natural-gas",
-      "fetchedAtUtc": "2026-12-01T06:04:45.971706Z"
+      "fetchedAtUtc": "2026-12-01T07:04:10.421401Z"
     },
     {
       "id": "Gasoline",
       "unit": "USD/gal",
-      "price": 2.4639,
-      "changePercent": 1.93,
+      "price": 2.469,
+      "changePercent": 2.14,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/commodity/gasoline",
-      "fetchedAtUtc": "2026-12-01T06:04:45.971706Z"
+      "fetchedAtUtc": "2026-12-01T07:04:10.421401Z"
     },
     {
       "id": "EU Gas",
       "unit": "EUR/MWh",
-      "price": 85.43,
-      "changePercent": -0.47,
+      "price": 85.61,
+      "changePercent": -0.26,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/commodity/eu-natural-gas",
-      "fetchedAtUtc": "2026-12-01T06:04:45.971706Z"
+      "fetchedAtUtc": "2026-12-01T07:04:10.421401Z"
     },
     {
       "id": "Gold",
       "unit": "USD/oz",
-      "price": 3624.18,
-      "changePercent": -0.08,
+      "price": 3648.29,
+      "changePercent": 0.59,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/commodity/gold",
-      "fetchedAtUtc": "2026-12-01T06:04:45.971706Z"
+      "fetchedAtUtc": "2026-12-01T07:04:10.421401Z"
     },
     {
       "id": "EUR/USD",
       "unit": "EUR/USD",
-      "price": 1.0888,
-      "changePercent": 0.06,
+      "price": 1.08899,
+      "changePercent": 0.08,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/euro-area/currency",
-      "fetchedAtUtc": "2026-12-01T06:04:45.971706Z"
+      "fetchedAtUtc": "2026-12-01T07:04:10.421401Z"
     },
     {
       "id": "EUR/CZK",
       "unit": "EUR/CZK",
-      "price": 24.3617,
+      "price": 24.36,
       "changePercent": -0.03,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/eurczk:cur",
-      "fetchedAtUtc": "2026-12-01T06:04:45.971706Z"
+      "fetchedAtUtc": "2026-12-01T07:04:10.421401Z"
     },
     {
       "id": "USD/CZK",
       "unit": "USD/CZK",
-      "price": 22.3731,
-      "changePercent": -0.1,
+      "price": 22.367,
+      "changePercent": -0.13,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/czech-republic/currency",
-      "fetchedAtUtc": "2026-12-01T06:04:45.971706Z"
+      "fetchedAtUtc": "2026-12-01T07:04:10.421401Z"
     }
   ]
 }
