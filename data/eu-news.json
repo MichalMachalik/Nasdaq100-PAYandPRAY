@@ -89,24 +89,6 @@
       ]
     },
     {
-      "title": "DE, Ford | Firma potvrdila ukončení výroby vozidel v Kolíně nad Rýnem v polovině 2028; cca 2 300 pracovních míst zanikne. Část výroby dílů pokračuje; důvodem jsou mj. vysoké náklady.",
-      "publishedAtPrague": "01. 12. 2026, 10:36",
-      "time": "01. 12. 2026, 10:36",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/",
-      "eventKey": "ford-cologne-production-end-20261201",
-      "euRelevant": true,
-      "importanceScore": 74,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "DE | PMI průmyslu listopad 55,1 vs. říjen 54,2; maximum od března 2022. Zaměstnanost v průmyslu poprvé roste od poloviny 2023.",
       "publishedAtPrague": "01. 12. 2026, 09:59",
       "time": "01. 12. 2026, 09:59",
@@ -121,6 +103,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/german-manufacturing-steams-ahead-hiring-resumes-after-three-year-slump-pmi-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "DE, Ford | Firma potvrdila ukončení výroby vozidel v Kolíně nad Rýnem v polovině 2028; cca 2 300 pracovních míst zanikne. Část výroby dílů pokračuje; důvodem jsou mj. vysoké náklady.",
+      "publishedAtPrague": "01. 12. 2026, 10:36",
+      "time": "01. 12. 2026, 10:36",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/",
+      "eventKey": "ford-cologne-production-end-20261201",
+      "euRelevant": true,
+      "importanceScore": 74,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/"
         }
       ]
     },
@@ -273,6 +273,42 @@
       ]
     },
     {
+      "title": "SPM | Australský ACCC schválil plánovanou fúzi Saipem a Subsea7. Spojení energetických dodavatelů stále čeká na antimonopolní souhlas EU.",
+      "publishedAtPrague": "01. 12. 2026, 01:45",
+      "time": "01. 12. 2026, 01:45",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/",
+      "eventKey": "saipem-subsea7-accc-merger-approval-20261201",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "SU, VIE | Schneider Electric a Veolia uzavřely spolupráci v oblasti kapalinového chlazení AI datacenter; pilotní projekty před širším nasazením v roce 2027.",
+      "publishedAtPrague": "01. 12. 2026, 10:00",
+      "source": "Schneider Electric",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html",
+      "eventKey": "schneider-veolia-liquid-cooling-20261201",
+      "importanceScore": 66,
+      "category": "ai_infrastructure",
+      "time": "01. 12. 2026, 10:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Schneider Electric",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html"
+        }
+      ]
+    },
+    {
       "eventKey": "eu-stoxx600-open-20261201",
       "publishedAtPrague": "01. 12. 2026, 09:30",
       "time": "01. 12. 2026, 09:30",
@@ -305,24 +341,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/spain-manufacturing-pmi-edges-up-november-stockpiling-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "SPM | Australský ACCC schválil plánovanou fúzi Saipem a Subsea7. Spojení energetických dodavatelů stále čeká na antimonopolní souhlas EU.",
-      "publishedAtPrague": "01. 12. 2026, 01:45",
-      "time": "01. 12. 2026, 01:45",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/",
-      "eventKey": "saipem-subsea7-accc-merger-approval-20261201",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/"
         }
       ]
     },
@@ -461,6 +479,28 @@
       ]
     },
     {
+      "title": "VIE | Akvizice 90% podílu v čínské N-Tech; EV cca 200 mil. EUR, očekávané roční tržby 90 mil. EUR. Zdvojnásobení výrobní kapacity membrán; transakce podmíněna registracemi.",
+      "publishedAtPrague": "01. 12. 2026, 10:12",
+      "source": "Veolia / Euronext",
+      "url": "https://www.veolia.com/en/our-media/press-releases/veolia-water-tech-business-asian-acquiring-chinese-membrane-player",
+      "eventKey": "veolia-ntech-acquisition-20261201",
+      "importanceScore": 58,
+      "category": "m_and_a",
+      "sourceLinks": [
+        {
+          "label": "Veolia",
+          "url": "https://www.veolia.com/en/our-media/press-releases/veolia-water-tech-business-asian-acquiring-chinese-membrane-player"
+        },
+        {
+          "label": "Euronext",
+          "url": "https://live.euronext.com/en/listview/company-press-releases-by-mkt"
+        }
+      ],
+      "time": "01. 12. 2026, 10:12",
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "title": "DEC | Zahájena nabídka konvertibilních dluhopisů 400 mil. EUR se splatností 2034; indikativní kupon 1,375–1,875 %, konverzní prémie 37,5–42,5 %. Konečné podmínky dosud nestanoveny.",
       "publishedAtPrague": "01. 12. 2026, 08:00",
       "time": "01. 12. 2026, 08:00",
@@ -537,6 +577,28 @@
       ]
     },
     {
+      "title": "MC | LVMH jmenovala Damiena Bertranda CEO Louis Vuitton od 1. 1. 2027; Pietro Beccari zůstane předsedou značky a CEO LVMH Fashion Group. Louis Vuitton tvoří přibližně čtvrtinu tržeb a více než polovinu zisku LVMH.",
+      "publishedAtPrague": "30. 11. 2026, 17:58",
+      "time": "30. 11. 2026, 17:58",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/",
+      "eventKey": "lvmh-louis-vuitton-ceo-20261130",
+      "euRelevant": true,
+      "importanceScore": 77,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/"
+        },
+        {
+          "label": "LVMH IR",
+          "url": "https://www.lvmh.com/en/publications/announcement-regarding-louis-vuitton"
+        }
+      ]
+    },
+    {
       "title": "DE | Koalice se dohodla na energetickém balíčku: fixní výkupní tarify pro nové střešní FVE do 20 kW dalších 5 let; limity dodávek nových větrných a solárních zdrojů do sítě. V přetížených regionech omezení na 7 let. Čeká na schválení EK.",
       "publishedAtPrague": "30. 11. 2026, 17:09",
       "time": "30. 11. 2026, 17:09",
@@ -551,6 +613,28 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/germanys-coalition-strikes-deal-energy-package-solar-incentives-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "DSRB | Devět států podepsalo zakládací listinu obranné banky v Lucemburku; pět členů EU. Cílové financování 100 mld. EUR, počáteční závazky přes 4 mld. EUR.",
+      "publishedAtPrague": "30. 11. 2026, 16:41",
+      "time": "30. 11. 2026, 16:41",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/",
+      "eventKey": "dsrb-founding-charter-20261130",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "defence_financing",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/"
+        },
+        {
+          "label": "Vláda Lucemburska",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html"
         }
       ]
     },
@@ -603,6 +687,24 @@
       "euRelevant": true
     },
     {
+      "title": "LHA | Lufthansa a odbory UFO uzavřely kolektivní mzdovou dohodu pro palubní personál; nucené propouštění vyloučeno do roku 2029.",
+      "publishedAtPrague": "01. 12. 2026, 11:12",
+      "time": "01. 12. 2026, 11:12",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/world-at-work/lufthansa-union-reach-wage-deal-cabin-crew-2026-12-01/",
+      "eventKey": "lha-ufo-cabin-wage-deal-20261201",
+      "euRelevant": true,
+      "importanceScore": 53,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/world-at-work/lufthansa-union-reach-wage-deal-cabin-crew-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "GXI | Předčasné dokončení prodeje PPP fondům Apax k 30. 11.; společně s prodejem Centor oček. čistý příjem cca 1,4 mld. EUR. Čisté zadlužení vůči upr. EBITDA oček. 2,5–3,0× do konce FY2026; převod indické dceřiné firmy (cca 40 mil. EUR) dosud neuzavřen.",
       "publishedAtPrague": "30. 11. 2026, 20:39",
       "time": "30. 11. 2026, 20:39",
@@ -625,28 +727,6 @@
       ]
     },
     {
-      "title": "MC | LVMH jmenovala Damiena Bertranda CEO Louis Vuitton od 1. 1. 2027; Pietro Beccari zůstane předsedou značky a CEO LVMH Fashion Group. Louis Vuitton tvoří přibližně čtvrtinu tržeb a více než polovinu zisku LVMH.",
-      "publishedAtPrague": "30. 11. 2026, 17:58",
-      "time": "30. 11. 2026, 17:58",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/",
-      "eventKey": "lvmh-louis-vuitton-ceo-20261130",
-      "euRelevant": true,
-      "importanceScore": 77,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/"
-        },
-        {
-          "label": "LVMH IR",
-          "url": "https://www.lvmh.com/en/publications/announcement-regarding-louis-vuitton"
-        }
-      ]
-    },
-    {
       "title": "FRVIA | Dokončen prodej divize Interiors fondům Apollo (EV 1,82 mld. EUR). Čistý dluh −1,1 mld. EUR; hotovost 1,2 mld. EUR na splátky dluhu. Oček. čistý dluh ke konci 2026 pod 4,5 mld. EUR.",
       "publishedAtPrague": "30. 11. 2026, 17:45",
       "source": "Forvia IR / GlobeNewswire",
@@ -665,46 +745,6 @@
       "euRelevant": true
     },
     {
-      "title": "DSRB | Devět států podepsalo zakládací listinu obranné banky v Lucemburku; pět členů EU. Cílové financování 100 mld. EUR, počáteční závazky přes 4 mld. EUR.",
-      "publishedAtPrague": "30. 11. 2026, 16:41",
-      "time": "30. 11. 2026, 16:41",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/",
-      "eventKey": "dsrb-founding-charter-20261130",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "defence_financing",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/"
-        },
-        {
-          "label": "Vláda Lucemburska",
-          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html"
-        }
-      ]
-    },
-    {
-      "title": "LHA | Lufthansa a odbory UFO uzavřely kolektivní mzdovou dohodu pro palubní personál; nucené propouštění vyloučeno do roku 2029.",
-      "publishedAtPrague": "01. 12. 2026, 11:12",
-      "time": "01. 12. 2026, 11:12",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/world-at-work/lufthansa-union-reach-wage-deal-cabin-crew-2026-12-01/",
-      "eventKey": "lha-ufo-cabin-wage-deal-20261201",
-      "euRelevant": true,
-      "importanceScore": 53,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/world-at-work/lufthansa-union-reach-wage-deal-cabin-crew-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "URW | Westfield zavede v Evropě AI analýzu návštěvnosti obchodních center. Podle CEO růst nájemného u nových smluv letos +14 % vs. přibližně +10 % dříve.",
       "publishedAtPrague": "01. 12. 2026, 10:43",
       "time": "01. 12. 2026, 10:43",
@@ -721,46 +761,6 @@
           "url": "https://www.reuters.com/business/mall-operator-westfield-use-cctv-data-shoppers-drive-growth-2026-12-01/"
         }
       ]
-    },
-    {
-      "title": "AIR | Reuters poprvé informoval o návrhu FAA zakázat vzlety A220 v mrznoucí mlze kvůli riziku ztráty výkonu motorů GTF; plánovaná účinnost 14. 12.",
-      "publishedAtPrague": "30. 11. 2026, 23:26",
-      "time": "30. 11. 2026, 23:26",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/faa-says-airbus-a220s-cannot-take-off-freezing-fog-2026-11-30/",
-      "eventKey": "airbus-a220-faa-freezing-fog-20261130",
-      "euRelevant": true,
-      "importanceScore": 66,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/faa-says-airbus-a220s-cannot-take-off-freezing-fog-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "BNP | Dokončen prodej celého 67% podílu v marocké BMCI společnosti Holmarcom po regulatorním schválení. Očekávaný dopad na CET1 BNP Paribas k 31. 12. 2026 cca +15 bb.",
-      "publishedAtPrague": "30. 11. 2026, 18:02",
-      "source": "BNP Paribas IR",
-      "url": "https://group.bnpparibas/en/press-release/completion-of-the-sale-of-bmci-in-morocco-to-holmarcom-finance-company-hfc",
-      "eventKey": "bnp-bmci-holmarcom-close-20261130",
-      "importanceScore": 73,
-      "category": "mergers_acquisitions",
-      "sourceLinks": [
-        {
-          "label": "BNP Paribas IR",
-          "url": "https://group.bnpparibas/en/press-release/completion-of-the-sale-of-bmci-in-morocco-to-holmarcom-finance-company-hfc"
-        },
-        {
-          "label": "BNP Paribas / GlobeNewswire",
-          "url": "https://www.globenewswire.com/de/news-release/2026/11/30/3412328/0/fr/bnp-paribas-sa-finalisation-de-la-cession-de-la-bmci-au-maroc-%C3%A0-holmarcom-finance-company-hfc.html"
-        }
-      ],
-      "time": "30. 11. 2026, 18:02",
-      "publicationTimeVerified": true,
-      "euRelevant": true
     },
     {
       "title": "MSCI, S&P DJI | Schváleny změny GICS: samostatná kategorie výroby polovodičů na zakázku, AI foundation modelů a solárních komponent v průmyslu. Sektorové indexy MSCI včetně EMU používají GICS; změny MSCI od 1. 3. 2028.",
