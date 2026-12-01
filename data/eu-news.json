@@ -5,6 +5,24 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "title": "ICEYE, AVI | Podle Reuters je ICEYE otevřena účasti italského státu nebo Leonardo na akvizici Avio za 2 mld. EUR; nabídka podmíněna získáním nejméně 66,7 % akcií.",
+      "publishedAtPrague": "01. 12. 2026, 18:00",
+      "time": "01. 12. 2026, 18:00",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/",
+      "eventKey": "iceye-avio-italian-state-role-20261201",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "Eurozóna | HICP listopad (flash) +3,7 % y/y vs. kons. +3,9 % a říjen +4,0 %; −0,6 % m/m. Jádrový HICP (bez energií, potravin, alkoholu a tabáku) +2,4 % y/y vs. +2,6 %. Energie +18,1 % vs. +21,0 %; služby +3,1 % vs. +3,3 %.",
       "publishedAtPrague": "01. 12. 2026, 11:11",
       "time": "01. 12. 2026, 11:11",
@@ -31,20 +49,20 @@
       ]
     },
     {
-      "title": "ICEYE, AVI | Podle Reuters je ICEYE otevřena účasti italského státu nebo Leonardo na akvizici Avio za 2 mld. EUR; nabídka podmíněna získáním nejméně 66,7 % akcií.",
-      "publishedAtPrague": "01. 12. 2026, 18:00",
-      "time": "01. 12. 2026, 18:00",
+      "title": "SPM | Podle zdrojů Reuters může fúze Saipem a Subsea7 získat souhlas EU po vyřešení soutěžních výhrad v Norsku. EK dosud nerozhodla.",
+      "publishedAtPrague": "01. 12. 2026, 17:29",
+      "time": "01. 12. 2026, 17:29",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/",
-      "eventKey": "iceye-avio-italian-state-role-20261201",
+      "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/",
+      "eventKey": "saipem-subsea7-eu-antitrust-remedies-20261201",
       "euRelevant": true,
-      "importanceScore": 76,
+      "importanceScore": 73,
       "category": "ma",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/"
+          "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/"
         }
       ]
     },
@@ -63,24 +81,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/finance/euro-zone-banks-may-have-yet-see-worst-oil-shock-ecb-says-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "SPM | Podle zdrojů Reuters může fúze Saipem a Subsea7 získat souhlas EU po vyřešení soutěžních výhrad v Norsku. EK dosud nerozhodla.",
-      "publishedAtPrague": "01. 12. 2026, 17:29",
-      "time": "01. 12. 2026, 17:29",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/",
-      "eventKey": "saipem-subsea7-eu-antitrust-remedies-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/"
         }
       ]
     },
@@ -139,24 +139,6 @@
       ]
     },
     {
-      "title": "DE | Podle zdrojů Reuters se koalice dohodla na postupném omezení předčasného důchodu bez krácení pro osoby s 45 lety příspěvků ze dvou let na jeden v období 2030–2047. Celková reforma a fiskální vyčíslení dosud nejsou hotové.",
-      "publishedAtPrague": "01. 12. 2026, 14:01",
-      "time": "01. 12. 2026, 14:01",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/",
-      "eventKey": "de-coalition-early-retirement-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "fiscal",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "EU | Rada a EP dosáhly předběžné dohody o posílení CBAM a rozšíření na 417 navazujících výrobků od 1. 1. 2028.",
       "publishedAtPrague": "01. 12. 2026, 06:45",
       "time": "01. 12. 2026, 06:45",
@@ -175,6 +157,24 @@
         {
           "label": "Rada EU",
           "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/"
+        }
+      ]
+    },
+    {
+      "title": "DE | Podle zdrojů Reuters se koalice dohodla na postupném omezení předčasného důchodu bez krácení pro osoby s 45 lety příspěvků ze dvou let na jeden v období 2030–2047. Celková reforma a fiskální vyčíslení dosud nejsou hotové.",
+      "publishedAtPrague": "01. 12. 2026, 14:01",
+      "time": "01. 12. 2026, 14:01",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/",
+      "eventKey": "de-coalition-early-retirement-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "fiscal",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/"
         }
       ]
     },
@@ -237,24 +237,6 @@
       ]
     },
     {
-      "title": "DE | PMI průmyslu listopad 55,1 vs. říjen 54,2; maximum od března 2022. Zaměstnanost v průmyslu poprvé roste od poloviny 2023.",
-      "publishedAtPrague": "01. 12. 2026, 09:59",
-      "time": "01. 12. 2026, 09:59",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/german-manufacturing-steams-ahead-hiring-resumes-after-three-year-slump-pmi-2026-12-01/",
-      "eventKey": "de-manufacturing-pmi-nov-2026",
-      "euRelevant": true,
-      "importanceScore": 76,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/german-manufacturing-steams-ahead-hiring-resumes-after-three-year-slump-pmi-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "OR | L’Oréal nechce převzít celou Galdermu; CFO potvrdil spokojenost se současným 20% podílem. Tržní kapitalizace Galdermy cca 44 mld. CHF.",
       "publishedAtPrague": "01. 12. 2026, 16:39",
       "time": "01. 12. 2026, 16:39",
@@ -305,6 +287,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "DE | PMI průmyslu listopad 55,1 vs. říjen 54,2; maximum od března 2022. Zaměstnanost v průmyslu poprvé roste od poloviny 2023.",
+      "publishedAtPrague": "01. 12. 2026, 09:59",
+      "time": "01. 12. 2026, 09:59",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/german-manufacturing-steams-ahead-hiring-resumes-after-three-year-slump-pmi-2026-12-01/",
+      "eventKey": "de-manufacturing-pmi-nov-2026",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/german-manufacturing-steams-ahead-hiring-resumes-after-three-year-slump-pmi-2026-12-01/"
         }
       ]
     },
@@ -371,24 +371,6 @@
       "euRelevant": true
     },
     {
-      "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
-      "publishedAtPrague": "01. 12. 2026, 10:18",
-      "time": "01. 12. 2026, 10:18",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/",
-      "eventKey": "it-gdp-q3-revision-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "GRF | Grifols neprodlouží mandát CEO po 31. 3. 2027; výhled FY 2026 potvrzen.",
       "publishedAtPrague": "01. 12. 2026, 18:00",
       "time": "01. 12. 2026, 18:00",
@@ -403,6 +385,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/spanish-pharma-company-grifols-says-it-wont-renew-ceos-term-next-year-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
+      "publishedAtPrague": "01. 12. 2026, 10:18",
+      "time": "01. 12. 2026, 10:18",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/",
+      "eventKey": "it-gdp-q3-revision-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
         }
       ]
     },
@@ -523,24 +523,6 @@
       ]
     },
     {
-      "title": "SAS | Norský soutěžní úřad se švédským protějškem prověřuje možnou nezákonnou koordinaci cen SAS a Norwegian Air. Prohledány kanceláře; porušení práva zatím nepotvrzeno.",
-      "publishedAtPrague": "01. 12. 2026, 12:22",
-      "time": "01. 12. 2026, 12:22",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/norway-competition-watchdog-raids-airlines-sas-norwegian-air-2026-12-01/",
-      "eventKey": "sas-norwegian-competition-probe-20261201",
-      "euRelevant": true,
-      "importanceScore": 66,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/norway-competition-watchdog-raids-airlines-sas-norwegian-air-2026-12-01/"
-        }
-      ]
-    },
-    {
       "eventKey": "eu-mss-2ghz-spectrum-council-position-20261201",
       "publishedAtPrague": "01. 12. 2026, 10:35",
       "time": "01. 12. 2026, 10:35",
@@ -573,6 +555,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "SAS | Norský soutěžní úřad se švédským protějškem prověřuje možnou nezákonnou koordinaci cen SAS a Norwegian Air. Prohledány kanceláře; porušení práva zatím nepotvrzeno.",
+      "publishedAtPrague": "01. 12. 2026, 12:22",
+      "time": "01. 12. 2026, 12:22",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/norway-competition-watchdog-raids-airlines-sas-norwegian-air-2026-12-01/",
+      "eventKey": "sas-norwegian-competition-probe-20261201",
+      "euRelevant": true,
+      "importanceScore": 66,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/norway-competition-watchdog-raids-airlines-sas-norwegian-air-2026-12-01/"
         }
       ]
     },
@@ -639,42 +639,6 @@
       ]
     },
     {
-      "title": "SPM | Australský ACCC schválil plánovanou fúzi Saipem a Subsea7. Spojení energetických dodavatelů stále čeká na antimonopolní souhlas EU.",
-      "publishedAtPrague": "01. 12. 2026, 01:45",
-      "time": "01. 12. 2026, 01:45",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/",
-      "eventKey": "saipem-subsea7-accc-merger-approval-20261201",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "FR | Eiffel Investment Group dohodla akvizici americké GDEV Management; po spojení spravovaná aktiva cca 10 mld. EUR. Cena transakce nezveřejněna.",
-      "publishedAtPrague": "01. 12. 2026, 14:06",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/french-company-eiffel-investment-group-buys-us-firm-gdev-management-2026-12-01/",
-      "eventKey": "eiffel-gdev-acquisition-20261201",
-      "importanceScore": 60,
-      "category": "ma",
-      "time": "01. 12. 2026, 14:06",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/french-company-eiffel-investment-group-buys-us-firm-gdev-management-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "SU, VIE | Schneider Electric a Veolia uzavřely spolupráci v oblasti kapalinového chlazení AI datacenter; pilotní projekty před širším nasazením v roce 2027.",
       "publishedAtPrague": "01. 12. 2026, 10:00",
       "source": "Schneider Electric",
@@ -711,11 +675,69 @@
       ]
     },
     {
+      "title": "FR | Quandela získala 130 mil. EUR v Series C na rozšíření výroby fotonických polovodičů ve Francii a Německu; nové kapacity v Mnichově plánovány na polovinu 2027.",
+      "publishedAtPrague": "01. 12. 2026, 09:09",
+      "time": "01. 12. 2026, 09:09",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/quandela-raises-130-million-expand-quantum-chip-production-europe-2026-12-01/",
+      "eventKey": "quandela-series-c-20261201",
+      "euRelevant": true,
+      "importanceScore": 68,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/quandela-raises-130-million-expand-quantum-chip-production-europe-2026-12-01/"
+        },
+        {
+          "label": "Quandela IR",
+          "url": "https://www.quandela.com/about-us/newsroom/quandela-raises-130m-fault-tolerant-quantum-computing/"
+        }
+      ]
+    },
+    {
+      "title": "SPM | Australský ACCC schválil plánovanou fúzi Saipem a Subsea7. Spojení energetických dodavatelů stále čeká na antimonopolní souhlas EU.",
+      "publishedAtPrague": "01. 12. 2026, 01:45",
+      "time": "01. 12. 2026, 01:45",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/",
+      "eventKey": "saipem-subsea7-accc-merger-approval-20261201",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/australia-approves-merger-between-european-energy-contractors-saipem-subsea7-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "FR | Eiffel Investment Group dohodla akvizici americké GDEV Management; po spojení spravovaná aktiva cca 10 mld. EUR. Cena transakce nezveřejněna.",
+      "publishedAtPrague": "01. 12. 2026, 14:06",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/french-company-eiffel-investment-group-buys-us-firm-gdev-management-2026-12-01/",
+      "eventKey": "eiffel-gdev-acquisition-20261201",
+      "importanceScore": 60,
+      "category": "ma",
+      "time": "01. 12. 2026, 14:06",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/french-company-eiffel-investment-group-buys-us-firm-gdev-management-2026-12-01/"
+        }
+      ]
+    },
+    {
       "eventKey": "eu-stoxx600-open-20261201",
       "publishedAtPrague": "01. 12. 2026, 09:30",
       "time": "01. 12. 2026, 09:30",
       "importanceScore": 66,
-      "title": "STOXX 600 | Závěr 648,76 b. (+0,7 %); těžba +1,6 %, energetika +2,1 %, banky eurozóny +1,4 %. Čtvrtá růstová seance. LSEG: 99% tržní pravděpodobnost zvýšení sazby ECB o 25 bb dne 17. 12.",
+      "title": "STOXX 600 | 09:17 CET 647,67 b. (+0,6 %); těžba +1,8 %, energetika +1,2 %, banky eurozóny +1,2 %. Technologie −0,2 %.",
       "url": "https://www.reuters.com/legal/legalindustry/european-shares-gain-strength-banks-commodity-shares-2026-12-01/",
       "category": "markets",
       "source": "Reuters",
@@ -727,30 +749,8 @@
           "url": "https://www.reuters.com/legal/legalindustry/european-shares-gain-strength-banks-commodity-shares-2026-12-01/"
         },
         {
-          "label": "Reuters (London South East, závěrečná verze)",
-          "url": "https://www.lse.co.uk/news/banks-commodity-shares-lift-europes-stoxx-600-inflation-data-in-focus--t2f8m1mhjwplxlp.html"
-        }
-      ]
-    },
-    {
-      "title": "EU | Návrh Made in Europe: lokální výroba jako podmínka dotací a veřejných zakázek na EV; Japonsko a Jižní Korea dle návrhu pouze pro díly. FR odmítá i toto rozšíření; jednání ministrů 3. 12.",
-      "publishedAtPrague": "01. 12. 2026, 08:50",
-      "time": "01. 12. 2026, 08:50",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/autos-transportation/toyota-hyundai-risk-getting-squeezed-by-made-europe-rules-aimed-china-2026-12-01/",
-      "eventKey": "eu-made-in-europe-ev-local-production-draft-20261201",
-      "euRelevant": true,
-      "importanceScore": 66,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/toyota-hyundai-risk-getting-squeezed-by-made-europe-rules-aimed-china-2026-12-01/"
-        },
-        {
-          "label": "Reuters · stanovisko FR",
-          "url": "https://www.reuters.com/business/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry-2026-12-01/"
+          "label": "Reuters (Yahoo Finance, původní ranní verze)",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-strength-banks-083006927.html"
         }
       ]
     },
