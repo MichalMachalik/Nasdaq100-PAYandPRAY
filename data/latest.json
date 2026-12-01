@@ -10,7 +10,7 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→ beze změny",
-    "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 33,34 (27. 11.). US10Y 4,93 % (30. 11.)."
+    "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 30,46 (30. 11.). US10Y 4,93 % (30. 11.)."
   },
   "driver": "NDX +1,27 % (30. 11.); listopad −4,65 %. GOOG +7,10 %, AVGO +3,83 %.",
   "news": [
@@ -353,17 +353,17 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Odhad beze změny; NDX 6,54 % pod MA50 a VXN 33,34 (27. 11.).",
-    "downside": "−7 až −12 %",
-    "downsideReason": "Modelový 25. percentil koncové ceny; VXN 33,34 (2026-11-27). Referenční NDX modelu 2026-11-20.",
+    "athReason": "Odhad beze změny; NDX 6,54 % pod MA50 a VXN 30,46 (30. 11.).",
+    "downside": "−6 až −11 %",
+    "downsideReason": "Modelový 25. percentil koncové ceny; VXN 30,46 (2026-11-30). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
-      "vxnAsOf": "2026-11-27",
+      "vxnAsOf": "2026-11-30",
       "cashNdxReferenceAsOf": "2026-11-20",
       "modelQuantile": 0.25,
-      "month1Pct": 6.7,
-      "month3Pct": 11.9,
+      "month1Pct": 6.1,
+      "month3Pct": 10.8,
       "warning": "Modelová 25% hladina koncové ceny při nulovém očekávaném jednoduchém výnosu a konstantní opční volatilitě; nikoli empiricky kalibrovaná pravděpodobnost ani záruka."
     }
   },
@@ -8243,6 +8243,10 @@
     {
       "name": "Reuters – SpaceX Golden Dome",
       "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/"
+    },
+    {
+      "name": "Yahoo Finance – VXN",
+      "url": "https://finance.yahoo.com/quote/%5EVXN/"
     }
   ]
 }
