@@ -16,7 +16,7 @@
   "methodology": "Current Nasdaq-100 securities (not point-in-time members); provider's end-of-day percentage above own 50-session SMA and reported security denominator. Integer count reconstructed from the rounded percentage. Different providers may use different pricing histories and basket rules.",
   "feedStatus": "published",
   "constituentsSourceUrl": "https://api.nasdaq.com/api/quote/list-type/nasdaq100",
-  "constituentsCheckedAtUtc": "2026-11-30T23:03:06.047130Z",
+  "constituentsCheckedAtUtc": "2026-12-01T00:06:07.403370Z",
   "collectedAtUtc": "2026-11-30T21:03:07.076174Z",
-  "checkedAtUtc": "2026-11-30T23:03:13.899855Z"
+  "checkedAtUtc": "2026-12-01T00:06:15.668882Z"
 }
