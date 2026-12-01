@@ -157,6 +157,32 @@
       ]
     },
     {
+      "title": "DE | HICP listopad +2,7 % y/y vs. kons. +2,7 % a říjen +2,8 %; −0,6 % m/m. CPI +2,6 % y/y, jádrový CPI +2,2 %.",
+      "publishedAtPrague": "30. 11. 2026, 14:06",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/german-inflation-slows-slightly-november-2026-11-30/",
+      "eventKey": "de-national-hicp-november-2026",
+      "importanceScore": 84,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/german-inflation-slows-slightly-november-2026-11-30/"
+        },
+        {
+          "label": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
+        },
+        {
+          "label": "Destatis",
+          "url": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html"
+        }
+      ],
+      "time": "30. 11. 2026, 14:06",
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "title": "MC | LVMH jmenovala Damiena Bertranda CEO Louis Vuitton od 1. 1. 2027; Pietro Beccari zůstane předsedou značky a CEO LVMH Fashion Group. Louis Vuitton tvoří přibližně čtvrtinu tržeb a více než polovinu zisku LVMH.",
       "publishedAtPrague": "30. 11. 2026, 17:58",
       "time": "30. 11. 2026, 17:58",
@@ -239,32 +265,6 @@
           "url": "https://www.reuters.com/business/energy/argentina-lng-project-wins-final-nod-ypf-partners-2026-11-30/"
         }
       ]
-    },
-    {
-      "title": "DE | HICP listopad +2,7 % y/y vs. kons. +2,7 % a říjen +2,8 %; −0,6 % m/m. CPI +2,6 % y/y, jádrový CPI +2,2 %.",
-      "publishedAtPrague": "30. 11. 2026, 14:06",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/german-inflation-slows-slightly-november-2026-11-30/",
-      "eventKey": "de-national-hicp-november-2026",
-      "importanceScore": 84,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/german-inflation-slows-slightly-november-2026-11-30/"
-        },
-        {
-          "label": "Destatis",
-          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
-        },
-        {
-          "label": "Destatis",
-          "url": "https://www.destatis.de/EN/Press/2026/11/PE26_417_611.html"
-        }
-      ],
-      "time": "30. 11. 2026, 14:06",
-      "publicationTimeVerified": true,
-      "euRelevant": true
     },
     {
       "title": "IT | EK schválila poslední tranši NGEU 28,4 mld. EUR; výplata do konce 2026. Celková alokace 194,4 mld. EUR; splněno 572 milníků a cílů.",
@@ -445,6 +445,28 @@
       ]
     },
     {
+      "title": "PL | CPI listopad +3,1 % y/y vs. kons. +3,3 % a říjen +3,5 %; −0,2 % m/m.",
+      "url": "https://stat.gov.pl/en/topics/prices-trade/price-indices/flash-estimate-of-the-consumer-price-index-in-november-2026,21,47.html",
+      "eventKey": "pl-cpi-flash-november-2026",
+      "importanceScore": 78,
+      "publishedAtPrague": "30. 11. 2026, 09:30",
+      "time": "30. 11. 2026, 09:30",
+      "publicationTimeVerified": true,
+      "source": "Statistics Poland",
+      "euRelevant": true,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Statistics Poland",
+          "url": "https://stat.gov.pl/en/topics/prices-trade/price-indices/flash-estimate-of-the-consumer-price-index-in-november-2026,21,47.html"
+        },
+        {
+          "label": "Trading Economics",
+          "url": "https://tradingeconomics.com/poland/inflation-cpi"
+        }
+      ]
+    },
+    {
       "title": "NBIS | Nvidia uvádí přes 200 MW nasmlouvané kapacity Nebius v Izraeli; nasazení desítek tisíc GPU. Celý izraelský program partnerů má do 2030 přesáhnout 200 tis. GPU.",
       "publishedAtPrague": "30. 11. 2026, 18:01",
       "source": "Reuters",
@@ -477,86 +499,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/litigation/rubio-tells-diplomats-defend-us-data-access-law-concern-over-american-reach-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "PL | CPI listopad +3,1 % y/y vs. kons. +3,3 % a říjen +3,5 %; −0,2 % m/m.",
-      "url": "https://stat.gov.pl/en/topics/prices-trade/price-indices/flash-estimate-of-the-consumer-price-index-in-november-2026,21,47.html",
-      "eventKey": "pl-cpi-flash-november-2026",
-      "importanceScore": 78,
-      "publishedAtPrague": "30. 11. 2026, 09:30",
-      "time": "30. 11. 2026, 09:30",
-      "publicationTimeVerified": true,
-      "source": "Statistics Poland",
-      "euRelevant": true,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Statistics Poland",
-          "url": "https://stat.gov.pl/en/topics/prices-trade/price-indices/flash-estimate-of-the-consumer-price-index-in-november-2026,21,47.html"
-        },
-        {
-          "label": "Trading Economics",
-          "url": "https://tradingeconomics.com/poland/inflation-cpi"
-        }
-      ]
-    },
-    {
-      "title": "MT | Dohoda o převodu kontroly v AMSA na IDC (cca 78 %); ArcelorMittal ponechá cca 22 %. Očekávané snížení čistého dluhu o 400 mil. USD, nepeněžní náklad 1,2 mld. USD při dekonsolidaci. Dokončení H1 2027 po schválení.",
-      "publishedAtPrague": "30. 11. 2026, 08:00",
-      "time": "30. 11. 2026, 08:00",
-      "publicationTimeVerified": true,
-      "source": "ArcelorMittal / SEC",
-      "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000111/exhibit991113026.htm",
-      "eventKey": "mt-amsa-idc-recapitalization-20261130",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "mergers_acquisitions",
-      "sourceLinks": [
-        {
-          "label": "ArcelorMittal / SEC",
-          "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000111/exhibit991113026.htm"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/finance/investing/arcelormittal-to-sell-majority-stake-in-south-african-unit-to-state-owned-idc-1468695c"
-        }
-      ]
-    },
-    {
-      "title": "IT | Lombardie zpřísnila pravidla výstavby datacenter; vyšší poplatky za projekty na nezastavěné půdě. Od června přes 60 žádostí o souhrnném výkonu cca 11 GW.",
-      "publishedAtPrague": "30. 11. 2026, 14:52",
-      "time": "30. 11. 2026, 14:52",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/",
-      "eventKey": "it-lombardy-data-centre-rules-20261130",
-      "euRelevant": true,
-      "importanceScore": 68,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "ČR | Koalice chce do Vánoc dohodnout sektorové daně s účinností od 2028. Cíl snížit schodek státního rozpočtu o 60 mld. Kč; konkrétní sektory dosud neurčeny.",
-      "publishedAtPrague": "30. 11. 2026, 11:26",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/czech-finance-minister-aims-agree-additional-sector-taxes-by-year-end-2026-11-30/",
-      "eventKey": "cz-sector-tax-coalition-plan-20261130",
-      "importanceScore": 73,
-      "category": "fiscal",
-      "time": "30. 11. 2026, 11:26",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/czech-finance-minister-aims-agree-additional-sector-taxes-by-year-end-2026-11-30/"
         }
       ]
     },
@@ -601,6 +543,82 @@
       ]
     },
     {
+      "title": "MT | Dohoda o převodu kontroly v AMSA na IDC (cca 78 %); ArcelorMittal ponechá cca 22 %. Očekávané snížení čistého dluhu o 400 mil. USD, nepeněžní náklad 1,2 mld. USD při dekonsolidaci. Dokončení H1 2027 po schválení.",
+      "publishedAtPrague": "30. 11. 2026, 08:00",
+      "time": "30. 11. 2026, 08:00",
+      "publicationTimeVerified": true,
+      "source": "ArcelorMittal / SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000111/exhibit991113026.htm",
+      "eventKey": "mt-amsa-idc-recapitalization-20261130",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "mergers_acquisitions",
+      "sourceLinks": [
+        {
+          "label": "ArcelorMittal / SEC",
+          "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000111/exhibit991113026.htm"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/finance/investing/arcelormittal-to-sell-majority-stake-in-south-african-unit-to-state-owned-idc-1468695c"
+        }
+      ]
+    },
+    {
+      "title": "LT, LV, EE | Ukrajina podle zdrojů Reuters zvažuje železniční export obilí přes Bělorusko do pobaltských přístavů; dřívější odhad jejich kapacity až 20 mil. t. Rozhodnutí dosud nepřijato.",
+      "publishedAtPrague": "30. 11. 2026, 16:12",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/commodities/ukraine-considers-grain-transit-by-rail-through-belarus-baltic-sources-say-2026-11-30/",
+      "eventKey": "ukraine-baltic-grain-rail-plan-20261130",
+      "importanceScore": 66,
+      "category": "trade",
+      "time": "30. 11. 2026, 16:12",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/commodities/ukraine-considers-grain-transit-by-rail-through-belarus-baltic-sources-say-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "IT | Lombardie zpřísnila pravidla výstavby datacenter; vyšší poplatky za projekty na nezastavěné půdě. Od června přes 60 žádostí o souhrnném výkonu cca 11 GW.",
+      "publishedAtPrague": "30. 11. 2026, 14:52",
+      "time": "30. 11. 2026, 14:52",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/",
+      "eventKey": "it-lombardy-data-centre-rules-20261130",
+      "euRelevant": true,
+      "importanceScore": 68,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/italys-lombardy-tightens-data-centre-rules-amid-growing-local-opposition-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "ČR | Koalice chce do Vánoc dohodnout sektorové daně s účinností od 2028. Cíl snížit schodek státního rozpočtu o 60 mld. Kč; konkrétní sektory dosud neurčeny.",
+      "publishedAtPrague": "30. 11. 2026, 11:26",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/czech-finance-minister-aims-agree-additional-sector-taxes-by-year-end-2026-11-30/",
+      "eventKey": "cz-sector-tax-coalition-plan-20261130",
+      "importanceScore": 73,
+      "category": "fiscal",
+      "time": "30. 11. 2026, 11:26",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/czech-finance-minister-aims-agree-additional-sector-taxes-by-year-end-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "DHER | Zahájena syndikace dodatečného úvěru cca 1,4 mld. USD k existujícímu Term Loan B 1,329 mld. USD se splatností v prosinci 2029; plán odkupu konvertibilních dluhopisů 2028.",
       "publishedAtPrague": "30. 11. 2026, 13:40",
       "time": "30. 11. 2026, 13:40",
@@ -635,6 +653,28 @@
           "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/"
         }
       ]
+    },
+    {
+      "title": "SK | EK předběžně uznala 52 z 55 milníků poslední žádosti o platbu NGEU za 647 mil. EUR. Zbývající tři milníky se dále posuzují.",
+      "publishedAtPrague": "30. 11. 2026, 12:31",
+      "source": "TASR",
+      "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026113000000189",
+      "eventKey": "sk-ngeu-ninth-payment-20261130",
+      "importanceScore": 69,
+      "category": "fiscal",
+      "sourceLinks": [
+        {
+          "label": "TASR",
+          "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026113000000189"
+        },
+        {
+          "label": "Plán obnovy SR",
+          "url": "https://www.planobnovy.sk/aktuality/europska-komisia-potvrdila-9-ziadost-o-platbu-z-planu-obnovy/"
+        }
+      ],
+      "time": "30. 11. 2026, 12:31",
+      "publicationTimeVerified": true,
+      "euRelevant": true
     },
     {
       "title": "EU | Komise je připravena vymáhat unijní pravidla proti nepřiměřeným italským překážkám bankovních fúzí. Dvě řízení o režimu golden power pokračují; případ UniCredit/Banco BPM dosud nerozhodnut.",
@@ -713,28 +753,6 @@
       ]
     },
     {
-      "title": "SK | EK předběžně uznala 52 z 55 milníků poslední žádosti o platbu NGEU za 647 mil. EUR. Zbývající tři milníky se dále posuzují.",
-      "publishedAtPrague": "30. 11. 2026, 12:31",
-      "source": "TASR",
-      "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026113000000189",
-      "eventKey": "sk-ngeu-ninth-payment-20261130",
-      "importanceScore": 69,
-      "category": "fiscal",
-      "sourceLinks": [
-        {
-          "label": "TASR",
-          "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026113000000189"
-        },
-        {
-          "label": "Plán obnovy SR",
-          "url": "https://www.planobnovy.sk/aktuality/europska-komisia-potvrdila-9-ziadost-o-platbu-z-planu-obnovy/"
-        }
-      ],
-      "time": "30. 11. 2026, 12:31",
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "title": "META | EK oznámila závazky podle DSA: nahlášení obsahu dvěma kliknutími místo 11–20 a rozšířené odvolání. Maximální sankce podle DSA činí 6 % globálních ročních tržeb.",
       "publishedAtPrague": "30. 11. 2026, 12:02",
       "time": "30. 11. 2026, 12:02",
@@ -777,24 +795,6 @@
       "time": "30. 11. 2026, 11:02",
       "publicationTimeVerified": true,
       "euRelevant": true
-    },
-    {
-      "title": "BN | Danone dokončila nákup zbývajících 49 % australského mlékárenského JV se Saputo; podíl 100 % vs. 51 %. JV již bylo konsolidováno; cena nezveřejněna.",
-      "publishedAtPrague": "30. 11. 2026, 18:00",
-      "time": "30. 11. 2026, 18:00",
-      "publicationTimeVerified": true,
-      "source": "Danone IR / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412326/0/en/danone-takes-full-ownership-of-its-fresh-dairy-joint-venture-in-australia.html",
-      "eventKey": "danone-australia-dairy-jv-close-20261130",
-      "euRelevant": true,
-      "importanceScore": 60,
-      "category": "M&A",
-      "sourceLinks": [
-        {
-          "label": "Danone IR / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412326/0/en/danone-takes-full-ownership-of-its-fresh-dairy-joint-venture-in-australia.html"
-        }
-      ]
     }
   ]
 }
