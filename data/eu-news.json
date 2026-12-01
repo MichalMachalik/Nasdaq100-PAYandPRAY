@@ -5,24 +5,6 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "title": "ICEYE, AVI | Podle Reuters je ICEYE otevřena účasti italského státu nebo Leonardo na akvizici Avio za 2 mld. EUR; nabídka podmíněna získáním nejméně 66,7 % akcií.",
-      "publishedAtPrague": "01. 12. 2026, 18:00",
-      "time": "01. 12. 2026, 18:00",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/",
-      "eventKey": "iceye-avio-italian-state-role-20261201",
-      "euRelevant": true,
-      "importanceScore": 76,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "Eurozóna | HICP listopad (flash) +3,7 % y/y vs. kons. +3,9 % a říjen +4,0 %; −0,6 % m/m. Jádrový HICP (bez energií, potravin, alkoholu a tabáku) +2,4 % y/y vs. +2,6 %. Energie +18,1 % vs. +21,0 %; služby +3,1 % vs. +3,3 %.",
       "publishedAtPrague": "01. 12. 2026, 11:11",
       "time": "01. 12. 2026, 11:11",
@@ -45,6 +27,24 @@
         {
           "label": "Financial Times",
           "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128"
+        }
+      ]
+    },
+    {
+      "title": "ICEYE, AVI | Podle Reuters je ICEYE otevřena účasti italského státu nebo Leonardo na akvizici Avio za 2 mld. EUR; nabídka podmíněna získáním nejméně 66,7 % akcií.",
+      "publishedAtPrague": "01. 12. 2026, 18:00",
+      "time": "01. 12. 2026, 18:00",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/",
+      "eventKey": "iceye-avio-italian-state-role-20261201",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/"
         }
       ]
     },
@@ -103,6 +103,24 @@
       ]
     },
     {
+      "title": "HLAG | CEO očekává úplný návrat lodí do Suezského průplavu v Q1 2027; postupný návrat od prosince. Výhled FY 2026 byl letos třikrát zvýšen díky vyšším přepravním sazbám.",
+      "publishedAtPrague": "01. 12. 2026, 11:57",
+      "time": "01. 12. 2026, 11:57",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/hapag-lloyd-make-full-return-suez-canal-early-2027-ceo-says-2026-12-01/",
+      "eventKey": "hlag-suez-return-q1-2027-20261201",
+      "euRelevant": true,
+      "importanceScore": 78,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/hapag-lloyd-make-full-return-suez-canal-early-2027-ceo-says-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "SAN | Podle UGT předložila banka návrh redukce až 2 308 pracovních míst v technologické divizi SGTO ve Španělsku (35 % z 6 577 zaměstnanců). Rozsah je předmětem jednání.",
       "publishedAtPrague": "01. 12. 2026, 19:11",
       "time": "01. 12. 2026, 19:11",
@@ -121,20 +139,20 @@
       ]
     },
     {
-      "title": "HLAG | CEO očekává úplný návrat lodí do Suezského průplavu v Q1 2027; postupný návrat od prosince. Výhled FY 2026 byl letos třikrát zvýšen díky vyšším přepravním sazbám.",
-      "publishedAtPrague": "01. 12. 2026, 11:57",
-      "time": "01. 12. 2026, 11:57",
+      "title": "DE | Podle zdrojů Reuters se koalice dohodla na postupném omezení předčasného důchodu bez krácení pro osoby s 45 lety příspěvků ze dvou let na jeden v období 2030–2047. Celková reforma a fiskální vyčíslení dosud nejsou hotové.",
+      "publishedAtPrague": "01. 12. 2026, 14:01",
+      "time": "01. 12. 2026, 14:01",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/hapag-lloyd-make-full-return-suez-canal-early-2027-ceo-says-2026-12-01/",
-      "eventKey": "hlag-suez-return-q1-2027-20261201",
+      "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/",
+      "eventKey": "de-coalition-early-retirement-20261201",
       "euRelevant": true,
-      "importanceScore": 78,
-      "category": "corporate",
+      "importanceScore": 73,
+      "category": "fiscal",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/hapag-lloyd-make-full-return-suez-canal-early-2027-ceo-says-2026-12-01/"
+          "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/"
         }
       ]
     },
@@ -157,24 +175,6 @@
         {
           "label": "Rada EU",
           "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/"
-        }
-      ]
-    },
-    {
-      "title": "DE | Podle zdrojů Reuters se koalice dohodla na postupném omezení předčasného důchodu bez krácení pro osoby s 45 lety příspěvků ze dvou let na jeden v období 2030–2047. Celková reforma a fiskální vyčíslení dosud nejsou hotové.",
-      "publishedAtPrague": "01. 12. 2026, 14:01",
-      "time": "01. 12. 2026, 14:01",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/",
-      "eventKey": "de-coalition-early-retirement-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "fiscal",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/"
         }
       ]
     },
@@ -273,6 +273,24 @@
       ]
     },
     {
+      "title": "DEC | Úspěšný úpis konvertibilních dluhopisů 400 mil. EUR se splatností 8. 1. 2034; kupón 1,875 % p.a., konverzní prémie 37,5 %, potenciální ředění cca 4,7 %.",
+      "publishedAtPrague": "01. 12. 2026, 16:35",
+      "time": "01. 12. 2026, 16:35",
+      "publicationTimeVerified": true,
+      "source": "JCDecaux IR",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413228/0/en/jcdecaux-announces-the-success-of-its-offering-of-bonds-convertible-into-new-shares-and-or-exchangeable-for-existing-shares-oceanes-due-2034-for-a-nominal-amount-of-400-million.html",
+      "eventKey": "jcdecaux-convertible-placement-20261201",
+      "euRelevant": true,
+      "importanceScore": 65,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "JCDecaux IR",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3413228/0/en/jcdecaux-announces-the-success-of-its-offering-of-bonds-convertible-into-new-shares-and-or-exchangeable-for-existing-shares-oceanes-due-2034-for-a-nominal-amount-of-400-million.html"
+        }
+      ]
+    },
+    {
       "title": "DE, Ford | Firma potvrdila ukončení výroby vozidel v Kolíně nad Rýnem v polovině 2028; cca 2 300 pracovních míst zanikne. Část výroby dílů pokračuje; důvodem jsou mj. vysoké náklady.",
       "publishedAtPrague": "01. 12. 2026, 10:36",
       "time": "01. 12. 2026, 10:36",
@@ -305,6 +323,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/french-manufacturing-contracts-november-fastest-rate-since-february-2025-pmi-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
+      "publishedAtPrague": "01. 12. 2026, 10:18",
+      "time": "01. 12. 2026, 10:18",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/",
+      "eventKey": "it-gdp-q3-revision-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
         }
       ]
     },
@@ -353,20 +389,20 @@
       "euRelevant": true
     },
     {
-      "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
-      "publishedAtPrague": "01. 12. 2026, 10:18",
-      "time": "01. 12. 2026, 10:18",
+      "title": "GRF | Grifols neprodlouží mandát CEO po 31. 3. 2027; výhled FY 2026 potvrzen.",
+      "publishedAtPrague": "01. 12. 2026, 18:00",
+      "time": "01. 12. 2026, 18:00",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/",
-      "eventKey": "it-gdp-q3-revision-20261201",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/spanish-pharma-company-grifols-says-it-wont-renew-ceos-term-next-year-2026-12-01/",
+      "eventKey": "grifols-ceo-term-guidance-20261201",
       "euRelevant": true,
-      "importanceScore": 73,
-      "category": "macro",
+      "importanceScore": 61,
+      "category": "corporate",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/spanish-pharma-company-grifols-says-it-wont-renew-ceos-term-next-year-2026-12-01/"
         }
       ]
     },
@@ -389,20 +425,20 @@
       ]
     },
     {
-      "title": "GRF | Grifols neprodlouží mandát CEO po 31. 3. 2027; výhled FY 2026 potvrzen.",
-      "publishedAtPrague": "01. 12. 2026, 18:00",
-      "time": "01. 12. 2026, 18:00",
+      "title": "EU–IN | EK řeší celní klasifikaci před podpisem FTA 16. 12.; plánované snížení cel na lihoviny ze 150 % na 75 %, riziko vyšší sazby u nebalených koncentrátů podle zkušeností UK–IN. Bez finálního řešení.",
+      "publishedAtPrague": "01. 12. 2026, 10:44",
+      "time": "01. 12. 2026, 10:44",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/spanish-pharma-company-grifols-says-it-wont-renew-ceos-term-next-year-2026-12-01/",
-      "eventKey": "grifols-ceo-term-guidance-20261201",
+      "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/",
+      "eventKey": "eu-india-fta-customs-spirits-20261201",
       "euRelevant": true,
-      "importanceScore": 61,
-      "category": "corporate",
+      "importanceScore": 70,
+      "category": "trade",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/spanish-pharma-company-grifols-says-it-wont-renew-ceos-term-next-year-2026-12-01/"
+          "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/"
         }
       ]
     },
@@ -425,42 +461,6 @@
         {
           "label": "ČSÚ – čas publikace",
           "url": "https://csu.gov.cz/poskytovani_rychlych_informaci"
-        }
-      ]
-    },
-    {
-      "eventKey": "eu-packaging-epr-small-producers-agreement-20261201",
-      "publishedAtPrague": "01. 12. 2026, 18:55",
-      "time": "01. 12. 2026, 18:55",
-      "importanceScore": 58,
-      "title": "EU | Předběžná dohoda Rady a EP: do 1. 1. 2032 výjimka z povinnosti zahraničního zástupce EPR pro výrobce obalů pod 1 t ročně na členský stát; možnost širší výjimky pro mikropodniky. Čeká na formální schválení.",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/",
-      "category": "regulation",
-      "source": "Rada EU",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/"
-        }
-      ]
-    },
-    {
-      "title": "EU–IN | EK řeší celní klasifikaci před podpisem FTA 16. 12.; plánované snížení cel na lihoviny ze 150 % na 75 %, riziko vyšší sazby u nebalených koncentrátů podle zkušeností UK–IN. Bez finálního řešení.",
-      "publishedAtPrague": "01. 12. 2026, 10:44",
-      "time": "01. 12. 2026, 10:44",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/",
-      "eventKey": "eu-india-fta-customs-spirits-20261201",
-      "euRelevant": true,
-      "importanceScore": 70,
-      "category": "trade",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/"
         }
       ]
     },
@@ -505,24 +505,20 @@
       ]
     },
     {
-      "title": "VIE | Očekávané objednávky vodních technologií pro mikroelektroniku a AI v roce 2026 přes 600 mil. EUR; tržby z datacenter mají meziročně zdvojnásobit. Cíl tržeb z mikroelektroniky a AI v roce 2030 nadále 1 mld. EUR.",
-      "publishedAtPrague": "01. 12. 2026, 10:42",
-      "time": "01. 12. 2026, 10:42",
+      "eventKey": "eu-packaging-epr-small-producers-agreement-20261201",
+      "publishedAtPrague": "01. 12. 2026, 18:55",
+      "time": "01. 12. 2026, 18:55",
+      "importanceScore": 58,
+      "title": "EU | Předběžná dohoda Rady a EP: do 1. 1. 2032 výjimka z povinnosti zahraničního zástupce EPR pro výrobce obalů pod 1 t ročně na členský stát; možnost širší výjimky pro mikropodniky. Čeká na formální schválení.",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/",
+      "category": "regulation",
+      "source": "Rada EU",
       "publicationTimeVerified": true,
-      "source": "Veolia",
-      "url": "https://www.veolia.com/en/our-media/press-releases/veolia-1bn-revenue-ambition-2030-ai-industries",
-      "eventKey": "veolia-ai-water-bookings-20261201",
       "euRelevant": true,
-      "importanceScore": 68,
-      "category": "corporate",
       "sourceLinks": [
         {
-          "label": "Veolia",
-          "url": "https://www.veolia.com/en/our-media/press-releases/veolia-1bn-revenue-ambition-2030-ai-industries"
-        },
-        {
-          "label": "Euronext – čas oznámení",
-          "url": "https://live.euronext.com/en/listview/company-press-releases-by-mkt"
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/"
         }
       ]
     },
@@ -559,6 +555,28 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "VIE | Očekávané objednávky vodních technologií pro mikroelektroniku a AI v roce 2026 přes 600 mil. EUR; tržby z datacenter mají meziročně zdvojnásobit. Cíl tržeb z mikroelektroniky a AI v roce 2030 nadále 1 mld. EUR.",
+      "publishedAtPrague": "01. 12. 2026, 10:42",
+      "time": "01. 12. 2026, 10:42",
+      "publicationTimeVerified": true,
+      "source": "Veolia",
+      "url": "https://www.veolia.com/en/our-media/press-releases/veolia-1bn-revenue-ambition-2030-ai-industries",
+      "eventKey": "veolia-ai-water-bookings-20261201",
+      "euRelevant": true,
+      "importanceScore": 68,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Veolia",
+          "url": "https://www.veolia.com/en/our-media/press-releases/veolia-1bn-revenue-ambition-2030-ai-industries"
+        },
+        {
+          "label": "Euronext – čas oznámení",
+          "url": "https://live.euronext.com/en/listview/company-press-releases-by-mkt"
         }
       ]
     },
@@ -603,6 +621,42 @@
       ]
     },
     {
+      "title": "SU, VIE | Schneider Electric a Veolia uzavřely spolupráci v oblasti kapalinového chlazení AI datacenter; pilotní projekty před širším nasazením v roce 2027.",
+      "publishedAtPrague": "01. 12. 2026, 10:00",
+      "source": "Schneider Electric",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html",
+      "eventKey": "schneider-veolia-liquid-cooling-20261201",
+      "importanceScore": 66,
+      "category": "ai_infrastructure",
+      "time": "01. 12. 2026, 10:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Schneider Electric",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html"
+        }
+      ]
+    },
+    {
+      "eventKey": "es-manufacturing-pmi-nov-2026",
+      "publishedAtPrague": "01. 12. 2026, 09:16",
+      "time": "01. 12. 2026, 09:16",
+      "importanceScore": 67,
+      "title": "ES | PMI průmyslu listopad 52,3 vs. říjen 52,2; růst výroby tažen zásobami, nové objednávky jen mírně rostou.",
+      "url": "https://www.reuters.com/markets/europe/spain-manufacturing-pmi-edges-up-november-stockpiling-2026-12-01/",
+      "category": "macro",
+      "source": "Reuters",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/spain-manufacturing-pmi-edges-up-november-stockpiling-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "SPM | Australský ACCC schválil plánovanou fúzi Saipem a Subsea7. Spojení energetických dodavatelů stále čeká na antimonopolní souhlas EU.",
       "publishedAtPrague": "01. 12. 2026, 01:45",
       "time": "01. 12. 2026, 01:45",
@@ -639,29 +693,11 @@
       ]
     },
     {
-      "title": "SU, VIE | Schneider Electric a Veolia uzavřely spolupráci v oblasti kapalinového chlazení AI datacenter; pilotní projekty před širším nasazením v roce 2027.",
-      "publishedAtPrague": "01. 12. 2026, 10:00",
-      "source": "Schneider Electric",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html",
-      "eventKey": "schneider-veolia-liquid-cooling-20261201",
-      "importanceScore": 66,
-      "category": "ai_infrastructure",
-      "time": "01. 12. 2026, 10:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Schneider Electric",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html"
-        }
-      ]
-    },
-    {
       "eventKey": "eu-stoxx600-open-20261201",
       "publishedAtPrague": "01. 12. 2026, 09:30",
       "time": "01. 12. 2026, 09:30",
       "importanceScore": 66,
-      "title": "STOXX 600 | Ranní kotace 08:17 GMT: +0,6 % na 647,67 b.; těžba +1,8 %, energetika +1,2 %, banky bez UK +1,2 %.",
+      "title": "STOXX 600 | Závěr 648,76 b. (+0,7 %); těžba +1,6 %, energetika +2,1 %, banky eurozóny +1,4 %. Čtvrtá růstová seance. LSEG: 99% tržní pravděpodobnost zvýšení sazby ECB o 25 bb dne 17. 12.",
       "url": "https://www.reuters.com/legal/legalindustry/european-shares-gain-strength-banks-commodity-shares-2026-12-01/",
       "category": "markets",
       "source": "Reuters",
@@ -673,26 +709,26 @@
           "url": "https://www.reuters.com/legal/legalindustry/european-shares-gain-strength-banks-commodity-shares-2026-12-01/"
         },
         {
-          "label": "Reuters (Yahoo Finance, původní ranní verze)",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-gain-strength-banks-083006927.html"
+          "label": "Reuters (London South East, závěrečná verze)",
+          "url": "https://www.lse.co.uk/news/banks-commodity-shares-lift-europes-stoxx-600-inflation-data-in-focus--t2f8m1mhjwplxlp.html"
         }
       ]
     },
     {
-      "eventKey": "es-manufacturing-pmi-nov-2026",
-      "publishedAtPrague": "01. 12. 2026, 09:16",
-      "time": "01. 12. 2026, 09:16",
-      "importanceScore": 67,
-      "title": "ES | PMI průmyslu listopad 52,3 vs. říjen 52,2; růst výroby tažen zásobami, nové objednávky jen mírně rostou.",
-      "url": "https://www.reuters.com/markets/europe/spain-manufacturing-pmi-edges-up-november-stockpiling-2026-12-01/",
-      "category": "macro",
-      "source": "Reuters",
+      "title": "ACKB | Q3 trading update: silný výkon hlavních segmentů a oživení Growth Capital; potvrzen dosavadní výhled FY 2026.",
+      "source": "Ackermans & van Haaren / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html",
+      "eventKey": "ackb-q3-trading-update-20261201",
+      "importanceScore": 69,
+      "category": "earnings",
+      "publishedAtPrague": "01. 12. 2026, 07:00",
+      "time": "01. 12. 2026, 07:00",
       "publicationTimeVerified": true,
       "euRelevant": true,
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/spain-manufacturing-pmi-edges-up-november-stockpiling-2026-12-01/"
+          "label": "Ackermans & van Haaren / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html"
         }
       ]
     },
@@ -719,24 +755,6 @@
       ]
     },
     {
-      "title": "ACKB | Q3 trading update: silný výkon hlavních segmentů a oživení Growth Capital; potvrzen dosavadní výhled FY 2026.",
-      "source": "Ackermans & van Haaren / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html",
-      "eventKey": "ackb-q3-trading-update-20261201",
-      "importanceScore": 69,
-      "category": "earnings",
-      "publishedAtPrague": "01. 12. 2026, 07:00",
-      "time": "01. 12. 2026, 07:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Ackermans & van Haaren / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html"
-        }
-      ]
-    },
-    {
       "title": "AI | Air Liquide dokončila akvizici brazilské Lumiar Healthcare (cca 650 zaměstnanců) po bezpodmínečném souhlasu CADE; rozšíření domácí zdravotní péče v Brazílii a Uruguayi.",
       "time": "01. 12. 2026, 08:45",
       "source": "Air Liquide IR",
@@ -753,28 +771,6 @@
           "url": "https://www.airliquide.com/group/press-releases-news/2026-12-01/air-liquide-completes-acquisition-lumiar-major-player-healthcare-brazil"
         }
       ]
-    },
-    {
-      "title": "FR, DE | Quandela získala financování 130 mil. EUR na rozšíření výroby fotonických kvantových komponent; nová čistá výrobní hala v Mnichově plánována na polovinu 2027.",
-      "publishedAtPrague": "01. 12. 2026, 09:07",
-      "source": "Reuters / MarketScreener",
-      "url": "https://uk.marketscreener.com/news/quandela-raises-eur130-million-to-expand-quantum-chip-production-in-europe-ce7851dfdb8ffe21",
-      "eventKey": "quandela-quantum-funding-20261201",
-      "importanceScore": 62,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters / MarketScreener (původní publikace)",
-          "url": "https://uk.marketscreener.com/news/quandela-raises-eur130-million-to-expand-quantum-chip-production-in-europe-ce7851dfdb8ffe21"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/quandela-raises-130-million-expand-quantum-chip-production-europe-2026-12-01/"
-        }
-      ],
-      "time": "01. 12. 2026, 09:07",
-      "publicationTimeVerified": true,
-      "euRelevant": true
     }
   ]
 }
