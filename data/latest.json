@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "01. 12. 2026 23:03 CET",
+  "updatedAtPrague": "02. 12. 2026 00:02 CET",
   "marketStatus": "Cash NDX: uzavřeno",
   "ndx": {
     "value": 27523.77,
@@ -12,10 +12,10 @@
     "trend": "→ beze změny po závěru",
     "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 30,46 (30. 11.). NDX −4,76 % pod MA50."
   },
-  "driver": "MRVL | Datacentrové tržby +75 % y/y, Q4 výhled nad konsenzem LSEG o 4,0 %. Lumentum: očekávané dokončení akvizice do konce 2027.",
+  "driver": "MRVL | FY28 cíl tržeb přes 22 mld. USD vs. dříve 20 mld. USD; Q4 výhled nad konsenzem LSEG o 4,0 %. Lumentum: očekávané dokončení akvizice do konce 2027.",
   "news": [
     {
-      "title": "MRVL Q3 FY27 | Tržby 3,155 mld. USD vs. kons. 3,15 (beat 0,2 %). Upr. EPS 1,11 USD vs. 1,10 (beat 0,9 %). Q4 tržby 3,9 mld. USD vs. kons. LSEG 3,75 (beat 4,0 %); upr. EPS 1,47 vs. 1,36 (beat 8,1 %). Datacentra +75 % y/y.",
+      "title": "MRVL Q3 FY27 | Tržby 3,155 mld. USD vs. kons. 3,15 (beat 0,2 %). Upr. EPS 1,11 USD vs. 1,10 (beat 0,9 %). Q4 tržby 3,9 mld. USD vs. kons. LSEG 3,75 (beat 4,0 %); upr. EPS 1,47 vs. 1,36 (beat 8,1 %). Datacentra +75 % y/y. FY28 cíl tržeb přes 22 mld. USD vs. dříve 20 mld. USD.",
       "publishedAtPrague": "01. 12. 2026, 22:12",
       "time": "01. 12. 2026, 22:12",
       "publicationTimeVerified": true,
@@ -394,25 +394,6 @@
           "url": "https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/"
         }
       ]
-    },
-    {
-      "title": "SPCX | Podle Reuters s odkazem na Bloomberg počítá žádost o povolení texaského AI datacentra s palivovými články Bloom Energy o výkonu cca 4,3 GW. Potvrzená objednávka nezveřejněna.",
-      "time": "30. 11. 2026, 23:32",
-      "publishedAtPrague": "30. 11. 2026, 23:32",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_infrastructure",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/",
-      "eventKey": "spcx-bloom-starbase-fuelcells-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/"
-        }
-      ]
     }
   ],
   "leaders": [
@@ -454,6 +435,24 @@
     "timePrague": "02. 12. 2026 14:15 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 00:02 CET",
+      "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). MRVL FY28 cíl tržeb přes 22 mld. USD vs. dříve 20 mld. USD; Q4 výhled 3,9 mld. USD. VXN 30,46 (30. 11.).",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4"
+        },
+        {
+          "label": "FRED VXN",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 23:03 CET",
       "summary": "NDX závěr 27 523,77 b. (+1,69 %). MRVL Q3 tržby 3,155 mld. USD; Q4 výhled 3,9 mld. USD vs. kons. LSEG 3,75.",
@@ -8875,6 +8874,10 @@
     {
       "name": "FRED US10Y",
       "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+      "name": "WSJ",
+      "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4"
     }
   ]
 }
