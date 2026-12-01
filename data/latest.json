@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "01. 12. 2026 22:08 CET",
+  "updatedAtPrague": "01. 12. 2026 23:03 CET",
   "marketStatus": "Cash NDX: uzavřeno",
   "ndx": {
     "value": 27523.77,
@@ -9,11 +9,38 @@
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "↗ breadth a RSI vyšší",
-    "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 30,46 (30. 11.). NDX -4,76 % pod MA50."
+    "trend": "→ beze změny po závěru",
+    "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 30,46 (30. 11.). NDX −4,76 % pod MA50."
   },
-  "driver": "Polovodiče | NVDA +3,25 % (21:40 CET), AVGO +5,41 % (závěr). OpenAI podle The Information očekává cash burn 45 mld. USD v roce 2026.",
+  "driver": "MRVL | Datacentrové tržby +75 % y/y, Q4 výhled nad konsenzem LSEG o 4,0 %. Lumentum: očekávané dokončení akvizice do konce 2027.",
   "news": [
+    {
+      "title": "MRVL Q3 FY27 | Tržby 3,155 mld. USD vs. kons. 3,15 (beat 0,2 %). Upr. EPS 1,11 USD vs. 1,10 (beat 0,9 %). Q4 tržby 3,9 mld. USD vs. kons. LSEG 3,75 (beat 4,0 %); upr. EPS 1,47 vs. 1,36 (beat 8,1 %). Datacentra +75 % y/y.",
+      "publishedAtPrague": "01. 12. 2026, 22:12",
+      "time": "01. 12. 2026, 22:12",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "earnings",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/",
+      "eventKey": "mrvl-q3-fy2027-earnings-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "sourceLinks": [
+        {
+          "label": "Reuters / LSEG",
+          "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/"
+        },
+        {
+          "label": "Marvell / Business Wire",
+          "url": "https://www.businesswire.com/news/home/20261201757612/en/Marvell-Technology-Inc.-Reports-Third-Quarter-of-Fiscal-Year-2027-Financial-Results-and-Provides-Update-on-Lumentum-Transaction"
+        },
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/marvell-beats-q3-estimates-q4-revenue-outlook-tops-consensus-5059616"
+        }
+      ]
+    },
     {
       "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
       "time": "01. 12. 2026, 16:19",
@@ -62,7 +89,7 @@
       "eventKey": "openai-cash-burn-20261201",
       "importanceScore": 79,
       "category": "ai_financing",
-      "kind": "new",
+      "kind": "continuing",
       "ndxRelevant": true,
       "sourceLinks": [
         {
@@ -226,7 +253,7 @@
       "eventKey": "amzn-corporate-job-cuts-20261201",
       "importanceScore": 63,
       "category": "corporate",
-      "kind": "new",
+      "kind": "continuing",
       "ndxRelevant": true,
       "sourceLinks": [
         {
@@ -259,7 +286,7 @@
       "publishedAtPrague": "01. 12. 2026, 17:28",
       "time": "01. 12. 2026, 17:28",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "source": "Reuters",
       "url": "https://www.reuters.com/world/us/about-220-million-shopped-during-cyber-week-this-year-trade-body-nrf-says-2026-12-01/",
       "eventKey": "us-nrf-cyber-week-shoppers-20261201",
@@ -331,6 +358,25 @@
       "kind": "continuing"
     },
     {
+      "title": "AMZN | Amazon Discovery Labs: plán investovat až 100 mil. USD do AI a robotických laboratoří Lila Sciences, mj. na úspornější chlazení datacenter.",
+      "publishedAtPrague": "01. 12. 2026, 22:39",
+      "time": "01. 12. 2026, 22:39",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "ai_infrastructure",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/amazon-taps-ai-startup-lila-sciences-find-new-materials-100-million-deal-2026-12-01/",
+      "eventKey": "amzn-lila-discovery-labs-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 53,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/amazon-taps-ai-startup-lila-sciences-find-new-materials-100-million-deal-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "NVDA, SPCX | Představen Kyber Galaxy pro orbitální datacentra; rack Vera Rubin NVL72 přepracován na cca 500 kg, start plánován na 2027.",
       "time": "01. 12. 2026, 11:03",
       "publishedAtPrague": "01. 12. 2026, 11:03",
@@ -367,51 +413,13 @@
           "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/"
         }
       ]
-    },
-    {
-      "title": "NVDA | Mluvčí zahraničního výboru Sněmovny potvrdil, že úterní výslech CEO Jensena Huanga před kongresovými výbory proběhne pod přísahou.",
-      "time": "30. 11. 2026, 23:16",
-      "publishedAtPrague": "30. 11. 2026, 23:16",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-2026-11-30/",
-      "eventKey": "nvda-huang-congress-interview-under-oath-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "AMZN | AWS představil Project C2 pro automatizovanou detekci chyb v kódu. Podle AWS dosud nalezl cca 800 chyb ve 22 open-source projektech; přístup rozšířen na omezenou skupinu uživatelů.",
-      "time": "01. 12. 2026, 04:32",
-      "publishedAtPrague": "01. 12. 2026, 04:32",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_products",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/amazons-aws-unveils-new-software-bugfinder-annual-conference-2026-12-01/",
-      "eventKey": "aws-project-c2-bugfinder-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 60,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/amazons-aws-unveils-new-software-bugfinder-annual-conference-2026-12-01/"
-        }
-      ]
     }
   ],
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": 3.25,
-      "impact": "Intradenně 21:40 CET"
+      "changePercent": 2.78,
+      "impact": "Závěr 1. 12."
     },
     {
       "ticker": "AVGO",
@@ -442,10 +450,28 @@
     }
   },
   "catalyst": {
-    "event": "MRVL Q3 FY2027 konferenční hovor",
-    "timePrague": "01. 12. 2026 22:30 CET"
+    "event": "ADP zaměstnanost USA, listopad",
+    "timePrague": "02. 12. 2026 14:15 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 23:03 CET",
+      "summary": "NDX závěr 27 523,77 b. (+1,69 %). MRVL Q3 tržby 3,155 mld. USD; Q4 výhled 3,9 mld. USD vs. kons. LSEG 3,75.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Marvell / Business Wire",
+          "url": "https://www.businesswire.com/news/home/20261201757612/en/Marvell-Technology-Inc.-Reports-Third-Quarter-of-Fiscal-Year-2027-Financial-Results-and-Provides-Update-on-Lumentum-Transaction"
+        },
+        {
+          "label": "Reuters / LSEG",
+          "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 22:08 CET",
       "summary": "Potvrzen závěr NDX 27 523,77 b. (+1,69 %). MA50 breadth 48,5 %, RSI14 49,51 (1. 12.).",
@@ -8829,6 +8855,26 @@
     {
       "name": "Reuters",
       "url": "https://www.reuters.com/technology/openai-expects-cash-burn-surge-45-billion-2026-information-reports-2026-12-01/"
+    },
+    {
+      "name": "Marvell / Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261201757612/en/Marvell-Technology-Inc.-Reports-Third-Quarter-of-Fiscal-Year-2027-Financial-Results-and-Provides-Update-on-Lumentum-Transaction"
+    },
+    {
+      "name": "Reuters / LSEG",
+      "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/"
+    },
+    {
+      "name": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/marvell-beats-q3-estimates-q4-revenue-outlook-tops-consensus-5059616"
+    },
+    {
+      "name": "ADP",
+      "url": "https://adpemploymentreport.com/Default.aspx"
+    },
+    {
+      "name": "FRED US10Y",
+      "url": "https://fred.stlouisfed.org/series/DGS10"
     }
   ]
 }
