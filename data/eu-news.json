@@ -63,24 +63,6 @@
       ]
     },
     {
-      "title": "AMZN, MSFT | Podle zdrojů Reuters má EK označit AWS a Azure za gatekeepers podle DMA; rozhodnutí očekáváno v příštích týdnech. Povinnosti zahrnují interoperabilitu a přenositelnost dat.",
-      "publishedAtPrague": "30. 11. 2026, 17:43",
-      "time": "30. 11. 2026, 17:43",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/",
-      "eventKey": "eu-dma-aws-azure-gatekeeper-20261130",
-      "euRelevant": true,
-      "importanceScore": 84,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "IBE | Scottish Power předložila Ofgem plán investic do sítí za 10,4 mld. GBP v letech 2028–2033; cílem je navýšení kapacity pro nové přípojky o více než 40 %. Rozhodnutí regulátora očekáváno v roce 2027.",
       "publishedAtPrague": "30. 11. 2026, 22:14",
       "time": "30. 11. 2026, 22:14",
@@ -95,6 +77,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/iberdrolas-scottish-power-submits-104-billion-grid-upgrade-plan-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "AMZN, MSFT | Podle zdrojů Reuters má EK označit AWS a Azure za gatekeepers podle DMA; rozhodnutí očekáváno v příštích týdnech. Povinnosti zahrnují interoperabilitu a přenositelnost dat.",
+      "publishedAtPrague": "30. 11. 2026, 17:43",
+      "time": "30. 11. 2026, 17:43",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/",
+      "eventKey": "eu-dma-aws-azure-gatekeeper-20261130",
+      "euRelevant": true,
+      "importanceScore": 84,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
         }
       ]
     },
@@ -171,28 +171,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/germanys-coalition-strikes-deal-energy-package-solar-incentives-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "ENI | FID Argentina LNG s YPF a XRG; podíl ENI 32 %, kapacita 12 mil. t/rok, první plyn plánován na 2030. Celkové investice projektu přes 50 mld. USD za dobu jeho životnosti.",
-      "publishedAtPrague": "30. 11. 2026, 15:00",
-      "time": "30. 11. 2026, 15:00",
-      "publicationTimeVerified": true,
-      "source": "Eni IR",
-      "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html",
-      "eventKey": "eni-ypf-xrg-argentina-lng-fid-20261130",
-      "euRelevant": true,
-      "importanceScore": 82,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Eni",
-          "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/argentina-lng-project-wins-final-nod-ypf-partners-2026-11-30/"
         }
       ]
     },
@@ -285,6 +263,28 @@
       ]
     },
     {
+      "title": "ENI | FID Argentina LNG s YPF a XRG; podíl ENI 32 %, kapacita 12 mil. t/rok, první plyn plánován na 2030. Celkové investice projektu přes 50 mld. USD za dobu jeho životnosti.",
+      "publishedAtPrague": "30. 11. 2026, 15:00",
+      "time": "30. 11. 2026, 15:00",
+      "publicationTimeVerified": true,
+      "source": "Eni IR",
+      "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html",
+      "eventKey": "eni-ypf-xrg-argentina-lng-fid-20261130",
+      "euRelevant": true,
+      "importanceScore": 82,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Eni",
+          "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/argentina-lng-project-wins-final-nod-ypf-partners-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "IT | EK schválila poslední tranši NGEU 28,4 mld. EUR; výplata do konce 2026. Celková alokace 194,4 mld. EUR; splněno 572 milníků a cílů.",
       "publishedAtPrague": "30. 11. 2026, 12:29",
       "time": "30. 11. 2026, 12:29",
@@ -373,6 +373,24 @@
       ]
     },
     {
+      "title": "IT | Federacciai: řada oceláren plánuje prodloužit odstávky výroby od začátku prosince až do 15. 1. kvůli vysokým cenám elektřiny a plynu; jednotlivé firmy neuvedeny.",
+      "publishedAtPrague": "30. 11. 2026, 14:39",
+      "time": "30. 11. 2026, 14:39",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/",
+      "eventKey": "it-steelmakers-energy-shutdown-20261130",
+      "euRelevant": true,
+      "importanceScore": 75,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "VIG | Výhled EBT 2027: 1,50–1,55 mld. EUR včetně Nürnberger. Cíle 2028 zvýšeny: hrubé pojistné ≥24 mld. EUR, EBT ≥1,75 mld. EUR, combined ratio ≤91 %. Akcie ve Vídni +9,79 % (závěr 30. 11.).",
       "publishedAtPrague": "30. 11. 2026, 14:32",
       "time": "30. 11. 2026, 14:32",
@@ -391,24 +409,6 @@
         {
           "label": "Wiener Börse",
           "url": "https://www.wienerborse.at/aktien-prime-market/vienna-insurance-group-ag-AT0000908504/historische-daten/"
-        }
-      ]
-    },
-    {
-      "title": "IT | Federacciai: řada oceláren plánuje prodloužit odstávky výroby od začátku prosince až do 15. 1. kvůli vysokým cenám elektřiny a plynu; jednotlivé firmy neuvedeny.",
-      "publishedAtPrague": "30. 11. 2026, 14:39",
-      "time": "30. 11. 2026, 14:39",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/",
-      "eventKey": "it-steelmakers-energy-shutdown-20261130",
-      "euRelevant": true,
-      "importanceScore": 75,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/"
         }
       ]
     },
@@ -449,42 +449,24 @@
       ]
     },
     {
-      "title": "NL | Po souhlasu EK nizozemská vláda oznámila 250 mil. EUR na financování inovativních firem přes Invest-NL od 1. 1. 2027; cílové investice 10–100 mil. EUR. EK schválila režim podpory do 500 mil. EUR.",
-      "publishedAtPrague": "30. 11. 2026, 13:45",
-      "time": "30. 11. 2026, 13:45",
-      "publicationTimeVerified": true,
-      "source": "Rijksoverheid",
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/30/kwart-miljard-steun-voor-innovatieve-bedrijven",
-      "eventKey": "nl-invest-nl-blended-finance-state-aid-20261130",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "financing",
-      "sourceLinks": [
-        {
-          "label": "Rijksoverheid",
-          "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/30/kwart-miljard-steun-voor-innovatieve-bedrijven"
-        },
-        {
-          "label": "Evropská komise",
-          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2608"
-        }
-      ]
-    },
-    {
-      "title": "DE | Maloobchod říjen +0,5 % m/m vs. kons. +1,5 % a září −1,8 %. Nepotravinářské zboží +1,2 %, potraviny −0,4 %.",
-      "publishedAtPrague": "30. 11. 2026, 09:47",
-      "time": "30. 11. 2026, 09:47",
+      "title": "IT, EU | EK je připravena použít právní nástroje proti neoprávněným překážkám bankovních fúzí v italském režimu golden power; dvě řízení pokračují. Termín ani výsledek nerozhodnut.",
+      "publishedAtPrague": "30. 11. 2026, 10:10",
+      "time": "30. 11. 2026, 10:10",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/german-retail-sales-rise-less-than-expected-october-2026-11-30/",
-      "eventKey": "de-retail-sales-october-2026",
+      "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/",
+      "eventKey": "eu-it-golden-power-bank-merger-enforcement-20261130",
       "euRelevant": true,
       "importanceScore": 79,
-      "category": "macro",
+      "category": "regulation",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/german-retail-sales-rise-less-than-expected-october-2026-11-30/"
+          "url": "https://www.reuters.com/business/finance/eu-use-every-tool-available-stop-italy-interfering-bank-mergers-2026-11-30/"
+        },
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/eu-use-every-tool-available-stop-italy-interfering-bank-mergers"
         }
       ]
     },
@@ -507,6 +489,28 @@
       ]
     },
     {
+      "title": "NL | Po souhlasu EK nizozemská vláda oznámila 250 mil. EUR na financování inovativních firem přes Invest-NL od 1. 1. 2027; cílové investice 10–100 mil. EUR. EK schválila režim podpory do 500 mil. EUR.",
+      "publishedAtPrague": "30. 11. 2026, 13:45",
+      "time": "30. 11. 2026, 13:45",
+      "publicationTimeVerified": true,
+      "source": "Rijksoverheid",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/30/kwart-miljard-steun-voor-innovatieve-bedrijven",
+      "eventKey": "nl-invest-nl-blended-finance-state-aid-20261130",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "financing",
+      "sourceLinks": [
+        {
+          "label": "Rijksoverheid",
+          "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/30/kwart-miljard-steun-voor-innovatieve-bedrijven"
+        },
+        {
+          "label": "Evropská komise",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2608"
+        }
+      ]
+    },
+    {
       "title": "ENR | Rámcová zakázka na saúdskou přenosovou síť za 1,4 mld. EUR na 7 let; samostatná investice 140 mil. EUR do závodu v Dammámu, +130 pracovních míst.",
       "publishedAtPrague": "30. 11. 2026, 13:01",
       "time": "30. 11. 2026, 13:01",
@@ -521,6 +525,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/siemens-energy-lands-15-billion-saudi-power-grid-deal-expand-local-factory-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "DE | Maloobchod říjen +0,5 % m/m vs. kons. +1,5 % a září −1,8 %. Nepotravinářské zboží +1,2 %, potraviny −0,4 %.",
+      "publishedAtPrague": "30. 11. 2026, 09:47",
+      "time": "30. 11. 2026, 09:47",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/german-retail-sales-rise-less-than-expected-october-2026-11-30/",
+      "eventKey": "de-retail-sales-october-2026",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/german-retail-sales-rise-less-than-expected-october-2026-11-30/"
         }
       ]
     },
@@ -547,28 +569,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/risks-swedens-financial-system-remain-elevated-riksbank-says-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "PL | CPI listopad +3,1 % y/y vs. kons. +3,3 % a říjen +3,5 %; −0,2 % m/m.",
-      "url": "https://stat.gov.pl/en/topics/prices-trade/price-indices/flash-estimate-of-the-consumer-price-index-in-november-2026,21,47.html",
-      "eventKey": "pl-cpi-flash-november-2026",
-      "importanceScore": 78,
-      "publishedAtPrague": "30. 11. 2026, 09:30",
-      "time": "30. 11. 2026, 09:30",
-      "publicationTimeVerified": true,
-      "source": "Statistics Poland",
-      "euRelevant": true,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Statistics Poland",
-          "url": "https://stat.gov.pl/en/topics/prices-trade/price-indices/flash-estimate-of-the-consumer-price-index-in-november-2026,21,47.html"
-        },
-        {
-          "label": "Trading Economics",
-          "url": "https://tradingeconomics.com/poland/inflation-cpi"
         }
       ]
     },
@@ -627,20 +627,24 @@
       ]
     },
     {
-      "title": "DE | Regionální CPI listopad: Bavorsko 2,6 % y/y vs. 2,8 %, Severní Porýní-Vestfálsko 2,5 % vs. 2,7 %, Dolní Sasko 2,8 % vs. 2,9 %, Bádensko-Württembersko 2,5 % vs. 2,7 %. Celostátní HICP kons. 2,7 % vs. 2,8 %.",
-      "publishedAtPrague": "30. 11. 2026, 10:25",
-      "time": "30. 11. 2026, 10:25",
+      "title": "PL | CPI listopad +3,1 % y/y vs. kons. +3,3 % a říjen +3,5 %; −0,2 % m/m.",
+      "url": "https://stat.gov.pl/en/topics/prices-trade/price-indices/flash-estimate-of-the-consumer-price-index-in-november-2026,21,47.html",
+      "eventKey": "pl-cpi-flash-november-2026",
+      "importanceScore": 78,
+      "publishedAtPrague": "30. 11. 2026, 09:30",
+      "time": "30. 11. 2026, 09:30",
       "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/",
-      "eventKey": "de-regional-cpi-november-2026",
+      "source": "Statistics Poland",
       "euRelevant": true,
-      "importanceScore": 75,
       "category": "macro",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/"
+          "label": "Statistics Poland",
+          "url": "https://stat.gov.pl/en/topics/prices-trade/price-indices/flash-estimate-of-the-consumer-price-index-in-november-2026,21,47.html"
+        },
+        {
+          "label": "Trading Economics",
+          "url": "https://tradingeconomics.com/poland/inflation-cpi"
         }
       ]
     },
@@ -721,6 +725,24 @@
       ]
     },
     {
+      "title": "DE | Regionální CPI listopad: Bavorsko 2,6 % y/y vs. 2,8 %, Severní Porýní-Vestfálsko 2,5 % vs. 2,7 %, Dolní Sasko 2,8 % vs. 2,9 %, Bádensko-Württembersko 2,5 % vs. 2,7 %. Celostátní HICP kons. 2,7 % vs. 2,8 %.",
+      "publishedAtPrague": "30. 11. 2026, 10:25",
+      "time": "30. 11. 2026, 10:25",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/",
+      "eventKey": "de-regional-cpi-november-2026",
+      "euRelevant": true,
+      "importanceScore": 75,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/inflation-dips-key-german-states-november-pointing-national-fall-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "IT | Důvěra podniků listopad 93,9 vs. 96,5 v říjnu; nejníže od září 2025. Důvěra spotřebitelů 91,3 vs. 90,3 a kons. 90,8; průmysl 91,1 vs. 91,7.",
       "publishedAtPrague": "30. 11. 2026, 10:19",
       "time": "30. 11. 2026, 10:19",
@@ -775,24 +797,6 @@
         {
           "label": "Delivery Hero / EQS",
           "url": "https://www.eqs-news.com/news/ad-hoc/delivery-hero-is-seeking-to-raise-an-add-on-term-facility-and-intends-to-launch-a-tender-offer-for-its-2028-convertible-bond/ca94fc4b-0964-4834-aded-9daaeff15a75_en"
-        }
-      ]
-    },
-    {
-      "title": "EU | EK prodloužila lhůtu pro posouzení akvizice brazilských niklových aktiv Anglo American společností MMG za 500 mil. USD z 21. 12. na 27. 1. 2027; posuzuje riziko odklonu dodávek feroniklu od evropských oceláren.",
-      "publishedAtPrague": "30. 11. 2026, 13:32",
-      "time": "30. 11. 2026, 13:32",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/",
-      "eventKey": "eu-mmg-anglo-nickel-merger-deadline-20261130",
-      "euRelevant": true,
-      "importanceScore": 68,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/"
         }
       ]
     }
