@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "01. 12. 2026 02:03 CET",
+  "updatedAtPrague": "01. 12. 2026 03:04 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 30. 11. 2026.",
   "ndx": {
     "value": 27065.43,
@@ -12,7 +12,7 @@
     "trend": "→ beze změny",
     "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 33,34 (27. 11.). US10Y 4,93 % (30. 11.)."
   },
-  "driver": "NDX listopad −4,65 %; závěr 30. 11. +1,27 %. GOOG +7,10 %, AVGO +3,83 %.",
+  "driver": "NDX +1,27 % (30. 11.); listopad −4,65 %. GOOG +7,10 %, AVGO +3,83 %.",
   "news": [
     {
       "title": "SPCX | Podle Reuters s odkazem na Bloomberg počítá žádost o povolení texaského AI datacentra s palivovými články Bloom Energy o výkonu cca 4,3 GW. Potvrzená objednávka nezveřejněna.",
@@ -106,6 +106,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "SPCX | Podle Reuters s odkazem na Bloomberg SpaceX vyřazena ze softwarové části soutěže Golden Dome; nadále se účastní hardwarové části. Hodnota dotčených zakázek nezveřejněna.",
+      "time": "30. 11. 2026, 22:34",
+      "publishedAtPrague": "30. 11. 2026, 22:34",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "contracts",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/",
+      "eventKey": "spcx-golden-dome-software-competition-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 65,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/"
         }
       ]
     },
@@ -274,25 +293,6 @@
       ]
     },
     {
-      "title": "AMZN | AWS rozšiřuje Quick o tabulky, dokumenty a prezentace s AI agenty; nové oborové nástroje pro finance, telekomunikace, automotive a právní služby.",
-      "publishedAtPrague": "30. 11. 2026, 09:05",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/amazons-aws-adds-tools-quick-productivity-software-rival-google-microsoft-2026-11-30/",
-      "eventKey": "aws-quick-agent-productivity-20261130",
-      "importanceScore": 62,
-      "category": "cloud",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/amazons-aws-adds-tools-quick-productivity-software-rival-google-microsoft-2026-11-30/"
-        }
-      ],
-      "time": "30. 11. 2026, 09:05",
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
       "title": "META, GOOGL | Dle Reuters firmy emitují akcie k financování AI infrastruktury. Čistá emise akcií USA Q2 dosáhla 612,8 mld. USD vs. 205,1 mld. USD v Q1; historický údaj Fedu.",
       "time": "30. 11. 2026, 07:02",
       "publishedAtPrague": "30. 11. 2026, 07:02",
@@ -310,6 +310,25 @@
           "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/"
         }
       ]
+    },
+    {
+      "title": "AMZN | AWS rozšiřuje Quick o tabulky, dokumenty a prezentace s AI agenty; nové oborové nástroje pro finance, telekomunikace, automotive a právní služby.",
+      "publishedAtPrague": "30. 11. 2026, 09:05",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/amazons-aws-adds-tools-quick-productivity-software-rival-google-microsoft-2026-11-30/",
+      "eventKey": "aws-quick-agent-productivity-20261130",
+      "importanceScore": 62,
+      "category": "cloud",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/amazons-aws-adds-tools-quick-productivity-software-rival-google-microsoft-2026-11-30/"
+        }
+      ],
+      "time": "30. 11. 2026, 09:05",
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "continuing"
     }
   ],
   "leaders": [
@@ -353,6 +372,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 03:04 CET",
+      "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). SPCX: vyřazení ze softwarové části soutěže Golden Dome podle Bloomberg/Reuters; účast v hardwarové části pokračuje. US10Y 4,93 %.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/"
+        },
+        {
+          "label": "US Treasury",
+          "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 02:03 CET",
       "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.); listopad −4,65 %. Bez nových kvalifikovaných zpráv NDX při této kontrole. US10Y 4,93 %.",
@@ -6716,6 +6753,10 @@
     {
       "time": "30. 11. 2026 22:03 CET",
       "ndx": 27065.43
+    },
+    {
+      "time": "2026-11-30",
+      "ndx": 27065.43
     }
   ],
   "sources": [
@@ -8198,6 +8239,10 @@
     {
       "name": "Yahoo Finance GOOG",
       "url": "https://finance.yahoo.com/quote/GOOG/history/"
+    },
+    {
+      "name": "Reuters – SpaceX Golden Dome",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/"
     }
   ]
 }
