@@ -5,7 +5,7 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "title": "Eurozóna | HICP listopad (flash) +3,7 % y/y vs. kons. +3,9 % a říjen +4,0 %. Energie +18,1 % vs. +21,0 %; služby +3,1 % vs. +3,3 %.",
+      "title": "Eurozóna | HICP listopad (flash) +3,7 % y/y vs. kons. +3,9 % a říjen +4,0 %; −0,6 % m/m. Jádrový HICP (bez energií, potravin, alkoholu a tabáku) +2,4 % y/y vs. +2,6 %. Energie +18,1 % vs. +21,0 %; služby +3,1 % vs. +3,3 %.",
       "publishedAtPrague": "01. 12. 2026, 11:11",
       "time": "01. 12. 2026, 11:11",
       "publicationTimeVerified": true,
@@ -89,24 +89,6 @@
       ]
     },
     {
-      "title": "DE | PMI průmyslu listopad 55,1 vs. říjen 54,2; maximum od března 2022. Zaměstnanost v průmyslu poprvé roste od poloviny 2023.",
-      "publishedAtPrague": "01. 12. 2026, 09:59",
-      "time": "01. 12. 2026, 09:59",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/german-manufacturing-steams-ahead-hiring-resumes-after-three-year-slump-pmi-2026-12-01/",
-      "eventKey": "de-manufacturing-pmi-nov-2026",
-      "euRelevant": true,
-      "importanceScore": 76,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/german-manufacturing-steams-ahead-hiring-resumes-after-three-year-slump-pmi-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "DE, Ford | Firma potvrdila ukončení výroby vozidel v Kolíně nad Rýnem v polovině 2028; cca 2 300 pracovních míst zanikne. Část výroby dílů pokračuje; důvodem jsou mj. vysoké náklady.",
       "publishedAtPrague": "01. 12. 2026, 10:36",
       "time": "01. 12. 2026, 10:36",
@@ -121,6 +103,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "DE | PMI průmyslu listopad 55,1 vs. říjen 54,2; maximum od března 2022. Zaměstnanost v průmyslu poprvé roste od poloviny 2023.",
+      "publishedAtPrague": "01. 12. 2026, 09:59",
+      "time": "01. 12. 2026, 09:59",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/german-manufacturing-steams-ahead-hiring-resumes-after-three-year-slump-pmi-2026-12-01/",
+      "eventKey": "de-manufacturing-pmi-nov-2026",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/german-manufacturing-steams-ahead-hiring-resumes-after-three-year-slump-pmi-2026-12-01/"
         }
       ]
     },
@@ -143,24 +143,6 @@
       ]
     },
     {
-      "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
-      "publishedAtPrague": "01. 12. 2026, 10:18",
-      "time": "01. 12. 2026, 10:18",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/",
-      "eventKey": "it-gdp-q3-revision-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "Société Générale zpřísňuje podmínky financování AI datacenter; letos poskytla 7,2 mld. EUR vs. 5,2 mld. EUR loni a očekává zpomalení poptávky.",
       "publishedAtPrague": "01. 12. 2026, 07:08",
       "time": "01. 12. 2026, 07:08",
@@ -177,6 +159,24 @@
         }
       ],
       "euRelevant": true
+    },
+    {
+      "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
+      "publishedAtPrague": "01. 12. 2026, 10:18",
+      "time": "01. 12. 2026, 10:18",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/",
+      "eventKey": "it-gdp-q3-revision-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
+        }
+      ]
     },
     {
       "title": "EU–IN | EK řeší celní klasifikaci před podpisem FTA 16. 12.; plánované snížení cel na lihoviny ze 150 % na 75 %, riziko vyšší sazby u nebalených koncentrátů podle zkušeností UK–IN. Bez finálního řešení.",
@@ -237,6 +237,24 @@
       ]
     },
     {
+      "title": "ENI | Searah (JV Eni–Petronas) získala první dlouhodobý emitentský rating BBB od S&P i Fitch.",
+      "publishedAtPrague": "01. 12. 2026, 12:38",
+      "time": "01. 12. 2026, 12:38",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/asia/eni-petronas-jv-searah-gets-investment-grade-ratings-sp-fitch-2026-12-01/",
+      "eventKey": "eni-petronas-searah-inaugural-bbb-20261201",
+      "euRelevant": true,
+      "importanceScore": 64,
+      "category": "finance",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/asia/eni-petronas-jv-searah-gets-investment-grade-ratings-sp-fitch-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "TSLA | Listopadové registrace: FR 9 211 (+478,9 % y/y), DK 750 (+40,5 %), SE 737 (+25 %); NO 4 375 (−30 %). Další evropské trhy zatím neohlášeny.",
       "publishedAtPrague": "01. 12. 2026, 09:45",
       "time": "01. 12. 2026, 09:45",
@@ -251,6 +269,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/autos-transportation/tesla-registration-data-shows-mixed-november-sales-some-european-markets-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "eventKey": "eu-stoxx600-open-20261201",
+      "publishedAtPrague": "01. 12. 2026, 09:30",
+      "time": "01. 12. 2026, 09:30",
+      "importanceScore": 66,
+      "title": "STOXX 600 | 647,67 b. (+0,6 %) v 09:17 CET; banky eurozóny +1,2 %, energie +1,2 %, technologie −0,2 %.",
+      "url": "https://www.reuters.com/legal/legalindustry/european-shares-gain-strength-banks-commodity-shares-2026-12-01/",
+      "category": "markets",
+      "source": "Reuters",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/legalindustry/european-shares-gain-strength-banks-commodity-shares-2026-12-01/"
         }
       ]
     },
@@ -291,20 +327,24 @@
       ]
     },
     {
-      "eventKey": "eu-stoxx600-open-20261201",
-      "publishedAtPrague": "01. 12. 2026, 09:30",
-      "time": "01. 12. 2026, 09:30",
-      "importanceScore": 66,
-      "title": "STOXX 600 | 647,67 b. (+0,6 %) v 09:17 CET; banky eurozóny +1,2 %, energie +1,2 %, technologie −0,2 %.",
-      "url": "https://www.reuters.com/legal/legalindustry/european-shares-gain-strength-banks-commodity-shares-2026-12-01/",
-      "category": "markets",
-      "source": "Reuters",
+      "title": "EU | Návrh Made in Europe: lokální výroba jako podmínka dotací a veřejných zakázek na EV; Japonsko a Jižní Korea dle návrhu pouze pro díly. FR odmítá i toto rozšíření; jednání ministrů 3. 12.",
+      "publishedAtPrague": "01. 12. 2026, 08:50",
+      "time": "01. 12. 2026, 08:50",
       "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/autos-transportation/toyota-hyundai-risk-getting-squeezed-by-made-europe-rules-aimed-china-2026-12-01/",
+      "eventKey": "eu-made-in-europe-ev-local-production-draft-20261201",
       "euRelevant": true,
+      "importanceScore": 66,
+      "category": "regulation",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/legalindustry/european-shares-gain-strength-banks-commodity-shares-2026-12-01/"
+          "url": "https://www.reuters.com/business/autos-transportation/toyota-hyundai-risk-getting-squeezed-by-made-europe-rules-aimed-china-2026-12-01/"
+        },
+        {
+          "label": "Reuters · stanovisko FR",
+          "url": "https://www.reuters.com/business/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry-2026-12-01/"
         }
       ]
     },
@@ -323,24 +363,6 @@
         {
           "label": "Ackermans & van Haaren / GlobeNewswire",
           "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html"
-        }
-      ]
-    },
-    {
-      "title": "EU | Návrh Made in Europe: lokální výroba jako podmínka dotací a veřejných zakázek na EV; Japonsko a Jižní Korea dle návrhu pouze pro díly, ne montáž. Toyota a Hyundai žádají rovné podmínky; finální znění nedohodnuto.",
-      "publishedAtPrague": "01. 12. 2026, 08:50",
-      "time": "01. 12. 2026, 08:50",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/autos-transportation/toyota-hyundai-risk-getting-squeezed-by-made-europe-rules-aimed-china-2026-12-01/",
-      "eventKey": "eu-made-in-europe-ev-local-production-draft-20261201",
-      "euRelevant": true,
-      "importanceScore": 66,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/toyota-hyundai-risk-getting-squeezed-by-made-europe-rules-aimed-china-2026-12-01/"
         }
       ]
     },
@@ -439,6 +461,24 @@
       ]
     },
     {
+      "title": "DEC | Zahájena nabídka konvertibilních dluhopisů 400 mil. EUR se splatností 2034; indikativní kupon 1,375–1,875 %, konverzní prémie 37,5–42,5 %. Konečné podmínky dosud nestanoveny.",
+      "publishedAtPrague": "01. 12. 2026, 08:00",
+      "time": "01. 12. 2026, 08:00",
+      "publicationTimeVerified": true,
+      "source": "JCDecaux",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412601/0/en/jcdecaux-launches-an-offering-of-bonds-convertible-into-new-shares-and-or-exchangeable-for-existing-shares-oceanes-due-2034-for-a-nominal-amount-of-400-million.html",
+      "eventKey": "jcdecaux-oceanes-launch-20261201",
+      "euRelevant": true,
+      "importanceScore": 61,
+      "category": "finance",
+      "sourceLinks": [
+        {
+          "label": "JCDecaux",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412601/0/en/jcdecaux-launches-an-offering-of-bonds-convertible-into-new-shares-and-or-exchangeable-for-existing-shares-oceanes-due-2034-for-a-nominal-amount-of-400-million.html"
+        }
+      ]
+    },
+    {
       "title": "ECB | Lagarde: HDP 2026 pravděpodobně překoná zářijovou projekci; investice do AI, infrastruktury a obrany podporují růst. Vyšší energetické náklady tlumí marže, bez výrazné reakce mezd.",
       "publishedAtPrague": "30. 11. 2026, 15:48",
       "time": "30. 11. 2026, 15:48",
@@ -497,50 +537,6 @@
       ]
     },
     {
-      "title": "GXI | Předčasné dokončení prodeje PPP fondům Apax k 30. 11.; společně s prodejem Centor oček. čistý příjem cca 1,4 mld. EUR. Čisté zadlužení vůči upr. EBITDA oček. 2,5–3,0× do konce FY2026; převod indické dceřiné firmy (cca 40 mil. EUR) dosud neuzavřen.",
-      "publishedAtPrague": "30. 11. 2026, 20:39",
-      "time": "30. 11. 2026, 20:39",
-      "publicationTimeVerified": true,
-      "source": "Gerresheimer / EQS",
-      "url": "https://www.eqs-news.com/news/ad-hoc/gerresheimer-ag-completes-sale-of-primary-packaging-plastics-business-before-the-end-of-financial-year-2026/e3a67b3c-f8fa-459c-a487-1806ea9f0f19_en",
-      "eventKey": "gxi-ppp-apax-closing-20261130",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Gerresheimer / EQS",
-          "url": "https://www.eqs-news.com/news/ad-hoc/gerresheimer-ag-completes-sale-of-primary-packaging-plastics-business-before-the-end-of-financial-year-2026/e3a67b3c-f8fa-459c-a487-1806ea9f0f19_en"
-        },
-        {
-          "label": "Gerresheimer IR",
-          "url": "https://www.gerresheimer.com/en/customer/company/news/detail/gerresheimer-successfully-completes-sale-of-primary-packaging-plastics-business-in-financial-year-2026"
-        }
-      ]
-    },
-    {
-      "title": "MC | LVMH jmenovala Damiena Bertranda CEO Louis Vuitton od 1. 1. 2027; Pietro Beccari zůstane předsedou značky a CEO LVMH Fashion Group. Louis Vuitton tvoří přibližně čtvrtinu tržeb a více než polovinu zisku LVMH.",
-      "publishedAtPrague": "30. 11. 2026, 17:58",
-      "time": "30. 11. 2026, 17:58",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/",
-      "eventKey": "lvmh-louis-vuitton-ceo-20261130",
-      "euRelevant": true,
-      "importanceScore": 77,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/"
-        },
-        {
-          "label": "LVMH IR",
-          "url": "https://www.lvmh.com/en/publications/announcement-regarding-louis-vuitton"
-        }
-      ]
-    },
-    {
       "title": "DE | Koalice se dohodla na energetickém balíčku: fixní výkupní tarify pro nové střešní FVE do 20 kW dalších 5 let; limity dodávek nových větrných a solárních zdrojů do sítě. V přetížených regionech omezení na 7 let. Čeká na schválení EK.",
       "publishedAtPrague": "30. 11. 2026, 17:09",
       "time": "30. 11. 2026, 17:09",
@@ -555,28 +551,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/germanys-coalition-strikes-deal-energy-package-solar-incentives-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "DSRB | Devět států podepsalo zakládací listinu obranné banky v Lucemburku; pět členů EU. Cílové financování 100 mld. EUR, počáteční závazky přes 4 mld. EUR.",
-      "publishedAtPrague": "30. 11. 2026, 16:41",
-      "time": "30. 11. 2026, 16:41",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/",
-      "eventKey": "dsrb-founding-charter-20261130",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "defence_financing",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/"
-        },
-        {
-          "label": "Vláda Lucemburska",
-          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html"
         }
       ]
     },
@@ -629,20 +603,46 @@
       "euRelevant": true
     },
     {
-      "title": "LHA | Lufthansa a odbory UFO uzavřely kolektivní mzdovou dohodu pro palubní personál; nucené propouštění vyloučeno do roku 2029.",
-      "publishedAtPrague": "01. 12. 2026, 11:12",
-      "time": "01. 12. 2026, 11:12",
+      "title": "GXI | Předčasné dokončení prodeje PPP fondům Apax k 30. 11.; společně s prodejem Centor oček. čistý příjem cca 1,4 mld. EUR. Čisté zadlužení vůči upr. EBITDA oček. 2,5–3,0× do konce FY2026; převod indické dceřiné firmy (cca 40 mil. EUR) dosud neuzavřen.",
+      "publishedAtPrague": "30. 11. 2026, 20:39",
+      "time": "30. 11. 2026, 20:39",
+      "publicationTimeVerified": true,
+      "source": "Gerresheimer / EQS",
+      "url": "https://www.eqs-news.com/news/ad-hoc/gerresheimer-ag-completes-sale-of-primary-packaging-plastics-business-before-the-end-of-financial-year-2026/e3a67b3c-f8fa-459c-a487-1806ea9f0f19_en",
+      "eventKey": "gxi-ppp-apax-closing-20261130",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Gerresheimer / EQS",
+          "url": "https://www.eqs-news.com/news/ad-hoc/gerresheimer-ag-completes-sale-of-primary-packaging-plastics-business-before-the-end-of-financial-year-2026/e3a67b3c-f8fa-459c-a487-1806ea9f0f19_en"
+        },
+        {
+          "label": "Gerresheimer IR",
+          "url": "https://www.gerresheimer.com/en/customer/company/news/detail/gerresheimer-successfully-completes-sale-of-primary-packaging-plastics-business-in-financial-year-2026"
+        }
+      ]
+    },
+    {
+      "title": "MC | LVMH jmenovala Damiena Bertranda CEO Louis Vuitton od 1. 1. 2027; Pietro Beccari zůstane předsedou značky a CEO LVMH Fashion Group. Louis Vuitton tvoří přibližně čtvrtinu tržeb a více než polovinu zisku LVMH.",
+      "publishedAtPrague": "30. 11. 2026, 17:58",
+      "time": "30. 11. 2026, 17:58",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/world-at-work/lufthansa-union-reach-wage-deal-cabin-crew-2026-12-01/",
-      "eventKey": "lha-ufo-cabin-wage-deal-20261201",
+      "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/",
+      "eventKey": "lvmh-louis-vuitton-ceo-20261130",
       "euRelevant": true,
-      "importanceScore": 53,
+      "importanceScore": 77,
       "category": "corporate",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/world-at-work/lufthansa-union-reach-wage-deal-cabin-crew-2026-12-01/"
+          "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/"
+        },
+        {
+          "label": "LVMH IR",
+          "url": "https://www.lvmh.com/en/publications/announcement-regarding-louis-vuitton"
         }
       ]
     },
@@ -665,6 +665,46 @@
       "euRelevant": true
     },
     {
+      "title": "DSRB | Devět států podepsalo zakládací listinu obranné banky v Lucemburku; pět členů EU. Cílové financování 100 mld. EUR, počáteční závazky přes 4 mld. EUR.",
+      "publishedAtPrague": "30. 11. 2026, 16:41",
+      "time": "30. 11. 2026, 16:41",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/",
+      "eventKey": "dsrb-founding-charter-20261130",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "defence_financing",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/"
+        },
+        {
+          "label": "Vláda Lucemburska",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html"
+        }
+      ]
+    },
+    {
+      "title": "LHA | Lufthansa a odbory UFO uzavřely kolektivní mzdovou dohodu pro palubní personál; nucené propouštění vyloučeno do roku 2029.",
+      "publishedAtPrague": "01. 12. 2026, 11:12",
+      "time": "01. 12. 2026, 11:12",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/world-at-work/lufthansa-union-reach-wage-deal-cabin-crew-2026-12-01/",
+      "eventKey": "lha-ufo-cabin-wage-deal-20261201",
+      "euRelevant": true,
+      "importanceScore": 53,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/world-at-work/lufthansa-union-reach-wage-deal-cabin-crew-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "URW | Westfield zavede v Evropě AI analýzu návštěvnosti obchodních center. Podle CEO růst nájemného u nových smluv letos +14 % vs. přibližně +10 % dříve.",
       "publishedAtPrague": "01. 12. 2026, 10:43",
       "time": "01. 12. 2026, 10:43",
@@ -681,28 +721,6 @@
           "url": "https://www.reuters.com/business/mall-operator-westfield-use-cctv-data-shoppers-drive-growth-2026-12-01/"
         }
       ]
-    },
-    {
-      "title": "MSCI, S&P DJI | Schváleny změny GICS: samostatná kategorie výroby polovodičů na zakázku, AI foundation modelů a solárních komponent v průmyslu. Sektorové indexy MSCI včetně EMU používají GICS; změny MSCI od 1. 3. 2028.",
-      "publishedAtPrague": "30. 11. 2026, 23:39",
-      "source": "S&P Dow Jones Indices / MSCI",
-      "url": "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html",
-      "eventKey": "gics-msci-sp-sector-reclassification-20261130",
-      "importanceScore": 65,
-      "category": "market_structure",
-      "sourceLinks": [
-        {
-          "label": "S&P DJI / MSCI – oznámení",
-          "url": "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html"
-        },
-        {
-          "label": "MSCI EMU",
-          "url": "https://www.msci.com/indexes/index/704852/msci-emu-cyclical-sectors-index"
-        }
-      ],
-      "time": "30. 11. 2026, 23:39",
-      "publicationTimeVerified": true,
-      "euRelevant": true
     },
     {
       "title": "AIR | Reuters poprvé informoval o návrhu FAA zakázat vzlety A220 v mrznoucí mlze kvůli riziku ztráty výkonu motorů GTF; plánovaná účinnost 14. 12.",
@@ -745,26 +763,26 @@
       "euRelevant": true
     },
     {
-      "title": "PHARM | Leniolisib: pozitivní výsledky otevřené jednoramenné fáze II u 26 pacientů s CVID. Medián poklesu IDDA 50 %, 5 pacientů ukončilo léčbu pro nežádoucí příhody. Plán registrační fáze III a konzultace s EMA/FDA.",
-      "publishedAtPrague": "30. 11. 2026, 22:00",
-      "time": "30. 11. 2026, 22:00",
-      "publicationTimeVerified": true,
-      "source": "Pharming IR / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412435/0/en/pharming-reports-positive-phase-ii-topline-data-for-leniolisib-in-common-variable-immunodeficiency-cvid-with-immune-dysregulation.html",
-      "eventKey": "pharming-leniolisib-cvid-phase2-20261130",
-      "euRelevant": true,
-      "importanceScore": 66,
-      "category": "corporate",
+      "title": "MSCI, S&P DJI | Schváleny změny GICS: samostatná kategorie výroby polovodičů na zakázku, AI foundation modelů a solárních komponent v průmyslu. Sektorové indexy MSCI včetně EMU používají GICS; změny MSCI od 1. 3. 2028.",
+      "publishedAtPrague": "30. 11. 2026, 23:39",
+      "source": "S&P Dow Jones Indices / MSCI",
+      "url": "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html",
+      "eventKey": "gics-msci-sp-sector-reclassification-20261130",
+      "importanceScore": 65,
+      "category": "market_structure",
       "sourceLinks": [
         {
-          "label": "Pharming IR",
-          "url": "https://www.pharming.com/our-news/pharming-reports-positive-topline-data-for-leniolisib-in-cvid"
+          "label": "S&P DJI / MSCI – oznámení",
+          "url": "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html"
         },
         {
-          "label": "GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412435/0/en/pharming-reports-positive-phase-ii-topline-data-for-leniolisib-in-common-variable-immunodeficiency-cvid-with-immune-dysregulation.html"
+          "label": "MSCI EMU",
+          "url": "https://www.msci.com/indexes/index/704852/msci-emu-cyclical-sectors-index"
         }
-      ]
+      ],
+      "time": "30. 11. 2026, 23:39",
+      "publicationTimeVerified": true,
+      "euRelevant": true
     }
   ]
 }
