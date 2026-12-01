@@ -311,24 +311,6 @@
       "euRelevant": true
     },
     {
-      "title": "FI | EK schválila finský režim daňových úlev za 5,5 mld. EUR na výrobu a akumulaci čisté energie, dekarbonizaci průmyslu a výrobu čistých technologií.",
-      "publishedAtPrague": "30. 11. 2026, 11:49",
-      "time": "30. 11. 2026, 11:49",
-      "publicationTimeVerified": true,
-      "source": "Evropská komise – zastoupení ve Finsku",
-      "url": "https://www.sttinfo.fi/tiedote/72547387/komissiolta-hyvaksynta-suomen-55-miljardin-euron-valtiontukiohjelmalle-puhtaan-teollisuuden-investointien-tukemiseksi?lang=fi&publisherId=66001268",
-      "eventKey": "finland-clean-industry-tax-credit-approval-20261130",
-      "euRelevant": true,
-      "importanceScore": 80,
-      "category": "fiscal",
-      "sourceLinks": [
-        {
-          "label": "EK – zastoupení ve Finsku",
-          "url": "https://www.sttinfo.fi/tiedote/72547387/komissiolta-hyvaksynta-suomen-55-miljardin-euron-valtiontukiohjelmalle-puhtaan-teollisuuden-investointien-tukemiseksi?lang=fi&publisherId=66001268"
-        }
-      ]
-    },
-    {
       "title": "IT | Federacciai: řada oceláren plánuje prodloužit odstávky výroby od začátku prosince až do 15. 1. kvůli vysokým cenám elektřiny a plynu; jednotlivé firmy neuvedeny.",
       "publishedAtPrague": "30. 11. 2026, 14:39",
       "time": "30. 11. 2026, 14:39",
@@ -343,6 +325,46 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "VIG | Výhled EBT 2027: 1,50–1,55 mld. EUR včetně Nürnberger. Cíle 2028 zvýšeny: hrubé pojistné ≥24 mld. EUR, EBT ≥1,75 mld. EUR, combined ratio ≤91 %. Akcie ve Vídni +9,79 % (závěr 30. 11.).",
+      "publishedAtPrague": "30. 11. 2026, 14:32",
+      "time": "30. 11. 2026, 14:32",
+      "publicationTimeVerified": true,
+      "source": "VIG / EQS",
+      "url": "https://www.eqs-news.com/news/ad-hoc/vienna-insurance-group-ag-vienna-insurance-group-sets-outlook-for-2027-and-ambitions-until-the-end-of-2028/a16234e1-ec27-4080-846d-6cf56ec22015_en",
+      "eventKey": "vig-guidance-2027-2028-20261130",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "guidance",
+      "sourceLinks": [
+        {
+          "label": "VIG / EQS",
+          "url": "https://www.eqs-news.com/news/ad-hoc/vienna-insurance-group-ag-vienna-insurance-group-sets-outlook-for-2027-and-ambitions-until-the-end-of-2028/a16234e1-ec27-4080-846d-6cf56ec22015_en"
+        },
+        {
+          "label": "Wiener Börse",
+          "url": "https://www.wienerborse.at/aktien-prime-market/vienna-insurance-group-ag-AT0000908504/historische-daten/"
+        }
+      ]
+    },
+    {
+      "title": "FI | EK schválila finský režim daňových úlev za 5,5 mld. EUR na výrobu a akumulaci čisté energie, dekarbonizaci průmyslu a výrobu čistých technologií.",
+      "publishedAtPrague": "30. 11. 2026, 11:49",
+      "time": "30. 11. 2026, 11:49",
+      "publicationTimeVerified": true,
+      "source": "Evropská komise – zastoupení ve Finsku",
+      "url": "https://www.sttinfo.fi/tiedote/72547387/komissiolta-hyvaksynta-suomen-55-miljardin-euron-valtiontukiohjelmalle-puhtaan-teollisuuden-investointien-tukemiseksi?lang=fi&publisherId=66001268",
+      "eventKey": "finland-clean-industry-tax-credit-approval-20261130",
+      "euRelevant": true,
+      "importanceScore": 80,
+      "category": "fiscal",
+      "sourceLinks": [
+        {
+          "label": "EK – zastoupení ve Finsku",
+          "url": "https://www.sttinfo.fi/tiedote/72547387/komissiolta-hyvaksynta-suomen-55-miljardin-euron-valtiontukiohjelmalle-puhtaan-teollisuuden-investointien-tukemiseksi?lang=fi&publisherId=66001268"
         }
       ]
     },
@@ -401,6 +423,24 @@
       ]
     },
     {
+      "title": "NBIS | Nvidia uvádí přes 200 MW nasmlouvané kapacity Nebius v Izraeli; nasazení desítek tisíc GPU. Celý izraelský program partnerů má do 2030 přesáhnout 200 tis. GPU.",
+      "publishedAtPrague": "30. 11. 2026, 18:01",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
+      "eventKey": "nbis-israel-ai-capacity-20261130",
+      "importanceScore": 65,
+      "category": "corporate",
+      "time": "30. 11. 2026, 18:01",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "PL | CPI listopad +3,1 % y/y vs. kons. +3,3 % a říjen +3,5 %; −0,2 % m/m.",
       "url": "https://stat.gov.pl/en/topics/prices-trade/price-indices/flash-estimate-of-the-consumer-price-index-in-november-2026,21,47.html",
       "eventKey": "pl-cpi-flash-november-2026",
@@ -419,24 +459,6 @@
         {
           "label": "Trading Economics",
           "url": "https://tradingeconomics.com/poland/inflation-cpi"
-        }
-      ]
-    },
-    {
-      "title": "NBIS | Nvidia uvádí přes 200 MW nasmlouvané kapacity Nebius v Izraeli; nasazení desítek tisíc GPU. Celý izraelský program partnerů má do 2030 přesáhnout 200 tis. GPU.",
-      "publishedAtPrague": "30. 11. 2026, 18:01",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/",
-      "eventKey": "nbis-israel-ai-capacity-20261130",
-      "importanceScore": 65,
-      "category": "corporate",
-      "time": "30. 11. 2026, 18:01",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
         }
       ]
     },
@@ -535,6 +557,46 @@
       ]
     },
     {
+      "title": "DHER | Zahájena syndikace dodatečného úvěru cca 1,4 mld. USD k existujícímu Term Loan B 1,329 mld. USD se splatností v prosinci 2029; plán odkupu konvertibilních dluhopisů 2028.",
+      "publishedAtPrague": "30. 11. 2026, 13:40",
+      "time": "30. 11. 2026, 13:40",
+      "publicationTimeVerified": true,
+      "source": "Delivery Hero / EQS",
+      "url": "https://www.eqs-news.com/news/ad-hoc/delivery-hero-is-seeking-to-raise-an-add-on-term-facility-and-intends-to-launch-a-tender-offer-for-its-2028-convertible-bond/ca94fc4b-0964-4834-aded-9daaeff15a75_en",
+      "eventKey": "delivery-hero-refinancing-20261130",
+      "euRelevant": true,
+      "importanceScore": 68,
+      "category": "financing",
+      "sourceLinks": [
+        {
+          "label": "Delivery Hero / EQS",
+          "url": "https://www.eqs-news.com/news/ad-hoc/delivery-hero-is-seeking-to-raise-an-add-on-term-facility-and-intends-to-launch-a-tender-offer-for-its-2028-convertible-bond/ca94fc4b-0964-4834-aded-9daaeff15a75_en"
+        }
+      ]
+    },
+    {
+      "title": "SK | EK předběžně uznala 52 z 55 milníků poslední žádosti o platbu NGEU za 647 mil. EUR. Zbývající tři milníky se dále posuzují.",
+      "publishedAtPrague": "30. 11. 2026, 12:31",
+      "source": "TASR",
+      "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026113000000189",
+      "eventKey": "sk-ngeu-ninth-payment-20261130",
+      "importanceScore": 69,
+      "category": "fiscal",
+      "sourceLinks": [
+        {
+          "label": "TASR",
+          "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026113000000189"
+        },
+        {
+          "label": "Plán obnovy SR",
+          "url": "https://www.planobnovy.sk/aktuality/europska-komisia-potvrdila-9-ziadost-o-platbu-z-planu-obnovy/"
+        }
+      ],
+      "time": "30. 11. 2026, 12:31",
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "title": "EU | Komise je připravena vymáhat unijní pravidla proti nepřiměřeným italským překážkám bankovních fúzí. Dvě řízení o režimu golden power pokračují; případ UniCredit/Banco BPM dosud nerozhodnut.",
       "publishedAtPrague": "30. 11. 2026, 10:10",
       "source": "Reuters",
@@ -611,28 +673,6 @@
       ]
     },
     {
-      "title": "SK | EK předběžně uznala 52 z 55 milníků poslední žádosti o platbu NGEU za 647 mil. EUR. Zbývající tři milníky se dále posuzují.",
-      "publishedAtPrague": "30. 11. 2026, 12:31",
-      "source": "TASR",
-      "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026113000000189",
-      "eventKey": "sk-ngeu-ninth-payment-20261130",
-      "importanceScore": 69,
-      "category": "fiscal",
-      "sourceLinks": [
-        {
-          "label": "TASR",
-          "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026113000000189"
-        },
-        {
-          "label": "Plán obnovy SR",
-          "url": "https://www.planobnovy.sk/aktuality/europska-komisia-potvrdila-9-ziadost-o-platbu-z-planu-obnovy/"
-        }
-      ],
-      "time": "30. 11. 2026, 12:31",
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "title": "META | EK oznámila závazky podle DSA: nahlášení obsahu dvěma kliknutími místo 11–20 a rozšířené odvolání. Maximální sankce podle DSA činí 6 % globálních ročních tržeb.",
       "publishedAtPrague": "30. 11. 2026, 12:02",
       "time": "30. 11. 2026, 12:02",
@@ -677,6 +717,46 @@
       "euRelevant": true
     },
     {
+      "title": "PL | HDP Q3 +3,5 % y/y (NSA), potvrzen předběžný odhad; SA +0,8 % q/q a +3,6 % y/y.",
+      "url": "https://stat.gov.pl/en/topics/national-accounts/quarterly-national-accounts/gross-domestic-product-in-the-3rd-quarter-of-2026-preliminary-estimate,2,96.html",
+      "eventKey": "pl-gdp-q3-2026-preliminary-nov30",
+      "importanceScore": 72,
+      "publishedAtPrague": "30. 11. 2026, 09:30",
+      "time": "30. 11. 2026, 09:30",
+      "publicationTimeVerified": true,
+      "source": "Statistics Poland",
+      "euRelevant": true,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Statistics Poland",
+          "url": "https://stat.gov.pl/en/topics/national-accounts/quarterly-national-accounts/gross-domestic-product-in-the-3rd-quarter-of-2026-preliminary-estimate,2,96.html"
+        },
+        {
+          "label": "Trading Economics",
+          "url": "https://tradingeconomics.com/poland/gdp-growth-annual"
+        }
+      ]
+    },
+    {
+      "title": "DK | Copenhagen Infrastructure Partners sjednala financování solárního a bateriového projektu La Alegría v Mexiku za 990 mil. USD; mezi pěti bankami BNP Paribas, Natixis a Santander. Provoz plánován na 2028.",
+      "publishedAtPrague": "30. 11. 2026, 18:55",
+      "time": "30. 11. 2026, 18:55",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/denmarks-cip-agrees-990-million-mexico-solar-financing-deal-2026-11-30/",
+      "eventKey": "cip-mexico-solar-financing-20261130",
+      "euRelevant": true,
+      "importanceScore": 58,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/denmarks-cip-agrees-990-million-mexico-solar-financing-deal-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "BN | Danone dokončila nákup zbývajících 49 % australského mlékárenského JV se Saputo; podíl 100 % vs. 51 %. JV již bylo konsolidováno; cena nezveřejněna.",
       "publishedAtPrague": "30. 11. 2026, 18:00",
       "time": "30. 11. 2026, 18:00",
@@ -715,82 +795,6 @@
       "time": "30. 11. 2026, 13:47",
       "publicationTimeVerified": true,
       "euRelevant": true
-    },
-    {
-      "title": "NL | Od 1. 1. 2027 vyčlení vláda 250 mil. EUR na financování inovativních scale-upů přes Invest-NL; cílové investice 10–100 mil. EUR. EK schválila podporu.",
-      "publishedAtPrague": "30. 11. 2026, 13:45",
-      "time": "30. 11. 2026, 13:45",
-      "publicationTimeVerified": true,
-      "source": "Rijksoverheid",
-      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/30/kwart-miljard-steun-voor-innovatieve-bedrijven",
-      "eventKey": "nl-innovative-scaleup-blended-finance-20261130",
-      "euRelevant": true,
-      "importanceScore": 65,
-      "category": "fiscal",
-      "sourceLinks": [
-        {
-          "label": "Rijksoverheid",
-          "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/30/kwart-miljard-steun-voor-innovatieve-bedrijven"
-        }
-      ]
-    },
-    {
-      "title": "PL | HDP Q3 +3,5 % y/y (NSA), potvrzen předběžný odhad; SA +0,8 % q/q a +3,6 % y/y.",
-      "url": "https://stat.gov.pl/en/topics/national-accounts/quarterly-national-accounts/gross-domestic-product-in-the-3rd-quarter-of-2026-preliminary-estimate,2,96.html",
-      "eventKey": "pl-gdp-q3-2026-preliminary-nov30",
-      "importanceScore": 72,
-      "publishedAtPrague": "30. 11. 2026, 09:30",
-      "time": "30. 11. 2026, 09:30",
-      "publicationTimeVerified": true,
-      "source": "Statistics Poland",
-      "euRelevant": true,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Statistics Poland",
-          "url": "https://stat.gov.pl/en/topics/national-accounts/quarterly-national-accounts/gross-domestic-product-in-the-3rd-quarter-of-2026-preliminary-estimate,2,96.html"
-        },
-        {
-          "label": "Trading Economics",
-          "url": "https://tradingeconomics.com/poland/gdp-growth-annual"
-        }
-      ]
-    },
-    {
-      "title": "STOXX 600 | Závěr 643,92 b., den téměř beze změny; listopad −0,4 %. STM a Aixtron +více než 3 %. IBEX po úvodním růstu uzavřel téměř beze změny.",
-      "publishedAtPrague": "30. 11. 2026, 09:21",
-      "time": "30. 11. 2026, 09:21",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/",
-      "eventKey": "eu-equities-opening-rally-20261130",
-      "euRelevant": true,
-      "importanceScore": 72,
-      "category": "equities",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "DK | Copenhagen Infrastructure Partners sjednala financování solárního a bateriového projektu La Alegría v Mexiku za 990 mil. USD; mezi pěti bankami BNP Paribas, Natixis a Santander. Provoz plánován na 2028.",
-      "publishedAtPrague": "30. 11. 2026, 18:55",
-      "time": "30. 11. 2026, 18:55",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/denmarks-cip-agrees-990-million-mexico-solar-financing-deal-2026-11-30/",
-      "eventKey": "cip-mexico-solar-financing-20261130",
-      "euRelevant": true,
-      "importanceScore": 58,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/denmarks-cip-agrees-990-million-mexico-solar-financing-deal-2026-11-30/"
-        }
-      ]
     }
   ]
 }
