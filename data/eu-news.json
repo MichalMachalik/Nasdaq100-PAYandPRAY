@@ -5,7 +5,7 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "title": "Eurozóna | HICP listopad (flash) +3,7 % y/y vs. kons. +3,9 % a říjen +4,0 %; jádrový HICP +2,4 % vs. +2,6 %. Energie +18,1 % vs. +21,0 %; služby +3,1 % vs. +3,3 %.",
+      "title": "Eurozóna | HICP listopad (flash) +3,7 % y/y vs. kons. +3,9 % a říjen +4,0 %. Energie +18,1 % vs. +21,0 %; služby +3,1 % vs. +3,3 %.",
       "publishedAtPrague": "01. 12. 2026, 11:11",
       "time": "01. 12. 2026, 11:11",
       "publicationTimeVerified": true,
@@ -23,6 +23,10 @@
         {
           "label": "Eurostat",
           "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+        },
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128"
         }
       ]
     },
@@ -41,6 +45,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/europe/euro-zone-manufacturing-growth-4-12-year-high-november-supply-strains-push-up-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "HLAG | CEO očekává úplný návrat lodí do Suezského průplavu v Q1 2027; postupný návrat od prosince. Výhled FY 2026 byl letos třikrát zvýšen díky vyšším přepravním sazbám.",
+      "publishedAtPrague": "01. 12. 2026, 11:57",
+      "time": "01. 12. 2026, 11:57",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/hapag-lloyd-make-full-return-suez-canal-early-2027-ceo-says-2026-12-01/",
+      "eventKey": "hlag-suez-return-q1-2027-20261201",
+      "euRelevant": true,
+      "importanceScore": 78,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/hapag-lloyd-make-full-return-suez-canal-early-2027-ceo-says-2026-12-01/"
         }
       ]
     },
@@ -85,7 +107,7 @@
       ]
     },
     {
-      "title": "DE, Ford | Podle ntv má výroba vozidel v Kolíně nad Rýnem skončit v polovině 2028; dotčeno cca 2 500 pracovních míst. Administrativa, výroba dílů a vývoj mají pokračovat.",
+      "title": "DE, Ford | Firma potvrdila ukončení výroby vozidel v Kolíně nad Rýnem v polovině 2028; cca 2 300 pracovních míst zanikne. Část výroby dílů pokračuje; důvodem jsou mj. vysoké náklady.",
       "publishedAtPrague": "01. 12. 2026, 10:36",
       "time": "01. 12. 2026, 10:36",
       "publicationTimeVerified": true,
@@ -121,24 +143,6 @@
       ]
     },
     {
-      "title": "Société Générale zpřísňuje podmínky financování AI datacenter; letos poskytla 7,2 mld. EUR vs. 5,2 mld. EUR loni a očekává zpomalení poptávky.",
-      "publishedAtPrague": "01. 12. 2026, 07:08",
-      "time": "01. 12. 2026, 07:08",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/",
-      "eventKey": "socgen-ai-datacenter-financing-tightening-20261201",
-      "importanceScore": 79,
-      "category": "finance",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/"
-        }
-      ],
-      "euRelevant": true
-    },
-    {
       "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
       "publishedAtPrague": "01. 12. 2026, 10:18",
       "time": "01. 12. 2026, 10:18",
@@ -155,6 +159,24 @@
           "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
         }
       ]
+    },
+    {
+      "title": "Société Générale zpřísňuje podmínky financování AI datacenter; letos poskytla 7,2 mld. EUR vs. 5,2 mld. EUR loni a očekává zpomalení poptávky.",
+      "publishedAtPrague": "01. 12. 2026, 07:08",
+      "time": "01. 12. 2026, 07:08",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/",
+      "eventKey": "socgen-ai-datacenter-financing-tightening-20261201",
+      "importanceScore": 79,
+      "category": "finance",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/"
+        }
+      ],
+      "euRelevant": true
     },
     {
       "title": "ČR | HDP Q3 zpřesněn na +1,7 % y/y a +0,6 % q/q vs. předb. +1,6 % a +0,5 %. Zaměstnanost +1,4 % y/y.",
@@ -179,6 +201,24 @@
       ]
     },
     {
+      "title": "EU–IN | EK řeší celní klasifikaci před podpisem FTA 16. 12.; plánované snížení cel na lihoviny ze 150 % na 75 %, riziko vyšší sazby u nebalených koncentrátů podle zkušeností UK–IN. Bez finálního řešení.",
+      "publishedAtPrague": "01. 12. 2026, 10:44",
+      "time": "01. 12. 2026, 10:44",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/",
+      "eventKey": "eu-india-fta-customs-spirits-20261201",
+      "euRelevant": true,
+      "importanceScore": 70,
+      "category": "trade",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "IT | PMI průmyslu listopad 50,6 vs. kons. 49,8 a říjen 49,4; vstupní i výstupní ceny rostou nejrychleji za pět měsíců.",
       "publishedAtPrague": "01. 12. 2026, 09:48",
       "time": "01. 12. 2026, 09:48",
@@ -193,6 +233,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "TSLA | Listopadové registrace: FR 9 211 (+478,9 % y/y), DK 750 (+40,5 %), SE 737 (+25 %); NO 4 375 (−30 %). Další evropské trhy zatím neohlášeny.",
+      "publishedAtPrague": "01. 12. 2026, 09:45",
+      "time": "01. 12. 2026, 09:45",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/autos-transportation/tesla-registration-data-shows-mixed-november-sales-some-european-markets-2026-12-01/",
+      "eventKey": "tsla-europe-nov-registrations-20261201",
+      "euRelevant": true,
+      "importanceScore": 68,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/tesla-registration-data-shows-mixed-november-sales-some-european-markets-2026-12-01/"
         }
       ]
     },
@@ -251,24 +309,6 @@
       ]
     },
     {
-      "title": "ACKB | Q3 trading update: silný výkon hlavních segmentů a oživení Growth Capital; potvrzen dosavadní výhled FY 2026.",
-      "source": "Ackermans & van Haaren / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html",
-      "eventKey": "ackb-q3-trading-update-20261201",
-      "importanceScore": 69,
-      "category": "earnings",
-      "publishedAtPrague": "01. 12. 2026, 07:00",
-      "time": "01. 12. 2026, 07:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Ackermans & van Haaren / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html"
-        }
-      ]
-    },
-    {
       "title": "EU | Návrh Made in Europe: lokální výroba jako podmínka dotací a veřejných zakázek na EV; Japonsko a Jižní Korea dle návrhu pouze pro díly, ne montáž. Toyota a Hyundai žádají rovné podmínky; finální znění nedohodnuto.",
       "publishedAtPrague": "01. 12. 2026, 08:50",
       "time": "01. 12. 2026, 08:50",
@@ -283,6 +323,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/autos-transportation/toyota-hyundai-risk-getting-squeezed-by-made-europe-rules-aimed-china-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "ACKB | Q3 trading update: silný výkon hlavních segmentů a oživení Growth Capital; potvrzen dosavadní výhled FY 2026.",
+      "source": "Ackermans & van Haaren / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html",
+      "eventKey": "ackb-q3-trading-update-20261201",
+      "importanceScore": 69,
+      "category": "earnings",
+      "publishedAtPrague": "01. 12. 2026, 07:00",
+      "time": "01. 12. 2026, 07:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Ackermans & van Haaren / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html"
         }
       ]
     },
@@ -439,50 +497,6 @@
       ]
     },
     {
-      "title": "GXI | Předčasné dokončení prodeje PPP fondům Apax k 30. 11.; společně s prodejem Centor oček. čistý příjem cca 1,4 mld. EUR. Čisté zadlužení vůči upr. EBITDA oček. 2,5–3,0× do konce FY2026; převod indické dceřiné firmy (cca 40 mil. EUR) dosud neuzavřen.",
-      "publishedAtPrague": "30. 11. 2026, 20:39",
-      "time": "30. 11. 2026, 20:39",
-      "publicationTimeVerified": true,
-      "source": "Gerresheimer / EQS",
-      "url": "https://www.eqs-news.com/news/ad-hoc/gerresheimer-ag-completes-sale-of-primary-packaging-plastics-business-before-the-end-of-financial-year-2026/e3a67b3c-f8fa-459c-a487-1806ea9f0f19_en",
-      "eventKey": "gxi-ppp-apax-closing-20261130",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Gerresheimer / EQS",
-          "url": "https://www.eqs-news.com/news/ad-hoc/gerresheimer-ag-completes-sale-of-primary-packaging-plastics-business-before-the-end-of-financial-year-2026/e3a67b3c-f8fa-459c-a487-1806ea9f0f19_en"
-        },
-        {
-          "label": "Gerresheimer IR",
-          "url": "https://www.gerresheimer.com/en/customer/company/news/detail/gerresheimer-successfully-completes-sale-of-primary-packaging-plastics-business-in-financial-year-2026"
-        }
-      ]
-    },
-    {
-      "title": "MC | LVMH jmenovala Damiena Bertranda CEO Louis Vuitton od 1. 1. 2027; Pietro Beccari zůstane předsedou značky a CEO LVMH Fashion Group. Louis Vuitton tvoří přibližně čtvrtinu tržeb a více než polovinu zisku LVMH.",
-      "publishedAtPrague": "30. 11. 2026, 17:58",
-      "time": "30. 11. 2026, 17:58",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/",
-      "eventKey": "lvmh-louis-vuitton-ceo-20261130",
-      "euRelevant": true,
-      "importanceScore": 77,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/"
-        },
-        {
-          "label": "LVMH IR",
-          "url": "https://www.lvmh.com/en/publications/announcement-regarding-louis-vuitton"
-        }
-      ]
-    },
-    {
       "title": "DE | Koalice se dohodla na energetickém balíčku: fixní výkupní tarify pro nové střešní FVE do 20 kW dalších 5 let; limity dodávek nových větrných a solárních zdrojů do sítě. V přetížených regionech omezení na 7 let. Čeká na schválení EK.",
       "publishedAtPrague": "30. 11. 2026, 17:09",
       "time": "30. 11. 2026, 17:09",
@@ -497,50 +511,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/germanys-coalition-strikes-deal-energy-package-solar-incentives-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "DSRB | Devět států podepsalo zakládací listinu obranné banky v Lucemburku; pět členů EU. Cílové financování 100 mld. EUR, počáteční závazky přes 4 mld. EUR.",
-      "publishedAtPrague": "30. 11. 2026, 16:41",
-      "time": "30. 11. 2026, 16:41",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/",
-      "eventKey": "dsrb-founding-charter-20261130",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "defence_financing",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/"
-        },
-        {
-          "label": "Vláda Lucemburska",
-          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html"
-        }
-      ]
-    },
-    {
-      "title": "ENI | FID Argentina LNG s YPF a XRG; podíl ENI 32 %, kapacita 12 mil. t/rok, první plyn plánován na 2030. Celkové investice projektu přes 50 mld. USD za dobu jeho životnosti.",
-      "publishedAtPrague": "30. 11. 2026, 15:00",
-      "time": "30. 11. 2026, 15:00",
-      "publicationTimeVerified": true,
-      "source": "Eni IR",
-      "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html",
-      "eventKey": "eni-ypf-xrg-argentina-lng-fid-20261130",
-      "euRelevant": true,
-      "importanceScore": 82,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Eni",
-          "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/argentina-lng-project-wins-final-nod-ypf-partners-2026-11-30/"
         }
       ]
     },
@@ -589,6 +559,50 @@
       ]
     },
     {
+      "title": "GXI | Předčasné dokončení prodeje PPP fondům Apax k 30. 11.; společně s prodejem Centor oček. čistý příjem cca 1,4 mld. EUR. Čisté zadlužení vůči upr. EBITDA oček. 2,5–3,0× do konce FY2026; převod indické dceřiné firmy (cca 40 mil. EUR) dosud neuzavřen.",
+      "publishedAtPrague": "30. 11. 2026, 20:39",
+      "time": "30. 11. 2026, 20:39",
+      "publicationTimeVerified": true,
+      "source": "Gerresheimer / EQS",
+      "url": "https://www.eqs-news.com/news/ad-hoc/gerresheimer-ag-completes-sale-of-primary-packaging-plastics-business-before-the-end-of-financial-year-2026/e3a67b3c-f8fa-459c-a487-1806ea9f0f19_en",
+      "eventKey": "gxi-ppp-apax-closing-20261130",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Gerresheimer / EQS",
+          "url": "https://www.eqs-news.com/news/ad-hoc/gerresheimer-ag-completes-sale-of-primary-packaging-plastics-business-before-the-end-of-financial-year-2026/e3a67b3c-f8fa-459c-a487-1806ea9f0f19_en"
+        },
+        {
+          "label": "Gerresheimer IR",
+          "url": "https://www.gerresheimer.com/en/customer/company/news/detail/gerresheimer-successfully-completes-sale-of-primary-packaging-plastics-business-in-financial-year-2026"
+        }
+      ]
+    },
+    {
+      "title": "MC | LVMH jmenovala Damiena Bertranda CEO Louis Vuitton od 1. 1. 2027; Pietro Beccari zůstane předsedou značky a CEO LVMH Fashion Group. Louis Vuitton tvoří přibližně čtvrtinu tržeb a více než polovinu zisku LVMH.",
+      "publishedAtPrague": "30. 11. 2026, 17:58",
+      "time": "30. 11. 2026, 17:58",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/",
+      "eventKey": "lvmh-louis-vuitton-ceo-20261130",
+      "euRelevant": true,
+      "importanceScore": 77,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/"
+        },
+        {
+          "label": "LVMH IR",
+          "url": "https://www.lvmh.com/en/publications/announcement-regarding-louis-vuitton"
+        }
+      ]
+    },
+    {
       "title": "FRVIA | Dokončen prodej divize Interiors fondům Apollo (EV 1,82 mld. EUR). Čistý dluh −1,1 mld. EUR; hotovost 1,2 mld. EUR na splátky dluhu. Oček. čistý dluh ke konci 2026 pod 4,5 mld. EUR.",
       "publishedAtPrague": "30. 11. 2026, 17:45",
       "source": "Forvia IR / GlobeNewswire",
@@ -605,6 +619,50 @@
       "time": "30. 11. 2026, 17:45",
       "publicationTimeVerified": true,
       "euRelevant": true
+    },
+    {
+      "title": "DSRB | Devět států podepsalo zakládací listinu obranné banky v Lucemburku; pět členů EU. Cílové financování 100 mld. EUR, počáteční závazky přes 4 mld. EUR.",
+      "publishedAtPrague": "30. 11. 2026, 16:41",
+      "time": "30. 11. 2026, 16:41",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/",
+      "eventKey": "dsrb-founding-charter-20261130",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "defence_financing",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/"
+        },
+        {
+          "label": "Vláda Lucemburska",
+          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html"
+        }
+      ]
+    },
+    {
+      "title": "ENI | FID Argentina LNG s YPF a XRG; podíl ENI 32 %, kapacita 12 mil. t/rok, první plyn plánován na 2030. Celkové investice projektu přes 50 mld. USD za dobu jeho životnosti.",
+      "publishedAtPrague": "30. 11. 2026, 15:00",
+      "time": "30. 11. 2026, 15:00",
+      "publicationTimeVerified": true,
+      "source": "Eni IR",
+      "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html",
+      "eventKey": "eni-ypf-xrg-argentina-lng-fid-20261130",
+      "euRelevant": true,
+      "importanceScore": 82,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Eni",
+          "url": "https://www.eni.com/en-IT/media/press-release/2026/11/pr-eni-ypf-xrg-announce-investment-argentina-lng.html"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/argentina-lng-project-wins-final-nod-ypf-partners-2026-11-30/"
+        }
+      ]
     },
     {
       "title": "IT | EK schválila poslední tranši NGEU 28,4 mld. EUR; výplata do konce 2026. Celková alokace 194,4 mld. EUR; splněno 572 milníků a cílů.",
@@ -627,28 +685,6 @@
           "url": "https://ca.marketscreener.com/news/italy-secures-eu-approval-to-get-final-eur28-4-billion-tranche-of-post-covid-funds-ce7851dedc8aff21"
         }
       ]
-    },
-    {
-      "title": "MSCI, S&P DJI | Schváleny změny GICS: samostatná kategorie výroby polovodičů na zakázku, AI foundation modelů a solárních komponent v průmyslu. Sektorové indexy MSCI včetně EMU používají GICS; změny MSCI od 1. 3. 2028.",
-      "publishedAtPrague": "30. 11. 2026, 23:39",
-      "source": "S&P Dow Jones Indices / MSCI",
-      "url": "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html",
-      "eventKey": "gics-msci-sp-sector-reclassification-20261130",
-      "importanceScore": 65,
-      "category": "market_structure",
-      "sourceLinks": [
-        {
-          "label": "S&P DJI / MSCI – oznámení",
-          "url": "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html"
-        },
-        {
-          "label": "MSCI EMU",
-          "url": "https://www.msci.com/indexes/index/704852/msci-emu-cyclical-sectors-index"
-        }
-      ],
-      "time": "30. 11. 2026, 23:39",
-      "publicationTimeVerified": true,
-      "euRelevant": true
     },
     {
       "title": "AIR | Reuters poprvé informoval o návrhu FAA zakázat vzlety A220 v mrznoucí mlze kvůli riziku ztráty výkonu motorů GTF; plánovaná účinnost 14. 12.",
@@ -691,48 +727,26 @@
       "euRelevant": true
     },
     {
-      "title": "PHARM | Leniolisib: pozitivní výsledky otevřené jednoramenné fáze II u 26 pacientů s CVID. Medián poklesu IDDA 50 %, 5 pacientů ukončilo léčbu pro nežádoucí příhody. Plán registrační fáze III a konzultace s EMA/FDA.",
-      "publishedAtPrague": "30. 11. 2026, 22:00",
-      "time": "30. 11. 2026, 22:00",
-      "publicationTimeVerified": true,
-      "source": "Pharming IR / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412435/0/en/pharming-reports-positive-phase-ii-topline-data-for-leniolisib-in-common-variable-immunodeficiency-cvid-with-immune-dysregulation.html",
-      "eventKey": "pharming-leniolisib-cvid-phase2-20261130",
-      "euRelevant": true,
-      "importanceScore": 66,
-      "category": "corporate",
+      "title": "MSCI, S&P DJI | Schváleny změny GICS: samostatná kategorie výroby polovodičů na zakázku, AI foundation modelů a solárních komponent v průmyslu. Sektorové indexy MSCI včetně EMU používají GICS; změny MSCI od 1. 3. 2028.",
+      "publishedAtPrague": "30. 11. 2026, 23:39",
+      "source": "S&P Dow Jones Indices / MSCI",
+      "url": "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html",
+      "eventKey": "gics-msci-sp-sector-reclassification-20261130",
+      "importanceScore": 65,
+      "category": "market_structure",
       "sourceLinks": [
         {
-          "label": "Pharming IR",
-          "url": "https://www.pharming.com/our-news/pharming-reports-positive-topline-data-for-leniolisib-in-cvid"
+          "label": "S&P DJI / MSCI – oznámení",
+          "url": "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html"
         },
         {
-          "label": "GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412435/0/en/pharming-reports-positive-phase-ii-topline-data-for-leniolisib-in-common-variable-immunodeficiency-cvid-with-immune-dysregulation.html"
+          "label": "MSCI EMU",
+          "url": "https://www.msci.com/indexes/index/704852/msci-emu-cyclical-sectors-index"
         }
-      ]
-    },
-    {
-      "title": "VIG | Výhled EBT 2027: 1,50–1,55 mld. EUR včetně Nürnberger. Cíle 2028 zvýšeny: hrubé pojistné ≥24 mld. EUR, EBT ≥1,75 mld. EUR, combined ratio ≤91 %. Akcie ve Vídni +9,79 % (závěr 30. 11.).",
-      "publishedAtPrague": "30. 11. 2026, 14:32",
-      "time": "30. 11. 2026, 14:32",
+      ],
+      "time": "30. 11. 2026, 23:39",
       "publicationTimeVerified": true,
-      "source": "VIG / EQS",
-      "url": "https://www.eqs-news.com/news/ad-hoc/vienna-insurance-group-ag-vienna-insurance-group-sets-outlook-for-2027-and-ambitions-until-the-end-of-2028/a16234e1-ec27-4080-846d-6cf56ec22015_en",
-      "eventKey": "vig-guidance-2027-2028-20261130",
-      "euRelevant": true,
-      "importanceScore": 76,
-      "category": "guidance",
-      "sourceLinks": [
-        {
-          "label": "VIG / EQS",
-          "url": "https://www.eqs-news.com/news/ad-hoc/vienna-insurance-group-ag-vienna-insurance-group-sets-outlook-for-2027-and-ambitions-until-the-end-of-2028/a16234e1-ec27-4080-846d-6cf56ec22015_en"
-        },
-        {
-          "label": "Wiener Börse",
-          "url": "https://www.wienerborse.at/aktien-prime-market/vienna-insurance-group-ag-AT0000908504/historische-daten/"
-        }
-      ]
+      "euRelevant": true
     },
     {
       "title": "CIRSA, LTM | Akcionáři CIRSA schválili přeshraniční fúzi s Lottomatica; výměnný poměr 0,668 akcie LTM za akcii CIRSA, mimořádná dividenda 1,56 EUR/akcii (cca 262 mil. EUR). Closing oček. Q2 2027, podmíněn regulatorními souhlasy.",
@@ -757,38 +771,24 @@
       ]
     },
     {
-      "title": "EU | Virkkunen: při kontrole kvantových firem má rozhodovat skutečná rozhodovací pravomoc. Fond technologické suverenity 50 mld. EUR cílí na investice od 300 mil. EUR; Quantum Act je návrh.",
-      "time": "30. 11. 2026, 15:42",
-      "publishedAtPrague": "30. 11. 2026, 15:42",
+      "title": "PHARM | Leniolisib: pozitivní výsledky otevřené jednoramenné fáze II u 26 pacientů s CVID. Medián poklesu IDDA 50 %, 5 pacientů ukončilo léčbu pro nežádoucí příhody. Plán registrační fáze III a konzultace s EMA/FDA.",
+      "publishedAtPrague": "30. 11. 2026, 22:00",
+      "time": "30. 11. 2026, 22:00",
       "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/eu-could-act-quantum-takeovers-virkkunen-says-2026-11-30/",
-      "eventKey": "eu-quantum-control-virkkunen-20261130",
+      "source": "Pharming IR / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412435/0/en/pharming-reports-positive-phase-ii-topline-data-for-leniolisib-in-common-variable-immunodeficiency-cvid-with-immune-dysregulation.html",
+      "eventKey": "pharming-leniolisib-cvid-phase2-20261130",
       "euRelevant": true,
-      "importanceScore": 73,
-      "category": "regulation",
+      "importanceScore": 66,
+      "category": "corporate",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/eu-could-act-quantum-takeovers-virkkunen-says-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "IT | Federacciai: řada oceláren plánuje prodloužit odstávky výroby od začátku prosince až do 15. 1. kvůli vysokým cenám elektřiny a plynu; jednotlivé firmy neuvedeny.",
-      "publishedAtPrague": "30. 11. 2026, 14:39",
-      "time": "30. 11. 2026, 14:39",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/",
-      "eventKey": "it-steelmakers-energy-shutdown-20261130",
-      "euRelevant": true,
-      "importanceScore": 75,
-      "category": "energy",
-      "sourceLinks": [
+          "label": "Pharming IR",
+          "url": "https://www.pharming.com/our-news/pharming-reports-positive-topline-data-for-leniolisib-in-cvid"
+        },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/italian-steelmakers-extend-christmas-halt-due-high-energy-costs-industry-group-2026-11-30/"
+          "label": "GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412435/0/en/pharming-reports-positive-phase-ii-topline-data-for-leniolisib-in-common-variable-immunodeficiency-cvid-with-immune-dysregulation.html"
         }
       ]
     }
