@@ -138,24 +138,24 @@
     },
     {
       "title": "USA | ISM PMI průmyslu listopad 55,4 vs. kons. 55,0 a říjen 55,5; nové objednávky 56,9, ceny 70,2 vs. 75,2.",
-      "time": "01. 12. 2026, 16:00",
-      "publishedAtPrague": "01. 12. 2026, 16:00",
+      "time": "01. 12. 2026, 16:04",
+      "publishedAtPrague": "01. 12. 2026, 16:04",
       "publicationTimeVerified": true,
       "kind": "new",
       "category": "macro",
-      "source": "ISM / Reuters",
+      "source": "Reuters",
       "url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/",
       "eventKey": "us-ism-manufacturing-nov-2026",
       "ndxRelevant": true,
       "importanceScore": 70,
       "sourceLinks": [
         {
-          "label": "ISM – harmonogram",
-          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
-        },
-        {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/"
+        },
+        {
+          "label": "ISM – harmonogram",
+          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
         }
       ]
     },
