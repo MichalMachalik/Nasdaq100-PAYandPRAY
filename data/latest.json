@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "01. 12. 2026 05:05 CET",
+  "updatedAtPrague": "01. 12. 2026 06:01 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 30. 11. 2026.",
   "ndx": {
     "value": 27065.43,
@@ -12,7 +12,7 @@
     "trend": "→ beze změny",
     "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 30,46 (30. 11.). US10Y 4,93 % (30. 11.)."
   },
-  "driver": "NDX +1,27 % (30. 11.); listopad −4,65 %. GOOG +7,10 %, AVGO +3,83 %.",
+  "driver": "NDX +1,27 % (30. 11.); GOOG +7,10 %, AVGO +3,83 %.",
   "news": [
     {
       "title": "SPCX | Podle Reuters s odkazem na Bloomberg počítá žádost o povolení texaského AI datacentra s palivovými články Bloom Energy o výkonu cca 4,3 GW. Potvrzená objednávka nezveřejněna.",
@@ -133,7 +133,7 @@
       "time": "01. 12. 2026, 04:32",
       "publishedAtPrague": "01. 12. 2026, 04:32",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai_products",
       "source": "Reuters",
       "url": "https://www.reuters.com/technology/amazons-aws-unveils-new-software-bugfinder-annual-conference-2026-12-01/",
@@ -251,44 +251,6 @@
       ]
     },
     {
-      "title": "AVGO, NVDA | Morgan Stanley přesunula preferenci v čipovém sektoru z NVDA na AVGO; cílová cena AVGO 505 USD (odhad analytika).",
-      "publishedAtPrague": "30. 11. 2026, 19:05",
-      "source": "MarketWatch / Dow Jones",
-      "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036",
-      "eventKey": "avgo-morgan-stanley-top-pick-20261130",
-      "importanceScore": 60,
-      "category": "analyst",
-      "time": "30. 11. 2026, 19:05",
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "sourceLinks": [
-        {
-          "label": "MarketWatch / Dow Jones",
-          "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036"
-        }
-      ]
-    },
-    {
-      "title": "AMZN, WMT, AAPL | Adobe Analytics zvýšila odhad amerických online tržeb Cyber Monday na 15,2–15,7 mld. USD (+7 až +10 % y/y) z 15,1 mld. USD; poptávku podporuje elektronika a videohry.",
-      "publishedAtPrague": "30. 11. 2026, 14:17",
-      "time": "30. 11. 2026, 14:17",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/",
-      "eventKey": "us-cyber-monday-adobe-forecast-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 65,
-      "category": "consumer_demand",
-      "kind": "continuing",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "MSFT, AMZN, GOOGL | Reuters zveřejnil memorandum USA z 23. 11. k CLOUD Act: diplomaté mají do 19. 12. otevřít otázku francouzské SecNumCloud a návrhu EU Cloud and AI Development Act.",
       "time": "30. 11. 2026, 12:03",
       "publishedAtPrague": "30. 11. 2026, 12:03",
@@ -308,6 +270,44 @@
         {
           "label": "Reuters · publikace (MarketScreener)",
           "url": "https://uk.marketscreener.com/news/rubio-tells-diplomats-to-defend-us-data-access-law-as-concern-over-american-reach-grows--ce7851dedc89f12d"
+        }
+      ]
+    },
+    {
+      "title": "AVGO, NVDA | Morgan Stanley přesunula preferenci v čipovém sektoru z NVDA na AVGO; cílová cena AVGO 505 USD (odhad analytika).",
+      "publishedAtPrague": "30. 11. 2026, 19:05",
+      "source": "MarketWatch / Dow Jones",
+      "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036",
+      "eventKey": "avgo-morgan-stanley-top-pick-20261130",
+      "importanceScore": 60,
+      "category": "analyst",
+      "time": "30. 11. 2026, 19:05",
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "continuing",
+      "sourceLinks": [
+        {
+          "label": "MarketWatch / Dow Jones",
+          "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036"
+        }
+      ]
+    },
+    {
+      "title": "AMZN, WMT, AAPL | Adobe: Cyber Monday do 17:00 ET 8,7 mld. USD (+8,7 % y/y); aktualizovaný odhad celého dne 15,2–15,6 mld. USD, pětidenní období až 48,6 mld. USD.",
+      "publishedAtPrague": "30. 11. 2026, 14:17",
+      "time": "30. 11. 2026, 14:17",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/",
+      "eventKey": "us-cyber-monday-adobe-forecast-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 65,
+      "category": "consumer_demand",
+      "kind": "continuing",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/"
         }
       ]
     },
@@ -410,6 +410,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 06:01 CET",
+      "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). Adobe: Cyber Monday do 17:00 ET 8,7 mld. USD (+8,7 % y/y); odhad 15,2–15,6 mld. USD. JOLTS 1. 12. 16:00 CET.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance NDX",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "Reuters Adobe",
+          "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/"
+        },
+        {
+          "label": "BLS",
+          "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 05:05 CET",
       "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). AMZN: AWS představil Project C2, cca 800 identifikovaných chyb ve 22 projektech. US10Y 4,93 % (30. 11.).",
