@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "01. 12. 2026 12:58 CET",
+  "updatedAtPrague": "01. 12. 2026 14:04 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 30. 11. 2026.",
   "ndx": {
     "value": 27065.43,
@@ -12,7 +12,7 @@
     "trend": "→ beze změny denních indikátorů; cash uzavřen",
     "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 30,46 (30. 11.). US10Y 4,93 % (30. 11.)."
   },
-  "driver": "Reuters | Aktiva buffer ETF v říjnu dosáhla 79 mld. USD; koncentrace Big Tech podporuje poptávku po zajištění.",
+  "driver": "NVDA, CBRS | Víceletá spolupráce na AI inference: GB300 NVL72 pro prefill, Cerebras CS-3 pro decode; v roce 2027 Vera Rubin a CS-4/5. Nasazování u zákazníků zahájeno.",
   "news": [
     {
       "title": "NVDA | Reuters: interní evidence Megaspeed zahrnuje 110 transakcí a smluvních schválení za 13,3 mld. USD (2024–2025); nejde o potvrzené tržby. Nvidia spolupracuje s kongresovým vyšetřováním.",
@@ -30,6 +30,29 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "NVDA, CBRS | Víceletá spolupráce na AI inference: GB300 NVL72 pro prefill, Cerebras CS-3 pro decode; v roce 2027 Vera Rubin a CS-4/5. Nasazování u zákazníků zahájeno.",
+      "publishedAtPrague": "01. 12. 2026, 11:00",
+      "time": "01. 12. 2026, 11:00",
+      "publicationTimeVerified": true,
+      "source": "Cerebras / GlobeNewswire",
+      "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html",
+      "eventKey": "nvda-cerebras-inference-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 80,
+      "category": "ai_infrastructure",
+      "kind": "new",
+      "sourceLinks": [
+        {
+          "label": "Cerebras",
+          "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html"
+        },
+        {
+          "label": "NVIDIA",
+          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
         }
       ]
     },
@@ -91,25 +114,6 @@
       "kind": "continuing"
     },
     {
-      "title": "SPCX | Podle Reuters s odkazem na Bloomberg počítá žádost o povolení texaského AI datacentra s palivovými články Bloom Energy o výkonu cca 4,3 GW. Potvrzená objednávka nezveřejněna.",
-      "time": "30. 11. 2026, 23:32",
-      "publishedAtPrague": "30. 11. 2026, 23:32",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_infrastructure",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/",
-      "eventKey": "spcx-bloom-starbase-fuelcells-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "AMZN, MSFT | Podle zdrojů Reuters má EK označit AWS a Azure za gatekeepers podle DMA; rozhodnutí očekáváno v příštích týdnech. Povinnosti zahrnují interoperabilitu a přenositelnost dat.",
       "time": "30. 11. 2026, 17:43",
       "publishedAtPrague": "30. 11. 2026, 17:43",
@@ -125,6 +129,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "SPCX | Podle Reuters s odkazem na Bloomberg počítá žádost o povolení texaského AI datacentra s palivovými články Bloom Energy o výkonu cca 4,3 GW. Potvrzená objednávka nezveřejněna.",
+      "time": "30. 11. 2026, 23:32",
+      "publishedAtPrague": "30. 11. 2026, 23:32",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_infrastructure",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/",
+      "eventKey": "spcx-bloom-starbase-fuelcells-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/"
         }
       ]
     },
@@ -304,25 +327,6 @@
       "kind": "continuing"
     },
     {
-      "title": "AVGO, NVDA | Morgan Stanley přesunula preferenci v čipovém sektoru z NVDA na AVGO; cílová cena AVGO 505 USD (odhad analytika).",
-      "publishedAtPrague": "30. 11. 2026, 19:05",
-      "source": "MarketWatch / Dow Jones",
-      "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036",
-      "eventKey": "avgo-morgan-stanley-top-pick-20261130",
-      "importanceScore": 60,
-      "category": "analyst",
-      "time": "30. 11. 2026, 19:05",
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "sourceLinks": [
-        {
-          "label": "MarketWatch / Dow Jones",
-          "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036"
-        }
-      ]
-    },
-    {
       "title": "AMZN, WMT, AAPL | Adobe: Cyber Monday do 17:00 ET 8,7 mld. USD (+8,7 % y/y); aktualizovaný odhad celého dne 15,2–15,6 mld. USD, pětidenní období až 48,6 mld. USD.",
       "publishedAtPrague": "30. 11. 2026, 14:17",
       "time": "30. 11. 2026, 14:17",
@@ -338,6 +342,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "AVGO, NVDA | Morgan Stanley přesunula preferenci v čipovém sektoru z NVDA na AVGO; cílová cena AVGO 505 USD (odhad analytika).",
+      "publishedAtPrague": "30. 11. 2026, 19:05",
+      "source": "MarketWatch / Dow Jones",
+      "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036",
+      "eventKey": "avgo-morgan-stanley-top-pick-20261130",
+      "importanceScore": 60,
+      "category": "analyst",
+      "time": "30. 11. 2026, 19:05",
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "continuing",
+      "sourceLinks": [
+        {
+          "label": "MarketWatch / Dow Jones",
+          "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036"
         }
       ]
     },
@@ -363,16 +386,9 @@
   ],
   "leaders": [
     {
-      "ticker": "GOOG",
-      "changePercent": 7.1,
-      "impact": "pozitivní; závěr 30. 11. 22:00 CET",
-      "sourceUrl": "https://finance.yahoo.com/quote/GOOG/history/"
-    },
-    {
-      "ticker": "AVGO",
-      "changePercent": 3.83,
-      "impact": "pozitivní; závěr 30. 11. 22:00 CET",
-      "sourceUrl": "https://stockanalysis.com/stocks/avgo/"
+      "ticker": "NVDA",
+      "changePercent": 4.5,
+      "impact": "Premarket dle Reuters, 13:27 CET (čas článku)"
     }
   ],
   "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
@@ -402,6 +418,24 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 14:04 CET",
+      "summary": "NDX 27 065,43 b. (+1,27 %, závěr 30. 11.). NVDA a Cerebras oznámily víceletou spolupráci v AI inference.",
+      "sourceLinks": [
+        {
+          "label": "NVIDIA / Cerebras",
+          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+        },
+        {
+          "label": "Reuters premarket",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/"
+        },
+        {
+          "label": "NDX historical",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 12:58 CET",
       "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). Aktiva buffer ETF v říjnu 79 mld. USD. US10Y 4,93 % (30. 11.).",
@@ -8505,6 +8539,14 @@
     {
       "name": "Reuters",
       "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/"
+    },
+    {
+      "name": "NVIDIA / Cerebras",
+      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+    },
+    {
+      "name": "Reuters premarket",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/"
     }
   ]
 }
