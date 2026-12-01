@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "01. 12. 2026 10:01 CET",
+  "updatedAtPrague": "01. 12. 2026 10:58 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 30. 11. 2026.",
   "ndx": {
     "value": 27065.43,
@@ -9,11 +9,30 @@
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "srovnání nedostupné",
+    "trend": "→ beze změny denních indikátorů; intradenní srovnání nedostupné",
     "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 30,46 (30. 11.). US10Y 4,93 % (30. 11.)."
   },
-  "driver": "Fed | Trh podle CME FedWatch očekává zvýšení sazeb 9. 12.; Reuters uvádí přibližně 8% pravděpodobnost zvýšení o 50 bb.",
+  "driver": "NVDA | Nově zveřejněné smluvní záznamy Megaspeed zvyšují pozornost k dodržování exportních pravidel. Nvidia spolupracuje s Kongresem.",
   "news": [
+    {
+      "title": "NVDA | Reuters: interní evidence Megaspeed zahrnuje 110 transakcí a smluvních schválení za 13,3 mld. USD (2024–2025); nejde o potvrzené tržby. Nvidia spolupracuje s kongresovým vyšetřováním.",
+      "time": "01. 12. 2026, 09:11",
+      "publishedAtPrague": "01. 12. 2026, 09:11",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+      "eventKey": "nvda-megaspeed-contract-records-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "kind": "new",
+      "category": "ai_regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/"
+        }
+      ]
+    },
     {
       "title": "Société Générale zpřísňuje podmínky financování AI datacenter; letos poskytla 7,2 mld. EUR vs. 5,2 mld. EUR loni a očekává zpomalení poptávky.",
       "publishedAtPrague": "01. 12. 2026, 07:08",
@@ -31,7 +50,7 @@
         }
       ],
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "title": "Čipy | Jižní Korea: listopadový export polovodičů 62,98 mld. USD (+264,9 % y/y); rekordní poptávka po HBM a datacentrech. Celkový export +100,2 % vs. kons. +96,8 %.",
@@ -50,7 +69,7 @@
           "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-double-record-chip-boom-2026-12-01/"
         }
       ],
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "title": "SPCX | Podle Reuters s odkazem na Bloomberg počítá žádost o povolení texaského AI datacentra s palivovými články Bloom Energy o výkonu cca 4,3 GW. Potvrzená objednávka nezveřejněna.",
@@ -148,25 +167,6 @@
       ]
     },
     {
-      "title": "AMAT, LRCX, KLAC | EU podpořila Nizozemsko v odporu proti návrhu MATCH Act na sjednocení spojeneckých exportních omezení zařízení na výrobu čipů do Číny s pravidly USA.",
-      "publishedAtPrague": "30. 11. 2026, 17:54",
-      "time": "30. 11. 2026, 17:54",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/",
-      "eventKey": "eu-nl-match-act-chip-controls-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 72,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "AMZN | AWS představil Project C2 pro automatizovanou detekci chyb v kódu. Podle AWS dosud nalezl cca 800 chyb ve 22 open-source projektech; přístup rozšířen na omezenou skupinu uživatelů.",
       "time": "01. 12. 2026, 04:32",
       "publishedAtPrague": "01. 12. 2026, 04:32",
@@ -182,6 +182,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/technology/amazons-aws-unveils-new-software-bugfinder-annual-conference-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "AMAT, LRCX, KLAC | EU podpořila Nizozemsko v odporu proti návrhu MATCH Act na sjednocení spojeneckých exportních omezení zařízení na výrobu čipů do Číny s pravidly USA.",
+      "publishedAtPrague": "30. 11. 2026, 17:54",
+      "time": "30. 11. 2026, 17:54",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/",
+      "eventKey": "eu-nl-match-act-chip-controls-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 72,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/"
         }
       ]
     },
@@ -289,6 +308,25 @@
       ]
     },
     {
+      "title": "AMZN, WMT, AAPL | Adobe: Cyber Monday do 17:00 ET 8,7 mld. USD (+8,7 % y/y); aktualizovaný odhad celého dne 15,2–15,6 mld. USD, pětidenní období až 48,6 mld. USD.",
+      "publishedAtPrague": "30. 11. 2026, 14:17",
+      "time": "30. 11. 2026, 14:17",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/",
+      "eventKey": "us-cyber-monday-adobe-forecast-20261130",
+      "ndxRelevant": true,
+      "importanceScore": 65,
+      "category": "consumer_demand",
+      "kind": "continuing",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/"
+        }
+      ]
+    },
+    {
       "title": "MSFT, AMZN, GOOGL | Reuters zveřejnil memorandum USA z 23. 11. k CLOUD Act: diplomaté mají do 19. 12. otevřít otázku francouzské SecNumCloud a návrhu EU Cloud and AI Development Act.",
       "time": "30. 11. 2026, 12:03",
       "publishedAtPrague": "30. 11. 2026, 12:03",
@@ -312,6 +350,25 @@
       ]
     },
     {
+      "title": "TSLA | Dánsko: 750 registrací nových vozů v listopadu (+40,5 % y/y).",
+      "time": "01. 12. 2026, 08:16",
+      "publishedAtPrague": "01. 12. 2026, 08:16",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/",
+      "eventKey": "tsla-denmark-registrations-nov-2026",
+      "ndxRelevant": true,
+      "importanceScore": 48,
+      "category": "automotive",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/"
+        }
+      ],
+      "kind": "continuing"
+    },
+    {
       "title": "AVGO, NVDA | Morgan Stanley přesunula preferenci v čipovém sektoru z NVDA na AVGO; cílová cena AVGO 505 USD (odhad analytika).",
       "publishedAtPrague": "30. 11. 2026, 19:05",
       "source": "MarketWatch / Dow Jones",
@@ -329,44 +386,6 @@
           "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036"
         }
       ]
-    },
-    {
-      "title": "AMZN, WMT, AAPL | Adobe: Cyber Monday do 17:00 ET 8,7 mld. USD (+8,7 % y/y); aktualizovaný odhad celého dne 15,2–15,6 mld. USD, pětidenní období až 48,6 mld. USD.",
-      "publishedAtPrague": "30. 11. 2026, 14:17",
-      "time": "30. 11. 2026, 14:17",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/",
-      "eventKey": "us-cyber-monday-adobe-forecast-20261130",
-      "ndxRelevant": true,
-      "importanceScore": 65,
-      "category": "consumer_demand",
-      "kind": "continuing",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "TSLA | Dánsko: 750 registrací nových vozů v listopadu (+40,5 % y/y).",
-      "time": "01. 12. 2026, 08:16",
-      "publishedAtPrague": "01. 12. 2026, 08:16",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/",
-      "eventKey": "tsla-denmark-registrations-nov-2026",
-      "ndxRelevant": true,
-      "importanceScore": 48,
-      "category": "automotive",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/"
-        }
-      ],
-      "kind": "new"
     }
   ],
   "leaders": [
@@ -410,6 +429,20 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 10:58 CET",
+      "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). Reuters: 110 smluvních schválení a transakcí Megaspeed za 13,3 mld. USD v letech 2024–2025; Nvidia spolupracuje s Kongresem.",
+      "sourceLinks": [
+        {
+          "label": "NDX",
+          "url": "https://www.investing.com/indices/nq-100-historical-data"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 10:01 CET",
       "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). Bez nových kvalifikovaných zpráv NDX v dostupných zdrojích. Trh očekává zvýšení sazeb Fed 9. 12.",
@@ -8443,6 +8476,10 @@
     {
       "name": "Reuters – TSLA",
       "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/"
+    },
+    {
+      "name": "Reuters – Megaspeed",
+      "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/"
     }
   ]
 }
