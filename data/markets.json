@@ -7,68 +7,68 @@
     "currencies": "https://tradingeconomics.com/currencies"
   },
   "timestampKind": "retrieval timestamp is separate from trading day",
-  "fetchedAtUtc": "2026-12-01T21:54:46.756315Z",
-  "fetchedAtPrague": "01. 12. 2026 22:54",
+  "fetchedAtUtc": "2026-12-01T22:04:56.321348Z",
+  "fetchedAtPrague": "01. 12. 2026 23:04",
   "quotes": [
     {
       "id": "WTI",
       "unit": "USD/bbl",
-      "price": 86.395,
+      "price": 86.374,
       "changePercent": 4.73,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/commodity/crude-oil",
-      "fetchedAtUtc": "2026-12-01T21:54:46.756315Z"
+      "fetchedAtUtc": "2026-12-01T22:04:56.321348Z"
     },
     {
       "id": "Brent",
       "unit": "USD/bbl",
-      "price": 94.605,
+      "price": 94.582,
       "changePercent": 4.64,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/commodity/brent-crude-oil",
-      "fetchedAtUtc": "2026-12-01T21:54:46.756315Z"
+      "fetchedAtUtc": "2026-12-01T22:04:56.321348Z"
     },
     {
       "id": "Natural Gas",
       "unit": "USD/MMBtu",
-      "price": 3.5085,
-      "changePercent": 3.71,
+      "price": 3.5094,
+      "changePercent": 3.74,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/commodity/natural-gas",
-      "fetchedAtUtc": "2026-12-01T21:54:46.756315Z"
+      "fetchedAtUtc": "2026-12-01T22:04:56.321348Z"
     },
     {
       "id": "Gasoline",
       "unit": "USD/gal",
-      "price": 2.5409,
-      "changePercent": 5.12,
+      "price": 2.5412,
+      "changePercent": 5.13,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/commodity/gasoline",
-      "fetchedAtUtc": "2026-12-01T21:54:46.756315Z"
+      "fetchedAtUtc": "2026-12-01T22:04:56.321348Z"
     },
     {
       "id": "EU Gas",
       "unit": "EUR/MWh",
-      "price": 83.65,
-      "changePercent": -2.54,
+      "price": 83.57,
+      "changePercent": -2.64,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/commodity/eu-natural-gas",
-      "fetchedAtUtc": "2026-12-01T21:54:46.756315Z"
+      "fetchedAtUtc": "2026-12-01T22:04:56.321348Z"
     },
     {
       "id": "Gold",
       "unit": "USD/oz",
-      "price": 3604.73,
-      "changePercent": -0.61,
+      "price": 3606.7,
+      "changePercent": -0.56,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/commodity/gold",
-      "fetchedAtUtc": "2026-12-01T21:54:46.756315Z"
+      "fetchedAtUtc": "2026-12-01T22:04:56.321348Z"
     },
     {
       "id": "EUR/USD",
@@ -78,27 +78,27 @@
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/euro-area/currency",
-      "fetchedAtUtc": "2026-12-01T21:54:46.756315Z"
+      "fetchedAtUtc": "2026-12-01T22:04:56.321348Z"
     },
     {
       "id": "EUR/CZK",
       "unit": "EUR/CZK",
-      "price": 24.3386,
-      "changePercent": -0.12,
+      "price": 24.3372,
+      "changePercent": -0.13,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/eurczk:cur",
-      "fetchedAtUtc": "2026-12-01T21:54:46.756315Z"
+      "fetchedAtUtc": "2026-12-01T22:04:56.321348Z"
     },
     {
       "id": "USD/CZK",
       "unit": "USD/CZK",
-      "price": 22.419,
-      "changePercent": 0.11,
+      "price": 22.403,
+      "changePercent": 0.09,
       "quoteDate": "Dec/01",
       "quoteDateISO": "2026-12-01",
       "sourceUrl": "https://tradingeconomics.com/czech-republic/currency",
-      "fetchedAtUtc": "2026-12-01T21:54:46.756315Z"
+      "fetchedAtUtc": "2026-12-01T22:04:56.321348Z"
     }
   ]
 }
