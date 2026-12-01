@@ -143,24 +143,6 @@
       ]
     },
     {
-      "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
-      "publishedAtPrague": "01. 12. 2026, 10:18",
-      "time": "01. 12. 2026, 10:18",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/",
-      "eventKey": "it-gdp-q3-revision-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "TTE, RWE | Dokončena výměna podílů ve třech německých offshore projektech o celkové kapacitě 5 GW. TTE 60 %, RWE 40 %; investiční rozhodnutí od 2028, první provoz plánován na 2032.",
       "publishedAtPrague": "01. 12. 2026, 08:21",
       "source": "Reuters / MarketScreener",
@@ -205,20 +187,20 @@
       "euRelevant": true
     },
     {
-      "title": "EU–IN | EK řeší celní klasifikaci před podpisem FTA 16. 12.; plánované snížení cel na lihoviny ze 150 % na 75 %, riziko vyšší sazby u nebalených koncentrátů podle zkušeností UK–IN. Bez finálního řešení.",
-      "publishedAtPrague": "01. 12. 2026, 10:44",
-      "time": "01. 12. 2026, 10:44",
+      "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
+      "publishedAtPrague": "01. 12. 2026, 10:18",
+      "time": "01. 12. 2026, 10:18",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/",
-      "eventKey": "eu-india-fta-customs-spirits-20261201",
+      "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/",
+      "eventKey": "it-gdp-q3-revision-20261201",
       "euRelevant": true,
-      "importanceScore": 70,
-      "category": "trade",
+      "importanceScore": 73,
+      "category": "macro",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/"
+          "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
         }
       ]
     },
@@ -245,6 +227,24 @@
       ]
     },
     {
+      "title": "EU–IN | EK řeší celní klasifikaci před podpisem FTA 16. 12.; plánované snížení cel na lihoviny ze 150 % na 75 %, riziko vyšší sazby u nebalených koncentrátů podle zkušeností UK–IN. Bez finálního řešení.",
+      "publishedAtPrague": "01. 12. 2026, 10:44",
+      "time": "01. 12. 2026, 10:44",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/",
+      "eventKey": "eu-india-fta-customs-spirits-20261201",
+      "euRelevant": true,
+      "importanceScore": 70,
+      "category": "trade",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "IT | PMI průmyslu listopad 50,6 vs. kons. 49,8 a říjen 49,4; vstupní i výstupní ceny rostou nejrychleji za pět měsíců.",
       "publishedAtPrague": "01. 12. 2026, 09:48",
       "time": "01. 12. 2026, 09:48",
@@ -259,6 +259,28 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "VIE | Očekávané objednávky vodních technologií pro mikroelektroniku a AI v roce 2026 přes 600 mil. EUR; tržby z datacenter mají meziročně zdvojnásobit. Cíl tržeb z mikroelektroniky a AI v roce 2030 nadále 1 mld. EUR.",
+      "publishedAtPrague": "01. 12. 2026, 10:42",
+      "time": "01. 12. 2026, 10:42",
+      "publicationTimeVerified": true,
+      "source": "Veolia",
+      "url": "https://www.veolia.com/en/our-media/press-releases/veolia-1bn-revenue-ambition-2030-ai-industries",
+      "eventKey": "veolia-ai-water-bookings-20261201",
+      "euRelevant": true,
+      "importanceScore": 68,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Veolia",
+          "url": "https://www.veolia.com/en/our-media/press-releases/veolia-1bn-revenue-ambition-2030-ai-industries"
+        },
+        {
+          "label": "Euronext – čas oznámení",
+          "url": "https://live.euronext.com/en/listview/company-press-releases-by-mkt"
         }
       ]
     },
@@ -295,24 +317,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/autos-transportation/tesla-registration-data-shows-mixed-november-sales-some-european-markets-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "FR | Eiffel Investment Group dohodla akvizici americké GDEV Management; po spojení spravovaná aktiva cca 10 mld. EUR. Cena transakce nezveřejněna.",
-      "publishedAtPrague": "01. 12. 2026, 14:06",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/french-company-eiffel-investment-group-buys-us-firm-gdev-management-2026-12-01/",
-      "eventKey": "eiffel-gdev-acquisition-20261201",
-      "importanceScore": 60,
-      "category": "ma",
-      "time": "01. 12. 2026, 14:06",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/french-company-eiffel-investment-group-buys-us-firm-gdev-management-2026-12-01/"
         }
       ]
     },
@@ -371,6 +375,24 @@
       ]
     },
     {
+      "title": "FR | Eiffel Investment Group dohodla akvizici americké GDEV Management; po spojení spravovaná aktiva cca 10 mld. EUR. Cena transakce nezveřejněna.",
+      "publishedAtPrague": "01. 12. 2026, 14:06",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/french-company-eiffel-investment-group-buys-us-firm-gdev-management-2026-12-01/",
+      "eventKey": "eiffel-gdev-acquisition-20261201",
+      "importanceScore": 60,
+      "category": "ma",
+      "time": "01. 12. 2026, 14:06",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/french-company-eiffel-investment-group-buys-us-firm-gdev-management-2026-12-01/"
+        }
+      ]
+    },
+    {
       "eventKey": "eu-stoxx600-open-20261201",
       "publishedAtPrague": "01. 12. 2026, 09:30",
       "time": "01. 12. 2026, 09:30",
@@ -385,6 +407,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/legalindustry/european-shares-gain-strength-banks-commodity-shares-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "ACKB | Q3 trading update: silný výkon hlavních segmentů a oživení Growth Capital; potvrzen dosavadní výhled FY 2026.",
+      "source": "Ackermans & van Haaren / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html",
+      "eventKey": "ackb-q3-trading-update-20261201",
+      "importanceScore": 69,
+      "category": "earnings",
+      "publishedAtPrague": "01. 12. 2026, 07:00",
+      "time": "01. 12. 2026, 07:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Ackermans & van Haaren / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html"
         }
       ]
     },
@@ -407,24 +447,6 @@
         {
           "label": "Reuters · stanovisko FR",
           "url": "https://www.reuters.com/business/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "ACKB | Q3 trading update: silný výkon hlavních segmentů a oživení Growth Capital; potvrzen dosavadní výhled FY 2026.",
-      "source": "Ackermans & van Haaren / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html",
-      "eventKey": "ackb-q3-trading-update-20261201",
-      "importanceScore": 69,
-      "category": "earnings",
-      "publishedAtPrague": "01. 12. 2026, 07:00",
-      "time": "01. 12. 2026, 07:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Ackermans & van Haaren / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html"
         }
       ]
     },
@@ -607,6 +629,42 @@
       ]
     },
     {
+      "title": "EU | EK ukončila antimonopolní šetření Tohatsu po úpravě smluv a odstranění překážek pasivního prodeje distributorů v EHP do výhradních území.",
+      "publishedAtPrague": "01. 12. 2026, 12:18",
+      "time": "01. 12. 2026, 12:18",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/eu-antitrust-regulators-scrap-tohatsu-probe-after-changes-sales-practices-2026-12-01/",
+      "eventKey": "eu-tohatsu-antitrust-closure-20261201",
+      "euRelevant": true,
+      "importanceScore": 54,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/eu-antitrust-regulators-scrap-tohatsu-probe-after-changes-sales-practices-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "URW | Zavádí analytiku návštěvnosti obchodních center pro vyjednávání nájmů; dle CEO první využití platformy přispělo letos k růstu nájmů o 14 %. Nasazení začíná v Evropě.",
+      "publishedAtPrague": "01. 12. 2026, 10:43",
+      "time": "01. 12. 2026, 10:43",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/mall-operator-westfield-use-cctv-data-shoppers-drive-growth-2026-12-01/",
+      "eventKey": "urw-mall-data-rollout-20261201",
+      "euRelevant": true,
+      "importanceScore": 57,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/mall-operator-westfield-use-cctv-data-shoppers-drive-growth-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "ECB | Lagarde: TPI je určen pro narušení fungování trhu, nikoli financování konkrétního státu; platí schválené podmínky způsobilosti. Francie je nesplňuje v plném rozsahu.",
       "publishedAtPrague": "30. 11. 2026, 17:18",
       "time": "30. 11. 2026, 17:18",
@@ -665,24 +723,24 @@
       "euRelevant": true
     },
     {
-      "title": "MC | LVMH jmenovala Damiena Bertranda CEO Louis Vuitton od 1. 1. 2027; Pietro Beccari zůstane předsedou značky a CEO LVMH Fashion Group. Louis Vuitton tvoří přibližně čtvrtinu tržeb a více než polovinu zisku LVMH.",
-      "publishedAtPrague": "30. 11. 2026, 17:58",
-      "time": "30. 11. 2026, 17:58",
+      "title": "SGO | Akvizice české Stachemy rozšiřuje nabídku stavební chemie ve střední Evropě.",
+      "publishedAtPrague": "01. 12. 2026, 08:00",
+      "time": "01. 12. 2026, 08:00",
       "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/",
-      "eventKey": "lvmh-louis-vuitton-ceo-20261130",
+      "source": "Saint-Gobain",
+      "url": "https://www.saint-gobain.com/fr/news/saint-gobain-elargit-son-offre-de-chimie-de-la-construction-avec-lacquisition-de-stachema-en",
+      "eventKey": "saint-gobain-stachema-acquisition-20261201",
       "euRelevant": true,
-      "importanceScore": 77,
-      "category": "corporate",
+      "importanceScore": 59,
+      "category": "m&a",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/louis-vuitton-ceo-pietro-beccari-step-down-lvmh-says-2026-11-30/"
+          "label": "Saint-Gobain",
+          "url": "https://www.saint-gobain.com/fr/news/saint-gobain-elargit-son-offre-de-chimie-de-la-construction-avec-lacquisition-de-stachema-en"
         },
         {
-          "label": "LVMH IR",
-          "url": "https://www.lvmh.com/en/publications/announcement-regarding-louis-vuitton"
+          "label": "Euronext – čas oznámení",
+          "url": "https://live.euronext.com/fr/listview/company-press-releases/408"
         }
       ]
     },
@@ -701,46 +759,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/germanys-coalition-strikes-deal-energy-package-solar-incentives-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "DSRB | Devět států podepsalo zakládací listinu obranné banky v Lucemburku; pět členů EU. Cílové financování 100 mld. EUR, počáteční závazky přes 4 mld. EUR.",
-      "publishedAtPrague": "30. 11. 2026, 16:41",
-      "time": "30. 11. 2026, 16:41",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/",
-      "eventKey": "dsrb-founding-charter-20261130",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "defence_financing",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/global-defence-bank-launched-other-nations-given-extra-time-join-2026-11-30/"
-        },
-        {
-          "label": "Vláda Lucemburska",
-          "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/11-novembre/30-frieden-roth-dbrs.html"
-        }
-      ]
-    },
-    {
-      "title": "LHA | Lufthansa a odbory UFO uzavřely kolektivní mzdovou dohodu pro palubní personál; nucené propouštění vyloučeno do roku 2029.",
-      "publishedAtPrague": "01. 12. 2026, 11:12",
-      "time": "01. 12. 2026, 11:12",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/world-at-work/lufthansa-union-reach-wage-deal-cabin-crew-2026-12-01/",
-      "eventKey": "lha-ufo-cabin-wage-deal-20261201",
-      "euRelevant": true,
-      "importanceScore": 53,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/world-at-work/lufthansa-union-reach-wage-deal-cabin-crew-2026-12-01/"
         }
       ]
     },
@@ -765,24 +783,6 @@
           "url": "https://www.gerresheimer.com/en/customer/company/news/detail/gerresheimer-successfully-completes-sale-of-primary-packaging-plastics-business-in-financial-year-2026"
         }
       ]
-    },
-    {
-      "title": "FRVIA | Dokončen prodej divize Interiors fondům Apollo (EV 1,82 mld. EUR). Čistý dluh −1,1 mld. EUR; hotovost 1,2 mld. EUR na splátky dluhu. Oček. čistý dluh ke konci 2026 pod 4,5 mld. EUR.",
-      "publishedAtPrague": "30. 11. 2026, 17:45",
-      "source": "Forvia IR / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412291/0/en/forvia-completes-sale-of-interiors-to-apollo-funds-strengthening-strategic-focus-and-financial-structure-net-debt-reduction-of-1-1-billion.html",
-      "eventKey": "forvia-interiors-apollo-closing-20261130",
-      "importanceScore": 77,
-      "category": "mergers_acquisitions",
-      "sourceLinks": [
-        {
-          "label": "Forvia IR / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412291/0/en/forvia-completes-sale-of-interiors-to-apollo-funds-strengthening-strategic-focus-and-financial-structure-net-debt-reduction-of-1-1-billion.html"
-        }
-      ],
-      "time": "30. 11. 2026, 17:45",
-      "publicationTimeVerified": true,
-      "euRelevant": true
     }
   ]
 }
