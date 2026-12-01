@@ -1,16 +1,16 @@
 {
-  "updatedAtPrague": "01. 12. 2026 22:04 CET",
-  "marketStatus": "Cash NDX: uzavřeno; poslední ověřená intradenní kotace před závěrem.",
+  "updatedAtPrague": "01. 12. 2026 22:08 CET",
+  "marketStatus": "Cash NDX: uzavřeno",
   "ndx": {
-    "value": 27514.92,
-    "changePercent": 1.66,
+    "value": 27523.77,
+    "changePercent": 1.69,
     "ath": 31361.37,
-    "asOf": "01. 12. 2026, 21:56 CET"
+    "asOf": "01. 12. 2026, 22:00 CET (závěr)"
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "→ NDX oproti minulé kontrole téměř beze změny; polovodiče v plusu",
-    "reason": "MA50 breadth 46,5 % (2026-11-30; StockCurry). RSI14 46,24 (2026-11-30). VXN 30,46 (2026-11-30). US10Y 4,93 % (2026-11-30)."
+    "trend": "↗ breadth a RSI vyšší",
+    "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 30,46 (30. 11.). NDX -4,76 % pod MA50."
   },
   "driver": "Polovodiče | NVDA +3,25 % (21:40 CET), AVGO +5,41 % (závěr). OpenAI podle The Information očekává cash burn 45 mld. USD v roce 2026.",
   "news": [
@@ -427,7 +427,7 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Subjektivní odhad beze změny; MA50 breadth 46,5 % a VXN 30,46 (2026-11-30).",
+    "athReason": "Odhad beze změny: NDX pod MA50, breadth 48,5 %, VXN 30,46 (30. 11.).",
     "downside": "−6 až −11 %",
     "downsideReason": "Modelový 25. percentil koncové ceny; VXN 30,46 (2026-11-30). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
@@ -446,6 +446,24 @@
     "timePrague": "01. 12. 2026 22:30 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 22:08 CET",
+      "summary": "Potvrzen závěr NDX 27 523,77 b. (+1,69 %). MA50 breadth 48,5 %, RSI14 49,51 (1. 12.).",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Yahoo Finance NDX",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "StockCurry",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 22:04 CET",
       "summary": "NDX 27 514,92 (+1,66 %) v 21:56 CET; cash závěr dosud nepotvrzen. OpenAI podle The Information očekává cash burn 45 mld. USD. AMZN potvrdil další redukci pracovních míst.",
@@ -7205,6 +7223,10 @@
     {
       "time": "01. 12. 2026 22:04 CET",
       "ndx": 27514.92
+    },
+    {
+      "time": "01. 12. 2026 22:08 CET",
+      "ndx": 27523.77
     }
   ],
   "sources": [
