@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "01. 12. 2026 09:03 CET",
+  "updatedAtPrague": "01. 12. 2026 10:01 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 30. 11. 2026.",
   "ndx": {
     "value": 27065.43,
@@ -12,7 +12,7 @@
     "trend": "srovnání nedostupné",
     "reason": "MA50 breadth 46,5 % (30. 11.; StockCurry). RSI14 46,24 (30. 11.). VXN 30,46 (30. 11.). US10Y 4,93 % (30. 11.)."
   },
-  "driver": "Listopadový export čipů Jižní Koreje +264,9 % y/y; poptávka po HBM a AI datacentrech.",
+  "driver": "Fed | Trh podle CME FedWatch očekává zvýšení sazeb 9. 12.; Reuters uvádí přibližně 8% pravděpodobnost zvýšení o 50 bb.",
   "news": [
     {
       "title": "Société Générale zpřísňuje podmínky financování AI datacenter; letos poskytla 7,2 mld. EUR vs. 5,2 mld. EUR loni a očekává zpomalení poptávky.",
@@ -367,25 +367,6 @@
         }
       ],
       "kind": "new"
-    },
-    {
-      "title": "AMZN | AWS rozšiřuje Quick o tabulky, dokumenty a prezentace s AI agenty; nové oborové nástroje pro finance, telekomunikace, automotive a právní služby.",
-      "publishedAtPrague": "30. 11. 2026, 09:05",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/amazons-aws-adds-tools-quick-productivity-software-rival-google-microsoft-2026-11-30/",
-      "eventKey": "aws-quick-agent-productivity-20261130",
-      "importanceScore": 62,
-      "category": "cloud",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/amazons-aws-adds-tools-quick-productivity-software-rival-google-microsoft-2026-11-30/"
-        }
-      ],
-      "time": "30. 11. 2026, 09:05",
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
     }
   ],
   "leaders": [
@@ -429,6 +410,20 @@
     "timePrague": "01. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 10:01 CET",
+      "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). Bez nových kvalifikovaných zpráv NDX v dostupných zdrojích. Trh očekává zvýšení sazeb Fed 9. 12.",
+      "sourceLinks": [
+        {
+          "label": "YCharts NDX",
+          "url": "https://ycharts.com/indices/%5ENDX/level"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-12-01/"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 09:03 CET",
       "summary": "NDX 27 065,43 b. (+1,27 %; závěr 30. 11.). Export polovodičů Jižní Koreje +264,9 % y/y; TSLA registrace Dánsko +40,5 % y/y.",
@@ -6933,6 +6928,10 @@
     }
   ],
   "sources": [
+    {
+      "name": "Reuters – Fed a AI",
+      "url": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-12-01/"
+    },
     {
       "name": "Reuters – AWS Project C2",
       "url": "https://www.reuters.com/technology/amazons-aws-unveils-new-software-bugfinder-annual-conference-2026-12-01/"
