@@ -5,24 +5,6 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "title": "IBE | Scottish Power předložila Ofgem plán investic do sítí za 10,4 mld. GBP v letech 2028–2033; cílem je navýšení kapacity pro nové přípojky o více než 40 %. Rozhodnutí regulátora očekáváno v roce 2027.",
-      "publishedAtPrague": "30. 11. 2026, 22:14",
-      "time": "30. 11. 2026, 22:14",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/iberdrolas-scottish-power-submits-104-billion-grid-upgrade-plan-2026-11-30/",
-      "eventKey": "ibe-scottish-power-grid-plan-20261130",
-      "euRelevant": true,
-      "importanceScore": 76,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/iberdrolas-scottish-power-submits-104-billion-grid-upgrade-plan-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "IT, ECB | Nezávazné stanovisko k rozpočtu 2027: zvýšení IRES bank o 3 p. b. může podle ECB oslabit kapitál a omezit úvěry. Plánované dodatečné příjmy z finančního sektoru 5,9 mld. EUR v roce 2027, 12 mld. EUR do 2029.",
       "publishedAtPrague": "30. 11. 2026, 19:21",
       "source": "Il Sole 24 Ore Radiocor / Borsa Italiana",
@@ -59,6 +41,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "IBE | Scottish Power předložila Ofgem plán investic do sítí za 10,4 mld. GBP v letech 2028–2033; cílem je navýšení kapacity pro nové přípojky o více než 40 %. Rozhodnutí regulátora očekáváno v roce 2027.",
+      "publishedAtPrague": "30. 11. 2026, 22:14",
+      "time": "30. 11. 2026, 22:14",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/iberdrolas-scottish-power-submits-104-billion-grid-upgrade-plan-2026-11-30/",
+      "eventKey": "ibe-scottish-power-grid-plan-20261130",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/iberdrolas-scottish-power-submits-104-billion-grid-upgrade-plan-2026-11-30/"
         }
       ]
     },
@@ -139,24 +139,6 @@
       ]
     },
     {
-      "title": "DE | Koalice se dohodla na energetickém balíčku: fixní výkupní tarify pro nové střešní FVE do 20 kW dalších 5 let; limity dodávek nových větrných a solárních zdrojů do sítě. V přetížených regionech omezení na 7 let. Čeká na schválení EK.",
-      "publishedAtPrague": "30. 11. 2026, 17:09",
-      "time": "30. 11. 2026, 17:09",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/germanys-coalition-strikes-deal-energy-package-solar-incentives-2026-11-30/",
-      "eventKey": "de-renewables-energy-coalition-20261130",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/germanys-coalition-strikes-deal-energy-package-solar-incentives-2026-11-30/"
-        }
-      ]
-    },
-    {
       "title": "FRVIA | Dokončen prodej divize Interiors fondům Apollo (EV 1,82 mld. EUR). Čistý dluh −1,1 mld. EUR; hotovost 1,2 mld. EUR na splátky dluhu. Oček. čistý dluh ke konci 2026 pod 4,5 mld. EUR.",
       "publishedAtPrague": "30. 11. 2026, 17:45",
       "source": "Forvia IR / GlobeNewswire",
@@ -173,6 +155,24 @@
       "time": "30. 11. 2026, 17:45",
       "publicationTimeVerified": true,
       "euRelevant": true
+    },
+    {
+      "title": "DE | Koalice se dohodla na energetickém balíčku: fixní výkupní tarify pro nové střešní FVE do 20 kW dalších 5 let; limity dodávek nových větrných a solárních zdrojů do sítě. V přetížených regionech omezení na 7 let. Čeká na schválení EK.",
+      "publishedAtPrague": "30. 11. 2026, 17:09",
+      "time": "30. 11. 2026, 17:09",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/germanys-coalition-strikes-deal-energy-package-solar-incentives-2026-11-30/",
+      "eventKey": "de-renewables-energy-coalition-20261130",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/germanys-coalition-strikes-deal-energy-package-solar-incentives-2026-11-30/"
+        }
+      ]
     },
     {
       "title": "DSRB | Devět států podepsalo zakládací listinu obranné banky v Lucemburku; pět členů EU. Cílové financování 100 mld. EUR, počáteční závazky přes 4 mld. EUR.",
@@ -265,6 +265,28 @@
           "url": "https://ca.marketscreener.com/news/italy-secures-eu-approval-to-get-final-eur28-4-billion-tranche-of-post-covid-funds-ce7851dedc8aff21"
         }
       ]
+    },
+    {
+      "title": "MSCI, S&P DJI | Schváleny změny GICS: samostatná kategorie výroby polovodičů na zakázku, AI foundation modelů a solárních komponent v průmyslu. Sektorové indexy MSCI včetně EMU používají GICS; změny MSCI od 1. 3. 2028.",
+      "publishedAtPrague": "30. 11. 2026, 23:39",
+      "source": "S&P Dow Jones Indices / MSCI",
+      "url": "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html",
+      "eventKey": "gics-msci-sp-sector-reclassification-20261130",
+      "importanceScore": 65,
+      "category": "market_structure",
+      "sourceLinks": [
+        {
+          "label": "S&P DJI / MSCI – oznámení",
+          "url": "https://www.prnewswire.com/news-releases/sp-dow-jones-indices-and-msci-announce-revisions-to-the-global-industry-classification-standard-gics-structure-in-2028-302953097.html"
+        },
+        {
+          "label": "MSCI EMU",
+          "url": "https://www.msci.com/indexes/index/704852/msci-emu-cyclical-sectors-index"
+        }
+      ],
+      "time": "30. 11. 2026, 23:39",
+      "publicationTimeVerified": true,
+      "euRelevant": true
     },
     {
       "title": "BNP | Dokončen prodej celého 67% podílu v marocké BMCI společnosti Holmarcom po regulatorním schválení. Očekávaný dopad na CET1 BNP Paribas k 31. 12. 2026 cca +15 bb.",
@@ -459,6 +481,50 @@
       ]
     },
     {
+      "title": "SK | EK předběžně uznala 52 z 55 milníků poslední žádosti o platbu NGEU za 647 mil. EUR. Zbývající tři milníky se dále posuzují.",
+      "publishedAtPrague": "30. 11. 2026, 12:31",
+      "source": "TASR",
+      "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026113000000189",
+      "eventKey": "sk-ngeu-ninth-payment-20261130",
+      "importanceScore": 69,
+      "category": "fiscal",
+      "sourceLinks": [
+        {
+          "label": "TASR",
+          "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026113000000189"
+        },
+        {
+          "label": "Plán obnovy SR",
+          "url": "https://www.planobnovy.sk/aktuality/europska-komisia-potvrdila-9-ziadost-o-platbu-z-planu-obnovy/"
+        }
+      ],
+      "time": "30. 11. 2026, 12:31",
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "title": "MTX | Potvrzen výhled 2030: tržby 13–14 mld. EUR, upr. EBIT marže 14,5–15,5 %, FCF 1,3–1,5 mld. EUR. Cíl dividendového payout 40 % vs. 20 % za 2025; FCF 2026 550–600 mil. EUR.",
+      "publishedAtPrague": "30. 11. 2026, 11:02",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/mtu-signals-higher-shareholder-returns-gtf-cash-burden-nears-end-2026-11-30/",
+      "eventKey": "mtu-capital-markets-day-20261130",
+      "importanceScore": 71,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/mtu-signals-higher-shareholder-returns-gtf-cash-burden-nears-end-2026-11-30/"
+        },
+        {
+          "label": "MTU IR",
+          "url": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-capital-markets-day-future-engine-generations-drive-growth-to-2030-and-beyond/"
+        }
+      ],
+      "time": "30. 11. 2026, 11:02",
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "title": "EU | Komise je připravena vymáhat unijní pravidla proti nepřiměřeným italským překážkám bankovních fúzí. Dvě řízení o režimu golden power pokračují; případ UniCredit/Banco BPM dosud nerozhodnut.",
       "publishedAtPrague": "30. 11. 2026, 10:10",
       "source": "Reuters",
@@ -517,28 +583,6 @@
       ]
     },
     {
-      "title": "SK | EK předběžně uznala 52 z 55 milníků poslední žádosti o platbu NGEU za 647 mil. EUR. Zbývající tři milníky se dále posuzují.",
-      "publishedAtPrague": "30. 11. 2026, 12:31",
-      "source": "TASR",
-      "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026113000000189",
-      "eventKey": "sk-ngeu-ninth-payment-20261130",
-      "importanceScore": 69,
-      "category": "fiscal",
-      "sourceLinks": [
-        {
-          "label": "TASR",
-          "url": "https://www.tasr.sk/tasr-clanok/TASR%3A2026113000000189"
-        },
-        {
-          "label": "Plán obnovy SR",
-          "url": "https://www.planobnovy.sk/aktuality/europska-komisia-potvrdila-9-ziadost-o-platbu-z-planu-obnovy/"
-        }
-      ],
-      "time": "30. 11. 2026, 12:31",
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "title": "META | EK oznámila závazky podle DSA: nahlášení obsahu dvěma kliknutími místo 11–20 a rozšířené odvolání. Maximální sankce podle DSA činí 6 % globálních ročních tržeb.",
       "publishedAtPrague": "30. 11. 2026, 12:02",
       "time": "30. 11. 2026, 12:02",
@@ -561,26 +605,62 @@
       ]
     },
     {
-      "title": "MTX | Potvrzen výhled 2030: tržby 13–14 mld. EUR, upr. EBIT marže 14,5–15,5 %, FCF 1,3–1,5 mld. EUR. Cíl dividendového payout 40 % vs. 20 % za 2025; FCF 2026 550–600 mil. EUR.",
-      "publishedAtPrague": "30. 11. 2026, 11:02",
+      "title": "PL | HDP Q3 +3,5 % y/y (NSA), potvrzen předběžný odhad; SA +0,8 % q/q a +3,6 % y/y.",
+      "url": "https://stat.gov.pl/en/topics/national-accounts/quarterly-national-accounts/gross-domestic-product-in-the-3rd-quarter-of-2026-preliminary-estimate,2,96.html",
+      "eventKey": "pl-gdp-q3-2026-preliminary-nov30",
+      "importanceScore": 72,
+      "publishedAtPrague": "30. 11. 2026, 09:30",
+      "time": "30. 11. 2026, 09:30",
+      "publicationTimeVerified": true,
+      "source": "Statistics Poland",
+      "euRelevant": true,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Statistics Poland",
+          "url": "https://stat.gov.pl/en/topics/national-accounts/quarterly-national-accounts/gross-domestic-product-in-the-3rd-quarter-of-2026-preliminary-estimate,2,96.html"
+        },
+        {
+          "label": "Trading Economics",
+          "url": "https://tradingeconomics.com/poland/gdp-growth-annual"
+        }
+      ]
+    },
+    {
+      "title": "STOXX 600 | Závěr 643,92 b., den téměř beze změny; listopad −0,4 %. STM a Aixtron +více než 3 %. IBEX po úvodním růstu uzavřel téměř beze změny.",
+      "publishedAtPrague": "30. 11. 2026, 09:21",
+      "time": "30. 11. 2026, 09:21",
+      "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/mtu-signals-higher-shareholder-returns-gtf-cash-burden-nears-end-2026-11-30/",
-      "eventKey": "mtu-capital-markets-day-20261130",
-      "importanceScore": 71,
-      "category": "corporate",
+      "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/",
+      "eventKey": "eu-equities-opening-rally-20261130",
+      "euRelevant": true,
+      "importanceScore": 72,
+      "category": "equities",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/mtu-signals-higher-shareholder-returns-gtf-cash-burden-nears-end-2026-11-30/"
-        },
-        {
-          "label": "MTU IR",
-          "url": "https://www.mtu.de/newsroom/press/latest-press-releases/press-release-detail/mtu-aero-engines-capital-markets-day-future-engine-generations-drive-growth-to-2030-and-beyond/"
+          "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/"
         }
-      ],
-      "time": "30. 11. 2026, 11:02",
+      ]
+    },
+    {
+      "title": "DK | Copenhagen Infrastructure Partners sjednala financování solárního a bateriového projektu La Alegría v Mexiku za 990 mil. USD; mezi pěti bankami BNP Paribas, Natixis a Santander. Provoz plánován na 2028.",
+      "publishedAtPrague": "30. 11. 2026, 18:55",
+      "time": "30. 11. 2026, 18:55",
       "publicationTimeVerified": true,
-      "euRelevant": true
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/denmarks-cip-agrees-990-million-mexico-solar-financing-deal-2026-11-30/",
+      "eventKey": "cip-mexico-solar-financing-20261130",
+      "euRelevant": true,
+      "importanceScore": 58,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/denmarks-cip-agrees-990-million-mexico-solar-financing-deal-2026-11-30/"
+        }
+      ]
     },
     {
       "title": "BN | Danone dokončila nákup zbývajících 49 % australského mlékárenského JV se Saputo; podíl 100 % vs. 51 %. JV již bylo konsolidováno; cena nezveřejněna.",
@@ -641,60 +721,20 @@
       ]
     },
     {
-      "title": "PL | HDP Q3 +3,5 % y/y (NSA), potvrzen předběžný odhad; SA +0,8 % q/q a +3,6 % y/y.",
-      "url": "https://stat.gov.pl/en/topics/national-accounts/quarterly-national-accounts/gross-domestic-product-in-the-3rd-quarter-of-2026-preliminary-estimate,2,96.html",
-      "eventKey": "pl-gdp-q3-2026-preliminary-nov30",
-      "importanceScore": 72,
-      "publishedAtPrague": "30. 11. 2026, 09:30",
-      "time": "30. 11. 2026, 09:30",
-      "publicationTimeVerified": true,
-      "source": "Statistics Poland",
-      "euRelevant": true,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Statistics Poland",
-          "url": "https://stat.gov.pl/en/topics/national-accounts/quarterly-national-accounts/gross-domestic-product-in-the-3rd-quarter-of-2026-preliminary-estimate,2,96.html"
-        },
-        {
-          "label": "Trading Economics",
-          "url": "https://tradingeconomics.com/poland/gdp-growth-annual"
-        }
-      ]
-    },
-    {
-      "title": "STOXX 600 | Závěr 643,92 b., den téměř beze změny; listopad −0,4 %. STM a Aixtron +více než 3 %. IBEX po úvodním růstu uzavřel téměř beze změny.",
-      "publishedAtPrague": "30. 11. 2026, 09:21",
-      "time": "30. 11. 2026, 09:21",
-      "publicationTimeVerified": true,
+      "title": "EU | EK prodloužila lhůtu pro posouzení akvizice brazilských niklových aktiv Anglo American společností MMG za 500 mil. USD z 21. 12. na 27. 1. 2027; řeší riziko omezení dodávek feroniklu evropským ocelárnám.",
+      "publishedAtPrague": "30. 11. 2026, 13:32",
       "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/",
-      "eventKey": "eu-equities-opening-rally-20261130",
+      "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/",
+      "eventKey": "eu-mmg-anglo-nickel-merger-deadline-20261130",
+      "importanceScore": 65,
+      "category": "regulation",
+      "time": "30. 11. 2026, 13:32",
+      "publicationTimeVerified": true,
       "euRelevant": true,
-      "importanceScore": 72,
-      "category": "equities",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/european-shares-gain-tech-boost-spain-election-optimism-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "DK | Copenhagen Infrastructure Partners sjednala financování solárního a bateriového projektu La Alegría v Mexiku za 990 mil. USD; mezi pěti bankami BNP Paribas, Natixis a Santander. Provoz plánován na 2028.",
-      "publishedAtPrague": "30. 11. 2026, 18:55",
-      "time": "30. 11. 2026, 18:55",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/denmarks-cip-agrees-990-million-mexico-solar-financing-deal-2026-11-30/",
-      "eventKey": "cip-mexico-solar-financing-20261130",
-      "euRelevant": true,
-      "importanceScore": 58,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/denmarks-cip-agrees-990-million-mexico-solar-financing-deal-2026-11-30/"
+          "url": "https://www.reuters.com/legal/litigation/eu-regulators-extend-deadline-mmg-anglo-american-deal-january-27-2026-11-30/"
         }
       ]
     },
@@ -761,46 +801,6 @@
         {
           "label": "Reuters · původní publikace (MarketScreener)",
           "url": "https://uk.marketscreener.com/news/rubio-tells-diplomats-to-defend-us-data-access-law-as-concern-over-american-reach-grows--ce7851dedc89f12d"
-        }
-      ]
-    },
-    {
-      "title": "SE | Riksbank: proticyklická kapitálová rezerva beze změny na 2 %. Rizika finanční stability zvýšená kvůli dlouhodobým sazbám, financování AI a kybernetickým hrozbám.",
-      "publishedAtPrague": "30. 11. 2026, 10:10",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/risks-swedens-financial-system-remain-elevated-riksbank-says-2026-11-30/",
-      "eventKey": "se-riksbank-financial-stability-buffer-20261130",
-      "importanceScore": 66,
-      "category": "monetary_policy",
-      "time": "30. 11. 2026, 10:10",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/risks-swedens-financial-system-remain-elevated-riksbank-says-2026-11-30/"
-        },
-        {
-          "label": "Riksbank",
-          "url": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/press-releases/2026/elevated-risks-to-financial-stability--important-to-strengthen-resilience-and-preparedness/"
-        }
-      ]
-    },
-    {
-      "eventKey": "eu-industrial-ai-snabe-report-20261130",
-      "publishedAtPrague": "30. 11. 2026, 15:37",
-      "time": "30. 11. 2026, 15:37",
-      "title": "EU | Zmocněnec EK pro průmyslovou AI předložil doporučení zvýšit veřejné financování a sdílení průmyslových dat. Horizont pro urychlení adopce odhaduje na 12–18 měsíců; EK posoudí další kroky.",
-      "url": "https://www.reuters.com/business/eu-official-sounds-alarm-europes-ai-lag-says-it-has-only-12-18-months-catch-up-2026-11-30/",
-      "importanceScore": 58,
-      "category": "ai",
-      "source": "Reuters",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/eu-official-sounds-alarm-europes-ai-lag-says-it-has-only-12-18-months-catch-up-2026-11-30/"
         }
       ]
     }
