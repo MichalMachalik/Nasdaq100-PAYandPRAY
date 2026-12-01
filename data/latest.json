@@ -1,19 +1,38 @@
 {
-  "updatedAtPrague": "01. 12. 2026 18:04 CET",
+  "updatedAtPrague": "01. 12. 2026 19:03 CET",
   "marketStatus": "Cash NDX: otevřeno; intradenní kotace.",
   "ndx": {
-    "value": 27358.04,
-    "changePercent": 1.08,
+    "value": 27441.16,
+    "changePercent": 1.39,
     "ath": 31361.37,
-    "asOf": "01. 12. 2026, 17:38 CET"
+    "asOf": "01. 12. 2026, 18:44 CET"
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "↘ mírné intradenní oslabení NDX; čipy smíšené",
+    "trend": "↗ intradenní posílení NDX a AVGO; NVDA mírně slabší",
     "reason": "MA50 breadth 46,5 % (2026-11-30; StockCurry). RSI14 46,24 (2026-11-30). VXN 30,46 (2026-11-30). US10Y 4,93 % (2026-11-30)."
   },
-  "driver": "Čipový sektor | NVDA +3,11 %, AVGO +5,40 % (17:33–17:34 CET). NVDA zveřejnila vyjádření pro Kongres.",
+  "driver": "Polovodiče | NVDA +2,97 %, AVGO +5,91 % (18:38 CET). AWS představila Trainium3SR a model Ergo.",
   "news": [
+    {
+      "title": "AMZN | AWS představila otevřený model Ergo a inference čip Trainium3SR. Trainium4 plánován na H2 2027; dle AWS 10× výpočetní výkon Trainium3.",
+      "time": "01. 12. 2026, 18:48",
+      "publishedAtPrague": "01. 12. 2026, 18:48",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "ai",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/",
+      "eventKey": "amzn-aws-ergo-trainium3sr-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 82,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
+        }
+      ]
+    },
     {
       "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
       "time": "01. 12. 2026, 16:19",
@@ -38,7 +57,7 @@
       "time": "01. 12. 2026, 17:12",
       "publishedAtPrague": "01. 12. 2026, 17:12",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai_regulation",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/",
@@ -179,6 +198,25 @@
       ]
     },
     {
+      "title": "GOOGL | Google usiluje o zkrácení dodacích lhůt čipů, datacenter a energie; podle šéfa AI infrastruktury by plánování 12–18 měsíců místo 24–48 bylo výhodnější.",
+      "time": "01. 12. 2026, 18:40",
+      "publishedAtPrague": "01. 12. 2026, 18:40",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "ai",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/google-seeks-shorter-lead-times-infrastructure-buildout-2026-12-01/",
+      "eventKey": "googl-infrastructure-lead-times-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 65,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/google-seeks-shorter-lead-times-infrastructure-buildout-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "Société Générale zpřísňuje podmínky financování AI datacenter; letos poskytla 7,2 mld. EUR vs. 5,2 mld. EUR loni a očekává zpomalení poptávky.",
       "publishedAtPrague": "01. 12. 2026, 07:08",
       "time": "01. 12. 2026, 07:08",
@@ -293,25 +331,6 @@
       ]
     },
     {
-      "title": "USA | Aktiva buffer ETF dosáhla v říjnu rekordních 79 mld. USD dle Morningstar Direct; poptávku po zajištění podporuje koncentrace akcií Big Tech.",
-      "time": "01. 12. 2026, 11:01",
-      "publishedAtPrague": "01. 12. 2026, 11:01",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "markets",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/",
-      "eventKey": "us-buffer-etf-tech-concentration-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 53,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "SPCX | Podle Reuters s odkazem na Bloomberg SpaceX vyřazena ze softwarové části soutěže Golden Dome; nadále se účastní hardwarové části. Hodnota dotčených zakázek nezveřejněna.",
       "time": "30. 11. 2026, 22:34",
       "publishedAtPrague": "30. 11. 2026, 22:34",
@@ -327,6 +346,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/"
+        }
+      ]
+    },
+    {
+      "title": "USA | Aktiva buffer ETF dosáhla v říjnu rekordních 79 mld. USD dle Morningstar Direct; poptávku po zajištění podporuje koncentrace akcií Big Tech.",
+      "time": "01. 12. 2026, 11:01",
+      "publishedAtPrague": "01. 12. 2026, 11:01",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "markets",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/",
+      "eventKey": "us-buffer-etf-tech-concentration-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 53,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/"
         }
       ]
     },
@@ -372,13 +410,13 @@
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": 3.11,
-      "impact": "Intradenně 17:34 CET"
+      "changePercent": 2.97,
+      "impact": "Intradenně 18:38 CET"
     },
     {
       "ticker": "AVGO",
-      "changePercent": 5.4,
-      "impact": "Intradenně 17:33 CET"
+      "changePercent": 5.91,
+      "impact": "Intradenně 18:38 CET"
     }
   ],
   "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
@@ -389,7 +427,7 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Subjektivní odhad beze změny; MA50 breadth 46,5 % a VXN 30,46 (30. 11.).",
+    "athReason": "Subjektivní odhad beze změny; MA50 breadth 46,5 % a VXN 30,46 (2026-11-30).",
     "downside": "−6 až −11 %",
     "downsideReason": "Modelový 25. percentil koncové ceny; VXN 30,46 (2026-11-30). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
@@ -408,6 +446,24 @@
     "timePrague": "01. 12. 2026 22:30 CET"
   },
   "archive": [
+    {
+      "time": "01. 12. 2026 19:03 CET",
+      "summary": "NDX 27 441,16 b. (+1,39 %; 18:44 CET); NVDA +2,97 %, AVGO +5,91 %. AWS představila Ergo a Trainium3SR.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Investing.com komponenty",
+          "url": "https://www.investing.com/indices/nq-100-components"
+        },
+        {
+          "label": "Reuters AWS",
+          "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
+        }
+      ]
+    },
     {
       "time": "01. 12. 2026 18:04 CET",
       "summary": "NDX 27 358,04 b. (+1,08 %; 17:38 CET); NVDA +3,11 %, AVGO +5,40 %. NVDA zveřejnila vyjádření k exportním omezením pro Kongres.",
@@ -7079,9 +7135,21 @@
     {
       "time": "01. 12. 2026 17:38 CET",
       "ndx": 27358.04
+    },
+    {
+      "time": "01. 12. 2026 19:03 CET",
+      "ndx": 27441.16
     }
   ],
   "sources": [
+    {
+      "name": "Reuters Google",
+      "url": "https://www.reuters.com/business/media-telecom/google-seeks-shorter-lead-times-infrastructure-buildout-2026-12-01/"
+    },
+    {
+      "name": "Reuters AWS",
+      "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
+    },
     {
       "name": "Reuters premarket",
       "url": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/"
