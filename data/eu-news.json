@@ -5,24 +5,6 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "title": "ICEYE, AVI | Podle Reuters je ICEYE otevřena účasti italského státu nebo Leonardo na akvizici Avio za 2 mld. EUR; nabídka podmíněna získáním nejméně 66,7 % akcií.",
-      "publishedAtPrague": "01. 12. 2026, 18:00",
-      "time": "01. 12. 2026, 18:00",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/",
-      "eventKey": "iceye-avio-italian-state-role-20261201",
-      "euRelevant": true,
-      "importanceScore": 76,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "Eurozóna | HICP listopad (flash) +3,7 % y/y vs. kons. +3,9 % a říjen +4,0 %; −0,6 % m/m. Jádrový HICP (bez energií, potravin, alkoholu a tabáku) +2,4 % y/y vs. +2,6 %. Energie +18,1 % vs. +21,0 %; služby +3,1 % vs. +3,3 %.",
       "publishedAtPrague": "01. 12. 2026, 11:11",
       "time": "01. 12. 2026, 11:11",
@@ -49,6 +31,24 @@
       ]
     },
     {
+      "title": "ICEYE, AVI | Podle Reuters je ICEYE otevřena účasti italského státu nebo Leonardo na akvizici Avio za 2 mld. EUR; nabídka podmíněna získáním nejméně 66,7 % akcií.",
+      "publishedAtPrague": "01. 12. 2026, 18:00",
+      "time": "01. 12. 2026, 18:00",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/",
+      "eventKey": "iceye-avio-italian-state-role-20261201",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "ECB | Claudia Buch: dopad ropného šoku na bilance bank se může projevit se zpožděním; podle analýzy ECB riziko selhání firem může kulminovat přibližně rok po šoku.",
       "publishedAtPrague": "01. 12. 2026, 15:14",
       "time": "01. 12. 2026, 15:14",
@@ -63,6 +63,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/finance/euro-zone-banks-may-have-yet-see-worst-oil-shock-ecb-says-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "SPM | Podle zdrojů Reuters může fúze Saipem a Subsea7 získat souhlas EU po vyřešení soutěžních výhrad v Norsku. EK dosud nerozhodla.",
+      "publishedAtPrague": "01. 12. 2026, 17:29",
+      "time": "01. 12. 2026, 17:29",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/",
+      "eventKey": "saipem-subsea7-eu-antitrust-remedies-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/"
         }
       ]
     },
@@ -161,24 +179,6 @@
       ]
     },
     {
-      "title": "DE | PMI průmyslu listopad 55,1 vs. říjen 54,2; maximum od března 2022. Zaměstnanost v průmyslu poprvé roste od poloviny 2023.",
-      "publishedAtPrague": "01. 12. 2026, 09:59",
-      "time": "01. 12. 2026, 09:59",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/german-manufacturing-steams-ahead-hiring-resumes-after-three-year-slump-pmi-2026-12-01/",
-      "eventKey": "de-manufacturing-pmi-nov-2026",
-      "euRelevant": true,
-      "importanceScore": 76,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/german-manufacturing-steams-ahead-hiring-resumes-after-three-year-slump-pmi-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "OR | L’Oréal nechce převzít celou Galdermu; CFO potvrdil spokojenost se současným 20% podílem. Tržní kapitalizace Galdermy cca 44 mld. CHF.",
       "publishedAtPrague": "01. 12. 2026, 16:39",
       "time": "01. 12. 2026, 16:39",
@@ -193,6 +193,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/retail-consumer/loreal-not-interested-taking-over-all-galderma-says-cfo-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "DE | PMI průmyslu listopad 55,1 vs. říjen 54,2; maximum od března 2022. Zaměstnanost v průmyslu poprvé roste od poloviny 2023.",
+      "publishedAtPrague": "01. 12. 2026, 09:59",
+      "time": "01. 12. 2026, 09:59",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/german-manufacturing-steams-ahead-hiring-resumes-after-three-year-slump-pmi-2026-12-01/",
+      "eventKey": "de-manufacturing-pmi-nov-2026",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/german-manufacturing-steams-ahead-hiring-resumes-after-three-year-slump-pmi-2026-12-01/"
         }
       ]
     },
@@ -229,24 +247,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/french-manufacturing-contracts-november-fastest-rate-since-february-2025-pmi-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
-      "publishedAtPrague": "01. 12. 2026, 10:18",
-      "time": "01. 12. 2026, 10:18",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/",
-      "eventKey": "it-gdp-q3-revision-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
         }
       ]
     },
@@ -313,6 +313,24 @@
       ]
     },
     {
+      "title": "IT | HDP Q3 zpřesněn na +0,9 % y/y a +0,1 % q/q vs. předb. +0,8 % a 0,0 %; růst podpořen domácí poptávkou.",
+      "publishedAtPrague": "01. 12. 2026, 10:18",
+      "time": "01. 12. 2026, 10:18",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/",
+      "eventKey": "it-gdp-q3-revision-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/italys-third-quarter-gdp-revised-up-01-qq-09-yy-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "NOVO B | Novo Nordisk potvrdila redukci pracovních míst v dánské divizi produktové a portfoliové strategie; rozsah nezveřejněn.",
       "publishedAtPrague": "01. 12. 2026, 18:15",
       "time": "01. 12. 2026, 18:15",
@@ -327,24 +345,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/litigation/novo-cuts-jobs-product-strategy-arm-denmark-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "EU–IN | EK řeší celní klasifikaci před podpisem FTA 16. 12.; plánované snížení cel na lihoviny ze 150 % na 75 %, riziko vyšší sazby u nebalených koncentrátů podle zkušeností UK–IN. Bez finálního řešení.",
-      "publishedAtPrague": "01. 12. 2026, 10:44",
-      "time": "01. 12. 2026, 10:44",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/",
-      "eventKey": "eu-india-fta-customs-spirits-20261201",
-      "euRelevant": true,
-      "importanceScore": 70,
-      "category": "trade",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/"
         }
       ]
     },
@@ -371,24 +371,6 @@
       ]
     },
     {
-      "title": "FRVIA | Předčasné splacení dluhopisů 2027 v objemu 1,0304 mld. EUR dne 15. 12.; financováno výnosem z prodeje Interiors. Tím bude spolu s plánovaným splacením 500 mil. EUR dluhopisů HELLA pokryta téměř veškerá splatnost 2027.",
-      "time": "01. 12. 2026, 08:50",
-      "source": "Forvia",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412619/0/en/forvia-announced-the-early-redemption-in-full-of-its-2-375-notes-due-2027-and-2-750-sustainability-linked-senior-notes-due-2027-on-15-december-2026.html",
-      "eventKey": "forvia-early-redemption-20261201",
-      "importanceScore": 73,
-      "category": "corporate",
-      "publishedAtPrague": "01. 12. 2026, 08:50",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Forvia",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412619/0/en/forvia-announced-the-early-redemption-in-full-of-its-2-375-notes-due-2027-and-2-750-sustainability-linked-senior-notes-due-2027-on-15-december-2026.html"
-        }
-      ]
-    },
-    {
       "title": "ASRNL | Strategie 2027–2029: růst OCC na akcii 6–8 % ročně, pravidelné buybacky 250 mil. EUR ročně a dodatečných 1,05 mld. EUR za 3 roky; cílový celkový návrat kapitálu cca 4,2 mld. EUR.",
       "time": "01. 12. 2026, 07:00",
       "source": "AFM",
@@ -411,20 +393,38 @@
       ]
     },
     {
-      "title": "IT | PMI průmyslu listopad 50,6 vs. kons. 49,8 a říjen 49,4; vstupní i výstupní ceny rostou nejrychleji za pět měsíců.",
-      "publishedAtPrague": "01. 12. 2026, 09:48",
-      "time": "01. 12. 2026, 09:48",
+      "title": "EU–IN | EK řeší celní klasifikaci před podpisem FTA 16. 12.; plánované snížení cel na lihoviny ze 150 % na 75 %, riziko vyšší sazby u nebalených koncentrátů podle zkušeností UK–IN. Bez finálního řešení.",
+      "publishedAtPrague": "01. 12. 2026, 10:44",
+      "time": "01. 12. 2026, 10:44",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/",
-      "eventKey": "it-manufacturing-pmi-nov-2026",
+      "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/",
+      "eventKey": "eu-india-fta-customs-spirits-20261201",
       "euRelevant": true,
       "importanceScore": 70,
-      "category": "macro",
+      "category": "trade",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/"
+          "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "FRVIA | Předčasné splacení dluhopisů 2027 v objemu 1,0304 mld. EUR dne 15. 12.; financováno výnosem z prodeje Interiors. Tím bude spolu s plánovaným splacením 500 mil. EUR dluhopisů HELLA pokryta téměř veškerá splatnost 2027.",
+      "time": "01. 12. 2026, 08:50",
+      "source": "Forvia",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412619/0/en/forvia-announced-the-early-redemption-in-full-of-its-2-375-notes-due-2027-and-2-750-sustainability-linked-senior-notes-due-2027-on-15-december-2026.html",
+      "eventKey": "forvia-early-redemption-20261201",
+      "importanceScore": 73,
+      "category": "corporate",
+      "publishedAtPrague": "01. 12. 2026, 08:50",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Forvia",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412619/0/en/forvia-announced-the-early-redemption-in-full-of-its-2-375-notes-due-2027-and-2-750-sustainability-linked-senior-notes-due-2027-on-15-december-2026.html"
         }
       ]
     },
@@ -447,6 +447,24 @@
         {
           "label": "Euronext – čas oznámení",
           "url": "https://live.euronext.com/en/listview/company-press-releases-by-mkt"
+        }
+      ]
+    },
+    {
+      "title": "IT | PMI průmyslu listopad 50,6 vs. kons. 49,8 a říjen 49,4; vstupní i výstupní ceny rostou nejrychleji za pět měsíců.",
+      "publishedAtPrague": "01. 12. 2026, 09:48",
+      "time": "01. 12. 2026, 09:48",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/",
+      "eventKey": "it-manufacturing-pmi-nov-2026",
+      "euRelevant": true,
+      "importanceScore": 70,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/"
         }
       ]
     },
@@ -491,24 +509,6 @@
       ]
     },
     {
-      "title": "SU, VIE | Schneider Electric a Veolia uzavřely spolupráci v oblasti kapalinového chlazení AI datacenter; pilotní projekty před širším nasazením v roce 2027.",
-      "publishedAtPrague": "01. 12. 2026, 10:00",
-      "source": "Schneider Electric",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html",
-      "eventKey": "schneider-veolia-liquid-cooling-20261201",
-      "importanceScore": 66,
-      "category": "ai_infrastructure",
-      "time": "01. 12. 2026, 10:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Schneider Electric",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html"
-        }
-      ]
-    },
-    {
       "title": "SPM | Australský ACCC schválil plánovanou fúzi Saipem a Subsea7. Spojení energetických dodavatelů stále čeká na antimonopolní souhlas EU.",
       "publishedAtPrague": "01. 12. 2026, 01:45",
       "time": "01. 12. 2026, 01:45",
@@ -541,6 +541,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/french-company-eiffel-investment-group-buys-us-firm-gdev-management-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "SU, VIE | Schneider Electric a Veolia uzavřely spolupráci v oblasti kapalinového chlazení AI datacenter; pilotní projekty před širším nasazením v roce 2027.",
+      "publishedAtPrague": "01. 12. 2026, 10:00",
+      "source": "Schneider Electric",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html",
+      "eventKey": "schneider-veolia-liquid-cooling-20261201",
+      "importanceScore": 66,
+      "category": "ai_infrastructure",
+      "time": "01. 12. 2026, 10:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Schneider Electric",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412645/0/en/schneider-electric-and-veolia-announce-partnership-to-advance-lifecycle-services-for-data-center-liquid-cooling.html"
         }
       ]
     },
@@ -581,24 +599,6 @@
       ]
     },
     {
-      "title": "ACKB | Q3 trading update: silný výkon hlavních segmentů a oživení Growth Capital; potvrzen dosavadní výhled FY 2026.",
-      "source": "Ackermans & van Haaren / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html",
-      "eventKey": "ackb-q3-trading-update-20261201",
-      "importanceScore": 69,
-      "category": "earnings",
-      "publishedAtPrague": "01. 12. 2026, 07:00",
-      "time": "01. 12. 2026, 07:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Ackermans & van Haaren / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html"
-        }
-      ]
-    },
-    {
       "title": "EU | Návrh Made in Europe: lokální výroba jako podmínka dotací a veřejných zakázek na EV; Japonsko a Jižní Korea dle návrhu pouze pro díly. FR odmítá i toto rozšíření; jednání ministrů 3. 12.",
       "publishedAtPrague": "01. 12. 2026, 08:50",
       "time": "01. 12. 2026, 08:50",
@@ -621,6 +621,24 @@
       ]
     },
     {
+      "title": "ACKB | Q3 trading update: silný výkon hlavních segmentů a oživení Growth Capital; potvrzen dosavadní výhled FY 2026.",
+      "source": "Ackermans & van Haaren / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html",
+      "eventKey": "ackb-q3-trading-update-20261201",
+      "importanceScore": 69,
+      "category": "earnings",
+      "publishedAtPrague": "01. 12. 2026, 07:00",
+      "time": "01. 12. 2026, 07:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Ackermans & van Haaren / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412564/0/en/ackermans-van-haaren-trading-update-q3-2026-avh-s-core-businesses-continue-to-perform-strongly.html"
+        }
+      ]
+    },
+    {
       "title": "AI | Air Liquide dokončila akvizici brazilské Lumiar Healthcare (cca 650 zaměstnanců) po bezpodmínečném souhlasu CADE; rozšíření domácí zdravotní péče v Brazílii a Uruguayi.",
       "time": "01. 12. 2026, 08:45",
       "source": "Air Liquide IR",
@@ -637,28 +655,6 @@
           "url": "https://www.airliquide.com/group/press-releases-news/2026-12-01/air-liquide-completes-acquisition-lumiar-major-player-healthcare-brazil"
         }
       ]
-    },
-    {
-      "title": "IT, ECB | Nezávazné stanovisko k rozpočtu 2027: zvýšení IRES bank o 3 p. b. může podle ECB oslabit kapitál a omezit úvěry. Plánované dodatečné příjmy z finančního sektoru 5,9 mld. EUR v roce 2027, 12 mld. EUR do 2029.",
-      "publishedAtPrague": "30. 11. 2026, 19:21",
-      "source": "Il Sole 24 Ore Radiocor / Borsa Italiana",
-      "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/prima-pagina/dettaglio/bce-prelievo-straordinario-sulle-banche-va-separato-da-risanamento-bilancio-nRC_30112026_1921_641164474.html",
-      "eventKey": "ecb-italy-bank-tax-opinion-20261130",
-      "importanceScore": 82,
-      "category": "fiscal",
-      "sourceLinks": [
-        {
-          "label": "Radiocor / Borsa Italiana",
-          "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/prima-pagina/dettaglio/bce-prelievo-straordinario-sulle-banche-va-separato-da-risanamento-bilancio-nRC_30112026_1921_641164474.html"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/ecb-warns-italy-about-risks-higher-bank-taxes-2026-11-30/"
-        }
-      ],
-      "time": "30. 11. 2026, 19:21",
-      "publicationTimeVerified": true,
-      "euRelevant": true
     },
     {
       "title": "FR, DE | Quandela získala financování 130 mil. EUR na rozšíření výroby fotonických kvantových komponent; nová čistá výrobní hala v Mnichově plánována na polovinu 2027.",
@@ -719,6 +715,28 @@
       ]
     },
     {
+      "title": "IT, ECB | Nezávazné stanovisko k rozpočtu 2027: zvýšení IRES bank o 3 p. b. může podle ECB oslabit kapitál a omezit úvěry. Plánované dodatečné příjmy z finančního sektoru 5,9 mld. EUR v roce 2027, 12 mld. EUR do 2029.",
+      "publishedAtPrague": "30. 11. 2026, 19:21",
+      "source": "Il Sole 24 Ore Radiocor / Borsa Italiana",
+      "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/prima-pagina/dettaglio/bce-prelievo-straordinario-sulle-banche-va-separato-da-risanamento-bilancio-nRC_30112026_1921_641164474.html",
+      "eventKey": "ecb-italy-bank-tax-opinion-20261130",
+      "importanceScore": 82,
+      "category": "fiscal",
+      "sourceLinks": [
+        {
+          "label": "Radiocor / Borsa Italiana",
+          "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/prima-pagina/dettaglio/bce-prelievo-straordinario-sulle-banche-va-separato-da-risanamento-bilancio-nRC_30112026_1921_641164474.html"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/ecb-warns-italy-about-risks-higher-bank-taxes-2026-11-30/"
+        }
+      ],
+      "time": "30. 11. 2026, 19:21",
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "title": "IBE | Scottish Power předložila Ofgem plán investic do sítí za 10,4 mld. GBP v letech 2028–2033; cílem je navýšení kapacity pro nové přípojky o více než 40 %. Rozhodnutí regulátora očekáváno v roce 2027.",
       "publishedAtPrague": "30. 11. 2026, 22:14",
       "time": "30. 11. 2026, 22:14",
@@ -733,24 +751,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/iberdrolas-scottish-power-submits-104-billion-grid-upgrade-plan-2026-11-30/"
-        }
-      ]
-    },
-    {
-      "title": "URW | Zavádí analytiku návštěvnosti obchodních center pro vyjednávání nájmů; dle CEO první využití platformy přispělo letos k růstu nájmů o 14 %. Nasazení začíná v Evropě.",
-      "publishedAtPrague": "01. 12. 2026, 10:43",
-      "time": "01. 12. 2026, 10:43",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/mall-operator-westfield-use-cctv-data-shoppers-drive-growth-2026-12-01/",
-      "eventKey": "urw-mall-data-rollout-20261201",
-      "euRelevant": true,
-      "importanceScore": 57,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/mall-operator-westfield-use-cctv-data-shoppers-drive-growth-2026-12-01/"
         }
       ]
     },
