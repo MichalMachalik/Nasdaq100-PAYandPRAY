@@ -23,6 +23,24 @@
       ]
     },
     {
+      "title": "TTE | Akvizice německých solárních aktiv Enerparc: 2 GW v provozu, 5 GW ve vývoji, opce na další 3 GW. Součástí je agregace a obchodování s elektřinou; cena nezveřejněna.",
+      "publishedAtPrague": "02. 12. 2026, 09:39",
+      "time": "02. 12. 2026, 09:39",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/",
+      "eventKey": "totalenergies-enerparc-solar-assets-20261202",
+      "euRelevant": true,
+      "importanceScore": 78,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/"
+        }
+      ]
+    },
+    {
       "title": "ITX Q3 | Tržby 10,8 mld. EUR (+9,4 % y/y při konstantních kurzech). Hrubý zisk 6,7 mld. EUR (+9,6 % y/y), marže 62,2 %. Listopadové tržby +8 % y/y při konstantních kurzech.",
       "publishedAtPrague": "02. 12. 2026, 07:33",
       "url": "https://www.reuters.com/business/zara-owner-inditex-reports-strong-start-peak-season-trading-2026-12-02/",
@@ -86,7 +104,7 @@
       "eventKey": "ecb-mir-october-2026",
       "euRelevant": true,
       "importanceScore": 72,
-      "category": "Makro",
+      "category": "macro",
       "sourceLinks": [
         {
           "label": "ECB – statistika",
@@ -131,6 +149,24 @@
         {
           "label": "Euronext – oznámení Eramet",
           "url": "https://live.euronext.com/en/markets/paris/company-news"
+        }
+      ]
+    },
+    {
+      "title": "RI | Pernod Ricard napadl u indického soudu požadavek na záruky při dovozu skotských koncentrátů: 223,9 % sporného dodatečného cla. Firma uvádí riziko omezení úvěrových linek a výroby v Indii.",
+      "publishedAtPrague": "02. 12. 2026, 10:08",
+      "time": "02. 12. 2026, 10:08",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/india/pernod-takes-india-court-over-bulk-scotch-imports-amid-india-uk-standoff-2026-12-02/",
+      "eventKey": "pernod-india-scotch-customs-lawsuit-disclosure-20261202",
+      "euRelevant": true,
+      "importanceScore": 65,
+      "category": "trade",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/india/pernod-takes-india-court-over-bulk-scotch-imports-amid-india-uk-standoff-2026-12-02/"
         }
       ]
     },
