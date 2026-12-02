@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "02. 12. 2026 02:08 CET",
+  "updatedAtPrague": "02. 12. 2026 03:00 CET",
   "marketStatus": "Cash NDX: uzavřeno",
   "ndx": {
     "value": 27523.77,
@@ -12,7 +12,7 @@
     "trend": "→ beze změny po závěru",
     "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 30,46 (30. 11.). NDX −4,76 % pod MA50."
   },
-  "driver": "MRVL | Výhled FY28 přes 22 mld. USD; after-hours −6 % dle Reuters. Investoři se obávají regulatorního schválení a ředění akcií při akvizici Lumentum.",
+  "driver": "USA | Kongres schválil BAAJA: rychlejší povolování energetických projektů a dodatečné síťové náklady pro velká datacentra; čeká na podpis prezidenta.",
   "news": [
     {
       "title": "MRVL Q3 FY27 | Tržby 3,155 mld. USD vs. kons. 3,15 (beat 0,2 %). Upr. EPS 1,11 USD vs. 1,10 (beat 0,9 %). Q4 tržby 3,9 mld. USD vs. kons. LSEG 3,75 (beat 4,0 %); upr. EPS 1,47 vs. 1,36 (beat 8,1 %). Datacentra +75 % y/y. FY28 cíl tržeb přes 22 mld. USD vs. dříve 20 mld. USD a kons. 19,74 mld. USD (beat přes 11,4 %).",
@@ -38,6 +38,29 @@
         {
           "label": "Investing.com",
           "url": "https://www.investing.com/news/stock-market-news/marvell-beats-q3-estimates-q4-revenue-outlook-tops-consensus-5059616"
+        }
+      ]
+    },
+    {
+      "title": "USA | Sněmovna schválila BAAJA 249:176; návrh urychluje federální povolování energetických projektů. Velká datacentra mají hradit i dodatečné náklady přenosových sítí. Čeká na podpis prezidenta.",
+      "publishedAtPrague": "01. 12. 2026, 23:59",
+      "time": "01. 12. 2026, 23:59",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "ai_regulation",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "eventKey": "us-energy-permitting-bill-house-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 80,
+      "sourceLinks": [
+        {
+          "label": "US House",
+          "url": "https://clerk.house.gov/Votes/2026332"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
         }
       ]
     },
@@ -156,29 +179,6 @@
       ]
     },
     {
-      "title": "NVDA, CBRS | Víceletá spolupráce na AI inference: GB300 NVL72 pro prefill, Cerebras CS-3 pro decode; v roce 2027 Vera Rubin a CS-4/5. Nasazování u zákazníků zahájeno.",
-      "publishedAtPrague": "01. 12. 2026, 11:00",
-      "time": "01. 12. 2026, 11:00",
-      "publicationTimeVerified": true,
-      "source": "Cerebras / GlobeNewswire",
-      "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html",
-      "eventKey": "nvda-cerebras-inference-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 80,
-      "category": "ai_infrastructure",
-      "kind": "continuing",
-      "sourceLinks": [
-        {
-          "label": "Cerebras",
-          "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html"
-        },
-        {
-          "label": "NVIDIA",
-          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
-        }
-      ]
-    },
-    {
       "title": "USA | JOLTS říjen 7,739 mil. vs. září 7,525 mil. (+214 tis.); míra 4,6 % vs. 4,5 %. BLS hodnotí změnu jako nevýraznou.",
       "time": "01. 12. 2026, 16:00",
       "publishedAtPrague": "01. 12. 2026, 16:00",
@@ -198,6 +198,29 @@
         {
           "label": "BLS tabulka 1",
           "url": "https://www.bls.gov/news.release/jolts.t01.htm"
+        }
+      ]
+    },
+    {
+      "title": "NVDA, CBRS | Víceletá spolupráce na AI inference: GB300 NVL72 pro prefill, Cerebras CS-3 pro decode; v roce 2027 Vera Rubin a CS-4/5. Nasazování u zákazníků zahájeno.",
+      "publishedAtPrague": "01. 12. 2026, 11:00",
+      "time": "01. 12. 2026, 11:00",
+      "publicationTimeVerified": true,
+      "source": "Cerebras / GlobeNewswire",
+      "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html",
+      "eventKey": "nvda-cerebras-inference-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 80,
+      "category": "ai_infrastructure",
+      "kind": "continuing",
+      "sourceLinks": [
+        {
+          "label": "Cerebras",
+          "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html"
+        },
+        {
+          "label": "NVIDIA",
+          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
         }
       ]
     },
@@ -282,7 +305,7 @@
       ]
     },
     {
-      "title": "GOOGL | Google usiluje o zkrácení dodacích lhůt čipů, datacenter a energie; podle šéfa AI infrastruktury by plánování 12–18 měsíců místo 24–48 bylo výhodnější.",
+      "title": "GOOGL | Google usiluje o zkrácení dodacích lhůt čipů, datacenter a energie; podle šéfa AI infrastruktury by plánování 12–18 měsíců místo 24–48 bylo výhodnější. Prodej TPU podle šéfa infrastruktury neomezuje vlastní vývoj AI.",
       "time": "01. 12. 2026, 18:40",
       "publishedAtPrague": "01. 12. 2026, 18:40",
       "publicationTimeVerified": true,
@@ -297,6 +320,10 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/media-telecom/google-seeks-shorter-lead-times-infrastructure-buildout-2026-12-01/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/"
         }
       ]
     },
@@ -394,29 +421,6 @@
           "url": "https://www.reuters.com/business/amazon-taps-ai-startup-lila-sciences-find-new-materials-100-million-deal-2026-12-01/"
         }
       ]
-    },
-    {
-      "title": "CPRT Q1 FY27 | Tržby 1,21 mld. USD (+4,8 % y/y); upr. EPS 0,37 USD vs. kons. Zacks 0,40 (miss 7,5 %). GAAP EPS 0,35 vs. 0,41 USD loni.",
-      "time": "01. 12. 2026, 12:30",
-      "publishedAtPrague": "01. 12. 2026, 12:30",
-      "publicationTimeVerified": true,
-      "kind": "new",
-      "category": "earnings",
-      "source": "SEC (8-K)",
-      "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/0001193125-26-482831-index.htm",
-      "eventKey": "cprt-q1-fy27-8k-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 53,
-      "sourceLinks": [
-        {
-          "label": "SEC 8-K",
-          "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/0001193125-26-482831-index.htm"
-        },
-        {
-          "label": "Zacks / Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/copart-inc-cprt-q1-earnings-114002726.html"
-        }
-      ]
     }
   ],
   "leaders": [
@@ -458,6 +462,24 @@
     "timePrague": "02. 12. 2026 14:15 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 03:00 CET",
+      "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). USA: BAAJA schválena Sněmovnou 249:176; rychlejší povolování energetiky a dodatečné síťové náklady datacenter. Čeká na podpis prezidenta.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "The Verge BAAJA",
+          "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 02:08 CET",
       "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). MRVL: výhled FY28 přes 22 mld. USD, after-hours −6 %. CPRT Q1: upr. EPS 0,37 vs. kons. 0,40 USD. VXN 30,46 (30. 11.).",
@@ -8949,6 +8971,18 @@
     {
       "name": "Zacks CPRT",
       "url": "https://finance.yahoo.com/markets/stocks/articles/copart-inc-cprt-q1-earnings-114002726.html"
+    },
+    {
+      "name": "US House BAAJA",
+      "url": "https://clerk.house.gov/Votes/2026332"
+    },
+    {
+      "name": "The Verge BAAJA",
+      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+    },
+    {
+      "name": "Reuters GOOGL",
+      "url": "https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/"
     }
   ]
 }
