@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "02. 12. 2026 08:24 CET",
+  "updatedAtPrague": "02. 12. 2026 08:59 CET",
   "marketStatus": "Cash NDX: uzavřeno",
   "ndx": {
     "value": 27523.77,
@@ -12,7 +12,7 @@
     "trend": "srovnání nedostupné",
     "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 27,26 (1. 12.). NDX -4,76 % pod MA50."
   },
-  "driver": "AI financování | Analýza Reuters/LSEG: spready dluhopisů projektů datacenter se za 3 měsíce rozšířily o 118 bb; cloudové firmy +18 bb, čipové firmy +30 bb.",
+  "driver": "AI | Reuters: americké futures v asijské seanci oslabily; trh zvyšuje očekávání dalšího zpřísnění sazeb Fedu a sleduje exportní omezení čipů NVDA.",
   "news": [
     {
       "title": "NVDA | Podle zdrojů Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy a výpočetní služby pro 2027 k čínským dodavatelům kvůli novým omezením USA. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware; původní plán nejméně 30 mld. CNY (4,2 mld. USD) na čipy NVDA.",
@@ -118,25 +118,6 @@
       ]
     },
     {
-      "title": "AVGO, OpenAI | Podle The Information probíhají jednání se SB Energy o nasazení vlastních čipů Jalapeno (inference) o příkonu cca 300 MW. Financování projektu se projednává; dohoda není potvrzena.",
-      "time": "02. 12. 2026, 02:09",
-      "publishedAtPrague": "02. 12. 2026, 02:09",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_infrastructure",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/",
-      "eventKey": "openai-sb-energy-jalapeno-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
-        }
-      ]
-    },
-    {
       "title": "USA | Sněmovna schválila BAAJA 249:176; návrh urychluje federální povolování energetických projektů. Velká datacentra mají hradit i dodatečné náklady přenosových sítí. Čeká na podpis prezidenta.",
       "publishedAtPrague": "01. 12. 2026, 23:59",
       "time": "01. 12. 2026, 23:59",
@@ -156,6 +137,25 @@
         {
           "label": "The Verge",
           "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+        }
+      ]
+    },
+    {
+      "title": "AVGO, OpenAI | Podle The Information probíhají jednání se SB Energy o nasazení vlastních čipů Jalapeno (inference) o příkonu cca 300 MW. Financování projektu se projednává; dohoda není potvrzena.",
+      "time": "02. 12. 2026, 02:09",
+      "publishedAtPrague": "02. 12. 2026, 02:09",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_infrastructure",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/",
+      "eventKey": "openai-sb-energy-jalapeno-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
         }
       ]
     },
@@ -381,6 +381,25 @@
       ]
     },
     {
+      "title": "GOOGL | Rodiče podali federální žalobu v Texasu; žádají odstranění Gemini ze školních produktů nebo rodičovskou kontrolu jeho aktivace. Nežádají finanční odškodnění.",
+      "publishedAtPrague": "01. 12. 2026, 23:14",
+      "time": "01. 12. 2026, 23:14",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/",
+      "eventKey": "googl-gemini-classroom-lawsuit-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 60,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "GOOGL | Google usiluje o zkrácení dodacích lhůt čipů, datacenter a energie; podle šéfa AI infrastruktury by plánování 12–18 měsíců místo 24–48 bylo výhodnější. Prodej TPU podle šéfa infrastruktury neomezuje vlastní vývoj AI.",
       "time": "01. 12. 2026, 18:40",
       "publishedAtPrague": "01. 12. 2026, 18:40",
@@ -400,25 +419,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "GOOGL | Rodiče podali federální žalobu v Texasu; žádají odstranění Gemini ze školních produktů nebo rodičovskou kontrolu jeho aktivace. Nežádají finanční odškodnění.",
-      "publishedAtPrague": "01. 12. 2026, 23:14",
-      "time": "01. 12. 2026, 23:14",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/",
-      "eventKey": "googl-gemini-classroom-lawsuit-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 60,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/"
         }
       ]
     }
@@ -462,6 +462,24 @@
     "timePrague": "02. 12. 2026 14:15 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 08:59 CET",
+      "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.) potvrzen Nasdaq. Reuters potvrzuje předvolání NVDA jako svědka v exportním vyšetřování; americké futures oslabily v asijské seanci. US10Y 4,93 % (30. 11., FRED). Bez nového kandidáta vyšší relevance.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/"
+        },
+        {
+          "label": "FRED US10Y",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 08:24 CET",
       "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.) potvrzen Nasdaq. Kontrola zpráv: bez nového kandidáta vyšší relevance; Reuters potvrzuje přesun části čínských rozpočtů na čipy mimo NVDA. US10Y 4,93 % (30. 11., FRED).",
@@ -7414,6 +7432,10 @@
     }
   ],
   "sources": [
+    {
+      "name": "Reuters – asijská seance",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/"
+    },
     {
       "name": "Reuters / LSEG – AI financování",
       "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
