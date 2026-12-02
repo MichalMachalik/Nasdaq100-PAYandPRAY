@@ -2,9 +2,9 @@
 
 **Nasdaq-100 / European Markets — Financial Intelligence Dashboard**
 
-[![Code quality](https://github.com/MichalMachalik/Nasdaq100-PAYandPRAY/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MichalMachalik/Nasdaq100-PAYandPRAY/actions/workflows/ci.yml)
+[![Code quality](https://github.com/MichalMachalik/Pay-and-Pray/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MichalMachalik/Pay-and-Pray/actions/workflows/ci.yml)
 
-[**Live dashboard**](https://michalmachalik.github.io/Nasdaq100-PAYandPRAY/) · [Data health](data/status.json) · [Publication pipeline](.github/workflows/hourly-reconcile.yml) · [Methodology](#analytické-modely) · [License](LICENSE.txt)
+[**Live dashboard**](https://michalmachalik.github.io/Pay-and-Pray/) · [Data health](data/status.json) · [Publication pipeline](.github/workflows/hourly-reconcile.yml) · [Methodology](#analytické-modely) · [License](LICENSE.txt)
 
 > **Data integrity first.** Čerstvost reportu, čerstvost tržní kotace a úspěšnost ověření zdroje jsou tři různé veličiny.
 
@@ -384,4 +384,4 @@ Informace na dashboardu slouží k analytické orientaci. Nejsou personalizovan�
 
 © 2026 Michal Machalik. All rights reserved.
 
-[Dashboard](https://michalmachalik.github.io/Nasdaq100-PAYandPRAY/) · [Repository](https://github.com/MichalMachalik/Nasdaq100-PAYandPRAY) · [Actions](https://github.com/MichalMachalik/Nasdaq100-PAYandPRAY/actions)
+[Dashboard](https://michalmachalik.github.io/Pay-and-Pray/) · [Repository](https://github.com/MichalMachalik/Pay-and-Pray) · [Actions](https://github.com/MichalMachalik/Pay-and-Pray/actions)
