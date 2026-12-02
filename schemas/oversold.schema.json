@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "instrument",
+    "indicator",
+    "period",
+    "asOf",
+    "value",
+    "checkedAtUtc"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "instrument": {
+      "const": "^NDX"
+    },
+    "indicator": {
+      "const": "RSI"
+    },
+    "period": {
+      "const": 14
+    },
+    "asOf": {
+      "type": "string",
+      "format": "date"
+    },
+    "value": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "checkedAtUtc": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": true
+}

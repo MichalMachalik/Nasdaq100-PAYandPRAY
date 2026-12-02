@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "symbol",
+    "maxPrice",
+    "benchmark",
+    "checkedAtUtc"
+  ],
+  "properties": {
+    "symbol": {
+      "const": "NQ=F"
+    },
+    "maxPrice": {
+      "type": "number",
+      "exclusiveMinimum": 1000
+    },
+    "benchmark": {
+      "enum": [
+        "historical",
+        "52w"
+      ]
+    },
+    "checkedAtUtc": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": true
+}

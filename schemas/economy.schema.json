@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "rates",
+    "gdp",
+    "checkedAtUtc"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "checkedAtUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "rates": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "effectiveDate",
+          "url"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "FED",
+              "ECB",
+              "ČNB"
+            ]
+          },
+          "effectiveDate": {
+            "type": "string",
+            "format": "date"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        }
+      }
+    },
+    "gdp": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "period",
+          "comparison",
+          "valuePercent",
+          "releaseDate",
+          "url"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "USA",
+              "EU",
+              "ČR"
+            ]
+          },
+          "period": {
+            "type": "string",
+            "pattern": "^\\d{4}-Q[1-4]$"
+          },
+          "comparison": {
+            "const": "y/y"
+          },
+          "valuePercent": {
+            "type": "number"
+          },
+          "releaseDate": {
+            "type": "string",
+            "format": "date"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

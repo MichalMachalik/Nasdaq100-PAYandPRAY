@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "blocks": [
+    {
+      "id": "futures",
+      "script": "scripts/update_futures.py",
+      "outputs": [
+        "data/futures.json"
+      ],
+      "intervalMinutes": 5
+    },
+    {
+      "id": "top10",
+      "script": "scripts/update_top10.py",
+      "outputs": [
+        "data/top10.json",
+        "data/ndx-constituents.json"
+      ],
+      "intervalMinutes": 55
+    },
+    {
+      "id": "markets",
+      "script": "scripts/update_markets.py",
+      "outputs": [
+        "data/markets.json"
+      ],
+      "intervalMinutes": 55
+    },
+    {
+      "id": "futures-ath",
+      "script": "scripts/update_futures_ath.py",
+      "outputs": [
+        "data/futures-ath.json"
+      ],
+      "intervalMinutes": 55
+    },
+    {
+      "id": "oversold",
+      "script": "scripts/update_oversold.py",
+      "outputs": [
+        "data/oversold.json"
+      ],
+      "intervalMinutes": 55
+    },
+    {
+      "id": "breadth",
+      "script": "scripts/update_breadth.py",
+      "outputs": [
+        "data/breadth.json"
+      ],
+      "intervalMinutes": 55
+    },
+    {
+      "id": "risk-model",
+      "script": "scripts/update_risk_model.py",
+      "outputs": [
+        "data/risk-model.json"
+      ],
+      "intervalMinutes": 55
+    }
+  ]
+}

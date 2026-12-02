@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "updatedAtPrague",
+    "ndx",
+    "sentiment",
+    "news",
+    "driver",
+    "macro",
+    "forecast",
+    "catalyst"
+  ],
+  "properties": {
+    "updatedAtPrague": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reportAtUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "ndx": {
+      "type": "object",
+      "required": [
+        "value",
+        "asOf"
+      ],
+      "properties": {
+        "value": {
+          "type": "number",
+          "exclusiveMinimum": 1000
+        },
+        "asOf": {
+          "type": "string",
+          "minLength": 1
+        },
+        "changePercent": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "ath": {
+          "type": "number"
+        },
+        "isDailyClose": {
+          "type": "boolean"
+        }
+      }
+    },
+    "sentiment": {
+      "type": "object",
+      "required": [
+        "label"
+      ],
+      "properties": {
+        "label": {
+          "enum": [
+            "Medvědí",
+            "Neutrální",
+            "Býčí"
+          ]
+        },
+        "reason": {
+          "type": "string"
+        }
+      }
+    },
+    "news": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object"
+      }
+    },
+    "driver": {
+      "type": "string"
+    },
+    "macro": {
+      "type": "string"
+    },
+    "forecast": {
+      "type": "object"
+    },
+    "catalyst": {
+      "type": "object"
+    },
+    "archive": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "history": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}
