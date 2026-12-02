@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "02. 12. 2026 04:58 CET",
+  "updatedAtPrague": "02. 12. 2026 06:03 CET",
   "marketStatus": "Cash NDX: uzavřeno",
   "ndx": {
     "value": 27523.77,
@@ -12,14 +12,33 @@
     "trend": "→ beze změny",
     "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 27,26 (1. 12.). NDX −4,76 % pod MA50."
   },
-  "driver": "NVDA | Podle Bloomberg News je Nvidia svědkem ve vyšetřování možného obcházení amerických exportních omezení přes SMCI a Megaspeed.",
+  "driver": "NVDA | Podle zdrojů Reuters čínští hyperscaleři přesouvají část rozpočtů na čipy pro 2027 k domácím dodavatelům kvůli zpřísnění exportních omezení USA.",
   "news": [
+    {
+      "title": "NVDA | Podle zdrojů Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy a výpočetní služby pro 2027 k čínským dodavatelům kvůli novým omezením USA. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware; původní plán nejméně 30 mld. CNY (4,2 mld. USD) na čipy NVDA.",
+      "time": "02. 12. 2026, 05:19",
+      "publishedAtPrague": "02. 12. 2026, 05:19",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "semiconductors",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+      "eventKey": "nvda-china-hyperscalers-budget-reallocation-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
+        }
+      ]
+    },
     {
       "title": "NVDA | Podle Bloomberg News vyžádalo americké ministerstvo spravedlnosti od Nvidia podklady jako od svědka ve vyšetřování možného obcházení exportních omezení přes SMCI a Megaspeed. Nvidia není cílem těchto vyšetřování.",
       "time": "02. 12. 2026, 03:41",
       "publishedAtPrague": "02. 12. 2026, 03:41",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "regulation",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/",
@@ -84,7 +103,7 @@
       "time": "02. 12. 2026, 02:09",
       "publishedAtPrague": "02. 12. 2026, 02:09",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai_infrastructure",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/",
@@ -122,25 +141,6 @@
       ]
     },
     {
-      "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
-      "time": "01. 12. 2026, 16:19",
-      "publishedAtPrague": "01. 12. 2026, 16:19",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
-      "eventKey": "nvda-cfo-growth-export-curbs-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 86,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "AMZN | AWS představila otevřený model Ergo a inference čip Trainium3SR. Trainium4 plánován na H2 2027; dle AWS 10× výpočetní výkon Trainium3.",
       "time": "01. 12. 2026, 18:48",
       "publishedAtPrague": "01. 12. 2026, 18:48",
@@ -156,6 +156,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
+      "time": "01. 12. 2026, 16:19",
+      "publishedAtPrague": "01. 12. 2026, 16:19",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
+      "eventKey": "nvda-cfo-growth-export-curbs-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
         }
       ]
     },
@@ -402,25 +421,6 @@
           "url": "https://www.reuters.com/world/us/about-220-million-shopped-during-cyber-week-this-year-trade-body-nrf-says-2026-12-01/"
         }
       ]
-    },
-    {
-      "title": "BlackRock Investment Institute | Výhled 2027: americké akcie zvýšeny z neutral na overweight po listopadové korekci technologií; očekává širší růst zisků díky adopci AI.",
-      "time": "01. 12. 2026, 14:29",
-      "publishedAtPrague": "01. 12. 2026, 14:29",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "markets",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/blackrock-investment-institute-upgrades-us-stocks-2027-2026-12-01/",
-      "eventKey": "blackrock-us-equities-overweight-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 65,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/blackrock-investment-institute-upgrades-us-stocks-2027-2026-12-01/"
-        }
-      ]
     }
   ],
   "leaders": [
@@ -462,6 +462,20 @@
     "timePrague": "02. 12. 2026 14:15 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 06:03 CET",
+      "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). Podle Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy NVDA pro 2027 k čínským dodavatelům. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 04:58 CET",
       "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). Podle Bloomberg News je Nvidia svědkem ve vyšetřování možného obcházení exportních omezení. Podle The Information OpenAI jedná se SB Energy o čipech Jalapeno (cca 300 MW).",
@@ -7368,6 +7382,10 @@
     }
   ],
   "sources": [
+    {
+      "name": "Reuters – čínské rozpočty NVDA",
+      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
+    },
     {
       "name": "Reuters BlackRock",
       "url": "https://www.reuters.com/business/blackrock-investment-institute-upgrades-us-stocks-2027-2026-12-01/"
