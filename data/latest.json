@@ -1,18 +1,18 @@
 {
-  "updatedAtPrague": "02. 12. 2026 16:56 CET",
+  "updatedAtPrague": "02. 12. 2026 17:57 CET",
   "marketStatus": "Cash NDX: otevřeno",
   "ndx": {
-    "value": 27296.73,
-    "changePercent": -0.83,
+    "value": 27309.37,
+    "changePercent": -0.78,
     "ath": 31361.37,
-    "asOf": "02. 12. 2026, 16:36 CET"
+    "asOf": "02. 12. 2026, 17:36 CET"
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "↘",
+    "trend": "→",
     "reason": "MA50 breadth 48,5 % (2026-12-01). RSI14 49,51 (2026-12-01). VXN 27,26 (2026-12-01)."
   },
-  "driver": "SOX −2,5 % v úvodu seance; tlak na AI akcie při US10Y nad 5 %. NVDA pod tlakem kongresových jednání o exportních kontrolách.",
+  "driver": "SOX −2,5 % v úvodu seance; NVDA −3,16 % (17:33 CET). Reuters uvádí tlak na AI akcie při US10Y nad 5 %.",
   "news": [
     {
       "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
@@ -137,30 +137,11 @@
       ]
     },
     {
-      "title": "NVDA | CEO v písemném vyjádření pro Kongres uvádí, že firma dodržela exportní omezení USA a podle jeho informací Megaspeed nepřesměrovala čipy do Číny.",
-      "time": "01. 12. 2026, 17:12",
-      "publishedAtPrague": "01. 12. 2026, 17:12",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/",
-      "eventKey": "nvda-huang-congress-written-statement-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 82,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "USA | Sněmovna schválila BAAJA 249:176; návrh urychluje federální povolování energetických projektů. Velká datacentra mají hradit i dodatečné náklady přenosových sítí. Čeká na podpis prezidenta.",
+      "title": "USA | Sněmovna schválila BAAJA 249:176; návrh urychluje povolování energetických projektů a datacenter. Bílý dům avizoval podpis 3. 12.",
       "publishedAtPrague": "01. 12. 2026, 23:59",
       "time": "01. 12. 2026, 23:59",
       "publicationTimeVerified": true,
-      "kind": "continuing",
+      "kind": "update",
       "category": "ai_regulation",
       "source": "The Verge",
       "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
@@ -175,6 +156,10 @@
         {
           "label": "The Verge",
           "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/trump-sign-energy-permitting-bill-thursday-white-house-official-says-2026-12-02/"
         }
       ]
     },
@@ -297,6 +282,25 @@
       "ndxRelevant": true
     },
     {
+      "title": "NVDA | Bílý dům oznámil, že ministr obchodu Lutnick souhlasí s přesunutým slyšením v Senátu k exportním kontrolám AI čipů; termín nebyl potvrzen.",
+      "time": "01. 12. 2026, 23:45",
+      "publishedAtPrague": "01. 12. 2026, 23:45",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/us-commerce-secretary-lutnick-refuses-testify-senate-committee-republican-2026-12-01/",
+      "eventKey": "nvda-lutnick-senate-hearing-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 73,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-commerce-secretary-lutnick-refuses-testify-senate-committee-republican-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "NDX | Premarket podle Reuters: NVDA −2,4 %, AVGO −2,2 %, AMD −4,0 %, MRVL −8,4 %. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb v prosinci cca 10 % vs. cca 5 % předchozí seance.",
       "time": "02. 12. 2026, 11:54",
       "publishedAtPrague": "02. 12. 2026, 11:54",
@@ -312,6 +316,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "ASML | Nizozemský premiér odmítl návrh amerického MATCH Act o exportu zařízení pro výrobu čipů do Číny; téma chce projednat na G20. Návrh dosud nepřijat.",
+      "time": "02. 12. 2026, 14:31",
+      "publishedAtPrague": "02. 12. 2026, 14:31",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "regulation",
+      "source": "Reuters (KFGO)",
+      "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/",
+      "eventKey": "asml-nl-match-act-jetten-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 70,
+      "sourceLinks": [
+        {
+          "label": "Reuters (KFGO)",
+          "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
         }
       ]
     },
@@ -376,13 +399,13 @@
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": -3.5,
-      "impact": "Úvod seance 2. 12., Reuters"
+      "changePercent": -3.16,
+      "impact": "02. 12. 17:33 CET, Investing.com"
     },
     {
-      "ticker": "MRVL",
-      "changePercent": -2,
-      "impact": "Úvod seance 2. 12., Reuters"
+      "ticker": "AVGO",
+      "changePercent": -0.9,
+      "impact": "02. 12. 17:10 CET, Investing.com"
     }
   ],
   "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
@@ -393,7 +416,7 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Odhad beze změny: breadth 48,5 %, VXN 27,26 (1. 12.). NDX pod MA50 a SOX v úvodu seance −2,5 %.",
+    "athReason": "Odhad beze změny: breadth 48,5 %, VXN 27,26 (2026-12-01); NDX pod MA50.",
     "downside": "−5 až −10 %",
     "downsideReason": "Modelový 25. percentil koncové ceny; VXN 27,26 (2026-12-01). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
@@ -412,6 +435,24 @@
     "timePrague": "03. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 17:57 CET",
+      "summary": "NDX 27 309,37 b. (−0,78 %; 17:36 CET). NVDA −3,16 % (17:33). Bílý dům avizoval podpis BAAJA 3. 12.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Investing.com NVDA",
+          "url": "https://www.investing.com/equities/nvidia-corp"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/trump-sign-energy-permitting-bill-thursday-white-house-official-says-2026-12-02/"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 16:56 CET",
       "summary": "NDX 27 296,73 b. (−0,83 %; 16:36 CET). SOX −2,5 % v úvodu seance. NVDA −3,5 %, MRVL −2 %. US10Y nad 5 % intradenně.",
@@ -7501,6 +7542,10 @@
     {
       "time": "01. 12. 2026 22:08 CET",
       "ndx": 27523.77
+    },
+    {
+      "time": "02. 12. 2026 17:57 CET",
+      "ndx": 27309.37
     }
   ],
   "sources": [
@@ -9243,6 +9288,18 @@
     {
       "name": "ISM",
       "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/trump-sign-energy-permitting-bill-thursday-white-house-official-says-2026-12-02/"
+    },
+    {
+      "name": "Reuters (KFGO)",
+      "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/us/us-commerce-secretary-lutnick-refuses-testify-senate-committee-republican-2026-12-01/"
     }
   ]
 }
