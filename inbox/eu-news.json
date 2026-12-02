@@ -24,7 +24,7 @@
       "publishedAtUtc": "2026-12-02T20:42:00.000Z"
     },
     {
-      "title": "ECB | Lane podporuje možnost zvýšení sazeb 17. 12.; růst dlouhých výnosů přičítá především vyšší termínové prémii, nikoli odkotvení inflačních očekávání. Vyšší prémie může omezit potřebu dalšího zpřísňování.",
+      "title": "ECB | Lane podporuje možnost zvýšení sazeb 17. 12.; růst dlouhých výnosů přičítá především vyšší termínové prémii, nikoli odkotvení inflačních očekávání. Vyšší prémie může omezit potřebu dalšího zpřísňování. Lane považuje zvýšení DFR z 2,50 % na 2,75 % za přiměřené a větší krok odmítá. HICP v listopadu 3,7 % y/y; vrchol inflačních tlaků očekává počátkem 2027, za rok inflaci přibližně uprostřed pásma 2–3 % a návrat k cíli v roce 2028. Vyšší termínovou prémii spojuje s emisemi vlád a AI firem, nižší poptávkou pojišťoven a penzijních fondů a ukončením nákupů ECB.",
       "publishedAtPrague": "02. 12. 2026, 17:09",
       "time": "02. 12. 2026, 17:09",
       "publicationTimeVerified": true,
@@ -70,25 +70,6 @@
       "publishedAtUtc": "2026-12-02T17:09:00.000Z"
     },
     {
-      "title": "ECB | Kocher připouští další zvýšení sazeb 17. 12. při nezměněném výhledu; HICP listopad 3,7 % vs. kons. 3,9 % a říjen 4,0 %. Očekává možnou revizi prognózy inflace 2027 vzhůru. Kocher jako rizika uvádí mzdy, nízké zásoby plynu, volatilní ropu a ceny potravin. Tržní očekávání mírně více než dvou dalších zvýšení nepovažuje za nepřiměřené; rozhodnou nová data, energetika a mzdová jednání.",
-      "publishedAtPrague": "02. 12. 2026, 12:02",
-      "time": "02. 12. 2026, 12:02",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/",
-      "eventKey": "ecb-kocher-december-rate-outlook-20261202",
-      "euRelevant": true,
-      "importanceScore": 85,
-      "category": "monetary_policy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T11:02:00.000Z"
-    },
-    {
       "eventKey": "eu-moulin-joint-treasury-proposal-20261202",
       "time": "02. 12. 2026, 18:16",
       "publishedAtPrague": "02. 12. 2026, 18:16",
@@ -108,6 +89,25 @@
       "publishedAtUtc": "2026-12-02T17:16:00.000Z"
     },
     {
+      "title": "ECB | Kocher připouští další zvýšení sazeb 17. 12. při nezměněném výhledu; HICP listopad 3,7 % vs. kons. 3,9 % a říjen 4,0 %. Očekává možnou revizi prognózy inflace 2027 vzhůru. Kocher jako rizika uvádí mzdy, nízké zásoby plynu, volatilní ropu a ceny potravin. Tržní očekávání mírně více než dvou dalších zvýšení nepovažuje za nepřiměřené; rozhodnou nová data, energetika a mzdová jednání.",
+      "publishedAtPrague": "02. 12. 2026, 12:02",
+      "time": "02. 12. 2026, 12:02",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/",
+      "eventKey": "ecb-kocher-december-rate-outlook-20261202",
+      "euRelevant": true,
+      "importanceScore": 85,
+      "category": "monetary_policy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:02:00.000Z"
+    },
+    {
       "title": "ISP, BMPS | Italský antimonopolní úřad schválil nabídku Intesa Sanpaolo na převzetí MPS za 34,5 mld. EUR; podle aktuálního vyjádření Intesa mají čtyři z 635 poboček určených k prodeji Unipolu získat jiného kupujícího. ECB transakci schválila v říjnu, souhlas italské vlády se ještě očekává. Hotovostní a akciová nabídka běží od 24. 11. do 22. 1. Intesa prostřednictvím MPS získá 13% podíl v Generali a může nominovat až tři nezávislé členy její rady, nikoli CEO ani předsedu; dodržování omezení sdílení informací bude kontrolovat nezávislý správce.",
       "publishedAtPrague": "02. 12. 2026, 10:19",
       "time": "02. 12. 2026, 10:19",
@@ -125,25 +125,6 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T09:19:00.000Z"
-    },
-    {
-      "title": "ECB | Vujčić odmítá automatické uvolnění kapitálových rezerv bank při recesi, pokud nejsou banky kapitálově omezené a systémová rizika zůstávají zvýšená. Rozhodnutí zůstává na národních úřadech.",
-      "publishedAtPrague": "02. 12. 2026, 18:31",
-      "time": "02. 12. 2026, 18:31",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/",
-      "eventKey": "ecb-vujcic-bank-capital-buffers-20261202",
-      "euRelevant": true,
-      "importanceScore": 72,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T17:31:00.000Z"
     },
     {
       "title": "ASML | Nizozemský premiér v Paříži odmítl návrh amerického MATCH Act omezující export zařízení pro výrobu čipů do Číny; chce jej projednat na G20. Návrh může být součástí obranného zákona USA v prosinci.",
@@ -167,6 +148,25 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T13:31:00.000Z"
+    },
+    {
+      "title": "ECB | Vujčić odmítá automatické uvolnění kapitálových rezerv bank při recesi, pokud nejsou banky kapitálově omezené a systémová rizika zůstávají zvýšená. Rozhodnutí zůstává na národních úřadech. Mezi rostoucí rizika řadí vysoké valuace, růst veřejného dluhu a geopolitické napětí; podporuje včasnou a postupnou tvorbu kapitálových rezerv v růstové fázi cyklu.",
+      "publishedAtPrague": "02. 12. 2026, 18:31",
+      "time": "02. 12. 2026, 18:31",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/",
+      "eventKey": "ecb-vujcic-bank-capital-buffers-20261202",
+      "euRelevant": true,
+      "importanceScore": 72,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T17:31:00.000Z"
     },
     {
       "title": "AIR | Podle předběžných dat Cirium dodáno v listopadu cca 83 letadel vs. odhad Jefferies 86. K ročnímu cíli 870 zbývá podle analytiků 166 dodávek v prosinci; historický měsíční rekord 138. Akcie +4,9 % (14:14 CET).",
@@ -428,25 +428,6 @@
       "publishedAtUtc": "2026-12-02T00:20:00.000Z"
     },
     {
-      "title": "VOLCAR | Prodeje za září–listopad 150 919 vozů (−17 % y/y); BEV +28 %, PHEV −36 %. Slabá poptávka v Číně a USA, pomalejší náběh EX60 v Evropě.",
-      "publishedAtPrague": "02. 12. 2026, 09:08",
-      "time": "02. 12. 2026, 09:08",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/",
-      "eventKey": "volvo-cars-sales-sep-nov-20261202",
-      "euRelevant": true,
-      "importanceScore": 74,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T08:08:00.000Z"
-    },
-    {
       "title": "ECB | Výroční zpráva již neuvádí cíl připravenosti digitálního eura v roce 2029; termín závisí na legislativě. Pilot plateb plánován na H2 2027.",
       "publishedAtPrague": "02. 12. 2026, 12:14",
       "time": "02. 12. 2026, 12:14",
@@ -489,23 +470,23 @@
       "publishedAtUtc": "2026-12-02T09:00:00.000Z"
     },
     {
-      "title": "MMG | Pro souhlas EK s převzetím brazilských niklových aktiv Anglo American zvažuje prodej menšinového podílu a poskytnutí odběrových práv na dobu životnosti dolů. Souhlas dosud nezískán.",
-      "publishedAtPrague": "02. 12. 2026, 12:54",
-      "time": "02. 12. 2026, 12:54",
+      "title": "VOLCAR | Prodeje za září–listopad 150 919 vozů (−17 % y/y); BEV +28 %, PHEV −36 %. Slabá poptávka v Číně a USA, pomalejší náběh EX60 v Evropě.",
+      "publishedAtPrague": "02. 12. 2026, 09:08",
+      "time": "02. 12. 2026, 09:08",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/",
-      "eventKey": "mmg-nickel-eu-structural-remedy-20261202",
+      "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/",
+      "eventKey": "volvo-cars-sales-sep-nov-20261202",
       "euRelevant": true,
-      "importanceScore": 66,
-      "category": "Regulace",
+      "importanceScore": 74,
+      "category": "corporate",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/"
+          "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T11:54:00.000Z"
+      "publishedAtUtc": "2026-12-02T08:08:00.000Z"
     },
     {
       "title": "STOXX 600 | 649,86 b. (+0,2 %; 09:07 CET) po čtyřech růstových seancích. ITX +2,6 % po výsledcích a listopadových tržbách +8 % při konstantních kurzech. Závěr: 656,02 b. (+1,1 %), dvoutýdenní maximum a pátá růstová seance. Obranný sektor téměř +3 %; THEON +44 % po zprávě o jednání se Safran, Exosens +16 %, Airbus +6,4 %, Argenx +16,7 %, Inditex +1,8 %.",
@@ -563,6 +544,25 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T14:42:00.000Z"
+    },
+    {
+      "title": "MMG | Pro souhlas EK s převzetím brazilských niklových aktiv Anglo American zvažuje prodej menšinového podílu a poskytnutí odběrových práv na dobu životnosti dolů. Souhlas dosud nezískán.",
+      "publishedAtPrague": "02. 12. 2026, 12:54",
+      "time": "02. 12. 2026, 12:54",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/",
+      "eventKey": "mmg-nickel-eu-structural-remedy-20261202",
+      "euRelevant": true,
+      "importanceScore": 66,
+      "category": "Regulace",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:54:00.000Z"
     },
     {
       "title": "ERA | Eramet oznámil úspěšné dokončení navýšení kapitálu o cca 500 mil. EUR. Hrubý výnos 499,99 mil. EUR, emise 34 506 054 akcií za 14,49 EUR; poptávka 525,07 mil. EUR (105 % emise). Francouzská státní agentura APE upsala 321,73 mil. EUR (64,35 % emise). Čistý výnos sníží zadlužení a má zajistit plnění bankovních kovenantů. Vypořádání a zahájení obchodování nových akcií na Euronext Paris očekáváno 4. 12. Přeměna akcií Sorame-CEIR na akcie na doručitele a zánik dvojích hlasovacích práv čekají na regulatorní souhlas.",
@@ -807,5 +807,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-02T21:22:04Z",
-  "lastAttemptAtUtc": "2026-12-02T22:19:22Z"
+  "lastAttemptAtUtc": "2026-12-02T23:21:12.046Z"
 }
