@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "02. 12. 2026 07:04 CET",
+  "updatedAtPrague": "02. 12. 2026 08:24 CET",
   "marketStatus": "Cash NDX: uzavřeno",
   "ndx": {
     "value": 27523.77,
@@ -462,6 +462,24 @@
     "timePrague": "02. 12. 2026 14:15 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 08:24 CET",
+      "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.) potvrzen Nasdaq. Kontrola zpráv: bez nového kandidáta vyšší relevance; Reuters potvrzuje přesun části čínských rozpočtů na čipy mimo NVDA. US10Y 4,93 % (30. 11., FRED).",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
+        },
+        {
+          "label": "FRED US10Y",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 07:04 CET",
       "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). Analýza Reuters/LSEG: spready dluhopisů projektů datacenter +118 bb za 3 měsíce, cloud +18 bb, čipy +30 bb.",
