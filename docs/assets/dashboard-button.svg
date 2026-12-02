@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="64" viewBox="0 0 370 64" role="img" aria-labelledby="title">
+  <title id="title">Otevřít dashboard Pay &amp; Pray</title>
+  <rect x="0.5" y="0.5" width="369" height="63" rx="10" fill="#1768C4" stroke="#3584DE"/>
+  <g transform="translate(22 20)" fill="none" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="24" height="24" rx="4"/>
+    <path d="M5 18V13M10 18V8M15 18V11M20 18V5"/>
+  </g>
+  <text x="60" y="32" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="16.5" font-weight="700" dominant-baseline="middle" letter-spacing="0.65">OTEVŘÍT DASHBOARD</text>
+  <g transform="translate(329 24)" stroke="#FFFFFF" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 8h17M10 1l7 7-7 7"/>
+  </g>
+</svg>

@@ -2,9 +2,9 @@
 
 **Nasdaq-100 / European Markets — Financial Intelligence Dashboard**
 
-[![Code quality](https://github.com/MichalMachalik/Pay-and-Pray/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MichalMachalik/Pay-and-Pray/actions/workflows/ci.yml)
+[![Otevřít dashboard Pay & Pray](./docs/assets/dashboard-button.svg)](https://michalmachalik.github.io/Pay-and-Pray/)
 
-[**Live dashboard**](https://michalmachalik.github.io/Pay-and-Pray/) · [Data health](data/status.json) · [Publication pipeline](.github/workflows/hourly-reconcile.yml) · [Methodology](#analytické-modely) · [License](LICENSE.txt)
+[Data health](data/status.json) · [Publication pipeline](.github/workflows/hourly-reconcile.yml) · [Methodology](#analytické-modely) · [License](LICENSE.txt)
 
 > **Data integrity first.** Čerstvost reportu, čerstvost tržní kotace a úspěšnost ověření zdroje jsou tři různé veličiny.
 
