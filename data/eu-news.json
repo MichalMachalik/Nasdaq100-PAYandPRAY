@@ -103,20 +103,24 @@
       ]
     },
     {
-      "title": "SAN | Podle Bloomberg zvažuje Sanofi již v Q1 2027 dluhopisové refinancování překlenovacího úvěru 35 mld. USD na akvizici Insmed; cca 25 mld. USD v dolarových dluhopisech a ekvivalent 10 mld. USD v EUR. Termín nepotvrzen.",
-      "publishedAtPrague": "01. 12. 2026, 17:27",
-      "time": "01. 12. 2026, 17:27",
+      "title": "ASML | Nizozemský premiér v Paříži odmítl návrh amerického MATCH Act omezující export zařízení pro výrobu čipů do Číny; chce jej projednat na G20. Návrh může být součástí obranného zákona USA v prosinci.",
+      "publishedAtPrague": "02. 12. 2026, 14:31",
+      "time": "02. 12. 2026, 14:31",
       "publicationTimeVerified": true,
-      "source": "Bloomberg Law",
-      "url": "https://news.bloomberglaw.com/health-law-and-business/sanofi-weighs-35-billion-bond-offering-to-replace-insmed-loan",
-      "eventKey": "sanofi-insmed-bridge-bond-refinancing-20261201",
+      "source": "Reuters (KFGO)",
+      "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/",
+      "eventKey": "asml-nl-match-act-jetten-20261202",
       "euRelevant": true,
-      "importanceScore": 82,
-      "category": "finance",
+      "importanceScore": 79,
+      "category": "trade",
       "sourceLinks": [
         {
-          "label": "Bloomberg Law",
-          "url": "https://news.bloomberglaw.com/health-law-and-business/sanofi-weighs-35-billion-bond-offering-to-replace-insmed-loan"
+          "label": "Reuters (KFGO)",
+          "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
+        },
+        {
+          "label": "Reuters (WQXC)",
+          "url": "https://wqxc.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
         }
       ]
     },
@@ -363,24 +367,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "SPM | Podle zdrojů Reuters může fúze Saipem a Subsea7 získat souhlas EU po vyřešení soutěžních výhrad v Norsku. EK dosud nerozhodla.",
-      "publishedAtPrague": "01. 12. 2026, 17:29",
-      "time": "01. 12. 2026, 17:29",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/",
-      "eventKey": "saipem-subsea7-eu-antitrust-remedies-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/"
         }
       ]
     },
