@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "02. 12. 2026 03:00 CET",
+  "updatedAtPrague": "02. 12. 2026 03:58 CET",
   "marketStatus": "Cash NDX: uzavřeno",
   "ndx": {
     "value": 27523.77,
@@ -12,8 +12,27 @@
     "trend": "→ beze změny po závěru",
     "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 30,46 (30. 11.). NDX −4,76 % pod MA50."
   },
-  "driver": "USA | Kongres schválil BAAJA: rychlejší povolování energetických projektů a dodatečné síťové náklady pro velká datacentra; čeká na podpis prezidenta.",
+  "driver": "US10Y v asijské seanci 5,0764 %. CME FedWatch: pravděpodobnost prosincového zvýšení sazeb o 50 bb vzrostla z 4,7 % na 11,6 %.",
   "news": [
+    {
+      "title": "Fed | CME FedWatch: pravděpodobnost zvýšení sazeb o 50 bb v prosinci 11,6 % vs. 4,7 % předchozí den. US10Y v asijské seanci 5,0764 %; DXY 104,74.",
+      "publishedAtPrague": "02. 12. 2026, 03:34",
+      "time": "02. 12. 2026, 03:34",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
+      "eventKey": "fed-repricing-us10y-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 84,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
+        }
+      ]
+    },
     {
       "title": "MRVL Q3 FY27 | Tržby 3,155 mld. USD vs. kons. 3,15 (beat 0,2 %). Upr. EPS 1,11 USD vs. 1,10 (beat 0,9 %). Q4 tržby 3,9 mld. USD vs. kons. LSEG 3,75 (beat 4,0 %); upr. EPS 1,47 vs. 1,36 (beat 8,1 %). Datacentra +75 % y/y. FY28 cíl tržeb přes 22 mld. USD vs. dříve 20 mld. USD a kons. 19,74 mld. USD (beat přes 11,4 %).",
       "publishedAtPrague": "01. 12. 2026, 22:12",
@@ -46,7 +65,7 @@
       "publishedAtPrague": "01. 12. 2026, 23:59",
       "time": "01. 12. 2026, 23:59",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai_regulation",
       "source": "The Verge",
       "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
@@ -179,29 +198,6 @@
       ]
     },
     {
-      "title": "USA | JOLTS říjen 7,739 mil. vs. září 7,525 mil. (+214 tis.); míra 4,6 % vs. 4,5 %. BLS hodnotí změnu jako nevýraznou.",
-      "time": "01. 12. 2026, 16:00",
-      "publishedAtPrague": "01. 12. 2026, 16:00",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "macro",
-      "source": "BLS",
-      "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
-      "eventKey": "us-jolts-oct-2026",
-      "ndxRelevant": true,
-      "importanceScore": 73,
-      "sourceLinks": [
-        {
-          "label": "BLS",
-          "url": "https://www.bls.gov/news.release/jolts.nr0.htm"
-        },
-        {
-          "label": "BLS tabulka 1",
-          "url": "https://www.bls.gov/news.release/jolts.t01.htm"
-        }
-      ]
-    },
-    {
       "title": "NVDA, CBRS | Víceletá spolupráce na AI inference: GB300 NVL72 pro prefill, Cerebras CS-3 pro decode; v roce 2027 Vera Rubin a CS-4/5. Nasazování u zákazníků zahájeno.",
       "publishedAtPrague": "01. 12. 2026, 11:00",
       "time": "01. 12. 2026, 11:00",
@@ -221,6 +217,29 @@
         {
           "label": "NVIDIA",
           "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+        }
+      ]
+    },
+    {
+      "title": "USA | JOLTS říjen 7,739 mil. vs. září 7,525 mil. (+214 tis.); míra 4,6 % vs. 4,5 %. BLS hodnotí změnu jako nevýraznou.",
+      "time": "01. 12. 2026, 16:00",
+      "publishedAtPrague": "01. 12. 2026, 16:00",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "macro",
+      "source": "BLS",
+      "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
+      "eventKey": "us-jolts-oct-2026",
+      "ndxRelevant": true,
+      "importanceScore": 73,
+      "sourceLinks": [
+        {
+          "label": "BLS",
+          "url": "https://www.bls.gov/news.release/jolts.nr0.htm"
+        },
+        {
+          "label": "BLS tabulka 1",
+          "url": "https://www.bls.gov/news.release/jolts.t01.htm"
         }
       ]
     },
@@ -290,7 +309,7 @@
       "publishedAtPrague": "01. 12. 2026, 23:14",
       "time": "01. 12. 2026, 23:14",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai_regulation",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/",
@@ -402,31 +421,12 @@
           "url": "https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/"
         }
       ]
-    },
-    {
-      "title": "AMZN | Amazon Discovery Labs: plán investovat až 100 mil. USD do AI a robotických laboratoří Lila Sciences, mj. na úspornější chlazení datacenter.",
-      "publishedAtPrague": "01. 12. 2026, 22:39",
-      "time": "01. 12. 2026, 22:39",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_infrastructure",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/amazon-taps-ai-startup-lila-sciences-find-new-materials-100-million-deal-2026-12-01/",
-      "eventKey": "amzn-lila-discovery-labs-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 53,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/amazon-taps-ai-startup-lila-sciences-find-new-materials-100-million-deal-2026-12-01/"
-        }
-      ]
     }
   ],
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": 2.78,
+      "changePercent": 2.7,
       "impact": "Závěr 1. 12."
     },
     {
@@ -462,6 +462,20 @@
     "timePrague": "02. 12. 2026 14:15 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 03:58 CET",
+      "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). CME FedWatch: pravděpodobnost prosincového zvýšení o 50 bb 11,6 % vs. 4,7 %. US10Y v asijské seanci 5,0764 %.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance NDX",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 03:00 CET",
       "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). USA: BAAJA schválena Sněmovnou 249:176; rychlejší povolování energetiky a dodatečné síťové náklady datacenter. Čeká na podpis prezidenta.",
@@ -8983,6 +8997,22 @@
     {
       "name": "Reuters GOOGL",
       "url": "https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/"
+    },
+    {
+      "name": "Reuters FedWatch / US10Y",
+      "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
+    },
+    {
+      "name": "Yahoo Finance NVDA",
+      "url": "https://finance.yahoo.com/quote/NVDA/history/"
+    },
+    {
+      "name": "Yahoo Finance AVGO",
+      "url": "https://finance.yahoo.com/quote/AVGO/history/?p=AVGO"
+    },
+    {
+      "name": "ADP",
+      "url": "https://mediacenter.adp.com/2026-11-04-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-86%2C000-Jobs-in-October"
     }
   ]
 }
