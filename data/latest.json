@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "02. 12. 2026 08:59 CET",
+  "updatedAtPrague": "02. 12. 2026 10:04 CET",
   "marketStatus": "Cash NDX: uzavřeno",
   "ndx": {
     "value": 27523.77,
@@ -12,7 +12,7 @@
     "trend": "srovnání nedostupné",
     "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 27,26 (1. 12.). NDX -4,76 % pod MA50."
   },
-  "driver": "AI | Reuters: americké futures v asijské seanci oslabily; trh zvyšuje očekávání dalšího zpřísnění sazeb Fedu a sleduje exportní omezení čipů NVDA.",
+  "driver": "AI | Reuters: americké futures v asijské seanci oslabily. Přetrvávají obavy o návratnost AI investic a přísnější sazby Fedu; zákonodárci USA zpochybnili odpovědi CEO NVDA k exportu čipů.",
   "news": [
     {
       "title": "NVDA | Podle zdrojů Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy a výpočetní služby pro 2027 k čínským dodavatelům kvůli novým omezením USA. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware; původní plán nejméně 30 mld. CNY (4,2 mld. USD) na čipy NVDA.",
@@ -255,25 +255,6 @@
       ]
     },
     {
-      "title": "NVDA | Reuters: interní evidence Megaspeed zahrnuje 110 transakcí a smluvních schválení za 13,3 mld. USD (2024–2025); nejde o potvrzené tržby. Nvidia spolupracuje s kongresovým vyšetřováním.",
-      "time": "01. 12. 2026, 09:11",
-      "publishedAtPrague": "01. 12. 2026, 09:11",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
-      "eventKey": "nvda-megaspeed-contract-records-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 86,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "NVDA, CBRS | Víceletá spolupráce na AI inference: GB300 NVL72 pro prefill, Cerebras CS-3 pro decode; v roce 2027 Vera Rubin a CS-4/5. Nasazování u zákazníků zahájeno.",
       "publishedAtPrague": "01. 12. 2026, 11:00",
       "time": "01. 12. 2026, 11:00",
@@ -462,6 +443,24 @@
     "timePrague": "02. 12. 2026 14:15 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 10:04 CET",
+      "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.) potvrzen Nasdaq. Reuters: obavy o udržitelnost AI investic a další zpřísnění sazeb Fedu přetrvávají. US10Y 4,93 % (30. 11.). Bez další nové kvalifikované události v prověřených zdrojích.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-02/"
+        },
+        {
+          "label": "FRED US10Y",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 08:59 CET",
       "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.) potvrzen Nasdaq. Reuters potvrzuje předvolání NVDA jako svědka v exportním vyšetřování; americké futures oslabily v asijské seanci. US10Y 4,93 % (30. 11., FRED). Bez nového kandidáta vyšší relevance.",
@@ -9115,6 +9114,10 @@
     {
       "name": "Reuters – OpenAI",
       "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-02/"
     }
   ]
 }
