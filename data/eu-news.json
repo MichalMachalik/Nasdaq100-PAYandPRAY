@@ -5,6 +5,42 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "title": "ECB | Kocher připouští další zvýšení sazeb 17. 12. při nezměněném výhledu; HICP listopad 3,7 % vs. kons. 3,9 % a říjen 4,0 %. Očekává možnou revizi prognózy inflace 2027 vzhůru.",
+      "publishedAtPrague": "02. 12. 2026, 12:02",
+      "time": "02. 12. 2026, 12:02",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/",
+      "eventKey": "ecb-kocher-december-rate-outlook-20261202",
+      "euRelevant": true,
+      "importanceScore": 85,
+      "category": "monetary_policy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "ISP, BMPS | Italský antimonopolní úřad schválil převzetí MPS v hodnotě 34,5 mld. EUR s podmínkami. Až 10 z 635 poboček má získat jiný kupující než Unipol; nezávislý dohled nad sdílením informací s Generali.",
+      "publishedAtPrague": "02. 12. 2026, 10:19",
+      "time": "02. 12. 2026, 10:19",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/italys-intesa-secures-antitrust-approval-monte-dei-paschi-takeover-2026-12-02/",
+      "eventKey": "intesa-mps-antitrust-approval-20261202",
+      "euRelevant": true,
+      "importanceScore": 88,
+      "category": "mergers_acquisitions",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/italys-intesa-secures-antitrust-approval-monte-dei-paschi-takeover-2026-12-02/"
+        }
+      ]
+    },
+    {
       "title": "Eurozóna | Nezaměstnanost říjen 6,6 % vs. kons. WSJ 6,5 % a září 6,5 %. EU 6,2 % beze změny m/m; ČR 3,0 % vs. 2,9 %.",
       "publishedAtPrague": "02. 12. 2026, 11:00",
       "time": "02. 12. 2026, 11:00",
@@ -23,24 +59,6 @@
         {
           "label": "WSJ",
           "url": "https://www.wsj.com/economy/jobs/eurozone-unemployment-rises-unexpectedly-aa28b5a6"
-        }
-      ]
-    },
-    {
-      "title": "ISP, BMPS | Podle Il Sole 24 Ore má italský antimonopolní úřad podmínit souhlas s převzetím MPS nezávislým dohledem nad vztahy s Generali a prodejem 635 poboček Unipolu; formální rozhodnutí dosud nezveřejněno.",
-      "publishedAtPrague": "02. 12. 2026, 07:57",
-      "time": "02. 12. 2026, 07:57",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/italy-antitrust-oks-intesa-mps-deal-imposing-trustee-different-branch-mix-report-2026-12-02/",
-      "eventKey": "intesa-mps-antitrust-remedies-report-20261202",
-      "euRelevant": true,
-      "importanceScore": 85,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/italy-antitrust-oks-intesa-mps-deal-imposing-trustee-different-branch-mix-report-2026-12-02/"
         }
       ]
     },
@@ -139,6 +157,24 @@
       ]
     },
     {
+      "title": "ECB | Výroční zpráva již neuvádí cíl připravenosti digitálního eura v roce 2029; termín závisí na legislativě. Pilot plateb plánován na H2 2027.",
+      "publishedAtPrague": "02. 12. 2026, 12:14",
+      "time": "02. 12. 2026, 12:14",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/ecb-omits-2029-launch-date-digital-euro-talks-hit-snag-2026-12-02/",
+      "eventKey": "ecb-digital-euro-timeline-20261202",
+      "euRelevant": true,
+      "importanceScore": 69,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/ecb-omits-2029-launch-date-digital-euro-talks-hit-snag-2026-12-02/"
+        }
+      ]
+    },
+    {
       "title": "VOLCAR | Prodeje za září–listopad 150 919 vozů (−17 % y/y); BEV +28 %, PHEV −36 %. Slabá poptávka v Číně a USA, pomalejší náběh EX60 v Evropě.",
       "publishedAtPrague": "02. 12. 2026, 09:08",
       "time": "02. 12. 2026, 09:08",
@@ -233,6 +269,24 @@
       ]
     },
     {
+      "title": "DE | Odhad VDIK: podíl zahraničních výrobců na trhu aut 2026 dosáhne 44,5 % vs. 43 % v 2025; u malých BEV 68,6 % (+13,5 p. b.).",
+      "publishedAtPrague": "02. 12. 2026, 12:10",
+      "time": "02. 12. 2026, 12:10",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/car-imports-into-germany-win-market-share-thanks-small-evs-lobby-group-says-2026-12-02/",
+      "eventKey": "de-vdik-foreign-auto-market-share-20261202",
+      "euRelevant": true,
+      "importanceScore": 64,
+      "category": "industry",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/car-imports-into-germany-win-market-share-thanks-small-evs-lobby-group-says-2026-12-02/"
+        }
+      ]
+    },
+    {
       "title": "RNO | Renault žádá úpravu návrhu Made in Europe; podle firemních simulací by označení nemusely získat evropské modely R4, R5 a Twingo.",
       "publishedAtPrague": "02. 12. 2026, 11:23",
       "time": "02. 12. 2026, 11:23",
@@ -287,24 +341,6 @@
       ]
     },
     {
-      "title": "EUR/USD | 1,0853 v asijské seanci, poblíž minima od dubna 2025; DXY 104,74. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb vzrostla z 4,7 % na 11,6 %.",
-      "publishedAtPrague": "02. 12. 2026, 03:34",
-      "time": "02. 12. 2026, 03:34",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
-      "eventKey": "eur-usd-fed-repricing-20261202",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "fx",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
-        }
-      ]
-    },
-    {
       "title": "KER | Kering plánuje do 2030 zdvojnásobit šperkařský byznys (2025 cca 1,2 mld. EUR tržeb) a ve střednědobém horizontu dosáhnout dvouciferné provozní marže. Cíl Gucci watches & jewellery 700 mil. EUR vs. cca 200 mil. EUR v 2025.",
       "publishedAtPrague": "02. 12. 2026, 08:15",
       "url": "https://www.reuters.com/business/retail-consumer/kering-aims-double-jewellery-business-by-2030-2026-12-02/",
@@ -319,6 +355,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/retail-consumer/kering-aims-double-jewellery-business-by-2030-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "EUR/USD | 1,0853 v asijské seanci, poblíž minima od dubna 2025; DXY 104,74. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb vzrostla z 4,7 % na 11,6 %.",
+      "publishedAtPrague": "02. 12. 2026, 03:34",
+      "time": "02. 12. 2026, 03:34",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
+      "eventKey": "eur-usd-fed-repricing-20261202",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "fx",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
         }
       ]
     },
@@ -439,24 +493,6 @@
       ]
     },
     {
-      "title": "SPM | Podle zdrojů Reuters může fúze Saipem a Subsea7 získat souhlas EU po vyřešení soutěžních výhrad v Norsku. EK dosud nerozhodla.",
-      "publishedAtPrague": "01. 12. 2026, 17:29",
-      "time": "01. 12. 2026, 17:29",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/",
-      "eventKey": "saipem-subsea7-eu-antitrust-remedies-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "ECB | Claudia Buch: dopad ropného šoku na bilance bank se může projevit se zpožděním; podle analýzy ECB riziko selhání firem může kulminovat přibližně rok po šoku. Buch zároveň upozornila na výrazný růst rychlosti a intenzity kybernetických útoků na banky eurozóny za poslední rok.",
       "publishedAtPrague": "01. 12. 2026, 15:14",
       "time": "01. 12. 2026, 15:14",
@@ -475,6 +511,24 @@
         {
           "label": "Reuters – kybernetická rizika",
           "url": "https://www.reuters.com/world/uk-watchdog-urges-banks-prepare-ai-driven-cryptography-risks-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "SPM | Podle zdrojů Reuters může fúze Saipem a Subsea7 získat souhlas EU po vyřešení soutěžních výhrad v Norsku. EK dosud nerozhodla.",
+      "publishedAtPrague": "01. 12. 2026, 17:29",
+      "time": "01. 12. 2026, 17:29",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/",
+      "eventKey": "saipem-subsea7-eu-antitrust-remedies-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/"
         }
       ]
     },
@@ -519,24 +573,6 @@
       ]
     },
     {
-      "title": "Francie odmítá zahrnout automobilové komponenty z Japonska a Jižní Koreje do návrhu Made in Europe. Ministři EU jednají 3. 12.",
-      "publishedAtPrague": "01. 12. 2026, 12:49",
-      "time": "01. 12. 2026, 12:49",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry-2026-12-01/",
-      "eventKey": "fr-made-in-europe-auto-japan-korea-20261201",
-      "euRelevant": true,
-      "importanceScore": 77,
-      "category": "trade",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "SAN | Podle UGT předložila banka návrh redukce až 2 308 pracovních míst v technologické divizi SGTO ve Španělsku (35 % z 6 577 zaměstnanců). Rozsah je předmětem jednání.",
       "publishedAtPrague": "01. 12. 2026, 19:11",
       "time": "01. 12. 2026, 19:11",
@@ -551,24 +587,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/world-at-work/santander-plans-cut-2308-jobs-technology-unit-spain-union-says-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "DE | Podle zdrojů Reuters se koalice dohodla na postupném omezení předčasného důchodu bez krácení pro osoby s 45 lety příspěvků ze dvou let na jeden v období 2030–2047. Celková reforma a fiskální vyčíslení dosud nejsou hotové.",
-      "publishedAtPrague": "01. 12. 2026, 14:01",
-      "time": "01. 12. 2026, 14:01",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/",
-      "eventKey": "de-coalition-early-retirement-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "fiscal",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/"
         }
       ]
     },
@@ -591,6 +609,24 @@
       ]
     },
     {
+      "title": "DE | Podle zdrojů Reuters se koalice dohodla na postupném omezení předčasného důchodu bez krácení pro osoby s 45 lety příspěvků ze dvou let na jeden v období 2030–2047. Celková reforma a fiskální vyčíslení dosud nejsou hotové.",
+      "publishedAtPrague": "01. 12. 2026, 14:01",
+      "time": "01. 12. 2026, 14:01",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/",
+      "eventKey": "de-coalition-early-retirement-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "fiscal",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "NL | VodafoneZiggo dokončila prodej aktiv mobilních věží za 669 mil. EUR; výnos má snížit zadlužení před plánovaným uvedením Ziggo Group na burzu v Q2 2027.",
       "publishedAtPrague": "01. 12. 2026, 13:00",
       "time": "01. 12. 2026, 13:00",
@@ -605,24 +641,6 @@
         {
           "label": "Liberty Global IR",
           "url": "https://www.globenewswire.com/news-release/2026/12/01/3412746/34554/en/liberty-global-completes-669-million-sale-of-vodafoneziggo-tower-assets.html"
-        }
-      ]
-    },
-    {
-      "title": "MUX | Plán prodeje až 25 mil. stávajících akcií Nord Gas Solutions včetně opce za cca 50 mil. EUR; cena 21,5 NOK/akcie. Výnos pro Mutares, bez emise nových akcií. Vstup na Euronext Growth Oslo očekáván 9. 12.",
-      "publishedAtPrague": "02. 12. 2026, 08:00",
-      "time": "02. 12. 2026, 08:00",
-      "publicationTimeVerified": true,
-      "source": "Mutares / EQS",
-      "url": "https://www.tradingview.com/news/eqs%3A5353b747e094b%3A0-mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/",
-      "eventKey": "mutares-nord-gas-solutions-placement-20261202",
-      "euRelevant": true,
-      "importanceScore": 48,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Mutares / EQS",
-          "url": "https://www.tradingview.com/news/eqs%3A5353b747e094b%3A0-mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/"
         }
       ]
     },
@@ -659,6 +677,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/china/italy-new-car-registrations-up-52-year-on-year-november-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "MUX | Plán prodeje až 25 mil. stávajících akcií Nord Gas Solutions včetně opce za cca 50 mil. EUR; cena 21,5 NOK/akcie. Výnos pro Mutares, bez emise nových akcií. Vstup na Euronext Growth Oslo očekáván 9. 12.",
+      "publishedAtPrague": "02. 12. 2026, 08:00",
+      "time": "02. 12. 2026, 08:00",
+      "publicationTimeVerified": true,
+      "source": "Mutares / EQS",
+      "url": "https://www.tradingview.com/news/eqs%3A5353b747e094b%3A0-mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/",
+      "eventKey": "mutares-nord-gas-solutions-placement-20261202",
+      "euRelevant": true,
+      "importanceScore": 48,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Mutares / EQS",
+          "url": "https://www.tradingview.com/news/eqs%3A5353b747e094b%3A0-mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/"
         }
       ]
     },
@@ -717,42 +753,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/retail-consumer/loreal-not-interested-taking-over-all-galderma-says-cfo-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "DEC | Úspěšný úpis konvertibilních dluhopisů 400 mil. EUR se splatností 8. 1. 2034; kupón 1,875 % p.a., konverzní prémie 37,5 %, potenciální ředění cca 4,7 %.",
-      "publishedAtPrague": "01. 12. 2026, 16:35",
-      "time": "01. 12. 2026, 16:35",
-      "publicationTimeVerified": true,
-      "source": "JCDecaux IR",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413228/0/en/jcdecaux-announces-the-success-of-its-offering-of-bonds-convertible-into-new-shares-and-or-exchangeable-for-existing-shares-oceanes-due-2034-for-a-nominal-amount-of-400-million.html",
-      "eventKey": "jcdecaux-convertible-placement-20261201",
-      "euRelevant": true,
-      "importanceScore": 65,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "JCDecaux IR",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3413228/0/en/jcdecaux-announces-the-success-of-its-offering-of-bonds-convertible-into-new-shares-and-or-exchangeable-for-existing-shares-oceanes-due-2034-for-a-nominal-amount-of-400-million.html"
-        }
-      ]
-    },
-    {
-      "title": "GRF | Grifols neprodlouží mandát CEO po 31. 3. 2027; výhled FY 2026 potvrzen.",
-      "publishedAtPrague": "01. 12. 2026, 18:00",
-      "time": "01. 12. 2026, 18:00",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/spanish-pharma-company-grifols-says-it-wont-renew-ceos-term-next-year-2026-12-01/",
-      "eventKey": "grifols-ceo-term-guidance-20261201",
-      "euRelevant": true,
-      "importanceScore": 61,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/spanish-pharma-company-grifols-says-it-wont-renew-ceos-term-next-year-2026-12-01/"
         }
       ]
     }
