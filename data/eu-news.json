@@ -41,6 +41,24 @@
       ]
     },
     {
+      "title": "LNG | Podle předběžných dat LSEG export USA v listopadu rekordních 12,06 mil. t; do Evropy 9,33 mil. t vs. 6,89 mil. t v říjnu (+35,4 % m/m), cca 77 % celkového exportu.",
+      "publishedAtPrague": "01. 12. 2026, 18:12",
+      "time": "01. 12. 2026, 18:12",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/us-lng-exports-reach-record-europe-draws-cargoes-asia-2026-12-01/",
+      "eventKey": "us-lng-europe-november-2026",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/us-lng-exports-reach-record-europe-draws-cargoes-asia-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "Eurozóna | HICP listopad (flash) +3,7 % y/y vs. kons. +3,9 % a říjen +4,0 %; −0,6 % m/m. Jádrový HICP (bez energií, potravin, alkoholu a tabáku) +2,4 % y/y vs. +2,6 %. Energie +18,1 % vs. +21,0 %; služby +3,1 % vs. +3,3 %. HICP bez energií a nezpracovaných potravin +2,1 % vs. +2,2 % (odlišná definice).",
       "publishedAtPrague": "01. 12. 2026, 11:11",
       "time": "01. 12. 2026, 11:11",
@@ -273,24 +291,6 @@
       ]
     },
     {
-      "title": "OR | CFO chce zachovat nezávislost Armani před prodejem 15% podílu. L’Oréal má dlouhodobou licenci na kosmetiku Armani s ročními tržbami značky nejméně 1 mld. EUR.",
-      "publishedAtPrague": "01. 12. 2026, 22:00",
-      "time": "01. 12. 2026, 22:00",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/armani-must-remain-independent-loreal-cfo-says-2026-12-01/",
-      "eventKey": "loreal-armani-minority-stake-20261201",
-      "euRelevant": true,
-      "importanceScore": 60,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/armani-must-remain-independent-loreal-cfo-says-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "IT | Registrace nových aut v listopadu 130 661 (+5,16 % y/y); Stellantis +0,5 % y/y, tržní podíl 24,3 %.",
       "publishedAtPrague": "01. 12. 2026, 18:29",
       "time": "01. 12. 2026, 18:29",
@@ -323,6 +323,24 @@
         {
           "label": "Liberty Global IR",
           "url": "https://www.globenewswire.com/news-release/2026/12/01/3412746/34554/en/liberty-global-completes-669-million-sale-of-vodafoneziggo-tower-assets.html"
+        }
+      ]
+    },
+    {
+      "title": "OR | CFO chce zachovat nezávislost Armani před prodejem 15% podílu. L’Oréal má dlouhodobou licenci na kosmetiku Armani s ročními tržbami značky nejméně 1 mld. EUR.",
+      "publishedAtPrague": "01. 12. 2026, 22:00",
+      "time": "01. 12. 2026, 22:00",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/armani-must-remain-independent-loreal-cfo-says-2026-12-01/",
+      "eventKey": "loreal-armani-minority-stake-20261201",
+      "euRelevant": true,
+      "importanceScore": 60,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/armani-must-remain-independent-loreal-cfo-says-2026-12-01/"
         }
       ]
     },
@@ -755,28 +773,6 @@
         {
           "label": "Rada EU",
           "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/mobile-satellite-services-council-position-further-strengthens-eu-connectivity-and-security/"
-        }
-      ]
-    },
-    {
-      "title": "VIE | Dohodnuta akvizice 90% podílu v čínské N-Tech; EV cca 200 mil. EUR, očekávané roční tržby 90 mil. EUR. Zdvojnásobení globální výrobní kapacity membrán; transakce podmíněna schváleními.",
-      "publishedAtPrague": "01. 12. 2026, 10:12",
-      "time": "01. 12. 2026, 10:12",
-      "publicationTimeVerified": true,
-      "source": "Veolia IR",
-      "url": "https://www.veolia.com/en/our-media/press-releases/veolia-water-tech-business-asian-acquiring-chinese-membrane-player",
-      "eventKey": "veolia-ntech-membranes-acquisition-20261201",
-      "euRelevant": true,
-      "importanceScore": 70,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Veolia IR",
-          "url": "https://www.veolia.com/en/our-media/press-releases/veolia-water-tech-business-asian-acquiring-chinese-membrane-player"
-        },
-        {
-          "label": "Business Wire",
-          "url": "https://finance.yahoo.com/energy/articles/veolia-expands-water-tech-business-091200951.html"
         }
       ]
     }
