@@ -91,8 +91,8 @@ for(const id of ['news','eu-news']){
   vm.runInContext('renderRankedNews('+JSON.stringify(id)+',[__longNews],"")',context);
   const article=nodes[id].children[0];
   const content=article.children.find(n=>n.className==='sentence-lines');
-  const actual=flatten(content).replace(/\\s+/gu,' ').trim();
-  const expected=fullNews.replace('EUR','€').replace('−30 bb','30 bb').replace(/\\s+/gu,' ').trim();
+  const actual=flatten(content).replace(/\s+/gu,' ').trim();
+  const expected=fullNews.replace('EUR','€').replace('−30 bb','30 bb').replace(/\s+/gu,' ').trim();
   if(actual!==expected||!actual.endsWith('KONEC CELÉ ZPRÁVY.'))throw Error('News summary truncated or altered: '+id);
 }
 console.log('PASS: complete long summaries in Nasdaq TOP 5 and EU TOP 10');
