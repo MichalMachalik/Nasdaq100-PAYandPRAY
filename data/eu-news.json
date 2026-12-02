@@ -41,6 +41,28 @@
       ]
     },
     {
+      "title": "ECB | Lane podporuje možnost zvýšení sazeb 17. 12.; růst dlouhých výnosů přičítá především vyšší termínové prémii, nikoli odkotvení inflačních očekávání. Vyšší prémie může omezit potřebu dalšího zpřísňování.",
+      "publishedAtPrague": "02. 12. 2026, 17:09",
+      "time": "02. 12. 2026, 17:09",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/ecb-chief-economist-tells-die-zeit-he-backs-december-rate-hike-2026-12-02/",
+      "eventKey": "ecb-lane-december-policy-term-premium-20261202",
+      "euRelevant": true,
+      "importanceScore": 86,
+      "category": "monetary_policy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/ecb-chief-economist-tells-die-zeit-he-backs-december-rate-hike-2026-12-02/"
+        },
+        {
+          "label": "Reuters – výnosy",
+          "url": "https://www.reuters.com/business/finance/ecbs-lane-sees-no-sign-unmoored-inflation-expectations-2026-12-02/"
+        }
+      ]
+    },
+    {
       "title": "ECB | Kocher připouští další zvýšení sazeb 17. 12. při nezměněném výhledu; HICP listopad 3,7 % vs. kons. 3,9 % a říjen 4,0 %. Očekává možnou revizi prognózy inflace 2027 vzhůru.",
       "publishedAtPrague": "02. 12. 2026, 12:02",
       "time": "02. 12. 2026, 12:02",
@@ -739,28 +761,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/sustainability/cop/european-investment-bank-seeks-common-standard-assessing-climate-risks-lending-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "MUX | Zahájena sekundární nabídka 21,75 mil. akcií Nord Gas Solutions (21,8 % kapitálu), cena 21,5 NOK/akcii, včetně opce až cca 50 mil. EUR. Kotace v Oslu plánována kolem 9. 12.; bez emise nových akcií.",
-      "publishedAtPrague": "02. 12. 2026, 08:00",
-      "time": "02. 12. 2026, 08:00",
-      "publicationTimeVerified": true,
-      "source": "Mutares / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/2421cc8c-c1a1-411e-8f35-0792c3cdd914_en",
-      "eventKey": "mutares-nord-gas-solutions-placement-20261202",
-      "euRelevant": true,
-      "importanceScore": 56,
-      "category": "finance",
-      "sourceLinks": [
-        {
-          "label": "Mutares / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/2421cc8c-c1a1-411e-8f35-0792c3cdd914_en"
-        },
-        {
-          "label": "Mutares IR",
-          "url": "https://mutares.com/en/mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/"
         }
       ]
     }
