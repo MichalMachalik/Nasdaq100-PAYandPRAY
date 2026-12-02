@@ -1,19 +1,48 @@
 {
-  "updatedAtPrague": "02. 12. 2026 22:00 CET",
-  "marketStatus": "Cash NDX: uzavřeno; závěr 2. 12. zatím neověřen",
+  "updatedAtPrague": "02. 12. 2026 23:04 CET",
+  "marketStatus": "Cash NDX: uzavřeno; ověřený závěr 2. 12.",
   "ndx": {
-    "value": 27454.54,
-    "changePercent": -0.25,
+    "value": 27367.56,
+    "changePercent": -0.57,
     "ath": 31361.37,
-    "asOf": "02. 12. 2026 21:34 CET (intradenní)"
+    "asOf": "02. 12. 2026 22:00 CET (závěr)",
+    "quotedAtUtc": "2026-12-02T21:00:00Z",
+    "source": "Nasdaq / Investing.com",
+    "sourceUrl": "https://indexes.nasdaq.com/index/Overview/NDX",
+    "isDailyClose": true,
+    "state": "closed"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 48,5 % (2026-12-01). RSI14 49,51 (2026-12-01). VXN 27,26 (2026-12-01)."
+    "reason": "MA50 breadth 50,5 % (2026-12-02). RSI14 48,43 (2026-12-02). VXN 27,26 (2026-12-01)."
   },
-  "driver": "SOX −1,8 % v odpolední seanci. NVDA −2,93 % (21:56 CET). US10Y intradenně nad 5 %.",
+  "driver": "NVDA −3,00 % při závěru před senátním slyšením k exportním kontrolám. US10Y 5,06 % (1. 12.); vyšší diskontní sazby zatěžují ocenění růstových titulů.",
   "news": [
+    {
+      "title": "MSFT, SNOW | Snowflake rozšířil pětiletý závazek vůči Azure z původní 1 mld. USD na několik mld. USD; integrace Cortex AI s Foundry a Copilot. Q3 tržby 1,74 mld. USD vs. kons. 1,65 (beat 5,5 %), +43 % y/y; upr. EPS 0,57 USD vs. 0,60 (miss 5,0 %). FY27 produktové tržby výhled 6,23 vs. dříve 6,07 mld. USD; Q4 1,719–1,724 vs. kons. 1,65 mld. USD (střed beat 4,3 %).",
+      "time": "02. 12. 2026, 22:21",
+      "publishedAtPrague": "02. 12. 2026, 22:21",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
+      "eventKey": "snowflake-microsoft-azure-expansion-20261202",
+      "importanceScore": 78,
+      "category": "earnings",
+      "ndxRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/business/earnings/snowflake-raises-full-year-view-as-ai-demand-boosts-revenue-0c6474bc"
+        }
+      ],
+      "kind": "new",
+      "publishedAtUtc": "2026-12-02T21:21:00.000Z"
+    },
     {
       "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
       "time": "02. 12. 2026, 13:23",
@@ -31,7 +60,28 @@
           "label": "Reuters",
           "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
         }
-      ]
+      ],
+      "publishedAtUtc": "2026-12-02T12:23:00.000Z"
+    },
+    {
+      "title": "AMZN | Amazon Leo investuje téměř 2 mld. USD do výroby satelitů v Seattlu a výzkumného kampusu v Bellevue. Nový závod má více než ztrojnásobit výrobní kapacitu od roku 2028; projekt podpoří přes 1 400 pracovních míst, na orbitě již přes 400 satelitů.",
+      "time": "02. 12. 2026, 22:14",
+      "publishedAtPrague": "02. 12. 2026, 22:14",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/amazon-leo-invest-nearly-2-billion-washington-expand-satellite-production-2026-12-02/",
+      "eventKey": "amazon-leo-washington-capex-20261202",
+      "importanceScore": 66,
+      "category": "corporate",
+      "ndxRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/amazon-leo-invest-nearly-2-billion-washington-expand-satellite-production-2026-12-02/"
+        }
+      ],
+      "kind": "new",
+      "publishedAtUtc": "2026-12-02T21:14:00.000Z"
     },
     {
       "title": "Fed | Citi nově očekává zvýšení o 25 bb také v lednu 2027, dříve poslední zvýšení v prosinci. Podle Citi vyšší náklady kapitálu omezí tempo financování AI infrastruktury. CME FedWatch: 25 bb v prosinci 91,2 %, 50 bb 8,8 %.",
@@ -50,7 +100,28 @@
       "time": "02. 12. 2026, 14:39",
       "publicationTimeVerified": true,
       "kind": "continuing",
-      "ndxRelevant": true
+      "ndxRelevant": true,
+      "publishedAtUtc": "2026-12-02T13:39:00.000Z"
+    },
+    {
+      "title": "NVDA | CEO a právní ředitel Tim Teter dnes jednají s Kongresem o exportních kontrolách a prověřování zákazníků.",
+      "time": "02. 12. 2026, 12:03",
+      "publishedAtPrague": "02. 12. 2026, 12:03",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
+      "eventKey": "nvda-teter-congress-export-controls-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:03:00.000Z"
     },
     {
       "title": "ADP listopad | +76 tis. vs. kons. Reuters +80 tis.; říjen revidován z +86 na +67 tis. Základní mzdy +3,3 % y/y, hrubé mzdy +4,8 % y/y.",
@@ -73,26 +144,8 @@
       "time": "02. 12. 2026, 14:15",
       "publicationTimeVerified": true,
       "kind": "continuing",
-      "ndxRelevant": true
-    },
-    {
-      "title": "NVDA | CEO a právní ředitel Tim Teter dnes jednají s Kongresem o exportních kontrolách a prověřování zákazníků.",
-      "time": "02. 12. 2026, 12:03",
-      "publishedAtPrague": "02. 12. 2026, 12:03",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
-      "eventKey": "nvda-teter-congress-export-controls-20261202",
       "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
-        }
-      ]
+      "publishedAtUtc": "2026-12-02T13:15:00.000Z"
     },
     {
       "title": "NVDA | Podle zdrojů Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy a výpočetní služby pro 2027 k čínským dodavatelům kvůli novým omezením USA. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware; původní plán nejméně 30 mld. CNY (4,2 mld. USD) na čipy NVDA.",
@@ -111,7 +164,8 @@
           "label": "Reuters",
           "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
         }
-      ]
+      ],
+      "publishedAtUtc": "2026-12-02T04:19:00.000Z"
     },
     {
       "title": "NVDA | Senátní bankovní výbor potvrdil výslech ministra obchodu Lutnicka k exportním kontrolám AI čipů na 17. 12.",
@@ -130,7 +184,8 @@
           "label": "Reuters",
           "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/"
         }
-      ]
+      ],
+      "publishedAtUtc": "2026-12-02T16:33:00.000Z"
     },
     {
       "title": "ASML | Nizozemský premiér odmítl návrh amerického MATCH Act o exportu zařízení pro výrobu čipů do Číny; téma chce projednat na G20. Návrh dosud nepřijat.",
@@ -149,7 +204,8 @@
           "label": "Reuters (KFGO)",
           "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
         }
-      ]
+      ],
+      "publishedAtUtc": "2026-12-02T13:31:00.000Z"
     },
     {
       "title": "TSLA | Listopadové prodeje vozů vyrobených v Číně 85 729 (−1,1 % y/y, +26,4 % m/m), včetně exportu. Říjen +10,3 % y/y.",
@@ -168,7 +224,8 @@
           "label": "Reuters",
           "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
         }
-      ]
+      ],
+      "publishedAtUtc": "2026-12-02T12:34:00.000Z"
     },
     {
       "title": "NDX | Premarket podle Reuters: NVDA −2,4 %, AVGO −2,2 %, AMD −4,0 %, MRVL −8,4 %. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb v prosinci cca 10 % vs. cca 5 % předchozí seance.",
@@ -187,7 +244,8 @@
           "label": "Reuters",
           "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
         }
-      ]
+      ],
+      "publishedAtUtc": "2026-12-02T10:54:00.000Z"
     },
     {
       "title": "NVDA | Podle Bloomberg News vyžádalo americké ministerstvo spravedlnosti od Nvidia podklady jako od svědka ve vyšetřování možného obcházení exportních omezení přes SMCI a Megaspeed. Nvidia není cílem těchto vyšetřování.",
@@ -206,26 +264,8 @@
           "label": "Reuters",
           "url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/"
         }
-      ]
-    },
-    {
-      "title": "AI financování | Analýza Reuters/LSEG (110 dluhopisů): za 3 měsíce medián spreadů projektů datacenter +118 bb, cloudových firem +18 bb, čipových firem +30 bb. CRWV +557 bb; výnos cca 17,5 %. AI dluhové emise 2026 přes 500 mld. USD, hyperscaleři 279 mld. USD.",
-      "time": "02. 12. 2026, 06:03",
-      "publishedAtPrague": "02. 12. 2026, 06:03",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_financing",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/",
-      "eventKey": "ai-debt-spread-lseg-analysis-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 79,
-      "sourceLinks": [
-        {
-          "label": "Reuters / LSEG",
-          "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
-        }
-      ]
+      ],
+      "publishedAtUtc": "2026-12-02T02:41:00.000Z"
     },
     {
       "title": "Fed | CME FedWatch: pravděpodobnost zvýšení sazeb o 50 bb v prosinci 11,6 % vs. 4,7 % předchozí den. US10Y v asijské seanci 5,0764 %; DXY 104,74.",
@@ -244,7 +284,48 @@
           "label": "Reuters",
           "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
         }
-      ]
+      ],
+      "publishedAtUtc": "2026-12-02T02:34:00.000Z"
+    },
+    {
+      "title": "AI financování | Analýza Reuters/LSEG (110 dluhopisů): za 3 měsíce medián spreadů projektů datacenter +118 bb, cloudových firem +18 bb, čipových firem +30 bb. CRWV +557 bb; výnos cca 17,5 %. AI dluhové emise 2026 přes 500 mld. USD, hyperscaleři 279 mld. USD.",
+      "time": "02. 12. 2026, 06:03",
+      "publishedAtPrague": "02. 12. 2026, 06:03",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_financing",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/",
+      "eventKey": "ai-debt-spread-lseg-analysis-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 79,
+      "sourceLinks": [
+        {
+          "label": "Reuters / LSEG",
+          "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T05:03:00.000Z"
+    },
+    {
+      "title": "TSLA | Nasazení autonomních Cybercab v Miami oznámeno na 10. 12.; třetí město po předchozím rozšíření do Dallasu.",
+      "time": "02. 12. 2026, 20:19",
+      "publishedAtPrague": "02. 12. 2026, 20:19",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "company",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews",
+      "eventKey": "tsla-cybercab-miami-launch-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 53,
+      "sourceLinks": [
+        {
+          "label": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T19:19:00.000Z"
     },
     {
       "title": "GOOGL | Discovery Loop získala v seed kole 1,2 mld. USD; mezi investory Alphabet. Výše jeho podílu nezveřejněna.",
@@ -263,26 +344,8 @@
           "label": "Reuters",
           "url": "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/"
         }
-      ]
-    },
-    {
-      "title": "TSLA | Nasazení autonomních Cybercab v Miami oznámeno na 10. 12.; třetí město po předchozím rozšíření do Dallasu.",
-      "time": "02. 12. 2026, 20:19",
-      "publishedAtPrague": "02. 12. 2026, 20:19",
-      "publicationTimeVerified": true,
-      "kind": "new",
-      "category": "company",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews",
-      "eventKey": "tsla-cybercab-miami-launch-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 53,
-      "sourceLinks": [
-        {
-          "label": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews"
-        }
-      ]
+      ],
+      "publishedAtUtc": "2026-12-02T18:08:00.000Z"
     },
     {
       "title": "AVGO, OpenAI | Podle The Information probíhají jednání se SB Energy o nasazení vlastních čipů Jalapeno (inference) o příkonu cca 300 MW. Financování projektu se projednává; dohoda není potvrzena.",
@@ -301,7 +364,8 @@
           "label": "Reuters",
           "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
         }
-      ]
+      ],
+      "publishedAtUtc": "2026-12-02T01:09:00.000Z"
     },
     {
       "title": "USA | Sněmovna schválila BAAJA 249:176; návrh urychluje povolování energetických projektů a datacenter. Bílý dům avizoval podpis 3. 12.",
@@ -328,7 +392,8 @@
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/litigation/trump-sign-energy-permitting-bill-thursday-white-house-official-says-2026-12-02/"
         }
-      ]
+      ],
+      "publishedAtUtc": "2026-12-01T22:59:00.000Z"
     },
     {
       "title": "AAPL | Nejvyšší soud UK zrušil rozhodnutí o licenční platbě Optis 502 mil. USD plus úroky; věc se vrací k novému určení FRAND sazby.",
@@ -347,7 +412,8 @@
           "label": "Reuters",
           "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/"
         }
-      ]
+      ],
+      "publishedAtUtc": "2026-12-02T10:09:00.000Z"
     },
     {
       "title": "GOOGL | Šéf AI infrastruktury očekává další distribuční partnerství pro TPU po dohodách s Oracle a Crux AI. Prioritou je zkrácení dodacích lhůt energetických kapacit.",
@@ -366,22 +432,25 @@
           "label": "Reuters",
           "url": "https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/"
         }
-      ]
+      ],
+      "publishedAtUtc": "2026-12-02T00:46:00.000Z"
     }
   ],
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": -2.93,
-      "impact": "02. 12. 21:56 CET, Google Finance"
+      "changePercent": -3,
+      "impact": "Závěr 02. 12.",
+      "sourceUrl": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
     },
     {
       "ticker": "AVGO",
-      "changePercent": 0.06,
-      "impact": "02. 12. 21:50 CET, Google Finance"
+      "changePercent": -0.44,
+      "impact": "Závěr 02. 12.",
+      "sourceUrl": "https://www.marketwatch.com/data-news/qualcomm-inc-stock-outperforms-competitors-despite-losses-on-the-day-3963d4ba-a5e40b84c9e3"
     }
   ],
-  "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
+  "macro": "US10Y | 1. 12.: 5,06 % | 30. 11.: 4,93 % | +13 bb",
   "regulation": null,
   "technical": {
     "support": null,
@@ -389,8 +458,8 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Odhad beze změny: breadth 48,5 %, VXN 27,26 (2026-12-01); NDX pod MA50.",
-    "downside": "−5 až −10 %",
+    "athReason": "Odhad beze změny: NDX −5,08 % pod MA50 (2. 12.), VXN 27,26 (1. 12.).",
+    "downside": "−5,5 až −9,6 %",
     "downsideReason": "Modelový 25. percentil koncové ceny; VXN 27,26 (2026-12-01). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
@@ -2171,7 +2240,15 @@
     {
       "name": "MarketWatch TSLA",
       "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews"
+    },
+    {
+      "name": "Reuters – Snowflake / Microsoft",
+      "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/"
+    },
+    {
+      "name": "Reuters – Amazon",
+      "url": "https://www.reuters.com/business/media-telecom/amazon-leo-invest-nearly-2-billion-washington-expand-satellite-production-2026-12-02/"
     }
   ],
-  "reportAtUtc": "2026-12-02T21:00:00Z"
+  "reportAtUtc": "2026-12-02T22:04:11Z"
 }
