@@ -567,24 +567,6 @@
       ]
     },
     {
-      "title": "NOVO B | Novo Nordisk potvrdila redukci pracovních míst v dánské divizi produktové a portfoliové strategie; rozsah nezveřejněn.",
-      "publishedAtPrague": "01. 12. 2026, 18:15",
-      "time": "01. 12. 2026, 18:15",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/novo-cuts-jobs-product-strategy-arm-denmark-2026-12-01/",
-      "eventKey": "novo-denmark-strategy-job-cuts-20261201",
-      "euRelevant": true,
-      "importanceScore": 60,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/novo-cuts-jobs-product-strategy-arm-denmark-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "GRF | Grifols neprodlouží mandát CEO po 31. 3. 2027; výhled FY 2026 potvrzen.",
       "publishedAtPrague": "01. 12. 2026, 18:00",
       "time": "01. 12. 2026, 18:00",
@@ -665,20 +647,20 @@
       ]
     },
     {
-      "eventKey": "eu-packaging-epr-small-producers-agreement-20261201",
-      "publishedAtPrague": "01. 12. 2026, 18:55",
-      "time": "01. 12. 2026, 18:55",
-      "importanceScore": 58,
-      "title": "EU | Předběžná dohoda Rady a EP: do 1. 1. 2032 výjimka z povinnosti zahraničního zástupce EPR pro výrobce obalů pod 1 t ročně na členský stát; možnost širší výjimky pro mikropodniky. Čeká na formální schválení.",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/",
-      "category": "regulation",
-      "source": "Rada EU",
+      "title": "NOVO B | Novo Nordisk potvrdila redukci pracovních míst v dánské divizi produktové a portfoliové strategie; rozsah nezveřejněn.",
+      "publishedAtPrague": "01. 12. 2026, 18:15",
+      "time": "01. 12. 2026, 18:15",
       "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/novo-cuts-jobs-product-strategy-arm-denmark-2026-12-01/",
+      "eventKey": "novo-denmark-strategy-job-cuts-20261201",
       "euRelevant": true,
+      "importanceScore": 60,
+      "category": "corporate",
       "sourceLinks": [
         {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/novo-cuts-jobs-product-strategy-arm-denmark-2026-12-01/"
         }
       ]
     },
@@ -741,20 +723,20 @@
       ]
     },
     {
-      "title": "IT | PMI průmyslu listopad 50,6 vs. kons. 49,8 a říjen 49,4; vstupní i výstupní ceny rostou nejrychleji za pět měsíců.",
-      "publishedAtPrague": "01. 12. 2026, 09:48",
-      "time": "01. 12. 2026, 09:48",
+      "eventKey": "eu-packaging-epr-small-producers-agreement-20261201",
+      "publishedAtPrague": "01. 12. 2026, 18:55",
+      "time": "01. 12. 2026, 18:55",
+      "importanceScore": 58,
+      "title": "EU | Předběžná dohoda Rady a EP: do 1. 1. 2032 výjimka z povinnosti zahraničního zástupce EPR pro výrobce obalů pod 1 t ročně na členský stát; možnost širší výjimky pro mikropodniky. Čeká na formální schválení.",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/",
+      "category": "regulation",
+      "source": "Rada EU",
       "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/",
-      "eventKey": "it-manufacturing-pmi-nov-2026",
       "euRelevant": true,
-      "importanceScore": 70,
-      "category": "macro",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/"
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/"
         }
       ]
     },
@@ -773,6 +755,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/norway-competition-watchdog-raids-airlines-sas-norwegian-air-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "IT | PMI průmyslu listopad 50,6 vs. kons. 49,8 a říjen 49,4; vstupní i výstupní ceny rostou nejrychleji za pět měsíců.",
+      "publishedAtPrague": "01. 12. 2026, 09:48",
+      "time": "01. 12. 2026, 09:48",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/",
+      "eventKey": "it-manufacturing-pmi-nov-2026",
+      "euRelevant": true,
+      "importanceScore": 70,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italian-manufacturing-grows-november-cost-pressures-surge-pmi-shows-2026-12-01/"
         }
       ]
     }
