@@ -1,0 +1,2784 @@
+{
+  "updatedAtPrague": "02. 12. 2026 23:04 CET",
+  "marketStatus": "Cash NDX: uzavřeno; ověřený závěr 2. 12.",
+  "ndx": {
+    "value": 27367.56,
+    "changePercent": -0.57,
+    "ath": 31361.37,
+    "asOf": "02. 12. 2026 22:00 CET (závěr)",
+    "quotedAtUtc": "2026-12-02T21:00:00Z",
+    "source": "Nasdaq / Investing.com",
+    "sourceUrl": "https://indexes.nasdaq.com/index/Overview/NDX",
+    "isDailyClose": true,
+    "state": "closed"
+  },
+  "sentiment": {
+    "label": "Medvědí",
+    "trend": "→",
+    "reason": "MA50 breadth 50,5 % (2026-12-02). RSI14 48,43 (2026-12-02). VXN 27,26 (2026-12-01)."
+  },
+  "driver": "NVDA −3,00 % při závěru před senátním slyšením k exportním kontrolám. US10Y 5,06 % (1. 12.); vyšší diskontní sazby zatěžují ocenění růstových titulů.",
+  "news": [
+    {
+      "title": "MSFT, SNOW | Snowflake rozšířil pětiletý závazek vůči Azure z původní 1 mld. USD na několik mld. USD; integrace Cortex AI s Foundry a Copilot. Q3 tržby 1,74 mld. USD vs. kons. 1,65 (beat 5,5 %), +43 % y/y; upr. EPS 0,57 USD vs. 0,60 (miss 5,0 %). FY27 produktové tržby výhled 6,23 vs. dříve 6,07 mld. USD; Q4 1,719–1,724 vs. kons. 1,65 mld. USD (střed beat 4,3 %).",
+      "time": "02. 12. 2026, 22:21",
+      "publishedAtPrague": "02. 12. 2026, 22:21",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
+      "eventKey": "snowflake-microsoft-azure-expansion-20261202",
+      "importanceScore": 78,
+      "category": "earnings",
+      "ndxRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/business/earnings/snowflake-raises-full-year-view-as-ai-demand-boosts-revenue-0c6474bc"
+        }
+      ],
+      "kind": "new",
+      "publishedAtUtc": "2026-12-02T21:21:00.000Z"
+    },
+    {
+      "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
+      "time": "02. 12. 2026, 13:23",
+      "publishedAtPrague": "02. 12. 2026, 13:23",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
+      "eventKey": "fed-reuters-economist-poll-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T12:23:00.000Z"
+    },
+    {
+      "title": "AMZN | Amazon Leo investuje téměř 2 mld. USD do výroby satelitů v Seattlu a výzkumného kampusu v Bellevue. Nový závod má více než ztrojnásobit výrobní kapacitu od roku 2028; projekt podpoří přes 1 400 pracovních míst, na orbitě již přes 400 satelitů.",
+      "time": "02. 12. 2026, 22:14",
+      "publishedAtPrague": "02. 12. 2026, 22:14",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/amazon-leo-invest-nearly-2-billion-washington-expand-satellite-production-2026-12-02/",
+      "eventKey": "amazon-leo-washington-capex-20261202",
+      "importanceScore": 66,
+      "category": "corporate",
+      "ndxRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/amazon-leo-invest-nearly-2-billion-washington-expand-satellite-production-2026-12-02/"
+        }
+      ],
+      "kind": "new",
+      "publishedAtUtc": "2026-12-02T21:14:00.000Z"
+    },
+    {
+      "title": "Fed | Citi nově očekává zvýšení o 25 bb také v lednu 2027, dříve poslední zvýšení v prosinci. Podle Citi vyšší náklady kapitálu omezí tempo financování AI infrastruktury. CME FedWatch: 25 bb v prosinci 91,2 %, 50 bb 8,8 %.",
+      "publishedAtPrague": "02. 12. 2026, 14:39",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/",
+      "eventKey": "citi-fed-january-hike-forecast-20261202",
+      "importanceScore": 76,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/"
+        }
+      ],
+      "time": "02. 12. 2026, 14:39",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "ndxRelevant": true,
+      "publishedAtUtc": "2026-12-02T13:39:00.000Z"
+    },
+    {
+      "title": "NVDA | CEO a právní ředitel Tim Teter dnes jednají s Kongresem o exportních kontrolách a prověřování zákazníků.",
+      "time": "02. 12. 2026, 12:03",
+      "publishedAtPrague": "02. 12. 2026, 12:03",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
+      "eventKey": "nvda-teter-congress-export-controls-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:03:00.000Z"
+    },
+    {
+      "title": "ADP listopad | +76 tis. vs. kons. Reuters +80 tis.; říjen revidován z +86 na +67 tis. Základní mzdy +3,3 % y/y, hrubé mzdy +4,8 % y/y.",
+      "publishedAtPrague": "02. 12. 2026, 14:15",
+      "source": "ADP",
+      "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html",
+      "eventKey": "us-adp-november-2026",
+      "importanceScore": 73,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "ADP",
+          "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/"
+        }
+      ],
+      "time": "02. 12. 2026, 14:15",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "ndxRelevant": true,
+      "publishedAtUtc": "2026-12-02T13:15:00.000Z"
+    },
+    {
+      "title": "NVDA | Podle zdrojů Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy a výpočetní služby pro 2027 k čínským dodavatelům kvůli novým omezením USA. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware; původní plán nejméně 30 mld. CNY (4,2 mld. USD) na čipy NVDA.",
+      "time": "02. 12. 2026, 05:19",
+      "publishedAtPrague": "02. 12. 2026, 05:19",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "semiconductors",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+      "eventKey": "nvda-china-hyperscalers-budget-reallocation-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T04:19:00.000Z"
+    },
+    {
+      "title": "NVDA | Senátní bankovní výbor potvrdil výslech ministra obchodu Lutnicka k exportním kontrolám AI čipů na 17. 12.",
+      "time": "02. 12. 2026, 17:33",
+      "publishedAtPrague": "02. 12. 2026, 17:33",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/",
+      "eventKey": "nvda-lutnick-senate-hearing-date-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 66,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T16:33:00.000Z"
+    },
+    {
+      "title": "ASML | Nizozemský premiér odmítl návrh amerického MATCH Act o exportu zařízení pro výrobu čipů do Číny; téma chce projednat na G20. Návrh dosud nepřijat.",
+      "time": "02. 12. 2026, 14:31",
+      "publishedAtPrague": "02. 12. 2026, 14:31",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "regulation",
+      "source": "Reuters (KFGO)",
+      "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/",
+      "eventKey": "asml-nl-match-act-jetten-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 70,
+      "sourceLinks": [
+        {
+          "label": "Reuters (KFGO)",
+          "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T13:31:00.000Z"
+    },
+    {
+      "title": "NVDA | Podle Bloomberg News vyžádalo americké ministerstvo spravedlnosti od Nvidia podklady jako od svědka ve vyšetřování možného obcházení exportních omezení přes SMCI a Megaspeed. Nvidia není cílem těchto vyšetřování.",
+      "time": "02. 12. 2026, 03:41",
+      "publishedAtPrague": "02. 12. 2026, 03:41",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/",
+      "eventKey": "nvda-doj-witness-subpoenas-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 85,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T02:41:00.000Z"
+    },
+    {
+      "title": "TSLA | Listopadové prodeje vozů vyrobených v Číně 85 729 (−1,1 % y/y, +26,4 % m/m), včetně exportu. Říjen +10,3 % y/y.",
+      "time": "02. 12. 2026, 13:34",
+      "publishedAtPrague": "02. 12. 2026, 13:34",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "company",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/",
+      "eventKey": "tsla-china-november-sales-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 69,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T12:34:00.000Z"
+    },
+    {
+      "title": "NDX | Premarket podle Reuters: NVDA −2,4 %, AVGO −2,2 %, AMD −4,0 %, MRVL −8,4 %. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb v prosinci cca 10 % vs. cca 5 % předchozí seance.",
+      "time": "02. 12. 2026, 11:54",
+      "publishedAtPrague": "02. 12. 2026, 11:54",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "markets",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
+      "eventKey": "ndx-chip-premarket-pressure-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 72,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T10:54:00.000Z"
+    },
+    {
+      "title": "Fed | CME FedWatch: pravděpodobnost zvýšení sazeb o 50 bb v prosinci 11,6 % vs. 4,7 % předchozí den. US10Y v asijské seanci 5,0764 %; DXY 104,74.",
+      "publishedAtPrague": "02. 12. 2026, 03:34",
+      "time": "02. 12. 2026, 03:34",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
+      "eventKey": "fed-repricing-us10y-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 84,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T02:34:00.000Z"
+    },
+    {
+      "title": "AI financování | Analýza Reuters/LSEG (110 dluhopisů): za 3 měsíce medián spreadů projektů datacenter +118 bb, cloudových firem +18 bb, čipových firem +30 bb. CRWV +557 bb; výnos cca 17,5 %. AI dluhové emise 2026 přes 500 mld. USD, hyperscaleři 279 mld. USD.",
+      "time": "02. 12. 2026, 06:03",
+      "publishedAtPrague": "02. 12. 2026, 06:03",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_financing",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/",
+      "eventKey": "ai-debt-spread-lseg-analysis-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 79,
+      "sourceLinks": [
+        {
+          "label": "Reuters / LSEG",
+          "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T05:03:00.000Z"
+    },
+    {
+      "title": "TSLA | Nasazení autonomních Cybercab v Miami oznámeno na 10. 12.; třetí město po předchozím rozšíření do Dallasu.",
+      "time": "02. 12. 2026, 20:19",
+      "publishedAtPrague": "02. 12. 2026, 20:19",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "company",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews",
+      "eventKey": "tsla-cybercab-miami-launch-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 53,
+      "sourceLinks": [
+        {
+          "label": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T19:19:00.000Z"
+    },
+    {
+      "title": "GOOGL | Discovery Loop získala v seed kole 1,2 mld. USD; mezi investory Alphabet. Výše jeho podílu nezveřejněna.",
+      "time": "02. 12. 2026, 19:08",
+      "publishedAtPrague": "02. 12. 2026, 19:08",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_investment",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+      "eventKey": "alphabet-discovery-loop-seed-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 55,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T18:08:00.000Z"
+    },
+    {
+      "title": "AVGO, OpenAI | Podle The Information probíhají jednání se SB Energy o nasazení vlastních čipů Jalapeno (inference) o příkonu cca 300 MW. Financování projektu se projednává; dohoda není potvrzena.",
+      "time": "02. 12. 2026, 02:09",
+      "publishedAtPrague": "02. 12. 2026, 02:09",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_infrastructure",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/",
+      "eventKey": "openai-sb-energy-jalapeno-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T01:09:00.000Z"
+    },
+    {
+      "title": "USA | Sněmovna schválila BAAJA 249:176; návrh urychluje povolování energetických projektů a datacenter. Bílý dům avizoval podpis 3. 12.",
+      "publishedAtPrague": "01. 12. 2026, 23:59",
+      "time": "01. 12. 2026, 23:59",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
+      "eventKey": "us-energy-permitting-bill-house-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 80,
+      "sourceLinks": [
+        {
+          "label": "US House",
+          "url": "https://clerk.house.gov/Votes/2026332"
+        },
+        {
+          "label": "The Verge",
+          "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/trump-sign-energy-permitting-bill-thursday-white-house-official-says-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-01T22:59:00.000Z"
+    },
+    {
+      "title": "AAPL | Nejvyšší soud UK zrušil rozhodnutí o licenční platbě Optis 502 mil. USD plus úroky; věc se vrací k novému určení FRAND sazby.",
+      "time": "02. 12. 2026, 11:09",
+      "publishedAtPrague": "02. 12. 2026, 11:09",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "legal",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/",
+      "eventKey": "aapl-optis-uk-supreme-court-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 59,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T10:09:00.000Z"
+    },
+    {
+      "title": "GOOGL | Šéf AI infrastruktury očekává další distribuční partnerství pro TPU po dohodách s Oracle a Crux AI. Prioritou je zkrácení dodacích lhůt energetických kapacit.",
+      "time": "02. 12. 2026, 01:46",
+      "publishedAtPrague": "02. 12. 2026, 01:46",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_infrastructure",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/",
+      "eventKey": "google-tpu-infrastructure-reuters-next-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 67,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T00:46:00.000Z"
+    }
+  ],
+  "leaders": [
+    {
+      "ticker": "NVDA",
+      "changePercent": -3,
+      "impact": "Závěr 02. 12.",
+      "sourceUrl": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+    },
+    {
+      "ticker": "AVGO",
+      "changePercent": -0.44,
+      "impact": "Závěr 02. 12.",
+      "sourceUrl": "https://www.marketwatch.com/data-news/qualcomm-inc-stock-outperforms-competitors-despite-losses-on-the-day-3963d4ba-a5e40b84c9e3"
+    }
+  ],
+  "macro": "US10Y | 1. 12.: 5,06 % | 30. 11.: 4,93 % | +13 bb",
+  "regulation": null,
+  "technical": {
+    "support": null,
+    "resistance": null
+  },
+  "forecast": {
+    "athReturnPercent": 16,
+    "athReason": "Odhad beze změny: NDX −5,08 % pod MA50 (2. 12.), VXN 27,26 (1. 12.).",
+    "downside": "−5,5 až −9,6 %",
+    "downsideReason": "Modelový 25. percentil koncové ceny; VXN 27,26 (2026-12-01). Referenční NDX modelu 2026-11-20.",
+    "downsideModel": {
+      "id": "ndx-evidence-volatility-v1",
+      "dataFile": "data/risk-model.json",
+      "vxnAsOf": "2026-12-01",
+      "cashNdxReferenceAsOf": "2026-11-20",
+      "modelQuantile": 0.25,
+      "month1Pct": 5.5,
+      "month3Pct": 9.6,
+      "warning": "Modelová 25% hladina koncové ceny při nulovém očekávaném jednoduchém výnosu a konstantní opční volatilitě; nikoli empiricky kalibrovaná pravděpodobnost ani záruka."
+    }
+  },
+  "catalyst": {
+    "event": "NVDA | veřejné slyšení Senátu k exportním kontrolám AI čipů",
+    "timePrague": "03. 12. 2026 16:00 CET"
+  },
+  "archive": [
+    {
+      "time": "02. 12. 2026 23:04 CET",
+      "summary": "NDX 27 367,56 b. (−0,57 %; závěr 2. 12.). Snowflake rozšiřuje závazek vůči Microsoft Azure; Amazon Leo investuje téměř 2 mld. USD do satelitní výroby a výzkumu.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – Snowflake / Microsoft",
+          "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/"
+        },
+        {
+          "label": "Reuters – Amazon",
+          "url": "https://www.reuters.com/business/media-telecom/amazon-leo-invest-nearly-2-billion-washington-expand-satellite-production-2026-12-02/"
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "time": "2026-11-09",
+      "ndx": 27907.63
+    },
+    {
+      "time": "2026-11-10",
+      "ndx": 27740.8
+    },
+    {
+      "time": "2026-11-11",
+      "ndx": 28374.25
+    },
+    {
+      "time": "2026-11-12",
+      "ndx": 28289.19
+    },
+    {
+      "time": "2026-11-13",
+      "ndx": 27943.74
+    },
+    {
+      "time": "2026-11-16",
+      "ndx": 27197.15
+    },
+    {
+      "time": "2026-11-17 19:38:16 CET (intradenní cash)",
+      "ndx": 26906.6
+    },
+    {
+      "time": "2026-11-17 20:47:50 CET (intradenní cash)",
+      "ndx": 26853.25
+    },
+    {
+      "time": "2026-11-17 21:34:55 CET (intradenní cash)",
+      "ndx": 26904.41
+    },
+    {
+      "time": "2026-11-17",
+      "ndx": 27001.78
+    },
+    {
+      "time": "18. 11. 2026 13:59 CET",
+      "ndx": 27001.78
+    },
+    {
+      "time": "18. 11. 2026 14:58 CET",
+      "ndx": 27001.78
+    },
+    {
+      "time": "18. 11. 2026 16:03 CET",
+      "ndx": 27202.77
+    },
+    {
+      "time": "18. 11. 2026 17:00 CET",
+      "ndx": 27066.61
+    },
+    {
+      "time": "18. 11. 2026 18:01 CET",
+      "ndx": 26975.21
+    },
+    {
+      "time": "18. 11. 2026 19:06 CET",
+      "ndx": 27091.23
+    },
+    {
+      "time": "18. 11. 2026 20:08 CET",
+      "ndx": 27199.9
+    },
+    {
+      "time": "18. 11. 2026 21:04 CET",
+      "ndx": 27077.01
+    },
+    {
+      "time": "18. 11. 2026 22:04 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "18. 11. 2026 23:03 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 00:05 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 00:58 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 01:59 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 02:57 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 03:57 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 04:59 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 06:03 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 07:04 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 08:12 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 09:06 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 10:05 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "2026-11-18",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 12:04 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 13:03 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 13:59 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 15:00 CET",
+      "ndx": 27116.26
+    },
+    {
+      "time": "19. 11. 2026 16:08 CET",
+      "ndx": 27602.51
+    },
+    {
+      "time": "19. 11. 2026 17:09 CET",
+      "ndx": 27216.23
+    },
+    {
+      "time": "19. 11. 2026 18:08 CET",
+      "ndx": 26706.23
+    },
+    {
+      "time": "19. 11. 2026 19:08 CET",
+      "ndx": 26811.53
+    },
+    {
+      "time": "19. 11. 2026 19:57 CET",
+      "ndx": 26776.88
+    },
+    {
+      "time": "19. 11. 2026 21:01 CET",
+      "ndx": 26727.91
+    },
+    {
+      "time": "19. 11. 2026 22:05 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "19. 11. 2026 23:05 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 00:02 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 00:58 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 02:04 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 03:03 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 03:59 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 05:04 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 06:02 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 07:07 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 08:05 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 08:56 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 09:58 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 11:01 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 12:03 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 13:00 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 13:56 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 15:06 CET",
+      "ndx": 26517.05
+    },
+    {
+      "time": "20. 11. 2026 16:00 CET",
+      "ndx": 26097.43
+    },
+    {
+      "time": "20. 11. 2026 17:05 CET",
+      "ndx": 25754.24
+    },
+    {
+      "time": "20. 11. 2026 17:08 CET",
+      "ndx": 25754.24
+    },
+    {
+      "time": "20. 11. 2026 18:05 CET",
+      "ndx": 25575.35
+    },
+    {
+      "time": "20. 11. 2026 19:00 CET",
+      "ndx": 25476.04
+    },
+    {
+      "time": "20. 11. 2026 20:01 CET",
+      "ndx": 25497.38
+    },
+    {
+      "time": "20. 11. 2026 21:01 CET",
+      "ndx": 25244.99
+    },
+    {
+      "time": "20. 11. 2026 22:05 CET",
+      "ndx": 24952.84
+    },
+    {
+      "time": "20. 11. 2026 23:03 CET",
+      "ndx": 25028.98
+    },
+    {
+      "time": "21. 11. 2026 00:01 CET",
+      "ndx": 25028.98
+    },
+    {
+      "time": "21. 11. 2026 00:57 CET",
+      "ndx": 25028.98
+    },
+    {
+      "time": "21. 11. 2026 01:57 CET",
+      "ndx": 25028.98
+    },
+    {
+      "time": "21. 11. 2026 02:58 CET",
+      "ndx": 25028.98
+    },
+    {
+      "time": "21. 11. 2026 06:02 CET",
+      "ndx": 25028.98
+    },
+    {
+      "time": "21. 11. 2026 06:57 CET",
+      "ndx": 25028.98
+    },
+    {
+      "time": "21. 11. 2026 08:00 CET",
+      "ndx": 25028.98
+    },
+    {
+      "time": "21. 11. 2026 09:03 CET",
+      "ndx": 25028.98
+    },
+    {
+      "time": "21. 11. 2026 09:45 CET",
+      "ndx": 25028.98
+    },
+    {
+      "time": "23. 11. 2026 16:04 CET",
+      "ndx": 26513.99
+    },
+    {
+      "time": "23. 11. 2026 16:58 CET",
+      "ndx": 26808.96
+    },
+    {
+      "time": "23. 11. 2026 18:02 CET",
+      "ndx": 26706.53
+    },
+    {
+      "time": "23. 11. 2026 19:07 CET",
+      "ndx": 26636.52
+    },
+    {
+      "time": "23. 11. 2026 20:08 CET",
+      "ndx": 26697.31
+    },
+    {
+      "time": "23. 11. 2026 20:55 CET",
+      "ndx": 26648.22
+    },
+    {
+      "time": "23. 11. 2026 23:02 CET",
+      "ndx": 26746.1
+    },
+    {
+      "time": "24. 11. 2026 16:00 CET",
+      "ndx": 26217.91
+    },
+    {
+      "time": "24. 11. 2026 17:00 CET",
+      "ndx": 26039.78
+    },
+    {
+      "time": "24. 11. 2026 18:00 CET",
+      "ndx": 26077.3
+    },
+    {
+      "time": "24. 11. 2026 19:00 CET",
+      "ndx": 26225.48
+    },
+    {
+      "time": "24. 11. 2026 20:00 CET",
+      "ndx": 26279.31
+    },
+    {
+      "time": "24. 11. 2026 21:01 CET",
+      "ndx": 26173.65
+    },
+    {
+      "time": "24. 11. 2026 22:00 CET",
+      "ndx": 26106.86
+    },
+    {
+      "time": "24. 11. 2026 23:01 CET",
+      "ndx": 26214.17
+    },
+    {
+      "time": "25. 11. 2026 16:00 CET",
+      "ndx": 25051.54
+    },
+    {
+      "time": "25. 11. 2026 17:04 CET",
+      "ndx": 25091.46
+    },
+    {
+      "time": "25. 11. 2026 18:01 CET",
+      "ndx": 25066.11
+    },
+    {
+      "time": "25. 11. 2026 18:57 CET",
+      "ndx": 25616.23
+    },
+    {
+      "time": "25. 11. 2026 19:56 CET",
+      "ndx": 25851.83
+    },
+    {
+      "time": "25. 11. 2026 21:03 CET",
+      "ndx": 26010.82
+    },
+    {
+      "time": "2026-11-25",
+      "ndx": 26046.9
+    },
+    {
+      "time": "27. 11. 2026 17:02 CET",
+      "ndx": 26508.74
+    },
+    {
+      "time": "27. 11. 2026 17:28 CET",
+      "ndx": 26497.73
+    },
+    {
+      "time": "27. 11. 2026 18:37 CET",
+      "ndx": 26576.11
+    },
+    {
+      "time": "27. 11. 2026 19:00 CET",
+      "ndx": 26726.39
+    },
+    {
+      "time": "30. 11. 2026 16:59 CET",
+      "ndx": 26922.38
+    },
+    {
+      "time": "30. 11. 2026 18:04 CET",
+      "ndx": 26988.77
+    },
+    {
+      "time": "30. 11. 2026 19:02 CET",
+      "ndx": 27066.89
+    },
+    {
+      "time": "30. 11. 2026 20:02 CET",
+      "ndx": 27105.22
+    },
+    {
+      "time": "30. 11. 2026 20:58 CET",
+      "ndx": 27089.12
+    },
+    {
+      "time": "30. 11. 2026 22:00 CET",
+      "ndx": 27059.18
+    },
+    {
+      "time": "30. 11. 2026 22:03 CET",
+      "ndx": 27065.43
+    },
+    {
+      "time": "2026-11-30",
+      "ndx": 27065.43
+    },
+    {
+      "time": "01. 12. 2026 07:01 CET",
+      "ndx": 27065.43
+    },
+    {
+      "time": "01. 12. 2026 09:03 CET",
+      "ndx": 27065.43
+    },
+    {
+      "time": "01. 12. 2026 12:02 CET",
+      "ndx": 27065.43
+    },
+    {
+      "time": "01. 12. 2026 16:04 CET",
+      "ndx": 27385.41
+    },
+    {
+      "time": "01. 12. 2026 17:03 CET",
+      "ndx": 27407.31
+    },
+    {
+      "time": "01. 12. 2026 17:38 CET",
+      "ndx": 27358.04
+    },
+    {
+      "time": "01. 12. 2026 19:03 CET",
+      "ndx": 27441.16
+    },
+    {
+      "time": "01. 12. 2026 19:58 CET",
+      "ndx": 27444.48
+    },
+    {
+      "time": "01. 12. 2026 21:00 CET",
+      "ndx": 27517.34
+    },
+    {
+      "time": "01. 12. 2026 22:04 CET",
+      "ndx": 27514.92
+    },
+    {
+      "time": "01. 12. 2026 22:08 CET",
+      "ndx": 27523.77
+    },
+    {
+      "time": "02. 12. 2026 17:57 CET",
+      "ndx": 27309.37
+    },
+    {
+      "time": "02. 12. 2026 19:02 CET",
+      "ndx": 27451.78
+    },
+    {
+      "time": "02. 12. 2026 20:02 CET",
+      "ndx": 27444.51
+    },
+    {
+      "time": "02. 12. 2026 22:00 CET",
+      "ndx": 27454.54
+    }
+  ],
+  "sources": [
+    {
+      "name": "ADP kalendář",
+      "url": "https://www.investing.com/news/stock-market-news/adp-jobs-report-and-oil-inventories-headline-wednesdays-economic-slate-93CH-5059410"
+    },
+    {
+      "name": "Reuters AAPL",
+      "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/"
+    },
+    {
+      "name": "Reuters premarket",
+      "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+    },
+    {
+      "name": "Reuters – asijská seance",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/"
+    },
+    {
+      "name": "Reuters / LSEG – AI financování",
+      "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
+    },
+    {
+      "name": "Reuters – čínské rozpočty NVDA",
+      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
+    },
+    {
+      "name": "Reuters BlackRock",
+      "url": "https://www.reuters.com/business/blackrock-investment-institute-upgrades-us-stocks-2027-2026-12-01/"
+    },
+    {
+      "name": "Reuters Google",
+      "url": "https://www.reuters.com/business/media-telecom/google-seeks-shorter-lead-times-infrastructure-buildout-2026-12-01/"
+    },
+    {
+      "name": "Reuters AWS",
+      "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
+    },
+    {
+      "name": "Reuters premarket",
+      "url": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/"
+    },
+    {
+      "name": "Reuters AMZN",
+      "url": "https://www.reuters.com/legal/transactional/amazon-aims-raise-13-billion-through-convertible-bonds-sale-2026-12-01/"
+    },
+    {
+      "name": "Reuters – Fed a AI",
+      "url": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-12-01/"
+    },
+    {
+      "name": "Reuters – AWS Project C2",
+      "url": "https://www.reuters.com/technology/amazons-aws-unveils-new-software-bugfinder-annual-conference-2026-12-01/"
+    },
+    {
+      "name": "YCharts – NDX závěry",
+      "url": "https://ycharts.com/indices/%5ENDX/level"
+    },
+    {
+      "name": "Yahoo Finance — NDX historie",
+      "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+    },
+    {
+      "name": "Investing – NDX 52-week maximum",
+      "url": "https://ph.investing.com/indices/nq-100-historical-data"
+    },
+    {
+      "name": "Reuters – 16. 11. trhy",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-trading-day-graphic-2026-11-16/"
+    },
+    {
+      "name": "NVIDIA IR — CEO transition",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/default.aspx"
+    },
+    {
+      "name": "NVIDIA IR — termín výsledků",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/"
+    },
+    {
+      "name": "BIS — pravidlo pro vzdálený přístup k čipům",
+      "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology"
+    },
+    {
+      "name": "U.S. Treasury — denní výnosová křivka",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=2026&type=daily_treasury_yield_curve"
+    },
+    {
+      "name": "MarketWatch – AVGO/NVDA",
+      "url": "https://www.marketwatch.com/data-news/broadcom-inc-stock-outperforms-competitors-despite-losses-on-the-day-e7942b9c-b77e52d0b8e1"
+    },
+    {
+      "name": "Reuters — americký trh 16. 11. 2026",
+      "url": "https://www.reuters.com/business/sp-500-nasdaq-futures-slide-nvidia-earnings-anthropic-debut-loom-2026-11-16/"
+    },
+    {
+      "name": "Reuters — Asie, technologické akcie 17. 11., 02:22 CET",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-17/"
+    },
+    {
+      "name": "Nasdaq – oficiální přehled NDX 16. 11.",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/ndx"
+    },
+    {
+      "name": "StockAnalysis – AVGO 16. 11. 2026",
+      "url": "https://stockanalysis.com/stocks/avgo/history/"
+    },
+    {
+      "name": "Nasdaq oficiální historie NDX",
+      "url": "https://indexes.nasdaq.com/index/History/NDX"
+    },
+    {
+      "name": "Reuters 17.11. Megaspeed 06:18 CET",
+      "url": "https://www.reuters.com/world/asia-pacific/us-releases-details-of-megaspeed-probe-says-investigation-began-2024-2026-11-17/"
+    },
+    {
+      "name": "Reuters ranní trhy 17.11. 06:33 CET",
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-11-17/"
+    },
+    {
+      "name": "Commerce/DOJ – Megaspeed prohlášení 16.11.",
+      "url": "https://www.publicnow.com/view/4AEF65F0E8E3B91F7483D7FF3A82E9A6A3AF0A65"
+    },
+    {
+      "name": "Census – listopadový kalendář vydání",
+      "url": "https://www.census.gov/economic-indicators/calendar-listview.html"
+    },
+    {
+      "name": "Census — release schedule",
+      "url": "https://www.census.gov/retail/release_schedule.html"
+    },
+    {
+      "name": "Nasdaq — oficiální cash NDX",
+      "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+    },
+    {
+      "name": "StockAnalysis — NVIDIA 16. 11. 2026",
+      "url": "https://stockanalysis.com/stocks/nvda/"
+    },
+    {
+      "name": "StockAnalysis — Broadcom 16. 11. 2026",
+      "url": "https://stockanalysis.com/stocks/avgo/"
+    },
+    {
+      "name": "Reuters 17.11. evropské akcie 09:18 CET",
+      "url": "https://www.reuters.com/markets/europe/european-shares-ease-tech-stocks-deutsche-bank-slide-2026-11-17/"
+    },
+    {
+      "name": "Reuters 17.11. datacentra JV Asie 05:34 CET",
+      "url": "https://www.reuters.com/world/asia-pacific/us-ai-chip-curbs-threaten-southeast-asia-data-centre-boom-shares-tumble-2026-11-17/"
+    },
+    {
+      "name": "U.S. Treasury 10Y 16.11.",
+      "url": "https://home.treasury.gov/"
+    },
+    {
+      "name": "NVIDIA newsroom 17.11. výsledky",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873"
+    },
+    {
+      "name": "NVIDIA Newsroom — nový výbor 17. 11. 2026",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee"
+    },
+    {
+      "name": "GlobeNewswire — původní čas NVIDIA 05:00 ET 17. 11. 2026",
+      "url": "https://www.globenewswire.com/de/news-release/2026/11/17/3404362/0/en/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee.html"
+    },
+    {
+      "name": "Reuters — NVIDIA výbor 17. 11. 11:22 CET",
+      "url": "https://www.reuters.com/business/nvidia-board-forms-committee-national-security-export-control-oversight-2026-11-17/"
+    },
+    {
+      "name": "Reuters 17.11. BofA průzkum 12:29 CET",
+      "url": "https://www.reuters.com/business/global-markets-bofa-survey-2026-11-17/"
+    },
+    {
+      "name": "Reuters 17.11. financování AI 12:12 CET",
+      "url": "https://www.reuters.com/business/nvidia-turmoil-marks-end-easy-money-ai-trade-2026-11-17/"
+    },
+    {
+      "name": "Reuters 17.11. polovodiče 12:06 CET",
+      "url": "https://www.reuters.com/business/shaky-semiconductor-trade-faces-big-week-investors-look-bottom-2026-11-17/"
+    },
+    {
+      "name": "Reuters – Musalem, Fed 17.11.2026 13:32 CET",
+      "url": "https://www.reuters.com/business/feds-musalem-us-likely-needs-several-rate-hikes-by-spring-control-inflation-2026-11-17/"
+    },
+    {
+      "name": "Reuters – NQ E-mini futures 17.11.2026, 13:09 CET",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ahead-nvidia-results-fed-speakers-focus-2026-11-17/"
+    },
+    {
+      "name": "Census Bureau — maloobchodní tržby říjen 2026, 14:30 CET",
+      "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+    },
+    {
+      "name": "Reuters — maloobchodní tržby USA 17. 11. 2026",
+      "url": "https://www.reuters.com/world/us/us-retail-sales-increase-moderately-october-2026-11-17/"
+    },
+    {
+      "name": "MarketWatch — výnosy po maloobchodních tržbách",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-nvidia-q3-financial-results-retail-sales-import-prices/card/treasury-yields-climb-after-retail-sales-data-while-stocks-dip-K4d3TauOt7c7XIf4UUD3"
+    },
+    {
+      "name": "Google Finance – NDX intradenní cash 17.11. 15:58:06 CET",
+      "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
+    },
+    {
+      "name": "Google Finance – NVDA 17.11. 15:48:56 CET",
+      "url": "https://www.google.com/finance/quote/NVDA:NASDAQ"
+    },
+    {
+      "name": "Google Finance – AVGO 17.11. 15:51:23 CET",
+      "url": "https://www.google.com/finance/quote/AVGO:NASDAQ"
+    },
+    {
+      "name": "BLS – dovozní ceny, zveřejnění 17.11. 14:30 CET",
+      "url": "https://www.bls.gov/news.release/archives/ximpim_11172026.htm"
+    },
+    {
+      "name": "MOFCOM – reakce na export AI čipů 17.11. 13:20 CET",
+      "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_3a69f2058b724dd39cd8ecddcaa4ab87.html"
+    },
+    {
+      "name": "Reuters – čínská reakce 17.11. 15:44 CET",
+      "url": "https://www.reuters.com/world/china/china-says-it-will-take-countermeasures-if-us-imposes-new-chip-curbs-2026-11-17/"
+    },
+    {
+      "name": "Google Finance – cash Nasdaq-100, snímek 17. 11. 2026 16:38:42 CET",
+      "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ?hl=en"
+    },
+    {
+      "name": "Federal Reserve Board – G.17, 17. 11. 2026",
+      "url": "https://www.federalreserve.gov/releases/g17/20261117/default.htm"
+    },
+    {
+      "name": "Google Finance – NDX cash 17.11.2026 17:57:27 CET",
+      "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ?hl=de"
+    },
+    {
+      "name": "Google Finance – NVIDIA 17.11.2026 17:50 CET",
+      "url": "https://www.google.com/finance/quote/NVDA:NASDAQ?hl=en"
+    },
+    {
+      "name": "Google Finance – Broadcom 17.11.2026 18:00 CET",
+      "url": "https://www.google.com/finance/quote/AVGO:NASDAQ?hl=en"
+    },
+    {
+      "name": "Reuters – opční riziko NVIDIA 17.11. 12:06 CET",
+      "url": "https://www.reuters.com/business/nvidia-shares-set-335-billion-swing-after-earnings-options-show-2026-11-17/"
+    },
+    {
+      "name": "Google Finance – cash NDX, snímek 18:43:13 CET",
+      "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ?hl=ja"
+    },
+    {
+      "name": "Sněmovna reprezentantů USA – výslechy Huang/Teter 17. 11.",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress"
+    },
+    {
+      "name": "Reuters – Kongres a Huang, původní článek 17. 11. 16:22 CET",
+      "url": "https://www.reuters.com/world/former-nvidia-ceo-huang-appear-before-us-congressional-committees-december-2026-11-17/"
+    },
+    {
+      "name": "Google Finance – cash NDX, 17. 11. 2026 19:38:16 CET",
+      "url": "https://www.google.com/finance/beta/quote/NDX:INDEXNASDAQ"
+    },
+    {
+      "name": "Investing – US10Y 17. 11. 2026",
+      "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
+    },
+    {
+      "name": "Google Finance – cash NDX 17.11.2026 20:47:50 CET",
+      "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ?hl=en"
+    },
+    {
+      "name": "Google Finance – SOX 17.11.2026 20:59:37 CET",
+      "url": "https://www.google.com/finance/quote/SOX:INDEXNASDAQ?hl=en"
+    },
+    {
+      "name": "Google Finance – NVIDIA 17.11.2026 21:00:28 CET",
+      "url": "https://www.google.com/finance/quote/NVDA:NASDAQ?hl=en"
+    },
+    {
+      "name": "Google Finance – Broadcom 17.11.2026 20:57:38 CET",
+      "url": "https://www.google.com/finance/quote/AVGO:NASDAQ?hl=en"
+    },
+    {
+      "name": "Reuters – Wall Street 17.11.2026",
+      "url": "https://www.reuters.com/business/us-stock-futures-slip-ahead-nvidia-results-fed-speakers-focus-2026-11-17/"
+    },
+    {
+      "name": "Google Finance – cash NDX 17. 11. 2026 21:34:55 CET",
+      "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ?hl=en"
+    },
+    {
+      "name": "Google Finance – NVDA 17. 11. 2026 21:27:55 CET",
+      "url": "https://www.google.com/finance/quote/NVDA:NASDAQ?hl=en"
+    },
+    {
+      "name": "Google Finance – AVGO 17. 11. 2026 21:31:57 CET",
+      "url": "https://www.google.com/finance/quote/AVGO:NASDAQ?hl=en"
+    },
+    {
+      "name": "Google Finance – SOX 17. 11. 2026 21:49:43 CET",
+      "url": "https://www.google.com/finance/quote/SOX:INDEXNASDAQ?hl=cs"
+    },
+    {
+      "name": "Reuters – Fed Williams 17. 11. 2026 21:08 CET",
+      "url": "https://www.reuters.com/business/feds-williams-still-favors-tighter-monetary-policy-says-now-is-not-time-dramatic-2026-11-17/"
+    },
+    {
+      "name": "Nasdaq oficiální cash NDX závěr 17.11.",
+      "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+    },
+    {
+      "name": "NVIDIA Newsroom Q3 FY27 – originální výsledky 17.11.",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+    },
+    {
+      "name": "Reuters 17.11. 22:24 CET – výsledky NVIDIA",
+      "url": "https://www.reuters.com/business/nvidia-forecasts-quarterly-revenue-above-estimates-first-report-since-huangs-2026-11-17/"
+    },
+    {
+      "name": "Google Finance – NDX závěr a NVDA/AVGO",
+      "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
+    },
+    {
+      "name": "NVIDIA IR — Q3 FY2027",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+    },
+    {
+      "name": "Reuters – NVIDIA představenstvo 23:12 CET",
+      "url": "https://www.reuters.com/legal/transactional/nvidia-board-says-it-does-not-intend-reinstate-jensen-huang-ceo-2026-11-17/"
+    },
+    {
+      "name": "Reuters – Microsoft AI modely 19:16 CET",
+      "url": "https://www.reuters.com/legal/litigation/microsoft-unveils-ai-models-coding-cybersecurity-it-takes-anthropic-openai-2026-11-17/"
+    },
+    {
+      "name": "Nasdaq NDX – závěrečná hodnota 17.11.",
+      "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+    },
+    {
+      "name": "Reuters – FCC návrh omezení dovozu čínských transceiverů 17. 11. 12:02 CET",
+      "url": "https://www.reuters.com/world/trumps-china-data-center-curb-advances-despite-amazon-google-meta-lobbying-2026-11-17/"
+    },
+    {
+      "name": "NVIDIA IR Q3 FY2027",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+    },
+    {
+      "name": "Reuters Asia 18. 11.",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-11-18/"
+    },
+    {
+      "name": "Reuters – Nvidia neoclouds",
+      "url": "https://www.reuters.com/business/business-usual-nvidias-kress-passes-first-test-board-slams-door-huang-2026-11-18/"
+    },
+    {
+      "name": "Google Finance – NQZ26 08:39 CET",
+      "url": "https://www.google.com/finance/quote/NQZ26:CME_EMINIS"
+    },
+    {
+      "name": "CompaniesMarketCap – MSFT",
+      "url": "https://companiesmarketcap.com/microsoft/marketcap/"
+    },
+    {
+      "name": "CompaniesMarketCap – NVDA",
+      "url": "https://companiesmarketcap.com/nvidia/marketcap/"
+    },
+    {
+      "name": "Reuters – evropské technologie",
+      "url": "https://www.reuters.com/markets/europe/european-shares-muted-tech-offsets-mining-weakness-2026-11-18/"
+    },
+    {
+      "name": "Reuters – NVIDIA / Čína 18. 11. 2026",
+      "url": "https://www.reuters.com/world/china/nvidia-stops-shipping-us-approved-ai-chips-china-2026-11-18/"
+    },
+    {
+      "name": "Reuters – NVDA premarket",
+      "url": "https://www.reuters.com/business/nasdaq-futures-jump-nvidia-forecast-lifts-ai-trade-ahead-anthropic-pricing-2026-11-18/"
+    },
+    {
+      "name": "Trading Economics US10Y",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "name": "Reuters – zveřejňování použití čínských AI modelů",
+      "url": "https://www.reuters.com/world/china/trump-administration-weighs-forcing-us-firms-disclose-chinese-ai-use-2026-11-18/"
+    },
+    {
+      "name": "MarketWatch NDX",
+      "url": "https://www.marketwatch.com/investing/index/ndx"
+    },
+    {
+      "name": "MarketWatch US10Y",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-s-p-500-nasdaq-dow-nvidia-q3-results-anthropic-expected-price-ipo/card/treasury-yields-rise-on-hawkish-fedspeak-8zFBY2FHX9HUNbSXs3ah"
+    },
+    {
+      "name": "Reuters Waller",
+      "url": "https://www.reuters.com/markets/us/waller-says-cnbc-fed-needs-get-more-aggressive-inflation-response-2026-11-18/"
+    },
+    {
+      "name": "Investing.com US10Y",
+      "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield"
+    },
+    {
+      "name": "Reuters / NVDA market",
+      "url": "https://www.reuters.com/business/ai-stocks-rally-nvidia-outlook-calms-demand-fears-2026-11-18/"
+    },
+    {
+      "name": "Federal Reserve — Minutes 27.–28. 10. 2026",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm"
+    },
+    {
+      "name": "Google Finance TNX",
+      "url": "https://www.google.com/finance/quote/TNX:INDEXCBOE?hl=en"
+    },
+    {
+      "name": "US jobless claims calendar",
+      "url": "https://www.financecalendar.com/event/us-initial-jobless-claims-november-19-2026/"
+    },
+    {
+      "name": "Reuters Anthropic",
+      "url": "https://www.reuters.com/legal/transactional/anthropic-prices-blockbuster-ipo-83-share-source-says-2026-11-18/"
+    },
+    {
+      "name": "Investing US10Y",
+      "url": "https://ph.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
+    },
+    {
+      "name": "Reuters PANW",
+      "url": "https://www.reuters.com/technology/palo-alto-buy-ai-startup-applied-compute-45-billion-2026-11-18/"
+    },
+    {
+      "name": "Palo Alto IR",
+      "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-reports-fiscal-first-quarter-2027-financial"
+    },
+    {
+      "name": "Barron's PANW EPS",
+      "url": "https://www.barrons.com/articles/palo-alto-networks-earnings-stock-price-6d97b172"
+    },
+    {
+      "name": "Reuters MSFT ByteDance",
+      "url": "https://www.reuters.com/world/china/us-house-panel-seeks-microsoft-briefing-reported-ai-deal-talks-with-chinas-2026-11-18/"
+    },
+    {
+      "name": "US10Y Kinzan 18. 11. 20:20 CET",
+      "url": "https://kinzan.io/markets/rates/us-10-year-yield/"
+    },
+    {
+      "name": "Reuters Anthropic IPO",
+      "url": "https://www.reuters.com/business/anthropic-clinches-biggest-ever-ipo-with-81-billion-offering-2026-11-18/"
+    },
+    {
+      "name": "Reuters GLOBAL MARKETS (Metrobank)",
+      "url": "https://wealthinsights.metrobank.com.ph/news/global-markets-stocks-slip-with-eyes-on-anthropic-and-nvidia-oil-prices-slide"
+    },
+    {
+      "name": "Reuters / Fed",
+      "url": "https://www.reuters.com/legal/transactional/fed-policymakers-concerned-about-financial-system-risks-minutes-show-2026-11-18/"
+    },
+    {
+      "name": "US10Y close",
+      "url": "https://portfolio-terminal.com/markets/10-year-treasury-yield"
+    },
+    {
+      "name": "Reuters Asia",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-11-19/"
+    },
+    {
+      "name": "Reuters Tchaj-wan",
+      "url": "https://www.reuters.com/markets/europe/global-markets-taiwan-update-1-2026-11-19/"
+    },
+    {
+      "name": "Reuters Korea",
+      "url": "https://www.reuters.com/world/south-korea-becomes-fourth-country-globally-hit-1-trillion-exports-ai-chip-boom-2026-11-19/"
+    },
+    {
+      "name": "Reuters Delta Electronics",
+      "url": "https://www.reuters.com/world/asia-pacific/taiwans-delta-electronics-looks-triple-india-revenue-4-5-years-ai-boom-2026-11-19/"
+    },
+    {
+      "name": "Reuters – USA premarket 19. 11.",
+      "url": "https://www.reuters.com/business/nasdaq-futures-jump-anthropics-record-ipo-pricing-fuels-hopes-strong-debut-2026-11-19/"
+    },
+    {
+      "name": "Reuters Anthropic debut",
+      "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/"
+    },
+    {
+      "name": "Reuters PANW premarket 19. 11.",
+      "url": "https://www.reuters.com/legal/litigation/palo-altos-raised-sales-forecast-powers-cybersecurity-stock-rally-2026-11-19/"
+    },
+    {
+      "name": "The Next Web Intel 18A-P 19. 11.",
+      "url": "https://thenextweb.com/news/intel-ceo-lip-bu-tan-says-intel-has-signed-its-first-outside-18a-customer"
+    },
+    {
+      "name": "Investing US10Y 19. 11.",
+      "url": "https://ng.investing.com/rates-bonds/u.s.-10-year-bond-yield-historical-data"
+    },
+    {
+      "name": "Reuters ICSA 19. 11.",
+      "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-increase-slightly-2026-11-19/"
+    },
+    {
+      "name": "Investing – NDX cash 19. 11.",
+      "url": "https://www.investing.com/indices/nq-100"
+    },
+    {
+      "name": "Investing – NVDA cash 19. 11.",
+      "url": "https://www.investing.com/equities/nvidia-corp"
+    },
+    {
+      "name": "Investing – AVGO cash 19. 11.",
+      "url": "https://www.investing.com/equities/avago-technologies"
+    },
+    {
+      "name": "US DOL ICSA 19. 11.",
+      "url": "https://www.dol.gov/ui/data.pdf"
+    },
+    {
+      "name": "Fed kalendář 19. 11.",
+      "url": "https://www.federalreserve.gov/newsevents/2026-november.htm"
+    },
+    {
+      "name": "Fed – Jefferson 19. 11.",
+      "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm"
+    },
+    {
+      "name": "Reuters – Jefferson 19. 11.",
+      "url": "https://www.reuters.com/business/feds-jefferson-says-ai-boosting-inflation-productivity-impact-possible-in-future-2026-11-19/"
+    },
+    {
+      "name": "Nasdaq – NDX členství a ceny 19. 11.",
+      "url": "https://api.nasdaq.com/api/quote/list-type/nasdaq100"
+    },
+    {
+      "name": "Google Finance – SOX 18:54 CET",
+      "url": "https://www.google.com/finance/quote/SOX:INDEXNASDAQ"
+    },
+    {
+      "name": "AP – široký výprodej 19.11.",
+      "url": "https://apnews.com/article/stocks-markets-ai-us-anthropic-206c84045137824feabe052a29ff6140"
+    },
+    {
+      "name": "Google Finance NDX – 19. 11. 19:38 CET",
+      "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
+    },
+    {
+      "name": "Reuters – AMD 19. 11. 18:07 CET",
+      "url": "https://www.reuters.com/world/china/amd-shares-slide-report-says-china-links-could-invite-us-scrutiny-2026-11-19/"
+    },
+    {
+      "name": "Reuters – výprodej Wall Street 19. 11.",
+      "url": "https://www.reuters.com/business/nasdaq-futures-jump-anthropics-record-ipo-pricing-fuels-hopes-strong-debut-2026-11-19/"
+    },
+    {
+      "name": "Investing – US10Y 19. 11.",
+      "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield"
+    },
+    {
+      "name": "Reuters – Fed Goolsbee",
+      "url": "https://www.reuters.com/business/goolsbee-says-feds-job-right-now-is-keep-ai-surge-overheating-economy-2026-11-19/"
+    },
+    {
+      "name": "Reuters – JPM Fed outlook",
+      "url": "https://www.reuters.com/business/jp-morgan-sees-fed-rate-hikes-next-three-meetings-inflation-persists-2026-11-19/"
+    },
+    {
+      "name": "University of Michigan calendar",
+      "url": "https://www.financecalendar.com/event/us-university-of-michigan-consumer-sentiment-november-2026/"
+    },
+    {
+      "name": "Reuters – TSMC / exportní pravidlo",
+      "url": "https://www.reuters.com/world/china/tsmc-tightens-china-ai-chip-curbs-new-us-rules-close-manufacturing-loophole-2026-11-19/"
+    },
+    {
+      "name": "BIS – pravidlo účinné 19. 11.",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+    },
+    {
+      "name": "Reuters – Fed Barr",
+      "url": "https://www.reuters.com/business/feds-barr-worried-regulation-changes-may-increase-financial-sector-risks-2026-11-19/"
+    },
+    {
+      "name": "Michigan – kalendář",
+      "url": "https://www.sca.isr.umich.edu/"
+    },
+    {
+      "name": "U.S. Treasury – daily par yield curve",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
+    },
+    {
+      "name": "Reuters – Asie 20. 11.",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-20/"
+    },
+    {
+      "name": "Reuters – USD 20. 11.",
+      "url": "https://www.reuters.com/business/dollar-near-19-month-peak-ai-jitters-sap-risk-appetite-2026-11-20/"
+    },
+    {
+      "name": "Reuters – exportní licence 19. 11.",
+      "url": "https://www.reuters.com/world/license-information-ai-chips-sent-china-released-by-us-house-committee-2026-11-19/"
+    },
+    {
+      "name": "Reuters – Senát USA",
+      "url": "https://www.reuters.com/legal/litigation/us-senate-passes-bipartisan-bill-speed-energy-infrastructure-projects-2026-11-20/"
+    },
+    {
+      "name": "Reuters – datacentrum Anthropic",
+      "url": "https://www.reuters.com/world/asia-pacific/anthropics-australian-data-centre-overwhelmingly-opposed-by-residents-2026-11-20/"
+    },
+    {
+      "name": "Nasdaq – cash NDX",
+      "url": "https://indexes.nasdaq.com/Index/Weighting/NDX"
+    },
+    {
+      "name": "Yahoo Finance – cash NDX, 19. 11.",
+      "url": "https://es.finance.yahoo.com/quote/%5ENDX/history/"
+    },
+    {
+      "name": "Reuters – evropské trhy, 20. 11.",
+      "url": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-11-20/"
+    },
+    {
+      "name": "Google Finance – NQZ26",
+      "url": "https://www.google.com/finance/quote/NQZ26:CME_EMINIS?hl=en"
+    },
+    {
+      "name": "Reuters – evropské akcie",
+      "url": "https://www.reuters.com/markets/europe/european-shares-head-steepest-weekly-drop-since-march-2026-11-20/"
+    },
+    {
+      "name": "Reuters – NVDA investigativní předvolání",
+      "url": "https://www.reuters.com/legal/litigation/california-ag-subpoenas-nvidia-over-concerns-about-former-ceo-china-2026-11-19/"
+    },
+    {
+      "name": "California DOJ – vyšetřovací předvolání NVDA",
+      "url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-serves-investigative-subpoena-nvidia"
+    },
+    {
+      "name": "Reuters – USA premarket",
+      "url": "https://www.reuters.com/legal/transactional/wall-st-futures-slip-anthropic-debut-fails-reassure-ai-investors-2026-11-20/"
+    },
+    {
+      "name": "Reuters – VIX",
+      "url": "https://www.reuters.com/business/wall-streets-fear-gauge-touches-seven-month-high-ai-worries-mount-2026-11-20/"
+    },
+    {
+      "name": "MarketWatch – US10Y",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-anthropic-ipo-second-day-trading/card/treasury-yields-fall-below-5-as-sliding-risk-assets-bolster-demand-for-government-bonds-V0fIHwHPjKuujMfSbcHc"
+    },
+    {
+      "name": "Google Finance – META",
+      "url": "https://www.google.com/finance/quote/META:NASDAQ?hl=en"
+    },
+    {
+      "name": "Reuters – NVDA Alphabet",
+      "url": "https://www.reuters.com/business/retail-consumer/nvidias-share-slide-knocks-it-below-alphabet-valuation-2026-11-20/"
+    },
+    {
+      "name": "Fed – kalendář listopad",
+      "url": "https://www.federalreserve.gov/newsevents/2026-November.htm"
+    },
+    {
+      "name": "Reuters – Alphabet dluhopisy 6 mld. CAD",
+      "url": "https://www.reuters.com/business/alphabet-aims-raise-419-billion-canadian-debt-offering-2026-11-20/"
+    },
+    {
+      "name": "Reuters – Bessent",
+      "url": "https://www.reuters.com/business/bessent-advocates-lower-fed-rate-hike-cites-energy-shock-2026-11-20/"
+    },
+    {
+      "name": "Fed – Lisa Cook 20. 11. 2026",
+      "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm"
+    },
+    {
+      "name": "Reuters – Fed Cook",
+      "url": "https://www.reuters.com/business/feds-cook-says-rate-hikes-needed-lower-high-inflation-2026-11-20/"
+    },
+    {
+      "name": "S&P Global PMI release calendar",
+      "url": "https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates"
+    },
+    {
+      "name": "Reuters – Fed Cook / AI financování 20. 11.",
+      "url": "https://www.reuters.com/business/feds-cook-says-central-bank-watching-ai-industry-financing-2026-11-20/"
+    },
+    {
+      "name": "Reuters – Trump / export čipů 20. 11.",
+      "url": "https://www.reuters.com/world/china/trump-says-only-older-chips-should-be-sold-china-2026-11-20/"
+    },
+    {
+      "name": "Reuters – SEC / NVIDIA",
+      "url": "https://www.reuters.com/world/us-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-2026-11-20/"
+    },
+    {
+      "name": "Reuters – Trump / datacentra",
+      "url": "https://www.reuters.com/technology/trump-says-us-penalize-firms-building-data-centers-abroad-2026-11-20/"
+    },
+    {
+      "name": "Reuters – AI rotace",
+      "url": "https://www.reuters.com/business/finance/ai-tech-rout-prompts-us-investors-rush-into-value-stocks-2026-11-20/"
+    },
+    {
+      "name": "Reuters – závěr trhu",
+      "url": "https://www.reuters.com/business/view-nasdaq-plunges-5-day-after-anthropic-debut-investors-still-believe-ai-2026-11-20/"
+    },
+    {
+      "name": "Pay & Pray – ověřená data a transparentní model 1–3 měsíce",
+      "url": "https://github.com/MichalMachalik/Nasdaq100-PAYandPRAY/blob/main/data/risk-model.json"
+    },
+    {
+      "name": "Reuters – CRWD / Zscaler",
+      "url": "https://www.reuters.com/legal/litigation/crowdstrike-talks-acquire-zscaler-source-says-2026-11-20/"
+    },
+    {
+      "name": "Reuters – SpaceX GPU financing",
+      "url": "https://www.reuters.com/business/media-telecom/apollo-goldman-lead-44-billion-spacex-gpu-debt-financing-2026-11-20/"
+    },
+    {
+      "name": "Reuters – Oracle OpenAI funding",
+      "url": "https://www.reuters.com/business/oracle-says-openai-infrastructure-deal-is-fully-funded-after-final-capital-raise-2026-11-20/"
+    },
+    {
+      "name": "Reuters – AWS/SK Ulsan",
+      "url": "https://www.reuters.com/business/media-telecom/south-koreas-lee-says-speed-is-vital-ai-race-data-centre-visit-2026-11-21/"
+    },
+    {
+      "name": "ChartVault – Nasdaq-100 MA50 breadth",
+      "url": "https://aveceasar.github.io/nasdaq100-percent-above-moving-averages/"
+    },
+    {
+      "name": "Reuters – tanker / Hormuz",
+      "url": "https://www.reuters.com/business/energy/tanker-hit-by-unknown-projectile-near-omans-khasab-ukmto-says-2026-11-21/"
+    },
+    {
+      "name": "Reuters / WSJ – Databricks financování",
+      "url": "https://www.reuters.com/legal/transactional/databricks-early-talks-raise-funds-225-billion-valuation-wsj-reports-2026-11-20/"
+    },
+    {
+      "name": "Reuters – Huang / veřejné slyšení Senátu",
+      "url": "https://www.reuters.com/world/us/former-nvidia-ceo-huang-agreed-testify-public-us-senate-hearing-senators-aide-2026-11-20/"
+    },
+    {
+      "name": "Reuters – Anthropic / stabilizační opce",
+      "url": "https://www.reuters.com/markets/us/anthropics-ipo-bank-closed-position-meant-stabilize-stock-removing-source-2026-11-20/"
+    },
+    {
+      "name": "Reuters – návrh digitální daně EU 21. 11. 2026",
+      "url": "https://www.reuters.com/markets/us/eu-leaders-chair-proposes-new-cuts-eu-2028-2034-budget-draft-suggests-digital-2026-11-21/"
+    },
+    {
+      "name": "Reuters – korekce USA 22. 11. 2026",
+      "url": "https://www.reuters.com/business/finance/correction-or-deeper-reckoning-investors-seek-signs-us-stock-selling-will-abate-2026-11-22/"
+    },
+    {
+      "name": "Financial Times – AI server price increases",
+      "url": "https://www.ft.com/content/dd2a6594-6146-4ff1-ac8e-54749c1fc99f"
+    },
+    {
+      "name": "Reuters – futures Asia 23. 11. 2026",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-22/"
+    },
+    {
+      "name": "Reuters – hedge funds",
+      "url": "https://www.reuters.com/world/china/hedge-funds-post-worst-week-since-april-2025-sparks-defensive-shift-2026-11-23/"
+    },
+    {
+      "name": "WSJ NQZ26",
+      "url": "https://www.wsj.com/market-data/quotes/futures/NQZ26"
+    },
+    {
+      "name": "Reuters – CRWD–ZS",
+      "url": "https://www.reuters.com/legal/transactional/crowdstrike-buy-zscaler-439-billion-2026-11-23/"
+    },
+    {
+      "name": "CrowdStrike IR – akvizice",
+      "url": "https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-zscaler-bringing-network-security-and-zero"
+    },
+    {
+      "name": "Reuters – Taiwan",
+      "url": "https://www.reuters.com/sustainability/boards-policy-regulation/global-markets-taiwan-update-1-2026-11-23/"
+    },
+    {
+      "name": "Reuters – ARM Haas / NVDA",
+      "url": "https://www.reuters.com/business/arm-holdings-haas-extends-contract-lead-chip-firm-through-2033-2026-11-23/"
+    },
+    {
+      "name": "Reuters – Dell/HPE AI CAPEX",
+      "url": "https://www.reuters.com/business/dell-hpe-results-put-ai-demand-test-after-tech-rout-2026-11-23/"
+    },
+    {
+      "name": "WSJ – US10Y",
+      "url": "https://www.wsj.com/finance/investing/u-s-european-bond-yields-rise-reversing-last-weeks-sharp-falls-9afadf09"
+    },
+    {
+      "name": "NVIDIA IR – CEO",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+    },
+    {
+      "name": "Reuters – US PMI",
+      "url": "https://www.reuters.com/world/us/us-business-activity-growth-eases-further-november-survey-shows-2026-11-23/"
+    },
+    {
+      "name": "New York Fed – Schedule",
+      "url": "https://www.newyorkfed.org/press"
+    },
+    {
+      "name": "Reuters – Morgan Stanley",
+      "url": "https://www.reuters.com/business/morgan-stanley-turns-most-bullish-stocks-since-april-after-last-weeks-selloff-2026-11-23/"
+    },
+    {
+      "name": "Reuters – NDX AI rally",
+      "url": "https://www.reuters.com/business/ai-rally-set-add-2-trillion-nasdaq-100-huang-returns-nvidia-helm-2026-11-23/"
+    },
+    {
+      "name": "New York Fed – Williams 23. 11.",
+      "url": "https://www.newyorkfed.org/newsevents/mediaadvisory/2026/1113-2026"
+    },
+    {
+      "name": "Reuters Amazon Decart",
+      "url": "https://www.reuters.com/business/retail-consumer/amazon-buy-decarts-ai-chip-optimization-tech-latest-ai-talent-grab-2026-11-23/"
+    },
+    {
+      "name": "Google Finance NDX",
+      "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
+    },
+    {
+      "name": "FRED – US HY OAS",
+      "url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2"
+    },
+    {
+      "name": "Reuters – AI odraz",
+      "url": "https://www.reuters.com/legal/transactional/huangs-stunning-nvidia-return-sparks-relief-battered-ai-trade-2026-11-23/"
+    },
+    {
+      "name": "HPE IR",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/11/hpe-to-present-live-audio-webcast-of-fiscal-2026-fourth-quarter-earnings-conference-call.html"
+    },
+    {
+      "name": "Reuters – Fed Williams",
+      "url": "https://www.reuters.com/business/fed-has-work-do-lower-inflation-williams-says-2026-11-23/"
+    },
+    {
+      "name": "Benzinga – HPE Q4",
+      "url": "https://www.benzinga.com/markets/earnings/26/11/63564030/hewlett-packard-enterprise-q4-results-are-in-heres-what-to-know"
+    },
+    {
+      "name": "HPE Q4 – Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261123129850/en/HPE-reports-fiscal-2026-fourth-quarter-results"
+    },
+    {
+      "name": "ADI IR – termín výsledků",
+      "url": "https://investor.analog.com/news-releases/news-release-details/analog-devices-report-fourth-quarter-fiscal-year-2026-financial/"
+    },
+    {
+      "name": "Google Finance – VXN",
+      "url": "https://www.google.com/finance/quote/VXN:INDEXCBOE"
+    },
+    {
+      "name": "Google Finance – MSFT",
+      "url": "https://www.google.com/finance/quote/MSFT:NASDAQ"
+    },
+    {
+      "name": "Reuters – závěr trhu",
+      "url": "https://www.reuters.com/business/wall-street-futures-rebound-after-rough-week-ai-linked-shares-2026-11-23/"
+    },
+    {
+      "name": "Reuters – Japonsko PMI",
+      "url": "https://www.reuters.com/business/japans-factory-activity-expands-november-pmi-shows-2026-11-24/"
+    },
+    {
+      "name": "YCharts – VXN",
+      "url": "https://ycharts.com/indices/%5EVXN/level"
+    },
+    {
+      "name": "Investing – NDX historie",
+      "url": "https://www.investing.com/indices/nq-100-historical-data"
+    },
+    {
+      "name": "Reuters – FedWatch / Asie",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-24/"
+    },
+    {
+      "name": "US Treasury",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "name": "Reuters – Singapur / Megaspeed",
+      "url": "https://www.reuters.com/world/singapore-investigating-nvidia-linked-megaspeed-after-us-blacklisting-2026-11-24/"
+    },
+    {
+      "name": "Singapur – úřad premiéra",
+      "url": "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-at-the-q-a-segment-of-the-joint-press-conference-with-australia-pm-anthony-albanese-in-canberra-australia-nov-2026/"
+    },
+    {
+      "name": "Reuters – Singapur HDP",
+      "url": "https://www.reuters.com/markets/asia/singapore-third-quarter-gdp-grows-61-2026-11-24/"
+    },
+    {
+      "name": "StockCurry – MA50 breadth",
+      "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+    },
+    {
+      "name": "Cboe VXN",
+      "url": "https://www.cboe.com/data/quotes/VXN/dashboard"
+    },
+    {
+      "name": "FRED VXNCLS",
+      "url": "https://fred.stlouisfed.org/series/VXNCLS"
+    },
+    {
+      "name": "ADI IR – Q4",
+      "url": "https://www.analog.com/en/newsroom/press-releases/2026/10-22-2026-adi-report-4q-fy2026-financial-results.html"
+    },
+    {
+      "name": "Reuters – evropské technologie",
+      "url": "https://www.reuters.com/markets/europe/europes-stoxx-600-subdued-after-ai-driven-rally-2026-11-24/"
+    },
+    {
+      "name": "Investing.com VXN",
+      "url": "https://se.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+    },
+    {
+      "name": "CompaniesMarketCap",
+      "url": "https://companiesmarketcap.com/"
+    },
+    {
+      "name": "Trading Economics USD/CZK",
+      "url": "https://tradingeconomics.com/czech-republic/currency"
+    },
+    {
+      "name": "Reuters – premarket čipy",
+      "url": "https://www.reuters.com/business/wall-st-futures-dip-chip-stocks-cool-after-nvidia-fueled-rally-2026-11-24/"
+    },
+    {
+      "name": "Nasdaq NDX",
+      "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX"
+    },
+    {
+      "name": "YCharts VXN",
+      "url": "https://ycharts.com/indicators/cboe_nasdaq100_volatility_index"
+    },
+    {
+      "name": "Reuters – NVDA",
+      "url": "https://www.reuters.com/business/retail-consumer/nvidia-slips-investors-assess-risks-surrounding-huangs-return-ceo-2026-11-24/"
+    },
+    {
+      "name": "Reuters – ANT",
+      "url": "https://www.reuters.com/business/anthropic-breaks-below-83-ipo-price-debut-rally-unravels-2026-11-24/"
+    },
+    {
+      "name": "Reuters – FCA",
+      "url": "https://www.reuters.com/business/finance/ai-agents-could-trigger-financial-regulation-tech-firms-uk-watchdog-says-2026-11-24/"
+    },
+    {
+      "name": "Analog Devices Q4 – PRNewswire",
+      "url": "https://www.prnewswire.com/news-releases/analog-devices-reports-record-fourth-quarter-and-fiscal-2026-financial-results-302948778.html"
+    },
+    {
+      "name": "Zacks – konsenzus ADI 20. 11.",
+      "url": "https://www.zacks.com/stock/news/3033225/adi-set-to-report-q4-earnings-whats-in-the-cards-for-the-stock"
+    },
+    {
+      "name": "BEA – harmonogram",
+      "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "name": "StockTitan – premarket",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-24-2026"
+    },
+    {
+      "name": "Investor's Business Daily – ADI",
+      "url": "https://www.investors.com/news/technology/adi-stock-analog-devices-fiscal-q4-2026-report/"
+    },
+    {
+      "name": "Reuters – TSLA/SPCX",
+      "url": "https://www.reuters.com/legal/transactional/spacex-tesla-entrusts-five-directors-merger-talks-ft-reports-2026-11-24/"
+    },
+    {
+      "name": "Reuters – Malajsie",
+      "url": "https://www.reuters.com/business/media-telecom/us-chip-curbs-wont-impact-malaysias-china-ties-pm-says-2026-11-24/"
+    },
+    {
+      "name": "The Conference Board",
+      "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-surged-in-november-302949447.html"
+    },
+    {
+      "name": "Reuters – CB konsenzus",
+      "url": "https://www.reuters.com/world/us/us-consumer-confidence-surges-highest-level-nearly-two-years-2026-11-24/"
+    },
+    {
+      "name": "Reuters – Čína export",
+      "url": "https://www.reuters.com/markets/commodities/china-extends-suspension-ban-us-bound-gallium-germanium-antimony-exports-2026-11-24/"
+    },
+    {
+      "name": "Reuters – Section 301",
+      "url": "https://www.reuters.com/world/us/trump-administration-set-unveil-new-tariffs-after-probe-on-excess-factory-2026-11-24/"
+    },
+    {
+      "name": "Semtech IR",
+      "url": "https://investors.semtech.com/news/semtech-announces-third-quarter-of-fiscal-year-2027-results/1d4bfc37-9eae-49e8-ad80-a5796d2d0c56"
+    },
+    {
+      "name": "Investing.com – SMTC konsenzus",
+      "url": "https://new.streetinsider.com/Investing/Semtech%2Bfalls%2B8%25%2Bdespite%2Bearnings%2Bbeat/27388915.html"
+    },
+    {
+      "name": "Business Wire – SMTC čas",
+      "url": "https://www.streetinsider.com/Business%2BWire/Semtech%2BAnnounces%2BThird%2BQuarter%2Bof%2BFiscal%2BYear%2B2027%2BResults/27387977.html"
+    },
+    {
+      "name": "Reuters – NVDA export",
+      "url": "https://www.reuters.com/world/china/schumer-accuses-nvidia-ceo-violating-us-export-control-law-2026-11-24/"
+    },
+    {
+      "name": "Reuters – HPE",
+      "url": "https://www.reuters.com/business/hpe-shares-fall-margin-worries-overshadow-raised-outlook-2026-11-24/"
+    },
+    {
+      "name": "DELL IR",
+      "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1661/dell-technologies-to-hold-conference-call-nov-24-to-discuss-third-quarter-fiscal-2027-financial-results"
+    },
+    {
+      "name": "Dell IR",
+      "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results"
+    },
+    {
+      "name": "Reuters / ASML",
+      "url": "https://www.reuters.com/world/china/dutch-lawmakers-urge-government-resist-us-match-bill-targeting-asml-2026-11-24/"
+    },
+    {
+      "name": "Reuters / LSEG",
+      "url": "https://www.reuters.com/business/dell-lifts-annual-forecasts-after-record-quarter-surging-ai-server-demand-2026-11-24/"
+    },
+    {
+      "name": "Autodesk",
+      "url": "https://www.prnewswire.com/news-releases/autodesk-inc-announces-fiscal-2027-third-quarter-results-302949762.html"
+    },
+    {
+      "name": "Investing.com – konsenzus",
+      "url": "https://www.investing.com/news/transcripts/autodesk-shares-fall-despite-q3-earnings-beat-strong-guidance-5049017"
+    },
+    {
+      "name": "Reuters – open-weight AI",
+      "url": "https://www.reuters.com/world/china/huangs-return-nvidia-brings-open-weight-ai-debate-forefront-washington-2026-11-24/"
+    },
+    {
+      "name": "HP Inc. – Q4 FY26",
+      "url": "https://www.globenewswire.com/news-release/2026/11/24/3409888/0/en/hp-inc-reports-fiscal-2026-full-year-and-fourth-quarter-results-announces-dividend-increase.html"
+    },
+    {
+      "name": "WSJ – HPQ konsenzus",
+      "url": "https://www.wsj.com/business/earnings/hp-offers-prudent-guidance-amid-rising-memory-costs-37c67b9d"
+    },
+    {
+      "name": "Reuters – Asie",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-25/"
+    },
+    {
+      "name": "Workday Q3",
+      "url": "https://www.prnewswire.com/news-releases/workday-announces-fiscal-2027-third-quarter-financial-results-302949793.html"
+    },
+    {
+      "name": "WSJ – WDAY konsenzus",
+      "url": "https://www.wsj.com/business/earnings/workday-raises-full-year-subscription-outlook-after-sales-rise-625a54e3"
+    },
+    {
+      "name": "Barron's – WDAY backlog",
+      "url": "https://www.barrons.com/articles/workday-earnings-stock-price-23ed29a7"
+    },
+    {
+      "name": "Reuters – AI CDS",
+      "url": "https://www.reuters.com/business/media-telecom/global-markets-ai-cds-urgent-2026-11-25/"
+    },
+    {
+      "name": "Reuters – AI servery v Číně",
+      "url": "https://www.reuters.com/business/finance/alice-huang-linked-firms-listed-270-million-ai-servers-china-records-show-2026-11-25/"
+    },
+    {
+      "name": "Investing.com VXN",
+      "url": "https://www.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+    },
+    {
+      "name": "Reuters – MATCH Act",
+      "url": "https://www.reuters.com/world/china/dutch-government-working-prevent-passing-us-match-bill-minister-says-2026-11-25/"
+    },
+    {
+      "name": "Reuters – VIX futures",
+      "url": "https://www.reuters.com/business/buy-stock-dip-options-market-signals-say-wait-2026-11-25/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/government/possible-tesla-merger-could-aid-spacexs-sp-500-entry-jp-morgan-says-2026-11-24/"
+    },
+    {
+      "name": "BEA PCE",
+      "url": "https://www.bea.gov/sites/default/files/2026-11/pi1026.pdf"
+    },
+    {
+      "name": "BEA HDP",
+      "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026"
+    },
+    {
+      "name": "Reuters cla",
+      "url": "https://www.reuters.com/world/china/us-proposes-new-tariffs-14-trading-partners-fight-excess-factory-capacity-2026-11-25/"
+    },
+    {
+      "name": "Reuters futures",
+      "url": "https://www.reuters.com/business/nasdaq-futures-slide-over-2-fresh-us-tariff-concerns-inflation-data-focus-2026-11-25/"
+    },
+    {
+      "name": "Investing MSFT",
+      "url": "https://www.investing.com/equities/microsoft-corp"
+    },
+    {
+      "name": "FRED GDPC1",
+      "url": "https://fred.stlouisfed.org/series/GDPC1"
+    },
+    {
+      "name": "Investing.com – CRWV dluhopisy",
+      "url": "https://www.investing.com/news/stock-market-news/coreweave-bonds-plunge-as-2031-yield-surges-to-1791-shares-drop-10-5051151"
+    },
+    {
+      "name": "Reuters – AI financování",
+      "url": "https://www.reuters.com/business/ai-stocks-slide-fears-over-infrastructure-buildout-costs-2026-11-25/"
+    },
+    {
+      "name": "Reuters – PCE",
+      "url": "https://www.reuters.com/business/us-inflation-rises-further-october-2026-11-25/"
+    },
+    {
+      "name": "Reuters – NVDA antitrust",
+      "url": "https://www.reuters.com/legal/government/nvidia-faces-questions-top-senate-antitrust-democrat-2026-11-25/"
+    },
+    {
+      "name": "Reuters – WSJ",
+      "url": "https://www.reuters.com/technology/us-finds-no-evidence-china-directed-executive-spy-nvidia-ceo-wsj-reports-2026-11-25/"
+    },
+    {
+      "name": "Reuters / LSEG",
+      "url": "https://www.reuters.com/business/anthropics-slide-tests-wall-streets-lofty-bets-future-ai-profits-2026-11-25/"
+    },
+    {
+      "name": "Reuters – Beige Book",
+      "url": "https://www.reuters.com/business/fed-survey-shows-continued-growth-sticky-inflation-recent-weeks-2026-11-25/"
+    },
+    {
+      "name": "Nasdaq – obchodní hodiny",
+      "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule?mod=article_inline"
+    },
+    {
+      "name": "ratings",
+      "url": "https://www.reuters.com/business/sp-global-places-nvidia-rating-creditwatch-negative-rising-management-governance-2026-11-25/"
+    },
+    {
+      "name": "sp",
+      "url": "https://spratings.spglobal.com/ratings/en/regulatory/ratings-actions"
+    },
+    {
+      "name": "calendar",
+      "url": "https://www.nasdaq.com/market-activity/stock-market-holiday-schedule"
+    },
+    {
+      "name": "Reuters – Tchaj-wan, cla",
+      "url": "https://www.reuters.com/world/asia-pacific/taiwan-says-it-is-confident-keeping-previously-agreed-tariffs-with-us-2026-11-25/"
+    },
+    {
+      "name": "Reuters – DOJ / NVDA",
+      "url": "https://www.reuters.com/business/us-justice-department-did-not-open-probe-into-jensen-huang-before-reinstatement-2026-11-25/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-26/"
+    },
+    {
+      "name": "Reuters – SATS AI logistika",
+      "url": "https://www.reuters.com/world/asia-pacific/air-cargo-demand-ai-data-centres-shows-no-sign-slowing-sats-ceo-says-2026-11-26/"
+    },
+    {
+      "name": "Reuters – Apple / Talkie",
+      "url": "https://www.reuters.com/business/retail-consumer/apple-pulls-minimax-ai-chatbot-app-store-over-child-safety-concerns-2026-11-26/"
+    },
+    {
+      "name": "Reuters – SpaceX / FCC",
+      "url": "https://www.reuters.com/business/media-telecom/us-authorizes-spacex-deploy-1-million-satellites-data-centers-space-2026-11-25/"
+    },
+    {
+      "name": "Reuters (zpráva FT)",
+      "url": "https://www.reuters.com/world/asia-pacific/nvidia-halts-chip-shipments-southeast-asia-ft-reports-2026-11-26/"
+    },
+    {
+      "name": "Reuters – čínské AI modely / exportní omezení",
+      "url": "https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/"
+    },
+    {
+      "name": "Reuters – evropské technologie",
+      "url": "https://www.reuters.com/business/finance/european-stocks-rally-tech-banks-rebound-tariff-fears-ease-2026-11-26/"
+    },
+    {
+      "name": "Yahoo Finance NDX",
+      "url": "https://it.finance.yahoo.com/quote/%5ENDX/history/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/investors-see-rising-risk-softbank-default-pressure-grows-ai-bets-2026-11-26/"
+    },
+    {
+      "name": "USTR – Section 301",
+      "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+    },
+    {
+      "name": "Reuters – Fitch",
+      "url": "https://www.reuters.com/world/asia-pacific/us-chip-curbs-will-slow-asia-data-center-investment-fitch-says-2026-11-26/"
+    },
+    {
+      "name": "Reuters – MATCH Act",
+      "url": "https://www.reuters.com/business/dutch-minister-says-us-chip-curbs-bill-would-hurt-europe-2026-11-26/"
+    },
+    {
+      "name": "Kioxia",
+      "url": "https://www.kioxia.com/en-jp/business/news/2026/20261126-1.html"
+    },
+    {
+      "name": "BoE – Financial Stability Report",
+      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+    },
+    {
+      "name": "The Guardian – BoE",
+      "url": "https://www.theguardian.com/business/live/2026/nov/26/nvidia-chip-shipments-south-east-asia-stock-dentists-live-updates?page=with:block-6b0811ad8f08e0351893df42"
+    },
+    {
+      "name": "Nasdaq NDX",
+      "url": "https://indexes.nasdaqomx.com/Index/History/NDX"
+    },
+    {
+      "name": "Reuters – Singapur, návrh cel",
+      "url": "https://www.reuters.com/markets/asia/singapore-very-disappointed-over-new-tariffs-urges-us-reconsider-2026-11-26/"
+    },
+    {
+      "name": "Reuters – Moody’s NVDA",
+      "url": "https://www.reuters.com/business/moodys-says-nvidias-huang-reinstatement-eases-uncertainty-ratings-unchanged-2026-11-25/"
+    },
+    {
+      "name": "Reuters – BOK",
+      "url": "https://www.reuters.com/markets/asia/south-koreas-central-bank-resumes-tightening-with-quarter-point-hike-2026-11-26/"
+    },
+    {
+      "name": "Financial Times – export AI serverů",
+      "url": "https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370"
+    },
+    {
+      "name": "Reuters – JERA",
+      "url": "https://www.reuters.com/world/asia-pacific/japans-jera-enters-talks-with-anthropic-meta-build-data-centres-nikkei-reports-2026-11-26/"
+    },
+    {
+      "name": "Reuters – Black Friday",
+      "url": "https://www.reuters.com/business/retail-consumer/cautious-consumers-gear-up-black-friday-inflation-woes-bite-2026-11-27/"
+    },
+    {
+      "name": "Reuters / Fed",
+      "url": "https://www.reuters.com/world/africa/dollar-lingers-near-22-month-peak-ai-worries-simmer-2026-11-27/"
+    },
+    {
+      "name": "Reuters – Fed a globální trhy",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/"
+    },
+    {
+      "name": "Reuters – TSLA FSD",
+      "url": "https://www.reuters.com/technology/eu-may-vote-authorising-tesla-assisted-driving-system-dec-15-meeting-2026-11-26/"
+    },
+    {
+      "name": "Reuters – korejský export AI čipů",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-seen-posting-fastest-growth-over-50-years-ai-chip-2026-11-27/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-11-27/"
+    },
+    {
+      "name": "Nasdaq – obchodní kalendář",
+      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-69"
+    },
+    {
+      "name": "Reuters – americké futures",
+      "url": "https://www.reuters.com/business/wall-st-futures-surge-investors-return-holiday-2026-11-27/"
+    },
+    {
+      "name": "Reuters – evropské technologie",
+      "url": "https://www.reuters.com/markets/europe/european-stocks-extend-recovery-tech-miners-advance-2026-11-27/"
+    },
+    {
+      "name": "Reuters / LSEG Lipper – týdenní toky fondů",
+      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-11-27/"
+    },
+    {
+      "name": "Reuters / LSEG – listopadový konsenzus NFP",
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-sliding-stock-market-confronts-jobs-data-rate-view-next-tests-2026-11-27/"
+    },
+    {
+      "name": "BLS – prosincový kalendář",
+      "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+    },
+    {
+      "name": "Reuters – Čína",
+      "url": "https://www.reuters.com/world/china-strengthen-defense-against-imported-risks-capital-markets-2026-11-27/"
+    },
+    {
+      "name": "Reuters – obchodní bilance USA",
+      "url": "https://www.reuters.com/business/us-goods-trade-deficit-widens-sharply-october-2026-11-27/"
+    },
+    {
+      "name": "Reuters – MATCH Act",
+      "url": "https://www.reuters.com/technology/dutch-pm-discuss-match-act-chipmaking-export-controls-with-trump-g20-2026-11-27/"
+    },
+    {
+      "name": "Reuters – Apple FNE",
+      "url": "https://www.reuters.com/legal/litigation/chiles-antitrust-authority-seeks-80-million-apple-fine-over-ios-2026-11-27/"
+    },
+    {
+      "name": "Investing.com – AMZN",
+      "url": "https://www.investing.com/equities/amazon-com-inc"
+    },
+    {
+      "name": "Bloomberg – Blackwell",
+      "url": "https://news.bloomberglaw.com/private-equity/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang"
+    },
+    {
+      "name": "Reuters – Tchaj-wan",
+      "url": "https://www.reuters.com/world/asia-pacific/taiwans-economy-expected-grow-its-fastest-rate-nearly-50-years-due-ai-demand-2026-11-27/"
+    },
+    {
+      "name": "Reuters – PLTR",
+      "url": "https://www.reuters.com/technology/poland-signs-contract-with-palantir-worth-300-mln-over-5-years-2026-11-27/"
+    },
+    {
+      "name": "Reuters – OpenAI / AAPL",
+      "url": "https://www.reuters.com/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27/"
+    },
+    {
+      "name": "Reuters – Cloud One",
+      "url": "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/"
+    },
+    {
+      "name": "Reuters – TSLA / EMAG",
+      "url": "https://www.reuters.com/world/tesla-plans-acquire-german-manufacturing-systems-group-emag-2026-11-27/"
+    },
+    {
+      "name": "Reuters – Adobe Black Friday",
+      "url": "https://www.reuters.com/business/retail-consumer/us-black-friday-online-sales-cross-13-billion-adobe-says-2026-11-28/"
+    },
+    {
+      "name": "Cboe – VXN",
+      "url": "https://www.cboe.com/data/quotes/vxn/metrics"
+    },
+    {
+      "name": "Yahoo Finance – NDX",
+      "url": "https://it.finance.yahoo.com/quote/%255ENDX/history/"
+    },
+    {
+      "name": "Reuters – GOOGL/SPCX",
+      "url": "https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/"
+    },
+    {
+      "name": "Reuters – konečný údaj Adobe Black Friday",
+      "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/"
+    },
+    {
+      "name": "Trading Economics – USD/CZK",
+      "url": "https://tradingeconomics.com/usdczk:cur"
+    },
+    {
+      "name": "Reuters – Black Friday (Investing.com)",
+      "url": "https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328"
+    },
+    {
+      "name": "Reuters – páteční trhy (Korea Times)",
+      "url": "https://www.koreatimes.co.kr/world/20261128/wall-street-ends-higher-as-battered-ai-stocks-gain-in-volatile-week"
+    },
+    {
+      "name": "The Times – závěr AI akcií",
+      "url": "https://www.thetimes.com/business/companies-markets/article/ai-stocks-rebound-thanksgiving-vggmcsfjm"
+    },
+    {
+      "name": "Nasdaq NDX – FRED",
+      "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+    },
+    {
+      "name": "ABC News",
+      "url": "https://abcnews.com/amp/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638"
+    },
+    {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/"
+    },
+    {
+      "name": "Senate Banking Committee",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    },
+    {
+      "name": "ABC News – přepis",
+      "url": "https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638"
+    },
+    {
+      "name": "BLS · prosincový kalendář",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "name": "Dallas Fed – výrobní průzkum, termín 30. 11.",
+      "url": "https://www.dallasfed.org/research/surveys/tmos/"
+    },
+    {
+      "name": "Yahoo Finance · VXN",
+      "url": "https://finance.yahoo.com/quote/%5EVXN/components/"
+    },
+    {
+      "name": "Reuters – tržní očekávání Fed 30. 11. 01:59 CET",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-30/"
+    },
+    {
+      "name": "Reuters – Gigabyte / NVDA 30. 11.",
+      "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/"
+    },
+    {
+      "name": "Reuters · ranní přehled 30. 11.",
+      "url": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-11-30/"
+    },
+    {
+      "name": "Reuters · banky a cloud",
+      "url": "https://www.reuters.com/legal/litigation/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-2026-11-30/"
+    },
+    {
+      "name": "Reuters – emise akcií a AI infrastruktura",
+      "url": "https://www.reuters.com/legal/legalindustry/giant-ai-stock-listings-undercut-key-source-support-us-stocks-2026-11-30/"
+    },
+    {
+      "name": "Microchip IR",
+      "url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter"
+    },
+    {
+      "name": "Microchip / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/11/29/3411593/0/en/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter.html"
+    },
+    {
+      "name": "Reuters · AWS Quick",
+      "url": "https://www.reuters.com/business/retail-consumer/amazons-aws-adds-tools-quick-productivity-software-rival-google-microsoft-2026-11-30/"
+    },
+    {
+      "name": "Reuters · premarket 30. 11.",
+      "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/meta-makes-it-easier-report-illegal-content-avoids-eu-tech-fine-2026-11-30/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/rubio-tells-diplomats-defend-us-data-access-law-concern-over-american-reach-2026-11-30/"
+    },
+    {
+      "name": "WSJ · TSLA/SPCX",
+      "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e"
+    },
+    {
+      "name": "Reuters · NVDA",
+      "url": "https://www.reuters.com/technology/nvidia-deploy-tracking-tools-curb-chip-smuggling-2026-11-30/"
+    },
+    {
+      "name": "Dallas Fed",
+      "url": "https://www.dallasfed.org/research/surveys/tmos"
+    },
+    {
+      "name": "Dallas Fed",
+      "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2611"
+    },
+    {
+      "name": "BLS JOLTS",
+      "url": "https://www.bls.gov/jlt/"
+    },
+    {
+      "name": "Reuters – DMA",
+      "url": "https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/"
+    },
+    {
+      "name": "Reuters – kybernetická bezpečnost",
+      "url": "https://www.reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30/"
+    },
+    {
+      "name": "Reuters – MATCH Act",
+      "url": "https://www.reuters.com/business/eu-joins-dutch-urging-us-not-impose-export-controls-law-2026-11-30/"
+    },
+    {
+      "name": "MarketWatch GOOGL",
+      "url": "https://www.marketwatch.com/investing/stock/googl"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"
+    },
+    {
+      "name": "MarketWatch AVGO",
+      "url": "https://www.marketwatch.com/investing/stock/avgo"
+    },
+    {
+      "name": "MarketWatch – preference AVGO",
+      "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036"
+    },
+    {
+      "name": "Google Finance GOOGL",
+      "url": "https://www.google.com/finance/quote/GOOGL:NASDAQ"
+    },
+    {
+      "name": "Reuters – Anthropic",
+      "url": "https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"
+    },
+    {
+      "name": "Reuters – Cyber Monday",
+      "url": "https://www.reuters.com/business/retail-consumer/cyber-monday-online-spend-set-hit-over-15-billion-adobe-analytics-forecasts-2026-11-30/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/energy/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-2026-11-30/"
+    },
+    {
+      "name": "FT",
+      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a"
+    },
+    {
+      "name": "Yahoo Finance GOOG",
+      "url": "https://finance.yahoo.com/quote/GOOG/history/"
+    },
+    {
+      "name": "Reuters – SpaceX Golden Dome",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-others-cut-golden-dome-software-contracts-bloomberg-news-reports-2026-11-30/"
+    },
+    {
+      "name": "Yahoo Finance – VXN",
+      "url": "https://finance.yahoo.com/quote/%5EVXN/"
+    },
+    {
+      "name": "Reuters – výslech CEO NVDA",
+      "url": "https://www.reuters.com/world/us/nvidia-ceo-jensen-huangs-congressional-interview-be-under-oath-2026-11-30/"
+    },
+    {
+      "name": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/jolts.htm"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/finance/socgen-prepares-slowdown-ai-driven-data-centre-financing-2026-12-01/"
+    },
+    {
+      "name": "Reuters – čipy",
+      "url": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-double-record-chip-boom-2026-12-01/"
+    },
+    {
+      "name": "Reuters – TSLA",
+      "url": "https://www.reuters.com/world/tesla-new-registrations-denmark-rise-405-year-on-year-november-2026-12-01/"
+    },
+    {
+      "name": "Reuters – Megaspeed",
+      "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/"
+    },
+    {
+      "name": "Reuters – Kyber Galaxy",
+      "url": "https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/"
+    },
+    {
+      "name": "FT – OpenAI financování",
+      "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/us-investors-seek-protection-market-falls-tech-risks-multiply-2026-12-01/"
+    },
+    {
+      "name": "NVIDIA / Cerebras",
+      "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+    },
+    {
+      "name": "Reuters premarket",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/"
+    },
+    {
+      "name": "Investing.com NDX",
+      "url": "https://www.investing.com/indices/nq-100-components"
+    },
+    {
+      "name": "BLS JOLTS",
+      "url": "https://www.bls.gov/news.release/jolts.nr0.htm"
+    },
+    {
+      "name": "Marvell IR",
+      "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
+    },
+    {
+      "name": "Reuters NVDA",
+      "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
+    },
+    {
+      "name": "Reuters ISM",
+      "url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/"
+    },
+    {
+      "name": "Reuters NDX rebalancing",
+      "url": "https://www.reuters.com/business/anthropic-seen-joining-nasdaq-100-annual-reshuffle-jp-morgan-says-2026-12-01/"
+    },
+    {
+      "name": "Reuters NVDA",
+      "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/"
+    },
+    {
+      "name": "Reuters / NRF",
+      "url": "https://www.reuters.com/world/us/about-220-million-shopped-during-cyber-week-this-year-trade-body-nrf-says-2026-12-01/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/technology/openai-expects-cash-burn-surge-45-billion-2026-information-reports-2026-12-01/"
+    },
+    {
+      "name": "Marvell / Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261201757612/en/Marvell-Technology-Inc.-Reports-Third-Quarter-of-Fiscal-Year-2027-Financial-Results-and-Provides-Update-on-Lumentum-Transaction"
+    },
+    {
+      "name": "Reuters / LSEG",
+      "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/"
+    },
+    {
+      "name": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/marvell-beats-q3-estimates-q4-revenue-outlook-tops-consensus-5059616"
+    },
+    {
+      "name": "ADP",
+      "url": "https://adpemploymentreport.com/Default.aspx"
+    },
+    {
+      "name": "FRED US10Y",
+      "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+      "name": "WSJ",
+      "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4"
+    },
+    {
+      "name": "Reuters GOOGL",
+      "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/"
+    },
+    {
+      "name": "SEC CPRT",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/0001193125-26-482831-index.htm"
+    },
+    {
+      "name": "Zacks CPRT",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/copart-inc-cprt-q1-earnings-114002726.html"
+    },
+    {
+      "name": "US House BAAJA",
+      "url": "https://clerk.house.gov/Votes/2026332"
+    },
+    {
+      "name": "The Verge BAAJA",
+      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+    },
+    {
+      "name": "Reuters GOOGL",
+      "url": "https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/"
+    },
+    {
+      "name": "Reuters FedWatch / US10Y",
+      "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
+    },
+    {
+      "name": "Yahoo Finance NVDA",
+      "url": "https://finance.yahoo.com/quote/NVDA/history/"
+    },
+    {
+      "name": "Yahoo Finance AVGO",
+      "url": "https://finance.yahoo.com/quote/AVGO/history/?p=AVGO"
+    },
+    {
+      "name": "ADP",
+      "url": "https://mediacenter.adp.com/2026-11-04-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-86%2C000-Jobs-in-October"
+    },
+    {
+      "name": "Reuters – NVDA",
+      "url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/"
+    },
+    {
+      "name": "Reuters – OpenAI",
+      "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-02/"
+    },
+    {
+      "name": "Nasdaq NDX",
+      "url": "https://indexes.nasdaq.com/Index/History/NDX"
+    },
+    {
+      "name": "WSJ / Tradeweb",
+      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-equity-optimism-fed-rate-hike-outlook-37c8f46b"
+    },
+    {
+      "name": "Reuters Fed průzkum",
+      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
+    },
+    {
+      "name": "Reuters TSLA",
+      "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
+    },
+    {
+      "name": "ADP",
+      "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
+    },
+    {
+      "name": "Reuters ADP",
+      "url": "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/"
+    },
+    {
+      "name": "Reuters Citi",
+      "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/"
+    },
+    {
+      "name": "ISM",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+    },
+    {
+      "name": "Reuters NVDA",
+      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
+    },
+    {
+      "name": "ISM",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/trump-sign-energy-permitting-bill-thursday-white-house-official-says-2026-12-02/"
+    },
+    {
+      "name": "Reuters (KFGO)",
+      "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/us/us-commerce-secretary-lutnick-refuses-testify-senate-committee-republican-2026-12-01/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/"
+    },
+    {
+      "name": "MarketWatch TSLA",
+      "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews"
+    },
+    {
+      "name": "Reuters – Snowflake / Microsoft",
+      "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/"
+    },
+    {
+      "name": "Reuters – Amazon",
+      "url": "https://www.reuters.com/business/media-telecom/amazon-leo-invest-nearly-2-billion-washington-expand-satellite-production-2026-12-02/"
+    }
+  ],
+  "reportAtUtc": "2026-12-02T22:04:11Z"
+}
