@@ -368,26 +368,6 @@
       "publishedAtUtc": "2026-12-02T18:08:00.000Z"
     },
     {
-      "title": "AVGO, OpenAI | Podle The Information probíhají jednání se SB Energy o nasazení vlastních čipů Jalapeno (inference) o příkonu cca 300 MW. Financování projektu se projednává; dohoda není potvrzena.",
-      "time": "02. 12. 2026, 02:09",
-      "publishedAtPrague": "02. 12. 2026, 02:09",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_infrastructure",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/",
-      "eventKey": "openai-sb-energy-jalapeno-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T01:09:00.000Z"
-    },
-    {
       "title": "TSLA | Nasazení autonomních Cybercab v Miami oznámeno na 10. 12.; třetí město po předchozím rozšíření do Dallasu.",
       "time": "02. 12. 2026, 20:19",
       "publishedAtPrague": "02. 12. 2026, 20:19",
@@ -406,6 +386,26 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T19:19:00.000Z"
+    },
+    {
+      "title": "AVGO, OpenAI | Podle The Information probíhají jednání se SB Energy o nasazení vlastních čipů Jalapeno (inference) o příkonu cca 300 MW. Financování projektu se projednává; dohoda není potvrzena.",
+      "time": "02. 12. 2026, 02:09",
+      "publishedAtPrague": "02. 12. 2026, 02:09",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_infrastructure",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/",
+      "eventKey": "openai-sb-energy-jalapeno-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T01:09:00.000Z"
     },
     {
       "title": "AAPL | Nejvyšší soud UK zrušil rozhodnutí o licenční platbě Optis 502 mil. USD plus úroky; věc se vrací k novému určení FRAND sazby.",
