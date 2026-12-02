@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "generatedAtUtc": "2026-12-02T21:38:33.752456Z",
+  "blocks": {
+    "futures": {
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-02T21:38:33.471664Z",
+      "lastAttemptAtUtc": "2026-12-02T21:38:33.348167Z",
+      "details": []
+    },
+    "top10": {
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-02T21:01:33.484046Z",
+      "lastAttemptAtUtc": null,
+      "details": []
+    },
+    "markets": {
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-02T21:01:34.972150Z",
+      "lastAttemptAtUtc": null,
+      "details": []
+    },
+    "futures-ath": {
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-02T21:01:38.087964Z",
+      "lastAttemptAtUtc": null,
+      "details": []
+    },
+    "oversold": {
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-02T21:01:39.551813Z",
+      "lastAttemptAtUtc": null,
+      "details": []
+    },
+    "breadth": {
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-02T21:01:41.213039Z",
+      "lastAttemptAtUtc": null,
+      "details": []
+    },
+    "risk-model": {
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-02T20:58:30Z",
+      "lastAttemptAtUtc": null,
+      "details": []
+    },
+    "report": {
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-02T21:00:00Z",
+      "details": []
+    },
+    "eu-news": {
+      "status": "partial",
+      "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
+      "details": [],
+      "lastAttemptAtUtc": null
+    },
+    "economy": {
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-02T20:58:30Z",
+      "details": []
+    }
+  }
+}
