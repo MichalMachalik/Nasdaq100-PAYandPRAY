@@ -308,26 +308,6 @@
       "publishedAtUtc": "2026-12-02T02:34:00.000Z"
     },
     {
-      "title": "TSLA | Nasazení autonomních Cybercab v Miami oznámeno na 10. 12.; třetí město po předchozím rozšíření do Dallasu.",
-      "time": "02. 12. 2026, 20:19",
-      "publishedAtPrague": "02. 12. 2026, 20:19",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "company",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews",
-      "eventKey": "tsla-cybercab-miami-launch-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 53,
-      "sourceLinks": [
-        {
-          "label": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T19:19:00.000Z"
-    },
-    {
       "title": "GOOGL | Discovery Loop získala v seed kole 1,2 mld. USD; mezi investory Alphabet. Výše jeho podílu nezveřejněna.",
       "time": "02. 12. 2026, 19:08",
       "publishedAtPrague": "02. 12. 2026, 19:08",
@@ -346,6 +326,26 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T18:08:00.000Z"
+    },
+    {
+      "title": "TSLA | Nasazení autonomních Cybercab v Miami oznámeno na 10. 12.; třetí město po předchozím rozšíření do Dallasu.",
+      "time": "02. 12. 2026, 20:19",
+      "publishedAtPrague": "02. 12. 2026, 20:19",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "company",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews",
+      "eventKey": "tsla-cybercab-miami-launch-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 53,
+      "sourceLinks": [
+        {
+          "label": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T19:19:00.000Z"
     },
     {
       "title": "AVGO, OpenAI | Podle The Information probíhají jednání se SB Energy o nasazení vlastních čipů Jalapeno (inference) o příkonu cca 300 MW. Financování projektu se projednává; dohoda není potvrzena.",
