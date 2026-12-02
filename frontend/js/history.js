@@ -16,7 +16,7 @@ function newestArchive(items,limit=RULES.history.display){
     .slice(0,limit).map(x=>x.item);
 }
 function setHistory(items){
-  if(Array.isArray(items)){historyItems=items;historyLoaded=true;renderHistory(historyItems);}
+  if(Array.isArray(items)){historyItems=[...new Map([...historyItems,...items].map(row=>[JSON.stringify(row),row])).values()];historyLoaded=true;renderHistory(historyItems);}
 }
 function renderHistory(items){
 rows('archive',newestArchive(items),x=>{

@@ -52,7 +52,7 @@ def inspect(block, now, previous=None):
     if name == "futures" and age_minutes(d.get("quotedAtUtc"), now) > RULES["freshness"]["sourceCheckMinutes"]:
         details.append("Last actual futures quote is older than 65 minutes; may be a closed session")
     result = {"status": "partial" if details else "stale" if stale else "ok",
-              "lastSuccessAtUtc": iso_utc(oldest) if oldest else None,
+              "lastSuccessAtUtc": iso_utc(oldest) if oldest and all(parse_utc(t) for t in times) else None,
               "lastAttemptAtUtc": (previous or {}).get("lastAttemptAtUtc"),
               "details": details}
     return result, times

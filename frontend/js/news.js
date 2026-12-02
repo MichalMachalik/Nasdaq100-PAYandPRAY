@@ -49,7 +49,7 @@ function newsTimestamp(x){
   return pragueTimestamp(x.publishedAtPrague);
 }
 let latestNews=[];
-let latestEuNews=[],euNewsCheckedAt='',euNewsAvailable=false,euNewsRequestFailed=false;
+let latestEuNews=[],euNewsCheckedAt='',euNewsAttemptAt='',euNewsCommittedAt='',euNewsCheckStatus='',euNewsAvailable=false,euNewsRequestFailed=false;
 function setLatestNews(items){latestNews=Array.isArray(items)?items:[];}
 function trustedNewsUrl(url,label=''){
   try{
@@ -130,15 +130,16 @@ function displayTopNews(){
 function displayEuNews(){
   const now=Date.now(),checked=Date.parse(euNewsCheckedAt);
   const newest=Math.max(0,...latestEuNews.map(newsTimestamp).filter(Number.isFinite));
-  const inconsistent=Number.isFinite(checked)&&newest>checked+60000;
+  const inconsistent=euNewsCheckStatus!=='partial'&&Number.isFinite(checked)&&newest>checked+60000;
   const stale=!Number.isFinite(checked)||now-checked>RULES.freshness.sourceCheckMinutes*60000||checked>now+120000||inconsistent;
   const empty=!euNewsAvailable?'Zprávy EU zatím nedostupné.':
     stale||euNewsRequestFailed?'Bez platných zpráv · novější zdrojová kontrola nedostupná.':
     'Bez relevantních zpráv EU za posledních 24 hodin.';
   renderRankedNews('eu-news',rankNews(latestEuNews,RULES.news.eu.display,euNewsImportance,now),empty);
-  set('eu-news-time',Number.isFinite(checked)?
-    'Kontrola '+fmtShortPrague(euNewsCheckedAt)+' Praha'+(inconsistent?' · čas kontroly neodpovídá obsahu':stale||euNewsRequestFailed?' · aktualizace opožděná':''):
-    'Čas poslední úspěšné kontroly nedostupný');
+  const complete=Number.isFinite(checked)?'Úplná kontrola '+fmtShortPrague(euNewsCheckedAt):'Úplná kontrola nedoložena';
+  const attempt=Number.isFinite(Date.parse(euNewsAttemptAt))?' · Dílčí kontrola '+fmtShortPrague(euNewsAttemptAt):
+    Number.isFinite(Date.parse(euNewsCommittedAt))?' · Obsah zapsán '+fmtShortPrague(euNewsCommittedAt):'';
+  set('eu-news-time',complete+(euNewsCheckStatus==='partial'||euNewsCheckStatus==='unavailable'?attempt+' · neúplné ověření':inconsistent?' · nesoulad času kontroly':stale||euNewsRequestFailed?' · aktualizace opožděná':''));
 }
 let euNewsLoading=false;
 async function loadEuNews(){
@@ -147,11 +148,16 @@ async function loadEuNews(){
   try{
     const data=await fetchJSON('data/eu-news.json'),checked=Date.parse(data.checkedAtUtc);
     if(data.schemaVersion!==1||data.id!=='eu-market-news'||!Array.isArray(data.news)||
-      data.news.length>RULES.news.eu.pool||!Number.isFinite(checked)||checked>Date.now()+120000)
+      data.news.length>RULES.news.eu.pool||(data.checkedAtUtc!==null&&!Number.isFinite(checked))||checked>Date.now()+120000)
       throw Error('Invalid EU news snapshot');
-    if(euNewsAvailable&&checked<Date.parse(euNewsCheckedAt))throw Error('Older EU snapshot');
+    const incomingVersion=Math.max(checked||0,Date.parse(data.lastAttemptAtUtc)||0,Date.parse(data.contentCommittedAtUtc)||0,...data.news.map(newsTimestamp).filter(Number.isFinite));
+    const previousVersion=Math.max(Date.parse(euNewsCheckedAt)||0,Date.parse(euNewsAttemptAt)||0,Date.parse(euNewsCommittedAt)||0,...latestEuNews.map(newsTimestamp).filter(Number.isFinite));
+    if(euNewsAvailable&&incomingVersion<previousVersion)throw Error('Older EU snapshot');
     latestEuNews=data.news;
     euNewsCheckedAt=data.checkedAtUtc;
+    euNewsAttemptAt=data.lastAttemptAtUtc||'';
+    euNewsCommittedAt=data.contentCommittedAtUtc||'';
+    euNewsCheckStatus=data.checkStatus||'';
     euNewsAvailable=true;
     euNewsRequestFailed=false;
   }catch(err){euNewsRequestFailed=true;}

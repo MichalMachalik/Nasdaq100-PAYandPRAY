@@ -58,6 +58,7 @@ def ingest_report(root, now, status):
                 report = {**old, **candidate}
         except Exception as exc:
             error.append("NDX inbox: " + str(exc).split("\n")[0][:160])
+    validate("report", report)
     at = report_time(report)
     archived = read_json(root / "archive/reports.json", {})
     archive = merge_archive(archived.get("archive"), old.get("archive"), report.get("archive"))
@@ -96,6 +97,9 @@ def ingest_eu(root, now, status):
             kind = candidate.get("checkStatus")
             if not attempt or attempt > now + timedelta(minutes=2) or kind not in ("complete", "partial", "unavailable"):
                 raise ValueError("EU source check status/attempt time missing")
+            old_complete = parse_utc(old.get("checkedAtUtc"))
+            if old_complete and (not complete or complete < old_complete):
+                raise ValueError("complete check time regresses")
             if complete and complete > attempt + timedelta(minutes=1):
                 raise ValueError("full check after actual attempt")
             if kind == "complete" and (not complete or abs((attempt - complete).total_seconds()) > 60):
