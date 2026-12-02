@@ -1,8 +1,6 @@
-# Pay & Pray
+# Pay & Pray 2.0
 
 **Nasdaq-100 / European Markets — Financial Intelligence Dashboard**
-
-*Technická generace architektury: 2.0*
 
 [![Code quality](https://github.com/MichalMachalik/Nasdaq100-PAYandPRAY/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MichalMachalik/Nasdaq100-PAYandPRAY/actions/workflows/ci.yml)
 
