@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "02. 12. 2026 00:02 CET",
+  "updatedAtPrague": "02. 12. 2026 00:59 CET",
   "marketStatus": "Cash NDX: uzavřeno",
   "ndx": {
     "value": 27523.77,
@@ -12,14 +12,14 @@
     "trend": "→ beze změny po závěru",
     "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 30,46 (30. 11.). NDX −4,76 % pod MA50."
   },
-  "driver": "MRVL | FY28 cíl tržeb přes 22 mld. USD vs. dříve 20 mld. USD; Q4 výhled nad konsenzem LSEG o 4,0 %. Lumentum: očekávané dokončení akvizice do konce 2027.",
+  "driver": "MRVL | After-hours −6 % dle Reuters. Akvizice Lumentum za 115 mld. USD; obavy investorů z regulatorního schválení a ředění akcií. FY28 výhled přes 22 mld. USD vs. kons. 19,74.",
   "news": [
     {
-      "title": "MRVL Q3 FY27 | Tržby 3,155 mld. USD vs. kons. 3,15 (beat 0,2 %). Upr. EPS 1,11 USD vs. 1,10 (beat 0,9 %). Q4 tržby 3,9 mld. USD vs. kons. LSEG 3,75 (beat 4,0 %); upr. EPS 1,47 vs. 1,36 (beat 8,1 %). Datacentra +75 % y/y. FY28 cíl tržeb přes 22 mld. USD vs. dříve 20 mld. USD.",
+      "title": "MRVL Q3 FY27 | Tržby 3,155 mld. USD vs. kons. 3,15 (beat 0,2 %). Upr. EPS 1,11 USD vs. 1,10 (beat 0,9 %). Q4 tržby 3,9 mld. USD vs. kons. LSEG 3,75 (beat 4,0 %); upr. EPS 1,47 vs. 1,36 (beat 8,1 %). Datacentra +75 % y/y. FY28 cíl tržeb přes 22 mld. USD vs. dříve 20 mld. USD a kons. 19,74 mld. USD (beat přes 11,4 %).",
       "publishedAtPrague": "01. 12. 2026, 22:12",
       "time": "01. 12. 2026, 22:12",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "earnings",
       "source": "Reuters",
       "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/",
@@ -42,25 +42,6 @@
       ]
     },
     {
-      "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
-      "time": "01. 12. 2026, 16:19",
-      "publishedAtPrague": "01. 12. 2026, 16:19",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
-      "eventKey": "nvda-cfo-growth-export-curbs-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 86,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "AMZN | AWS představila otevřený model Ergo a inference čip Trainium3SR. Trainium4 plánován na H2 2027; dle AWS 10× výpočetní výkon Trainium3.",
       "time": "01. 12. 2026, 18:48",
       "publishedAtPrague": "01. 12. 2026, 18:48",
@@ -76,6 +57,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
+      "time": "01. 12. 2026, 16:19",
+      "publishedAtPrague": "01. 12. 2026, 16:19",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
+      "eventKey": "nvda-cfo-growth-export-curbs-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
         }
       ]
     },
@@ -263,6 +263,25 @@
       ]
     },
     {
+      "title": "GOOGL | Rodiče podali federální žalobu v Texasu; žádají odstranění Gemini ze školních produktů nebo rodičovskou kontrolu jeho aktivace. Nežádají finanční odškodnění.",
+      "publishedAtPrague": "01. 12. 2026, 23:14",
+      "time": "01. 12. 2026, 23:14",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/",
+      "eventKey": "googl-gemini-classroom-lawsuit-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 60,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "GOOGL | Google usiluje o zkrácení dodacích lhůt čipů, datacenter a energie; podle šéfa AI infrastruktury by plánování 12–18 měsíců místo 24–48 bylo výhodnější.",
       "time": "01. 12. 2026, 18:40",
       "publishedAtPrague": "01. 12. 2026, 18:40",
@@ -358,25 +377,6 @@
       "kind": "continuing"
     },
     {
-      "title": "AMZN | Amazon Discovery Labs: plán investovat až 100 mil. USD do AI a robotických laboratoří Lila Sciences, mj. na úspornější chlazení datacenter.",
-      "publishedAtPrague": "01. 12. 2026, 22:39",
-      "time": "01. 12. 2026, 22:39",
-      "publicationTimeVerified": true,
-      "kind": "new",
-      "category": "ai_infrastructure",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/amazon-taps-ai-startup-lila-sciences-find-new-materials-100-million-deal-2026-12-01/",
-      "eventKey": "amzn-lila-discovery-labs-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 53,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/amazon-taps-ai-startup-lila-sciences-find-new-materials-100-million-deal-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "NVDA, SPCX | Představen Kyber Galaxy pro orbitální datacentra; rack Vera Rubin NVL72 přepracován na cca 500 kg, start plánován na 2027.",
       "time": "01. 12. 2026, 11:03",
       "publishedAtPrague": "01. 12. 2026, 11:03",
@@ -392,6 +392,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "AMZN | Amazon Discovery Labs: plán investovat až 100 mil. USD do AI a robotických laboratoří Lila Sciences, mj. na úspornější chlazení datacenter.",
+      "publishedAtPrague": "01. 12. 2026, 22:39",
+      "time": "01. 12. 2026, 22:39",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_infrastructure",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/amazon-taps-ai-startup-lila-sciences-find-new-materials-100-million-deal-2026-12-01/",
+      "eventKey": "amzn-lila-discovery-labs-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 53,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/amazon-taps-ai-startup-lila-sciences-find-new-materials-100-million-deal-2026-12-01/"
         }
       ]
     }
@@ -416,7 +435,7 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Odhad beze změny: NDX pod MA50, breadth 48,5 %, VXN 30,46 (30. 11.).",
+    "athReason": "Odhad beze změny: NDX pod MA50, breadth 48,5 %, VXN 30,46 (2026-11-30).",
     "downside": "−6 až −11 %",
     "downsideReason": "Modelový 25. percentil koncové ceny; VXN 30,46 (2026-11-30). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
@@ -435,6 +454,24 @@
     "timePrague": "02. 12. 2026 14:15 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 00:59 CET",
+      "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). MRVL after-hours −6 % dle Reuters; FY28 výhled přes 22 mld. USD vs. kons. 19,74 mld. USD. GOOGL: federální žaloba proti Gemini ve školách.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters MRVL",
+          "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/"
+        },
+        {
+          "label": "Reuters GOOGL",
+          "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 00:02 CET",
       "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). MRVL FY28 cíl tržeb přes 22 mld. USD vs. dříve 20 mld. USD; Q4 výhled 3,9 mld. USD. VXN 30,46 (30. 11.).",
@@ -8878,6 +8915,10 @@
     {
       "name": "WSJ",
       "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4"
+    },
+    {
+      "name": "Reuters GOOGL",
+      "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/"
     }
   ]
 }
