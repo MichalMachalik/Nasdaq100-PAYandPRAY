@@ -24,7 +24,7 @@
       "publishedAtUtc": "2026-12-02T20:42:00.000Z"
     },
     {
-      "title": "ECB | Lane podporuje možnost zvýšení sazeb 17. 12.; růst dlouhých výnosů přičítá především vyšší termínové prémii, nikoli odkotvení inflačních očekávání. Vyšší prémie může omezit potřebu dalšího zpřísňování.",
+      "title": "ECB | Lane podporuje možnost zvýšení sazeb 17. 12.; růst dlouhých výnosů přičítá především vyšší termínové prémii, nikoli odkotvení inflačních očekávání. Vyšší prémie může omezit potřebu dalšího zpřísňování. Lane považuje zvýšení DFR z 2,50 % na 2,75 % za přiměřené a větší krok odmítá. HICP v listopadu 3,7 % y/y; vrchol inflačních tlaků očekává počátkem 2027, za rok inflaci přibližně uprostřed pásma 2–3 % a návrat k cíli v roce 2028. Vyšší termínovou prémii spojuje s emisemi vlád a AI firem, nižší poptávkou pojišťoven a penzijních fondů a ukončením nákupů ECB.",
       "publishedAtPrague": "02. 12. 2026, 17:09",
       "time": "02. 12. 2026, 17:09",
       "publicationTimeVerified": true,
@@ -150,7 +150,7 @@
       "publishedAtUtc": "2026-12-02T13:31:00.000Z"
     },
     {
-      "title": "ECB | Vujčić odmítá automatické uvolnění kapitálových rezerv bank při recesi, pokud nejsou banky kapitálově omezené a systémová rizika zůstávají zvýšená. Rozhodnutí zůstává na národních úřadech.",
+      "title": "ECB | Vujčić odmítá automatické uvolnění kapitálových rezerv bank při recesi, pokud nejsou banky kapitálově omezené a systémová rizika zůstávají zvýšená. Rozhodnutí zůstává na národních úřadech. Mezi rostoucí rizika řadí vysoké valuace, růst veřejného dluhu a geopolitické napětí; podporuje včasnou a postupnou tvorbu kapitálových rezerv v růstové fázi cyklu.",
       "publishedAtPrague": "02. 12. 2026, 18:31",
       "time": "02. 12. 2026, 18:31",
       "publicationTimeVerified": true,
@@ -588,6 +588,25 @@
       "publishedAtUtc": "2026-12-02T07:00:00.000Z"
     },
     {
+      "title": "IT | Nezaměstnanost říjen 6,5 % vs. kons. Reuters 6,3 % a září 6,4 %; nejvýše od května 2025. Zaměstnanost +14 tis. m/m, nezaměstnanost mladých 21,8 % vs. 21,0 %.",
+      "publishedAtPrague": "02. 12. 2026, 10:19",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/",
+      "eventKey": "italy-unemployment-october-2026",
+      "importanceScore": 67,
+      "category": "Makro",
+      "time": "02. 12. 2026, 10:19",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T09:19:00.000Z"
+    },
+    {
       "title": "HO, LDO, CSCO | Thales Alenia Space a Cisco zahájily spolupráci na evropské orbitální výpočetní infrastruktuře. První kapacity plánovány do 2030, plný provoz začátkem 30. let; finanční parametry nezveřejněny.",
       "publishedAtPrague": "02. 12. 2026, 07:33",
       "time": "02. 12. 2026, 07:33",
@@ -670,25 +689,6 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T10:23:00.000Z"
-    },
-    {
-      "title": "IT | Nezaměstnanost říjen 6,5 % vs. kons. Reuters 6,3 % a září 6,4 %; nejvýše od května 2025. Zaměstnanost +14 tis. m/m, nezaměstnanost mladých 21,8 % vs. 21,0 %.",
-      "publishedAtPrague": "02. 12. 2026, 10:19",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/",
-      "eventKey": "italy-unemployment-october-2026",
-      "importanceScore": 67,
-      "category": "Makro",
-      "time": "02. 12. 2026, 10:19",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T09:19:00.000Z"
     },
     {
       "title": "RI | Pernod Ricard napadl u indického soudu požadavek na záruky při dovozu skotských koncentrátů: 223,9 % sporného dodatečného cla. Firma uvádí riziko omezení úvěrových linek a výroby v Indii.",
@@ -807,5 +807,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-02T21:22:04Z",
-  "lastAttemptAtUtc": "2026-12-02T22:19:22Z"
+  "lastAttemptAtUtc": "2026-12-02T23:21:12.046Z"
 }

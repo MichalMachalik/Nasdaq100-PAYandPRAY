@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 00:20 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12., potvrzeno Nasdaq). Předseda zpravodajského výboru Sněmovny požádal CEO NVDA o neveřejnou výpověď 9. 12. FTC podala žalobu proti akvizici UniFirst společností Cintas za 5,5 mld. USD.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – NVDA",
+          "url": "https://www.reuters.com/world/us/house-intelligence-panel-chair-seeks-classified-hearing-with-nvidias-huang-2026-12-02/"
+        },
+        {
+          "label": "Reuters – CTAS",
+          "url": "https://www.reuters.com/world/us-ftc-states-file-antitrust-lawsuit-against-unifirst-cintas-2026-12-02/"
+        }
+      ]
+    },
+    {
       "time": "02. 12. 2026 23:04 CET",
       "summary": "NDX 27 367,56 b. (−0,57 %; závěr 2. 12.). Snowflake rozšiřuje závazek vůči Microsoft Azure; Amazon Leo investuje téměř 2 mld. USD do satelitní výroby a výzkumu.",
       "sourceLinks": [
