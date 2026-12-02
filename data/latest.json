@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "02. 12. 2026 10:04 CET",
+  "updatedAtPrague": "02. 12. 2026 11:01 CET",
   "marketStatus": "Cash NDX: uzavřeno",
   "ndx": {
     "value": 27523.77,
@@ -10,9 +10,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "srovnání nedostupné",
-    "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 27,26 (1. 12.). NDX -4,76 % pod MA50."
+    "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 27,26 (1. 12.). NDX −4,76 % pod MA50."
   },
-  "driver": "AI | Reuters: americké futures v asijské seanci oslabily. Přetrvávají obavy o návratnost AI investic a přísnější sazby Fedu; zákonodárci USA zpochybnili odpovědi CEO NVDA k exportu čipů.",
+  "driver": "AI | Přetrvávají obavy o financování infrastruktury a exportní omezení NVDA. US10Y podle Tradeweb v asijské seanci 5,069 %.",
   "news": [
     {
       "title": "NVDA | Podle zdrojů Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy a výpočetní služby pro 2027 k čínským dodavatelům kvůli novým omezením USA. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware; původní plán nejméně 30 mld. CNY (4,2 mld. USD) na čipy NVDA.",
@@ -118,6 +118,25 @@
       ]
     },
     {
+      "title": "AVGO, OpenAI | Podle The Information probíhají jednání se SB Energy o nasazení vlastních čipů Jalapeno (inference) o příkonu cca 300 MW. Financování projektu se projednává; dohoda není potvrzena.",
+      "time": "02. 12. 2026, 02:09",
+      "publishedAtPrague": "02. 12. 2026, 02:09",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_infrastructure",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/",
+      "eventKey": "openai-sb-energy-jalapeno-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
+        }
+      ]
+    },
+    {
       "title": "USA | Sněmovna schválila BAAJA 249:176; návrh urychluje federální povolování energetických projektů. Velká datacentra mají hradit i dodatečné náklady přenosových sítí. Čeká na podpis prezidenta.",
       "publishedAtPrague": "01. 12. 2026, 23:59",
       "time": "01. 12. 2026, 23:59",
@@ -141,21 +160,21 @@
       ]
     },
     {
-      "title": "AVGO, OpenAI | Podle The Information probíhají jednání se SB Energy o nasazení vlastních čipů Jalapeno (inference) o příkonu cca 300 MW. Financování projektu se projednává; dohoda není potvrzena.",
-      "time": "02. 12. 2026, 02:09",
-      "publishedAtPrague": "02. 12. 2026, 02:09",
+      "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
+      "time": "01. 12. 2026, 16:19",
+      "publishedAtPrague": "01. 12. 2026, 16:19",
       "publicationTimeVerified": true,
       "kind": "continuing",
-      "category": "ai_infrastructure",
+      "category": "ai",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/",
-      "eventKey": "openai-sb-energy-jalapeno-20261202",
+      "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
+      "eventKey": "nvda-cfo-growth-export-curbs-20261201",
       "ndxRelevant": true,
-      "importanceScore": 77,
+      "importanceScore": 86,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
+          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
         }
       ]
     },
@@ -175,25 +194,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
-      "time": "01. 12. 2026, 16:19",
-      "publishedAtPrague": "01. 12. 2026, 16:19",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
-      "eventKey": "nvda-cfo-growth-export-curbs-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 86,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
         }
       ]
     },
@@ -251,29 +251,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/transactional/amazon-aims-raise-13-billion-through-convertible-bonds-sale-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "NVDA, CBRS | Víceletá spolupráce na AI inference: GB300 NVL72 pro prefill, Cerebras CS-3 pro decode; v roce 2027 Vera Rubin a CS-4/5. Nasazování u zákazníků zahájeno.",
-      "publishedAtPrague": "01. 12. 2026, 11:00",
-      "time": "01. 12. 2026, 11:00",
-      "publicationTimeVerified": true,
-      "source": "Cerebras / GlobeNewswire",
-      "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html",
-      "eventKey": "nvda-cerebras-inference-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 80,
-      "category": "ai_infrastructure",
-      "kind": "continuing",
-      "sourceLinks": [
-        {
-          "label": "Cerebras",
-          "url": "https://www.globenewswire.com/fr/news-release/2026/12/01/3412674/0/en/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference.html"
-        },
-        {
-          "label": "NVIDIA",
-          "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
         }
       ]
     },
@@ -362,25 +339,6 @@
       ]
     },
     {
-      "title": "GOOGL | Rodiče podali federální žalobu v Texasu; žádají odstranění Gemini ze školních produktů nebo rodičovskou kontrolu jeho aktivace. Nežádají finanční odškodnění.",
-      "publishedAtPrague": "01. 12. 2026, 23:14",
-      "time": "01. 12. 2026, 23:14",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/",
-      "eventKey": "googl-gemini-classroom-lawsuit-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 60,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "GOOGL | Google usiluje o zkrácení dodacích lhůt čipů, datacenter a energie; podle šéfa AI infrastruktury by plánování 12–18 měsíců místo 24–48 bylo výhodnější. Prodej TPU podle šéfa infrastruktury neomezuje vlastní vývoj AI.",
       "time": "01. 12. 2026, 18:40",
       "publishedAtPrague": "01. 12. 2026, 18:40",
@@ -400,6 +358,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "GOOGL | Rodiče podali federální žalobu v Texasu; žádají odstranění Gemini ze školních produktů nebo rodičovskou kontrolu jeho aktivace. Nežádají finanční odškodnění.",
+      "publishedAtPrague": "01. 12. 2026, 23:14",
+      "time": "01. 12. 2026, 23:14",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/",
+      "eventKey": "googl-gemini-classroom-lawsuit-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 60,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/"
         }
       ]
     }
@@ -443,6 +420,24 @@
     "timePrague": "02. 12. 2026 14:15 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 11:01 CET",
+      "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.) potvrzen Nasdaq. US10Y 4,93 % (30. 11.); podle Tradeweb 5,069 % v asijské seanci. Bez další kvalifikované novinky v prověřených zdrojích.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/Index/History/NDX"
+        },
+        {
+          "label": "FRED US10Y",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        },
+        {
+          "label": "WSJ / Tradeweb",
+          "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-equity-optimism-fed-rate-hike-outlook-37c8f46b"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 10:04 CET",
       "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.) potvrzen Nasdaq. Reuters: obavy o udržitelnost AI investic a další zpřísnění sazeb Fedu přetrvávají. US10Y 4,93 % (30. 11.). Bez další nové kvalifikované události v prověřených zdrojích.",
@@ -9118,6 +9113,14 @@
     {
       "name": "Reuters",
       "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-02/"
+    },
+    {
+      "name": "Nasdaq NDX",
+      "url": "https://indexes.nasdaq.com/Index/History/NDX"
+    },
+    {
+      "name": "WSJ / Tradeweb",
+      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-equity-optimism-fed-rate-hike-outlook-37c8f46b"
     }
   ]
 }
