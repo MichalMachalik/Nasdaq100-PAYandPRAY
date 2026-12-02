@@ -7,98 +7,98 @@
     "currencies": "https://tradingeconomics.com/currencies"
   },
   "timestampKind": "retrieval timestamp is separate from trading day",
-  "fetchedAtUtc": "2026-12-02T01:09:46.898200Z",
-  "fetchedAtPrague": "02. 12. 2026 02:09",
+  "fetchedAtUtc": "2026-12-02T02:00:51.619886Z",
+  "fetchedAtPrague": "02. 12. 2026 03:00",
   "quotes": [
     {
       "id": "WTI",
       "unit": "USD/bbl",
-      "price": 86.648,
-      "changePercent": 0.28,
+      "price": 86.495,
+      "changePercent": 0.1,
       "quoteDate": "Dec/02",
       "quoteDateISO": "2026-12-02",
       "sourceUrl": "https://tradingeconomics.com/commodity/crude-oil",
-      "fetchedAtUtc": "2026-12-02T01:09:46.898200Z"
+      "fetchedAtUtc": "2026-12-02T02:00:51.619886Z"
     },
     {
       "id": "Brent",
       "unit": "USD/bbl",
-      "price": 94.877,
-      "changePercent": 0.09,
+      "price": 94.924,
+      "changePercent": 0.14,
       "quoteDate": "Dec/02",
       "quoteDateISO": "2026-12-02",
       "sourceUrl": "https://tradingeconomics.com/commodity/brent-crude-oil",
-      "fetchedAtUtc": "2026-12-02T01:09:46.898200Z"
+      "fetchedAtUtc": "2026-12-02T02:00:51.619886Z"
     },
     {
       "id": "Natural Gas",
       "unit": "USD/MMBtu",
-      "price": 3.5247,
-      "changePercent": 1.14,
+      "price": 3.5415,
+      "changePercent": 1.62,
       "quoteDate": "Dec/02",
       "quoteDateISO": "2026-12-02",
       "sourceUrl": "https://tradingeconomics.com/commodity/natural-gas",
-      "fetchedAtUtc": "2026-12-02T01:09:46.898200Z"
+      "fetchedAtUtc": "2026-12-02T02:00:51.619886Z"
     },
     {
       "id": "Gasoline",
       "unit": "USD/gal",
-      "price": 2.5414,
-      "changePercent": 0.3,
+      "price": 2.5457,
+      "changePercent": 0.47,
       "quoteDate": "Dec/02",
       "quoteDateISO": "2026-12-02",
       "sourceUrl": "https://tradingeconomics.com/commodity/gasoline",
-      "fetchedAtUtc": "2026-12-02T01:09:46.898200Z"
+      "fetchedAtUtc": "2026-12-02T02:00:51.619886Z"
     },
     {
       "id": "EU Gas",
       "unit": "EUR/MWh",
       "price": 83.29,
-      "changePercent": -0.48,
-      "quoteDate": "Dec/01",
-      "quoteDateISO": "2026-12-01",
+      "changePercent": -0.47,
+      "quoteDate": "Dec/02",
+      "quoteDateISO": "2026-12-02",
       "sourceUrl": "https://tradingeconomics.com/commodity/eu-natural-gas",
-      "fetchedAtUtc": "2026-12-02T01:09:46.898200Z"
+      "fetchedAtUtc": "2026-12-02T02:00:51.619886Z"
     },
     {
       "id": "Gold",
       "unit": "USD/oz",
-      "price": 3581.68,
-      "changePercent": -0.72,
+      "price": 3582.24,
+      "changePercent": -0.7,
       "quoteDate": "Dec/02",
       "quoteDateISO": "2026-12-02",
       "sourceUrl": "https://tradingeconomics.com/commodity/gold",
-      "fetchedAtUtc": "2026-12-02T01:09:46.898200Z"
+      "fetchedAtUtc": "2026-12-02T02:00:51.619886Z"
     },
     {
       "id": "EUR/USD",
       "unit": "EUR/USD",
-      "price": 1.0856,
-      "changePercent": -0.01,
+      "price": 1.08517,
+      "changePercent": -0.05,
       "quoteDate": "Dec/02",
       "quoteDateISO": "2026-12-02",
       "sourceUrl": "https://tradingeconomics.com/euro-area/currency",
-      "fetchedAtUtc": "2026-12-02T01:09:46.898200Z"
+      "fetchedAtUtc": "2026-12-02T02:00:51.619886Z"
     },
     {
       "id": "EUR/CZK",
       "unit": "EUR/CZK",
-      "price": 24.3349,
+      "price": 24.3358,
       "changePercent": -0.01,
       "quoteDate": "Dec/02",
       "quoteDateISO": "2026-12-02",
       "sourceUrl": "https://tradingeconomics.com/eurczk:cur",
-      "fetchedAtUtc": "2026-12-02T01:09:46.898200Z"
+      "fetchedAtUtc": "2026-12-02T02:00:51.619886Z"
     },
     {
       "id": "USD/CZK",
       "unit": "USD/CZK",
-      "price": 22.4268,
+      "price": 22.4249,
       "changePercent": 0.05,
       "quoteDate": "Dec/02",
       "quoteDateISO": "2026-12-02",
       "sourceUrl": "https://tradingeconomics.com/czech-republic/currency",
-      "fetchedAtUtc": "2026-12-02T01:09:46.898200Z"
+      "fetchedAtUtc": "2026-12-02T02:00:51.619886Z"
     }
   ]
 }
