@@ -1,18 +1,18 @@
 {
-  "updatedAtPrague": "02. 12. 2026 17:57 CET",
+  "updatedAtPrague": "02. 12. 2026 19:02 CET",
   "marketStatus": "Cash NDX: otevřeno",
   "ndx": {
-    "value": 27309.37,
-    "changePercent": -0.78,
+    "value": 27451.78,
+    "changePercent": -0.26,
     "ath": 31361.37,
-    "asOf": "02. 12. 2026, 17:36 CET"
+    "asOf": "02. 12. 2026, 18:47 CET"
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "→",
+    "trend": "↗",
     "reason": "MA50 breadth 48,5 % (2026-12-01). RSI14 49,51 (2026-12-01). VXN 27,26 (2026-12-01)."
   },
-  "driver": "SOX −2,5 % v úvodu seance; NVDA −3,16 % (17:33 CET). Reuters uvádí tlak na AI akcie při US10Y nad 5 %.",
+  "driver": "SOX −2,5 % (17:47 CET, Reuters). US10Y intradenně nad 5 %. NDX zmírnil pokles na −0,26 % (18:47 CET).",
   "news": [
     {
       "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
@@ -34,6 +34,44 @@
       ]
     },
     {
+      "title": "Fed | Citi nově očekává zvýšení o 25 bb také v lednu 2027, dříve poslední zvýšení v prosinci. Podle Citi vyšší náklady kapitálu omezí tempo financování AI infrastruktury. CME FedWatch: 25 bb v prosinci 91,2 %, 50 bb 8,8 %.",
+      "publishedAtPrague": "02. 12. 2026, 14:39",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/",
+      "eventKey": "citi-fed-january-hike-forecast-20261202",
+      "importanceScore": 76,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/"
+        }
+      ],
+      "time": "02. 12. 2026, 14:39",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "ndxRelevant": true
+    },
+    {
+      "title": "NVDA | CEO a právní ředitel Tim Teter dnes jednají s Kongresem o exportních kontrolách a prověřování zákazníků.",
+      "time": "02. 12. 2026, 12:03",
+      "publishedAtPrague": "02. 12. 2026, 12:03",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
+      "eventKey": "nvda-teter-congress-export-controls-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
+        }
+      ]
+    },
+    {
       "title": "NVDA | Podle zdrojů Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy a výpočetní služby pro 2027 k čínským dodavatelům kvůli novým omezením USA. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware; původní plán nejméně 30 mld. CNY (4,2 mld. USD) na čipy NVDA.",
       "time": "02. 12. 2026, 05:19",
       "publishedAtPrague": "02. 12. 2026, 05:19",
@@ -49,6 +87,162 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "ADP listopad | +76 tis. vs. kons. Reuters +80 tis.; říjen revidován z +86 na +67 tis. Základní mzdy +3,3 % y/y, hrubé mzdy +4,8 % y/y.",
+      "publishedAtPrague": "02. 12. 2026, 14:15",
+      "source": "ADP",
+      "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html",
+      "eventKey": "us-adp-november-2026",
+      "importanceScore": 73,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "ADP",
+          "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/"
+        }
+      ],
+      "time": "02. 12. 2026, 14:15",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "ndxRelevant": true
+    },
+    {
+      "title": "NVDA | Podle Bloomberg News vyžádalo americké ministerstvo spravedlnosti od Nvidia podklady jako od svědka ve vyšetřování možného obcházení exportních omezení přes SMCI a Megaspeed. Nvidia není cílem těchto vyšetřování.",
+      "time": "02. 12. 2026, 03:41",
+      "publishedAtPrague": "02. 12. 2026, 03:41",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/",
+      "eventKey": "nvda-doj-witness-subpoenas-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 85,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "ASML | Nizozemský premiér odmítl návrh amerického MATCH Act o exportu zařízení pro výrobu čipů do Číny; téma chce projednat na G20. Návrh dosud nepřijat.",
+      "time": "02. 12. 2026, 14:31",
+      "publishedAtPrague": "02. 12. 2026, 14:31",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "regulation",
+      "source": "Reuters (KFGO)",
+      "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/",
+      "eventKey": "asml-nl-match-act-jetten-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 70,
+      "sourceLinks": [
+        {
+          "label": "Reuters (KFGO)",
+          "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
+        }
+      ]
+    },
+    {
+      "title": "Fed | CME FedWatch: pravděpodobnost zvýšení sazeb o 50 bb v prosinci 11,6 % vs. 4,7 % předchozí den. US10Y v asijské seanci 5,0764 %; DXY 104,74.",
+      "publishedAtPrague": "02. 12. 2026, 03:34",
+      "time": "02. 12. 2026, 03:34",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
+      "eventKey": "fed-repricing-us10y-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 84,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "NVDA | Senátní bankovní výbor potvrdil výslech ministra obchodu Lutnicka k exportním kontrolám AI čipů na 17. 12.",
+      "time": "02. 12. 2026, 17:33",
+      "publishedAtPrague": "02. 12. 2026, 17:33",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/",
+      "eventKey": "nvda-lutnick-senate-hearing-date-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 66,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "NDX | Premarket podle Reuters: NVDA −2,4 %, AVGO −2,2 %, AMD −4,0 %, MRVL −8,4 %. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb v prosinci cca 10 % vs. cca 5 % předchozí seance.",
+      "time": "02. 12. 2026, 11:54",
+      "publishedAtPrague": "02. 12. 2026, 11:54",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "markets",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
+      "eventKey": "ndx-chip-premarket-pressure-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 72,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "AI financování | Analýza Reuters/LSEG (110 dluhopisů): za 3 měsíce medián spreadů projektů datacenter +118 bb, cloudových firem +18 bb, čipových firem +30 bb. CRWV +557 bb; výnos cca 17,5 %. AI dluhové emise 2026 přes 500 mld. USD, hyperscaleři 279 mld. USD.",
+      "time": "02. 12. 2026, 06:03",
+      "publishedAtPrague": "02. 12. 2026, 06:03",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_financing",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/",
+      "eventKey": "ai-debt-spread-lseg-analysis-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 79,
+      "sourceLinks": [
+        {
+          "label": "Reuters / LSEG",
+          "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "TSLA | Listopadové prodeje vozů vyrobených v Číně 85 729 (−1,1 % y/y, +26,4 % m/m), včetně exportu. Říjen +10,3 % y/y.",
+      "time": "02. 12. 2026, 13:34",
+      "publishedAtPrague": "02. 12. 2026, 13:34",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "company",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/",
+      "eventKey": "tsla-china-november-sales-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 69,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
         }
       ]
     },
@@ -80,68 +274,11 @@
       ]
     },
     {
-      "title": "NVDA | Podle Bloomberg News vyžádalo americké ministerstvo spravedlnosti od Nvidia podklady jako od svědka ve vyšetřování možného obcházení exportních omezení přes SMCI a Megaspeed. Nvidia není cílem těchto vyšetřování.",
-      "time": "02. 12. 2026, 03:41",
-      "publishedAtPrague": "02. 12. 2026, 03:41",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/",
-      "eventKey": "nvda-doj-witness-subpoenas-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 85,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "Fed | CME FedWatch: pravděpodobnost zvýšení sazeb o 50 bb v prosinci 11,6 % vs. 4,7 % předchozí den. US10Y v asijské seanci 5,0764 %; DXY 104,74.",
-      "publishedAtPrague": "02. 12. 2026, 03:34",
-      "time": "02. 12. 2026, 03:34",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
-      "eventKey": "fed-repricing-us10y-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 84,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "AMZN | AWS představila otevřený model Ergo a inference čip Trainium3SR. Trainium4 plánován na H2 2027; dle AWS 10× výpočetní výkon Trainium3.",
-      "time": "01. 12. 2026, 18:48",
-      "publishedAtPrague": "01. 12. 2026, 18:48",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/",
-      "eventKey": "amzn-aws-ergo-trainium3sr-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 82,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "USA | Sněmovna schválila BAAJA 249:176; návrh urychluje povolování energetických projektů a datacenter. Bílý dům avizoval podpis 3. 12.",
       "publishedAtPrague": "01. 12. 2026, 23:59",
       "time": "01. 12. 2026, 23:59",
       "publicationTimeVerified": true,
-      "kind": "update",
+      "kind": "continuing",
       "category": "ai_regulation",
       "source": "The Verge",
       "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers",
@@ -160,63 +297,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/litigation/trump-sign-energy-permitting-bill-thursday-white-house-official-says-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "AI financování | Analýza Reuters/LSEG (110 dluhopisů): za 3 měsíce medián spreadů projektů datacenter +118 bb, cloudových firem +18 bb, čipových firem +30 bb. CRWV +557 bb; výnos cca 17,5 %. AI dluhové emise 2026 přes 500 mld. USD, hyperscaleři 279 mld. USD.",
-      "time": "02. 12. 2026, 06:03",
-      "publishedAtPrague": "02. 12. 2026, 06:03",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_financing",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/",
-      "eventKey": "ai-debt-spread-lseg-analysis-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 79,
-      "sourceLinks": [
-        {
-          "label": "Reuters / LSEG",
-          "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI podle The Information očekává cash burn 45 mld. USD za rok 2026.",
-      "publishedAtPrague": "01. 12. 2026, 20:12",
-      "time": "01. 12. 2026, 20:12",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/openai-expects-cash-burn-surge-45-billion-2026-information-reports-2026-12-01/",
-      "eventKey": "openai-cash-burn-20261201",
-      "importanceScore": 79,
-      "category": "ai_financing",
-      "kind": "continuing",
-      "ndxRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/openai-expects-cash-burn-surge-45-billion-2026-information-reports-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "NVDA | CEO a právní ředitel Tim Teter dnes jednají s Kongresem o exportních kontrolách a prověřování zákazníků.",
-      "time": "02. 12. 2026, 12:03",
-      "publishedAtPrague": "02. 12. 2026, 12:03",
-      "publicationTimeVerified": true,
-      "kind": "new",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
-      "eventKey": "nvda-teter-congress-export-controls-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
         }
       ]
     },
@@ -240,139 +320,21 @@
       ]
     },
     {
-      "title": "Fed | Citi nově očekává zvýšení o 25 bb také v lednu 2027, dříve poslední zvýšení v prosinci. Podle Citi vyšší náklady kapitálu omezí tempo financování AI infrastruktury. CME FedWatch: 25 bb v prosinci 91,2 %, 50 bb 8,8 %.",
-      "publishedAtPrague": "02. 12. 2026, 14:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/",
-      "eventKey": "citi-fed-january-hike-forecast-20261202",
-      "importanceScore": 76,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/"
-        }
-      ],
-      "time": "02. 12. 2026, 14:39",
-      "publicationTimeVerified": true,
-      "kind": "new",
-      "ndxRelevant": true
-    },
-    {
-      "title": "ADP listopad | +76 tis. vs. kons. Reuters +80 tis.; říjen revidován z +86 na +67 tis. Základní mzdy +3,3 % y/y, hrubé mzdy +4,8 % y/y.",
-      "publishedAtPrague": "02. 12. 2026, 14:15",
-      "source": "ADP",
-      "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html",
-      "eventKey": "us-adp-november-2026",
-      "importanceScore": 73,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "ADP",
-          "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/"
-        }
-      ],
-      "time": "02. 12. 2026, 14:15",
-      "publicationTimeVerified": true,
-      "kind": "new",
-      "ndxRelevant": true
-    },
-    {
-      "title": "NVDA | Bílý dům oznámil, že ministr obchodu Lutnick souhlasí s přesunutým slyšením v Senátu k exportním kontrolám AI čipů; termín nebyl potvrzen.",
-      "time": "01. 12. 2026, 23:45",
-      "publishedAtPrague": "01. 12. 2026, 23:45",
-      "publicationTimeVerified": true,
-      "kind": "new",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/us-commerce-secretary-lutnick-refuses-testify-senate-committee-republican-2026-12-01/",
-      "eventKey": "nvda-lutnick-senate-hearing-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 73,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/us-commerce-secretary-lutnick-refuses-testify-senate-committee-republican-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "NDX | Premarket podle Reuters: NVDA −2,4 %, AVGO −2,2 %, AMD −4,0 %, MRVL −8,4 %. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb v prosinci cca 10 % vs. cca 5 % předchozí seance.",
-      "time": "02. 12. 2026, 11:54",
-      "publishedAtPrague": "02. 12. 2026, 11:54",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "markets",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
-      "eventKey": "ndx-chip-premarket-pressure-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 72,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "ASML | Nizozemský premiér odmítl návrh amerického MATCH Act o exportu zařízení pro výrobu čipů do Číny; téma chce projednat na G20. Návrh dosud nepřijat.",
-      "time": "02. 12. 2026, 14:31",
-      "publishedAtPrague": "02. 12. 2026, 14:31",
-      "publicationTimeVerified": true,
-      "kind": "new",
-      "category": "regulation",
-      "source": "Reuters (KFGO)",
-      "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/",
-      "eventKey": "asml-nl-match-act-jetten-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 70,
-      "sourceLinks": [
-        {
-          "label": "Reuters (KFGO)",
-          "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
-        }
-      ]
-    },
-    {
-      "title": "TSLA | Listopadové prodeje vozů vyrobených v Číně 85 729 (−1,1 % y/y, +26,4 % m/m), včetně exportu. Říjen +10,3 % y/y.",
-      "time": "02. 12. 2026, 13:34",
-      "publishedAtPrague": "02. 12. 2026, 13:34",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "company",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/",
-      "eventKey": "tsla-china-november-sales-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 69,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "AMZN potvrdil další redukci pracovních míst napříč divizemi; podle zdroje Reuters méně než 1 000 zaměstnanců.",
-      "publishedAtPrague": "01. 12. 2026, 21:16",
-      "time": "01. 12. 2026, 21:16",
+      "title": "OpenAI podle The Information očekává cash burn 45 mld. USD za rok 2026.",
+      "publishedAtPrague": "01. 12. 2026, 20:12",
+      "time": "01. 12. 2026, 20:12",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/",
-      "eventKey": "amzn-corporate-job-cuts-20261201",
-      "importanceScore": 63,
-      "category": "corporate",
+      "url": "https://www.reuters.com/technology/openai-expects-cash-burn-surge-45-billion-2026-information-reports-2026-12-01/",
+      "eventKey": "openai-cash-burn-20261201",
+      "importanceScore": 79,
+      "category": "ai_financing",
       "kind": "continuing",
       "ndxRelevant": true,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
+          "url": "https://www.reuters.com/technology/openai-expects-cash-burn-surge-45-billion-2026-information-reports-2026-12-01/"
         }
       ]
     },
@@ -394,18 +356,37 @@
           "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/"
         }
       ]
+    },
+    {
+      "title": "AMZN potvrdil další redukci pracovních míst napříč divizemi; podle zdroje Reuters méně než 1 000 zaměstnanců.",
+      "publishedAtPrague": "01. 12. 2026, 21:16",
+      "time": "01. 12. 2026, 21:16",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/",
+      "eventKey": "amzn-corporate-job-cuts-20261201",
+      "importanceScore": 63,
+      "category": "corporate",
+      "kind": "continuing",
+      "ndxRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
+        }
+      ]
     }
   ],
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": -3.16,
-      "impact": "02. 12. 17:33 CET, Investing.com"
+      "changePercent": -2.86,
+      "impact": "02. 12. 18:35 CET, Investing.com"
     },
     {
       "ticker": "AVGO",
-      "changePercent": -0.9,
-      "impact": "02. 12. 17:10 CET, Investing.com"
+      "changePercent": 0.18,
+      "impact": "02. 12. 18:41 CET, Investing.com"
     }
   ],
   "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
@@ -435,6 +416,20 @@
     "timePrague": "03. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 19:02 CET",
+      "summary": "NDX 27 451,78 b. (−0,26 %; 18:47 CET). Senátní výbor potvrdil výslech Lutnicka k exportním kontrolám AI čipů na 17. 12.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 17:57 CET",
       "summary": "NDX 27 309,37 b. (−0,78 %; 17:36 CET). NVDA −3,16 % (17:33). Bílý dům avizoval podpis BAAJA 3. 12.",
@@ -7546,6 +7541,10 @@
     {
       "time": "02. 12. 2026 17:57 CET",
       "ndx": 27309.37
+    },
+    {
+      "time": "02. 12. 2026 19:02 CET",
+      "ndx": 27451.78
     }
   ],
   "sources": [
@@ -9300,6 +9299,10 @@
     {
       "name": "Reuters",
       "url": "https://www.reuters.com/world/us/us-commerce-secretary-lutnick-refuses-testify-senate-committee-republican-2026-12-01/"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/"
     }
   ]
 }
