@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "03. 12. 2026 00:20 CET",
+  "updatedAtPrague": "03. 12. 2026 00:32 CET",
   "marketStatus": "Cash NDX: uzavřeno; ověřený závěr 2. 12.",
   "ndx": {
     "value": 27367.56,
@@ -7,7 +7,7 @@
     "ath": 31361.37,
     "asOf": "02. 12. 2026 22:00 CET (závěr)",
     "quotedAtUtc": "2026-12-02T21:00:00Z",
-    "source": "Nasdaq / Investing.com",
+    "source": "Nasdaq / FRED (předchozí závěr)",
     "sourceUrl": "https://indexes.nasdaq.com/index/Overview/NDX",
     "isDailyClose": true,
     "state": "closed"
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 50,5 % (2026-12-02). RSI14 48,43 (2026-12-02). VXN 27,26 (2026-12-01)."
   },
-  "driver": "NVDA −3,00 % při závěru 2. 12.; předseda zpravodajského výboru Sněmovny nově požádal CEO NVDA o neveřejnou výpověď 9. 12. US10Y 5,06 % (1. 12.).",
+  "driver": "NVDA −3,00 % při závěru 2. 12. před slyšením k exportním kontrolám AI čipů; CRM po závěru −11 % po slabším Q4 výhledu tržeb.",
   "news": [
     {
       "title": "NVDA | Předseda zpravodajského výboru Sněmovny reprezentantů Rick Crawford požádal CEO Jensen Huang o výpověď na neveřejném jednání v režimu utajení 9. 12. Výbor oznámil žádost 2. 12.; účast zatím nepotvrzena.",
@@ -62,6 +62,30 @@
       ],
       "kind": "new",
       "publishedAtUtc": "2026-12-02T21:21:00.000Z"
+    },
+    {
+      "title": "CRM | Salesforce (mimo NDX) Q3: tržby 11,63 mld. USD vs. kons. 11,45 (beat 1,6 %), +13 % y/y; upr. EPS 4,14 USD vs. kons. 3,44 (beat 20,3 %). Q4 výhled tržeb 12,14–12,29 mld. USD vs. kons. 12,34 (střed miss 1,0 %). Akcie po závěru −11 % podle Reuters. Firma rozšířila integraci s OpenAI; Salesforce je partnerem MSFT pro Copilot a konkuruje v podnikovém AI softwaru.",
+      "time": "02. 12. 2026, 23:59",
+      "publishedAtPrague": "02. 12. 2026, 23:59",
+      "publishedAtUtc": "2026-12-02T22:59:00Z",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "earnings",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/salesforce-shares-slide-weaker-than-expected-revenue-forecast-2026-12-02/",
+      "eventKey": "salesforce-q3-fy27-guidance-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 73,
+      "sourceLinks": [
+        {
+          "label": "Reuters / LSEG",
+          "url": "https://www.reuters.com/business/salesforce-shares-slide-weaker-than-expected-revenue-forecast-2026-12-02/"
+        },
+        {
+          "label": "Microsoft – partnerství",
+          "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/"
+        }
+      ]
     },
     {
       "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
@@ -144,6 +168,26 @@
       "publishedAtUtc": "2026-12-02T13:39:00.000Z"
     },
     {
+      "title": "NVDA | CEO a právní ředitel Tim Teter dnes jednají s Kongresem o exportních kontrolách a prověřování zákazníků.",
+      "time": "02. 12. 2026, 12:03",
+      "publishedAtPrague": "02. 12. 2026, 12:03",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
+      "eventKey": "nvda-teter-congress-export-controls-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:03:00.000Z"
+    },
+    {
       "title": "ADP listopad | +76 tis. vs. kons. Reuters +80 tis.; říjen revidován z +86 na +67 tis. Základní mzdy +3,3 % y/y, hrubé mzdy +4,8 % y/y.",
       "publishedAtPrague": "02. 12. 2026, 14:15",
       "source": "ADP",
@@ -168,24 +212,24 @@
       "publishedAtUtc": "2026-12-02T13:15:00.000Z"
     },
     {
-      "title": "NVDA | CEO a právní ředitel Tim Teter dnes jednají s Kongresem o exportních kontrolách a prověřování zákazníků.",
-      "time": "02. 12. 2026, 12:03",
-      "publishedAtPrague": "02. 12. 2026, 12:03",
+      "title": "NVDA | Senátní bankovní výbor potvrdil výslech ministra obchodu Lutnicka k exportním kontrolám AI čipů na 17. 12.",
+      "time": "02. 12. 2026, 17:33",
+      "publishedAtPrague": "02. 12. 2026, 17:33",
       "publicationTimeVerified": true,
       "kind": "continuing",
       "category": "ai_regulation",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
-      "eventKey": "nvda-teter-congress-export-controls-20261202",
+      "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/",
+      "eventKey": "nvda-lutnick-senate-hearing-date-20261202",
       "ndxRelevant": true,
-      "importanceScore": 77,
+      "importanceScore": 66,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
+          "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T11:03:00.000Z"
+      "publishedAtUtc": "2026-12-02T16:33:00.000Z"
     },
     {
       "title": "NVDA | Podle zdrojů Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy a výpočetní služby pro 2027 k čínským dodavatelům kvůli novým omezením USA. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware; původní plán nejméně 30 mld. CNY (4,2 mld. USD) na čipy NVDA.",
@@ -208,26 +252,6 @@
       "publishedAtUtc": "2026-12-02T04:19:00.000Z"
     },
     {
-      "title": "NVDA | Senátní bankovní výbor potvrdil výslech ministra obchodu Lutnicka k exportním kontrolám AI čipů na 17. 12.",
-      "time": "02. 12. 2026, 17:33",
-      "publishedAtPrague": "02. 12. 2026, 17:33",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/",
-      "eventKey": "nvda-lutnick-senate-hearing-date-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 66,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T16:33:00.000Z"
-    },
-    {
       "title": "ASML | Nizozemský premiér odmítl návrh amerického MATCH Act o exportu zařízení pro výrobu čipů do Číny; téma chce projednat na G20. Návrh dosud nepřijat.",
       "time": "02. 12. 2026, 14:31",
       "publishedAtPrague": "02. 12. 2026, 14:31",
@@ -246,26 +270,6 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T13:31:00.000Z"
-    },
-    {
-      "title": "TSLA | Listopadové prodeje vozů vyrobených v Číně 85 729 (−1,1 % y/y, +26,4 % m/m), včetně exportu. Říjen +10,3 % y/y.",
-      "time": "02. 12. 2026, 13:34",
-      "publishedAtPrague": "02. 12. 2026, 13:34",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "company",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/",
-      "eventKey": "tsla-china-november-sales-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 69,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T12:34:00.000Z"
     },
     {
       "title": "NDX | Premarket podle Reuters: NVDA −2,4 %, AVGO −2,2 %, AMD −4,0 %, MRVL −8,4 %. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb v prosinci cca 10 % vs. cca 5 % předchozí seance.",
@@ -308,24 +312,24 @@
       "publishedAtUtc": "2026-12-02T02:41:00.000Z"
     },
     {
-      "title": "AI financování | Analýza Reuters/LSEG (110 dluhopisů): za 3 měsíce medián spreadů projektů datacenter +118 bb, cloudových firem +18 bb, čipových firem +30 bb. CRWV +557 bb; výnos cca 17,5 %. AI dluhové emise 2026 přes 500 mld. USD, hyperscaleři 279 mld. USD.",
-      "time": "02. 12. 2026, 06:03",
-      "publishedAtPrague": "02. 12. 2026, 06:03",
+      "title": "TSLA | Listopadové prodeje vozů vyrobených v Číně 85 729 (−1,1 % y/y, +26,4 % m/m), včetně exportu. Říjen +10,3 % y/y.",
+      "time": "02. 12. 2026, 13:34",
+      "publishedAtPrague": "02. 12. 2026, 13:34",
       "publicationTimeVerified": true,
       "kind": "continuing",
-      "category": "ai_financing",
+      "category": "company",
       "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/",
-      "eventKey": "ai-debt-spread-lseg-analysis-20261202",
+      "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/",
+      "eventKey": "tsla-china-november-sales-20261202",
       "ndxRelevant": true,
-      "importanceScore": 79,
+      "importanceScore": 69,
       "sourceLinks": [
         {
-          "label": "Reuters / LSEG",
-          "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T05:03:00.000Z"
+      "publishedAtUtc": "2026-12-02T12:34:00.000Z"
     },
     {
       "title": "Fed | CME FedWatch: pravděpodobnost zvýšení sazeb o 50 bb v prosinci 11,6 % vs. 4,7 % předchozí den. US10Y v asijské seanci 5,0764 %; DXY 104,74.",
@@ -348,6 +352,26 @@
       "publishedAtUtc": "2026-12-02T02:34:00.000Z"
     },
     {
+      "title": "AI financování | Analýza Reuters/LSEG (110 dluhopisů): za 3 měsíce medián spreadů projektů datacenter +118 bb, cloudových firem +18 bb, čipových firem +30 bb. CRWV +557 bb; výnos cca 17,5 %. AI dluhové emise 2026 přes 500 mld. USD, hyperscaleři 279 mld. USD.",
+      "time": "02. 12. 2026, 06:03",
+      "publishedAtPrague": "02. 12. 2026, 06:03",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_financing",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/",
+      "eventKey": "ai-debt-spread-lseg-analysis-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 79,
+      "sourceLinks": [
+        {
+          "label": "Reuters / LSEG",
+          "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T05:03:00.000Z"
+    },
+    {
       "title": "GOOGL | Discovery Loop získala v seed kole 1,2 mld. USD; mezi investory Alphabet. Výše jeho podílu nezveřejněna.",
       "time": "02. 12. 2026, 19:08",
       "publishedAtPrague": "02. 12. 2026, 19:08",
@@ -366,26 +390,6 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T18:08:00.000Z"
-    },
-    {
-      "title": "AVGO, OpenAI | Podle The Information probíhají jednání se SB Energy o nasazení vlastních čipů Jalapeno (inference) o příkonu cca 300 MW. Financování projektu se projednává; dohoda není potvrzena.",
-      "time": "02. 12. 2026, 02:09",
-      "publishedAtPrague": "02. 12. 2026, 02:09",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_infrastructure",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/",
-      "eventKey": "openai-sb-energy-jalapeno-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T01:09:00.000Z"
     },
     {
       "title": "TSLA | Nasazení autonomních Cybercab v Miami oznámeno na 10. 12.; třetí město po předchozím rozšíření do Dallasu.",
@@ -408,24 +412,24 @@
       "publishedAtUtc": "2026-12-02T19:19:00.000Z"
     },
     {
-      "title": "AAPL | Nejvyšší soud UK zrušil rozhodnutí o licenční platbě Optis 502 mil. USD plus úroky; věc se vrací k novému určení FRAND sazby.",
-      "time": "02. 12. 2026, 11:09",
-      "publishedAtPrague": "02. 12. 2026, 11:09",
+      "title": "AVGO, OpenAI | Podle The Information probíhají jednání se SB Energy o nasazení vlastních čipů Jalapeno (inference) o příkonu cca 300 MW. Financování projektu se projednává; dohoda není potvrzena.",
+      "time": "02. 12. 2026, 02:09",
+      "publishedAtPrague": "02. 12. 2026, 02:09",
       "publicationTimeVerified": true,
       "kind": "continuing",
-      "category": "legal",
+      "category": "ai_infrastructure",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/",
-      "eventKey": "aapl-optis-uk-supreme-court-20261202",
+      "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/",
+      "eventKey": "openai-sb-energy-jalapeno-20261202",
       "ndxRelevant": true,
-      "importanceScore": 59,
+      "importanceScore": 77,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/"
+          "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T10:09:00.000Z"
+      "publishedAtUtc": "2026-12-02T01:09:00.000Z"
     }
   ],
   "leaders": [
@@ -470,20 +474,20 @@
   },
   "archive": [
     {
-      "time": "03. 12. 2026 00:20 CET",
-      "summary": "NDX 27 367,56 b. (závěr 2. 12., potvrzeno Nasdaq). Předseda zpravodajského výboru Sněmovny požádal CEO NVDA o neveřejnou výpověď 9. 12. FTC podala žalobu proti akvizici UniFirst společností Cintas za 5,5 mld. USD.",
+      "time": "03. 12. 2026 00:32 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12., Nasdaq). CRM Q4 výhled tržeb 12,14–12,29 mld. USD vs. kons. 12,34; po závěru −11 %. US10Y 5,06 % (1. 12., FRED).",
       "sourceLinks": [
         {
           "label": "Nasdaq NDX",
           "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
-          "label": "Reuters – NVDA",
-          "url": "https://www.reuters.com/world/us/house-intelligence-panel-chair-seeks-classified-hearing-with-nvidias-huang-2026-12-02/"
+          "label": "Reuters – Salesforce",
+          "url": "https://www.reuters.com/business/salesforce-shares-slide-weaker-than-expected-revenue-forecast-2026-12-02/"
         },
         {
-          "label": "Reuters – CTAS",
-          "url": "https://www.reuters.com/world/us-ftc-states-file-antitrust-lawsuit-against-unifirst-cintas-2026-12-02/"
+          "label": "FRED US10Y",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
         }
       ]
     }
@@ -2726,7 +2730,11 @@
     {
       "name": "Reuters – CTAS",
       "url": "https://www.reuters.com/world/us-ftc-states-file-antitrust-lawsuit-against-unifirst-cintas-2026-12-02/"
+    },
+    {
+      "name": "Reuters – Salesforce",
+      "url": "https://www.reuters.com/business/salesforce-shares-slide-weaker-than-expected-revenue-forecast-2026-12-02/"
     }
   ],
-  "reportAtUtc": "2026-12-02T23:20:57.616Z"
+  "reportAtUtc": "2026-12-02T23:32:34Z"
 }
