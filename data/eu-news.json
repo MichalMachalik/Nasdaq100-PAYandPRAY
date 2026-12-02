@@ -5,6 +5,28 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "title": "Eurozóna | Nezaměstnanost říjen 6,6 % vs. kons. WSJ 6,5 % a září 6,5 %. EU 6,2 % beze změny m/m; ČR 3,0 % vs. 2,9 %.",
+      "publishedAtPrague": "02. 12. 2026, 11:00",
+      "time": "02. 12. 2026, 11:00",
+      "publicationTimeVerified": true,
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-02122026-ap",
+      "eventKey": "eurostat-unemployment-oct-2026",
+      "euRelevant": true,
+      "importanceScore": 82,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-02122026-ap"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/economy/jobs/eurozone-unemployment-rises-unexpectedly-aa28b5a6"
+        }
+      ]
+    },
+    {
       "title": "ISP, BMPS | Podle Il Sole 24 Ore má italský antimonopolní úřad podmínit souhlas s převzetím MPS nezávislým dohledem nad vztahy s Generali a prodejem 635 poboček Unipolu; formální rozhodnutí dosud nezveřejněno.",
       "publishedAtPrague": "02. 12. 2026, 07:57",
       "time": "02. 12. 2026, 07:57",
@@ -73,6 +95,46 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/zara-owner-inditex-reports-strong-start-peak-season-trading-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "DE | Ministerstva financí a hospodářství se podle Reuters dohodla na parametrech dočasného cenového stropu paliv od začátku 2027. Maximální marže E5 15,3; E10 12,2; diesel 16,1 eurocentu/l.",
+      "publishedAtPrague": "02. 12. 2026, 10:55",
+      "time": "02. 12. 2026, 10:55",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/",
+      "eventKey": "de-fuel-price-cap-parameters-20261202",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "ARGX | Studie EMPASSION fáze 3 (154 pacientů) splnila primární cíl; empasiprubart proti IVIg zlepšil sílu úchopu o 18,82 kPa ve 24. týdnu (p<0,0001). Splněny i klíčové sekundární cíle.",
+      "publishedAtPrague": "02. 12. 2026, 07:00",
+      "time": "02. 12. 2026, 07:00",
+      "publicationTimeVerified": true,
+      "source": "argenx IR",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html",
+      "eventKey": "argenx-empassion-phase3-20261202",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "argenx IR",
+          "url": "https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/argenx-meets-main-goal-late-stage-trial-rare-muscular-disease-2026-12-02/"
         }
       ]
     },
@@ -171,6 +233,24 @@
       ]
     },
     {
+      "title": "RNO | Renault žádá úpravu návrhu Made in Europe; podle firemních simulací by označení nemusely získat evropské modely R4, R5 a Twingo.",
+      "publishedAtPrague": "02. 12. 2026, 11:23",
+      "time": "02. 12. 2026, 11:23",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/",
+      "eventKey": "renault-made-in-europe-ev-20261202",
+      "euRelevant": true,
+      "importanceScore": 65,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/"
+        }
+      ]
+    },
+    {
       "title": "IT | Nezaměstnanost říjen 6,5 % vs. kons. Reuters 6,3 % a září 6,4 %; nejvýše od května 2025. Zaměstnanost +14 tis. m/m, nezaměstnanost mladých 21,8 % vs. 21,0 %.",
       "publishedAtPrague": "02. 12. 2026, 10:19",
       "source": "Reuters",
@@ -207,24 +287,6 @@
       ]
     },
     {
-      "title": "KER | Kering plánuje do 2030 zdvojnásobit šperkařský byznys (2025 cca 1,2 mld. EUR tržeb) a ve střednědobém horizontu dosáhnout dvouciferné provozní marže. Cíl Gucci watches & jewellery 700 mil. EUR vs. cca 200 mil. EUR v 2025.",
-      "publishedAtPrague": "02. 12. 2026, 08:15",
-      "url": "https://www.reuters.com/business/retail-consumer/kering-aims-double-jewellery-business-by-2030-2026-12-02/",
-      "eventKey": "kering-jewellery-strategy-20261202",
-      "importanceScore": 65,
-      "category": "guidance",
-      "time": "02. 12. 2026, 08:15",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/kering-aims-double-jewellery-business-by-2030-2026-12-02/"
-        }
-      ]
-    },
-    {
       "title": "EUR/USD | 1,0853 v asijské seanci, poblíž minima od dubna 2025; DXY 104,74. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb vzrostla z 4,7 % na 11,6 %.",
       "publishedAtPrague": "02. 12. 2026, 03:34",
       "time": "02. 12. 2026, 03:34",
@@ -239,6 +301,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "KER | Kering plánuje do 2030 zdvojnásobit šperkařský byznys (2025 cca 1,2 mld. EUR tržeb) a ve střednědobém horizontu dosáhnout dvouciferné provozní marže. Cíl Gucci watches & jewellery 700 mil. EUR vs. cca 200 mil. EUR v 2025.",
+      "publishedAtPrague": "02. 12. 2026, 08:15",
+      "url": "https://www.reuters.com/business/retail-consumer/kering-aims-double-jewellery-business-by-2030-2026-12-02/",
+      "eventKey": "kering-jewellery-strategy-20261202",
+      "importanceScore": 65,
+      "category": "guidance",
+      "time": "02. 12. 2026, 08:15",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/kering-aims-double-jewellery-business-by-2030-2026-12-02/"
         }
       ]
     },
@@ -341,24 +421,6 @@
       ]
     },
     {
-      "title": "SPM | Podle zdrojů Reuters může fúze Saipem a Subsea7 získat souhlas EU po vyřešení soutěžních výhrad v Norsku. EK dosud nerozhodla.",
-      "publishedAtPrague": "01. 12. 2026, 17:29",
-      "time": "01. 12. 2026, 17:29",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/",
-      "eventKey": "saipem-subsea7-eu-antitrust-remedies-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "ECB | Claudia Buch: dopad ropného šoku na bilance bank se může projevit se zpožděním; podle analýzy ECB riziko selhání firem může kulminovat přibližně rok po šoku. Buch zároveň upozornila na výrazný růst rychlosti a intenzity kybernetických útoků na banky eurozóny za poslední rok.",
       "publishedAtPrague": "01. 12. 2026, 15:14",
       "time": "01. 12. 2026, 15:14",
@@ -381,6 +443,24 @@
       ]
     },
     {
+      "title": "SPM | Podle zdrojů Reuters může fúze Saipem a Subsea7 získat souhlas EU po vyřešení soutěžních výhrad v Norsku. EK dosud nerozhodla.",
+      "publishedAtPrague": "01. 12. 2026, 17:29",
+      "time": "01. 12. 2026, 17:29",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/",
+      "eventKey": "saipem-subsea7-eu-antitrust-remedies-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "Eurogroup | Předseda Pierrakakis očekává pokles řeckého veřejného dluhu na 136 % HDP v 2026 a 128,5 % v 2027; zdůraznil dokončení bankovní unie a mobilizaci soukromého kapitálu pro AI a obranu.",
       "publishedAtPrague": "01. 12. 2026, 21:28",
       "source": "Rada EU",
@@ -395,6 +475,24 @@
         {
           "label": "Rada EU",
           "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-the-european-stability-mechanism-luxembourg-1-december-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Francie odmítá zahrnout automobilové komponenty z Japonska a Jižní Koreje do návrhu Made in Europe. Ministři EU jednají 3. 12.",
+      "publishedAtPrague": "01. 12. 2026, 12:49",
+      "time": "01. 12. 2026, 12:49",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry-2026-12-01/",
+      "eventKey": "fr-made-in-europe-auto-japan-korea-20261201",
+      "euRelevant": true,
+      "importanceScore": 77,
+      "category": "trade",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry-2026-12-01/"
         }
       ]
     },
@@ -421,42 +519,6 @@
       ]
     },
     {
-      "title": "Francie odmítá zahrnout automobilové komponenty z Japonska a Jižní Koreje do návrhu Made in Europe. Ministři EU jednají 3. 12.",
-      "publishedAtPrague": "01. 12. 2026, 12:49",
-      "time": "01. 12. 2026, 12:49",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry-2026-12-01/",
-      "eventKey": "fr-made-in-europe-auto-japan-korea-20261201",
-      "euRelevant": true,
-      "importanceScore": 77,
-      "category": "trade",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "HLAG | CEO očekává úplný návrat lodí do Suezského průplavu v Q1 2027; postupný návrat od prosince. Výhled FY 2026 byl letos třikrát zvýšen díky vyšším přepravním sazbám.",
-      "publishedAtPrague": "01. 12. 2026, 11:57",
-      "time": "01. 12. 2026, 11:57",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/hapag-lloyd-make-full-return-suez-canal-early-2027-ceo-says-2026-12-01/",
-      "eventKey": "hlag-suez-return-q1-2027-20261201",
-      "euRelevant": true,
-      "importanceScore": 78,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/hapag-lloyd-make-full-return-suez-canal-early-2027-ceo-says-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "SAN | Podle UGT předložila banka návrh redukce až 2 308 pracovních míst v technologické divizi SGTO ve Španělsku (35 % z 6 577 zaměstnanců). Rozsah je předmětem jednání.",
       "publishedAtPrague": "01. 12. 2026, 19:11",
       "time": "01. 12. 2026, 19:11",
@@ -471,24 +533,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/world-at-work/santander-plans-cut-2308-jobs-technology-unit-spain-union-says-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "DE | Podle zdrojů Reuters se koalice dohodla na postupném omezení předčasného důchodu bez krácení pro osoby s 45 lety příspěvků ze dvou let na jeden v období 2030–2047. Celková reforma a fiskální vyčíslení dosud nejsou hotové.",
-      "publishedAtPrague": "01. 12. 2026, 14:01",
-      "time": "01. 12. 2026, 14:01",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/",
-      "eventKey": "de-coalition-early-retirement-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "fiscal",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/"
         }
       ]
     },
@@ -511,38 +555,20 @@
       ]
     },
     {
-      "title": "NL | VodafoneZiggo dokončila prodej aktiv mobilních věží za 669 mil. EUR; výnos má snížit zadlužení před plánovaným uvedením Ziggo Group na burzu v Q2 2027.",
-      "publishedAtPrague": "01. 12. 2026, 13:00",
-      "time": "01. 12. 2026, 13:00",
-      "publicationTimeVerified": true,
-      "source": "Liberty Global IR",
-      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412746/34554/en/liberty-global-completes-669-million-sale-of-vodafoneziggo-tower-assets.html",
-      "eventKey": "vodafoneziggo-tower-assets-sale-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Liberty Global IR",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412746/34554/en/liberty-global-completes-669-million-sale-of-vodafoneziggo-tower-assets.html"
-        }
-      ]
-    },
-    {
-      "title": "OR | CFO chce zachovat nezávislost Armani před prodejem 15% podílu. L’Oréal má dlouhodobou licenci na kosmetiku Armani s ročními tržbami značky nejméně 1 mld. EUR.",
-      "publishedAtPrague": "01. 12. 2026, 22:00",
-      "time": "01. 12. 2026, 22:00",
+      "title": "DE | Podle zdrojů Reuters se koalice dohodla na postupném omezení předčasného důchodu bez krácení pro osoby s 45 lety příspěvků ze dvou let na jeden v období 2030–2047. Celková reforma a fiskální vyčíslení dosud nejsou hotové.",
+      "publishedAtPrague": "01. 12. 2026, 14:01",
+      "time": "01. 12. 2026, 14:01",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/armani-must-remain-independent-loreal-cfo-says-2026-12-01/",
-      "eventKey": "loreal-armani-minority-stake-20261201",
+      "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/",
+      "eventKey": "de-coalition-early-retirement-20261201",
       "euRelevant": true,
-      "importanceScore": 60,
-      "category": "corporate",
+      "importanceScore": 73,
+      "category": "fiscal",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/armani-must-remain-independent-loreal-cfo-says-2026-12-01/"
+          "url": "https://www.reuters.com/business/finance/german-coalition-agrees-scale-back-early-retirement-option-sources-say-2026-12-01/"
         }
       ]
     },
@@ -561,6 +587,60 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/china/italy-new-car-registrations-up-52-year-on-year-november-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "NL | VodafoneZiggo dokončila prodej aktiv mobilních věží za 669 mil. EUR; výnos má snížit zadlužení před plánovaným uvedením Ziggo Group na burzu v Q2 2027.",
+      "publishedAtPrague": "01. 12. 2026, 13:00",
+      "time": "01. 12. 2026, 13:00",
+      "publicationTimeVerified": true,
+      "source": "Liberty Global IR",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412746/34554/en/liberty-global-completes-669-million-sale-of-vodafoneziggo-tower-assets.html",
+      "eventKey": "vodafoneziggo-tower-assets-sale-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Liberty Global IR",
+          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412746/34554/en/liberty-global-completes-669-million-sale-of-vodafoneziggo-tower-assets.html"
+        }
+      ]
+    },
+    {
+      "title": "MUX | Plán prodeje až 25 mil. stávajících akcií Nord Gas Solutions včetně opce za cca 50 mil. EUR; cena 21,5 NOK/akcie. Výnos pro Mutares, bez emise nových akcií. Vstup na Euronext Growth Oslo očekáván 9. 12.",
+      "publishedAtPrague": "02. 12. 2026, 08:00",
+      "time": "02. 12. 2026, 08:00",
+      "publicationTimeVerified": true,
+      "source": "Mutares / EQS",
+      "url": "https://www.tradingview.com/news/eqs%3A5353b747e094b%3A0-mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/",
+      "eventKey": "mutares-nord-gas-solutions-placement-20261202",
+      "euRelevant": true,
+      "importanceScore": 48,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Mutares / EQS",
+          "url": "https://www.tradingview.com/news/eqs%3A5353b747e094b%3A0-mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/"
+        }
+      ]
+    },
+    {
+      "title": "OR | CFO chce zachovat nezávislost Armani před prodejem 15% podílu. L’Oréal má dlouhodobou licenci na kosmetiku Armani s ročními tržbami značky nejméně 1 mld. EUR.",
+      "publishedAtPrague": "01. 12. 2026, 22:00",
+      "time": "01. 12. 2026, 22:00",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/armani-must-remain-independent-loreal-cfo-says-2026-12-01/",
+      "eventKey": "loreal-armani-minority-stake-20261201",
+      "euRelevant": true,
+      "importanceScore": 60,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/armani-must-remain-independent-loreal-cfo-says-2026-12-01/"
         }
       ]
     },
@@ -601,24 +681,6 @@
         {
           "label": "EIB",
           "url": "https://www.eib.org/fr/press/all/2026-455-eu-and-eib-back-vodafone-with-eur-433-million-to-expand-digital-connectivity-across-africa"
-        }
-      ]
-    },
-    {
-      "title": "MUX | Plán prodeje až 25 mil. stávajících akcií Nord Gas Solutions včetně opce za cca 50 mil. EUR; cena 21,5 NOK/akcie. Výnos pro Mutares, bez emise nových akcií. Vstup na Euronext Growth Oslo očekáván 9. 12.",
-      "publishedAtPrague": "02. 12. 2026, 08:00",
-      "time": "02. 12. 2026, 08:00",
-      "publicationTimeVerified": true,
-      "source": "Mutares / EQS",
-      "url": "https://www.tradingview.com/news/eqs%3A5353b747e094b%3A0-mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/",
-      "eventKey": "mutares-nord-gas-solutions-placement-20261202",
-      "euRelevant": true,
-      "importanceScore": 48,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Mutares / EQS",
-          "url": "https://www.tradingview.com/news/eqs%3A5353b747e094b%3A0-mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/"
         }
       ]
     },
