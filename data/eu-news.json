@@ -5,6 +5,24 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "title": "EU | Předběžná dohoda Rady a EP o revizi TEN-E: od 2028 vyčlenění 10 % příjmů z přeshraničního přetížení sítí na projekty jeho snížení, postupně 30 % v 2032. Společný plán elektroenergetiky, vodíku a plynu každé 4 roky. Čeká na formální schválení.",
+      "publishedAtPrague": "02. 12. 2026, 01:20",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/",
+      "eventKey": "eu-ten-e-grids-package-provisional-agreement-20261202",
+      "importanceScore": 88,
+      "category": "energy",
+      "time": "02. 12. 2026, 01:20",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/"
+        }
+      ]
+    },
+    {
       "title": "Eurozóna | HICP listopad (flash) +3,7 % y/y vs. kons. +3,9 % a říjen +4,0 %; −0,6 % m/m. Jádrový HICP (bez energií, potravin, alkoholu a tabáku) +2,4 % y/y vs. +2,6 %. Energie +18,1 % vs. +21,0 %; služby +3,1 % vs. +3,3 %. HICP bez energií a nezpracovaných potravin +2,1 % vs. +2,2 % (odlišná definice).",
       "publishedAtPrague": "01. 12. 2026, 11:11",
       "time": "01. 12. 2026, 11:11",
@@ -527,28 +545,6 @@
       ]
     },
     {
-      "title": "ČR | HDP Q3 zpřesněn na +1,7 % y/y a +0,6 % q/q vs. předb. +1,6 % a +0,5 %. Zaměstnanost +1,4 % y/y.",
-      "publishedAtPrague": "01. 12. 2026, 09:00",
-      "time": "01. 12. 2026, 09:00",
-      "publicationTimeVerified": true,
-      "source": "ČSÚ",
-      "url": "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026",
-      "eventKey": "cz-gdp-q3-revision-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "ČSÚ – HDP Q3",
-          "url": "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026"
-        },
-        {
-          "label": "ČSÚ – čas publikace",
-          "url": "https://csu.gov.cz/poskytovani_rychlych_informaci"
-        }
-      ]
-    },
-    {
       "title": "ASRNL | Strategie 2027–2029: růst OCC na akcii 6–8 % ročně, pravidelné buybacky 250 mil. EUR ročně a dodatečných 1,05 mld. EUR za 3 roky; cílový celkový návrat kapitálu cca 4,2 mld. EUR.",
       "time": "01. 12. 2026, 07:00",
       "source": "AFM",
@@ -625,6 +621,28 @@
         {
           "label": "Business Wire",
           "url": "https://finance.yahoo.com/energy/articles/veolia-expands-water-tech-business-091200951.html"
+        }
+      ]
+    },
+    {
+      "title": "ČR | HDP Q3 zpřesněn na +1,7 % y/y a +0,6 % q/q vs. předb. +1,6 % a +0,5 %. Zaměstnanost +1,4 % y/y.",
+      "publishedAtPrague": "01. 12. 2026, 09:00",
+      "time": "01. 12. 2026, 09:00",
+      "publicationTimeVerified": true,
+      "source": "ČSÚ",
+      "url": "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026",
+      "eventKey": "cz-gdp-q3-revision-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "ČSÚ – HDP Q3",
+          "url": "https://csu.gov.cz/rychle-informace/tvorba-a-uziti-hdp-3-ctvrtleti-2026"
+        },
+        {
+          "label": "ČSÚ – čas publikace",
+          "url": "https://csu.gov.cz/poskytovani_rychlych_informaci"
         }
       ]
     },
@@ -755,24 +773,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/asia-pacific/quandela-raises-130-million-expand-quantum-chip-production-europe-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "ENI | Searah (JV Eni–Petronas) získala první dlouhodobý emitentský rating BBB od S&P i Fitch.",
-      "publishedAtPrague": "01. 12. 2026, 12:38",
-      "time": "01. 12. 2026, 12:38",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/asia/eni-petronas-jv-searah-gets-investment-grade-ratings-sp-fitch-2026-12-01/",
-      "eventKey": "eni-petronas-searah-inaugural-bbb-20261201",
-      "euRelevant": true,
-      "importanceScore": 64,
-      "category": "finance",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/asia/eni-petronas-jv-searah-gets-investment-grade-ratings-sp-fitch-2026-12-01/"
         }
       ]
     }
