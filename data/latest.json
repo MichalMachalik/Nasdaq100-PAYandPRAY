@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "02. 12. 2026 13:02 CET",
+  "updatedAtPrague": "02. 12. 2026 14:03 CET",
   "marketStatus": "Cash NDX: uzavřeno",
   "ndx": {
     "value": 27523.77,
@@ -12,8 +12,27 @@
     "trend": "srovnání nedostupné",
     "reason": "MA50 breadth 48,5 % (2026-12-01). RSI14 49,51 (2026-12-01). VXN 27,26 (2026-12-01). NDX -4,76 % vůči MA50."
   },
-  "driver": "Čipy | Pokračující tlak před otevřením: NVDA −2,4 %, AVGO −2,2 % (Reuters 11:54 CET). FedWatch: pravděpodobnost zvýšení sazeb o 50 bb cca 10 %.",
+  "driver": "Fed | Průzkum Reuters: 93/93 ekonomů čeká zvýšení o 25 bb 9. 12.; 52/93 další zvýšení. NVDA −1,7 %, MRVL −7,1 % před otevřením.",
   "news": [
+    {
+      "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
+      "time": "02. 12. 2026, 13:23",
+      "publishedAtPrague": "02. 12. 2026, 13:23",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
+      "eventKey": "fed-reuters-economist-poll-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
+        }
+      ]
+    },
     {
       "title": "NVDA | Podle zdrojů Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy a výpočetní služby pro 2027 k čínským dodavatelům kvůli novým omezením USA. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware; původní plán nejméně 30 mld. CNY (4,2 mld. USD) na čipy NVDA.",
       "time": "02. 12. 2026, 05:19",
@@ -106,6 +125,25 @@
         {
           "label": "Reuters / LSEG",
           "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "TSLA | Listopadové prodeje vozů vyrobených v Číně 85 729 (−1,1 % y/y, +26,4 % m/m), včetně exportu. Říjen +10,3 % y/y.",
+      "time": "02. 12. 2026, 13:34",
+      "publishedAtPrague": "02. 12. 2026, 13:34",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "company",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/",
+      "eventKey": "tsla-china-november-sales-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 69,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
         }
       ]
     },
@@ -375,60 +413,18 @@
           "url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
         }
       ]
-    },
-    {
-      "title": "GOOGL | Google usiluje o zkrácení dodacích lhůt čipů, datacenter a energie; podle šéfa AI infrastruktury by plánování 12–18 měsíců místo 24–48 bylo výhodnější. Prodej TPU podle šéfa infrastruktury neomezuje vlastní vývoj AI.",
-      "time": "01. 12. 2026, 18:40",
-      "publishedAtPrague": "01. 12. 2026, 18:40",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/google-seeks-shorter-lead-times-infrastructure-buildout-2026-12-01/",
-      "eventKey": "googl-infrastructure-lead-times-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 65,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/google-seeks-shorter-lead-times-infrastructure-buildout-2026-12-01/"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "GOOGL | Rodiče podali federální žalobu v Texasu; žádají odstranění Gemini ze školních produktů nebo rodičovskou kontrolu jeho aktivace. Nežádají finanční odškodnění.",
-      "publishedAtPrague": "01. 12. 2026, 23:14",
-      "time": "01. 12. 2026, 23:14",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/",
-      "eventKey": "googl-gemini-classroom-lawsuit-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 60,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/"
-        }
-      ]
     }
   ],
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": -2.4,
-      "impact": "Premarket 2. 12. podle Reuters (11:54 CET publikace)"
+      "changePercent": -1.7,
+      "impact": "Premarket 2. 12., Reuters"
     },
     {
-      "ticker": "AVGO",
-      "changePercent": -2.2,
-      "impact": "Premarket 2. 12. podle Reuters (11:54 CET publikace)"
+      "ticker": "MRVL",
+      "changePercent": -7.1,
+      "impact": "Premarket 2. 12., Reuters"
     }
   ],
   "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
@@ -458,6 +454,24 @@
     "timePrague": "02. 12. 2026 14:15 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 14:03 CET",
+      "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). Reuters: 93/93 ekonomů čeká zvýšení sazeb Fedu o 25 bb 9. 12.; 52/93 další zvýšení. TSLA prodeje vozů z Číny −1,1 % y/y.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance NDX",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "Reuters Fed průzkum",
+          "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
+        },
+        {
+          "label": "Reuters TSLA",
+          "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 13:02 CET",
       "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). Pokračuje tlak na čipy před otevřením; FedWatch cca 10 % pro zvýšení o 50 bb. US10Y 4,93 % (30. 11.). Bez další zásadní kvalifikované novinky v prověřených zdrojích.",
@@ -9207,6 +9221,14 @@
     {
       "name": "WSJ / Tradeweb",
       "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-equity-optimism-fed-rate-hike-outlook-37c8f46b"
+    },
+    {
+      "name": "Reuters Fed průzkum",
+      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
+    },
+    {
+      "name": "Reuters TSLA",
+      "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
     }
   ]
 }
