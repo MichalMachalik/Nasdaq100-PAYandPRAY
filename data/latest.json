@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "02. 12. 2026 11:01 CET",
+  "updatedAtPrague": "02. 12. 2026 12:01 CET",
   "marketStatus": "Cash NDX: uzavřeno",
   "ndx": {
     "value": 27523.77,
@@ -9,17 +9,17 @@
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "srovnání nedostupné",
+    "trend": "→",
     "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 27,26 (1. 12.). NDX −4,76 % pod MA50."
   },
-  "driver": "AI | Přetrvávají obavy o financování infrastruktury a exportní omezení NVDA. US10Y podle Tradeweb v asijské seanci 5,069 %.",
+  "driver": "Čipy | Premarket NVDA −2,4 %, AVGO −2,2 %, AMD −4,0 %. FedWatch: pravděpodobnost zvýšení o 50 bb cca 10 %.",
   "news": [
     {
       "title": "NVDA | Podle zdrojů Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy a výpočetní služby pro 2027 k čínským dodavatelům kvůli novým omezením USA. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware; původní plán nejméně 30 mld. CNY (4,2 mld. USD) na čipy NVDA.",
       "time": "02. 12. 2026, 05:19",
       "publishedAtPrague": "02. 12. 2026, 05:19",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "semiconductors",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
@@ -72,11 +72,30 @@
       ]
     },
     {
+      "title": "NDX | Premarket podle Reuters: NVDA −2,4 %, AVGO −2,2 %, AMD −4,0 %, MRVL −8,4 %. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb v prosinci cca 10 % vs. cca 5 % předchozí seance.",
+      "time": "02. 12. 2026, 11:54",
+      "publishedAtPrague": "02. 12. 2026, 11:54",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "markets",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
+      "eventKey": "ndx-chip-premarket-pressure-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 72,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+        }
+      ]
+    },
+    {
       "title": "AI financování | Analýza Reuters/LSEG (110 dluhopisů): za 3 měsíce medián spreadů projektů datacenter +118 bb, cloudových firem +18 bb, čipových firem +30 bb. CRWV +557 bb; výnos cca 17,5 %. AI dluhové emise 2026 přes 500 mld. USD, hyperscaleři 279 mld. USD.",
       "time": "02. 12. 2026, 06:03",
       "publishedAtPrague": "02. 12. 2026, 06:03",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai_financing",
       "source": "Reuters",
       "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/",
@@ -236,6 +255,25 @@
       ]
     },
     {
+      "title": "AAPL | Nejvyšší soud UK zrušil rozhodnutí o licenční platbě Optis 502 mil. USD plus úroky; věc se vrací k novému určení FRAND sazby.",
+      "time": "02. 12. 2026, 11:09",
+      "publishedAtPrague": "02. 12. 2026, 11:09",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "legal",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/",
+      "eventKey": "aapl-optis-uk-supreme-court-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 59,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/"
+        }
+      ]
+    },
+    {
       "title": "AMZN | Plán soukromé emise konvertibilních dluhopisů 13 mld. USD se splatností 2030, opce dalších 2 mld. USD. Část výnosu na capped calls, zbytek mj. na splátky dluhu, investice a CAPEX.",
       "time": "01. 12. 2026, 14:52",
       "publishedAtPrague": "01. 12. 2026, 14:52",
@@ -384,13 +422,13 @@
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": 2.7,
-      "impact": "Závěr 1. 12."
+      "changePercent": -2.4,
+      "impact": "Premarket 2. 12. podle Reuters (11:54 CET publikace)"
     },
     {
       "ticker": "AVGO",
-      "changePercent": 5.41,
-      "impact": "Závěr 1. 12."
+      "changePercent": -2.2,
+      "impact": "Premarket 2. 12. podle Reuters (11:54 CET publikace)"
     }
   ],
   "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
@@ -420,6 +458,24 @@
     "timePrague": "02. 12. 2026 14:15 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 12:01 CET",
+      "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). Premarket NVDA −2,4 %, AVGO −2,2 %. FedWatch: pravděpodobnost zvýšení sazeb o 50 bb cca 10 %. US10Y 4,93 % (30. 11.).",
+      "sourceLinks": [
+        {
+          "label": "YCharts NDX",
+          "url": "https://ycharts.com/indices/%5ENDX/level"
+        },
+        {
+          "label": "Reuters premarket",
+          "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+        },
+        {
+          "label": "FRED US10Y",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 11:01 CET",
       "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.) potvrzen Nasdaq. US10Y 4,93 % (30. 11.); podle Tradeweb 5,069 % v asijské seanci. Bez další kvalifikované novinky v prověřených zdrojích.",
@@ -7426,6 +7482,14 @@
     }
   ],
   "sources": [
+    {
+      "name": "Reuters AAPL",
+      "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/"
+    },
+    {
+      "name": "Reuters premarket",
+      "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+    },
     {
       "name": "Reuters – asijská seance",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/"
