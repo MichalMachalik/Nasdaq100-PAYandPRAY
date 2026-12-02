@@ -225,32 +225,6 @@
       ]
     },
     {
-      "title": "Eurozóna | HICP listopad (flash) +3,7 % y/y vs. kons. +3,9 % a říjen +4,0 %; −0,6 % m/m. Jádrový HICP (bez energií, potravin, alkoholu a tabáku) +2,4 % y/y vs. +2,6 %. Energie +18,1 % vs. +21,0 %; služby +3,1 % vs. +3,3 %. HICP bez energií a nezpracovaných potravin +2,1 % vs. +2,2 % (odlišná definice).",
-      "publishedAtPrague": "01. 12. 2026, 11:11",
-      "time": "01. 12. 2026, 11:11",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/euro-zone-inflation-eases-december-rate-hike-still-likely-2026-12-01/",
-      "eventKey": "ez-hicp-flash-november-2026",
-      "euRelevant": true,
-      "importanceScore": 89,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/euro-zone-inflation-eases-december-rate-hike-still-likely-2026-12-01/"
-        },
-        {
-          "label": "Eurostat",
-          "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-ap"
-        },
-        {
-          "label": "Financial Times",
-          "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128"
-        }
-      ]
-    },
-    {
       "title": "RXL | Dokončena akvizice GCG v USA; očekávané tržby GCG 2026 přes 1,1 mld. USD. Původně oznámená EV cca 1,4 mld. USD; posílení infrastruktury datacenter a elektrických sítí.",
       "publishedAtPrague": "01. 12. 2026, 18:00",
       "time": "01. 12. 2026, 18:00",
@@ -273,6 +247,32 @@
         {
           "label": "Rexel – čas zveřejnění",
           "url": "https://rss.globenewswire.com/news-release/2026/12/01/3413324/0/en/rexel-rexel-completes-the-acquisition-of-gcg.html"
+        }
+      ]
+    },
+    {
+      "title": "Eurozóna | HICP listopad (flash) +3,7 % y/y vs. kons. +3,9 % a říjen +4,0 %; −0,6 % m/m. Jádrový HICP (bez energií, potravin, alkoholu a tabáku) +2,4 % y/y vs. +2,6 %. Energie +18,1 % vs. +21,0 %; služby +3,1 % vs. +3,3 %. HICP bez energií a nezpracovaných potravin +2,1 % vs. +2,2 % (odlišná definice).",
+      "publishedAtPrague": "01. 12. 2026, 11:11",
+      "time": "01. 12. 2026, 11:11",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/euro-zone-inflation-eases-december-rate-hike-still-likely-2026-12-01/",
+      "eventKey": "ez-hicp-flash-november-2026",
+      "euRelevant": true,
+      "importanceScore": 89,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/euro-zone-inflation-eases-december-rate-hike-still-likely-2026-12-01/"
+        },
+        {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-ap"
+        },
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128"
         }
       ]
     },
@@ -331,24 +331,6 @@
       ]
     },
     {
-      "title": "SPM | Podle zdrojů Reuters může fúze Saipem a Subsea7 získat souhlas EU po vyřešení soutěžních výhrad v Norsku. EK dosud nerozhodla.",
-      "publishedAtPrague": "01. 12. 2026, 17:29",
-      "time": "01. 12. 2026, 17:29",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/",
-      "eventKey": "saipem-subsea7-eu-antitrust-remedies-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "ECB | Claudia Buch: dopad ropného šoku na bilance bank se může projevit se zpožděním; podle analýzy ECB riziko selhání firem může kulminovat přibližně rok po šoku. Buch zároveň upozornila na výrazný růst rychlosti a intenzity kybernetických útoků na banky eurozóny za poslední rok.",
       "publishedAtPrague": "01. 12. 2026, 15:14",
       "time": "01. 12. 2026, 15:14",
@@ -371,6 +353,24 @@
       ]
     },
     {
+      "title": "SPM | Podle zdrojů Reuters může fúze Saipem a Subsea7 získat souhlas EU po vyřešení soutěžních výhrad v Norsku. EK dosud nerozhodla.",
+      "publishedAtPrague": "01. 12. 2026, 17:29",
+      "time": "01. 12. 2026, 17:29",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/",
+      "eventKey": "saipem-subsea7-eu-antitrust-remedies-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "Eurogroup | Předseda Pierrakakis očekává pokles řeckého veřejného dluhu na 136 % HDP v 2026 a 128,5 % v 2027; zdůraznil dokončení bankovní unie a mobilizaci soukromého kapitálu pro AI a obranu.",
       "publishedAtPrague": "01. 12. 2026, 21:28",
       "source": "Rada EU",
@@ -385,6 +385,24 @@
         {
           "label": "Rada EU",
           "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-the-european-stability-mechanism-luxembourg-1-december-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Francie odmítá zahrnout automobilové komponenty z Japonska a Jižní Koreje do návrhu Made in Europe. Ministři EU jednají 3. 12.",
+      "publishedAtPrague": "01. 12. 2026, 12:49",
+      "time": "01. 12. 2026, 12:49",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry-2026-12-01/",
+      "eventKey": "fr-made-in-europe-auto-japan-korea-20261201",
+      "euRelevant": true,
+      "importanceScore": 77,
+      "category": "trade",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry-2026-12-01/"
         }
       ]
     },
@@ -407,24 +425,6 @@
         {
           "label": "Euronext – čas zveřejnění",
           "url": "https://live.euronext.com/nl/listview/company-press-release/015100"
-        }
-      ]
-    },
-    {
-      "title": "Francie odmítá zahrnout automobilové komponenty z Japonska a Jižní Koreje do návrhu Made in Europe. Ministři EU jednají 3. 12.",
-      "publishedAtPrague": "01. 12. 2026, 12:49",
-      "time": "01. 12. 2026, 12:49",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry-2026-12-01/",
-      "eventKey": "fr-made-in-europe-auto-japan-korea-20261201",
-      "euRelevant": true,
-      "importanceScore": 77,
-      "category": "trade",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/france-opposes-extending-made-europe-car-scheme-japan-south-korea-says-industry-2026-12-01/"
         }
       ]
     },
@@ -483,6 +483,24 @@
       ]
     },
     {
+      "title": "IT | Registrace nových aut v listopadu 130 661 (+5,16 % y/y); Stellantis +0,5 % y/y, tržní podíl 24,3 %.",
+      "publishedAtPrague": "01. 12. 2026, 18:29",
+      "time": "01. 12. 2026, 18:29",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/italy-new-car-registrations-up-52-year-on-year-november-2026-12-01/",
+      "eventKey": "it-auto-registrations-nov-2026",
+      "euRelevant": true,
+      "importanceScore": 65,
+      "category": "macro",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/italy-new-car-registrations-up-52-year-on-year-november-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "QDT Q3 2026 | Tržby 219 mil. EUR (−1,5 % y/y); 9M 666 mil. EUR (−3,0 %). Digitální předplatné Q3 +8,6 % organicky; prodej UK Lockers dokončen, inkaso 65 mil. EUR.",
       "publishedAtPrague": "01. 12. 2026, 17:45",
       "time": "01. 12. 2026, 17:45",
@@ -519,6 +537,24 @@
       ]
     },
     {
+      "title": "MUX | Plán prodeje až 25 mil. stávajících akcií Nord Gas Solutions včetně opce za cca 50 mil. EUR; cena 21,5 NOK/akcie. Výnos pro Mutares, bez emise nových akcií. Vstup na Euronext Growth Oslo očekáván 9. 12.",
+      "publishedAtPrague": "02. 12. 2026, 08:00",
+      "time": "02. 12. 2026, 08:00",
+      "publicationTimeVerified": true,
+      "source": "Mutares / EQS",
+      "url": "https://www.tradingview.com/news/eqs%3A5353b747e094b%3A0-mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/",
+      "eventKey": "mutares-nord-gas-solutions-placement-20261202",
+      "euRelevant": true,
+      "importanceScore": 48,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Mutares / EQS",
+          "url": "https://www.tradingview.com/news/eqs%3A5353b747e094b%3A0-mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/"
+        }
+      ]
+    },
+    {
       "title": "OR | CFO chce zachovat nezávislost Armani před prodejem 15% podílu. L’Oréal má dlouhodobou licenci na kosmetiku Armani s ročními tržbami značky nejméně 1 mld. EUR.",
       "publishedAtPrague": "01. 12. 2026, 22:00",
       "time": "01. 12. 2026, 22:00",
@@ -533,24 +569,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/retail-consumer/armani-must-remain-independent-loreal-cfo-says-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "IT | Registrace nových aut v listopadu 130 661 (+5,16 % y/y); Stellantis +0,5 % y/y, tržní podíl 24,3 %.",
-      "publishedAtPrague": "01. 12. 2026, 18:29",
-      "time": "01. 12. 2026, 18:29",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/italy-new-car-registrations-up-52-year-on-year-november-2026-12-01/",
-      "eventKey": "it-auto-registrations-nov-2026",
-      "euRelevant": true,
-      "importanceScore": 65,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/italy-new-car-registrations-up-52-year-on-year-november-2026-12-01/"
         }
       ]
     },
@@ -631,46 +649,6 @@
       ]
     },
     {
-      "title": "DE, Ford | Firma potvrdila ukončení výroby vozidel v Kolíně nad Rýnem v polovině 2028; cca 2 300 pracovních míst zanikne. Část výroby dílů pokračuje; důvodem jsou mj. vysoké náklady. Mimořádné náklady až 2,2 mld. USD.",
-      "publishedAtPrague": "01. 12. 2026, 10:36",
-      "time": "01. 12. 2026, 10:36",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/",
-      "eventKey": "ford-cologne-production-end-20261201",
-      "euRelevant": true,
-      "importanceScore": 74,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/ford-end-vehicle-production-germany-ntv-reports-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "SU, VIE | Strategické partnerství pro kapalinové chlazení datacenter: společné služby správy chladicích médií, pilotní nasazení u zákazníků, širší zavedení plánováno na 2027.",
-      "publishedAtPrague": "01. 12. 2026, 10:28",
-      "time": "01. 12. 2026, 10:28",
-      "publicationTimeVerified": true,
-      "source": "Veolia / Euronext",
-      "url": "https://www.veolia.com/en/our-media/news/schneider-electric-and-veolia-announce-partnership-advance-lifecycle-services-data",
-      "eventKey": "schneider-veolia-data-center-liquid-cooling-20261201",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Veolia",
-          "url": "https://www.veolia.com/en/our-media/news/schneider-electric-and-veolia-announce-partnership-advance-lifecycle-services-data"
-        },
-        {
-          "label": "Euronext – čas oznámení",
-          "url": "https://live.euronext.com/nb/markets/paris/company-news"
-        }
-      ]
-    },
-    {
       "title": "GRF | Grifols neprodlouží mandát CEO po 31. 3. 2027; výhled FY 2026 potvrzen.",
       "publishedAtPrague": "01. 12. 2026, 18:00",
       "time": "01. 12. 2026, 18:00",
@@ -689,24 +667,6 @@
       ]
     },
     {
-      "title": "EU–IN | EK řeší celní klasifikaci před podpisem FTA 16. 12.; plánované snížení cel na lihoviny ze 150 % na 75 %, riziko vyšší sazby u nebalených koncentrátů podle zkušeností UK–IN. Bez finálního řešení.",
-      "publishedAtPrague": "01. 12. 2026, 10:44",
-      "time": "01. 12. 2026, 10:44",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/",
-      "eventKey": "eu-india-fta-customs-spirits-20261201",
-      "euRelevant": true,
-      "importanceScore": 70,
-      "category": "trade",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/india/eu-proactively-addressing-uk-scotch-tariff-dispute-its-india-trade-talks-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "EU | Předběžná dohoda Rady a EP: výjimka z povinného zastoupení výrobců obalů v jiném členském státě při objemu pod 1 t ročně, do 1. 1. 2032. Čeká na formální schválení.",
       "publishedAtPrague": "01. 12. 2026, 18:55",
       "time": "01. 12. 2026, 18:55",
@@ -721,24 +681,6 @@
         {
           "label": "Rada EU",
           "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/"
-        }
-      ]
-    },
-    {
-      "title": "EU | Rada přijala vyjednávací pozici k mobilním satelitním službám v pásmu 2 GHz: třetina spektra pro vládní komunikaci, třetina pro nového operátora z EU, třetina pro ostatní komerční operátory. Stávající oprávnění končí v květnu 2027; následuje jednání s EP.",
-      "publishedAtPrague": "01. 12. 2026, 10:35",
-      "time": "01. 12. 2026, 10:35",
-      "publicationTimeVerified": true,
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/mobile-satellite-services-council-position-further-strengthens-eu-connectivity-and-security/",
-      "eventKey": "eu-mss-2ghz-council-position-20261201",
-      "euRelevant": true,
-      "importanceScore": 66,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/mobile-satellite-services-council-position-further-strengthens-eu-connectivity-and-security/"
         }
       ]
     }
