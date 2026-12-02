@@ -1,18 +1,18 @@
 {
-  "updatedAtPrague": "02. 12. 2026 14:59 CET",
-  "marketStatus": "Cash NDX: uzavřeno",
+  "updatedAtPrague": "02. 12. 2026 16:56 CET",
+  "marketStatus": "Cash NDX: otevřeno",
   "ndx": {
-    "value": 27523.77,
-    "changePercent": 1.69,
+    "value": 27296.73,
+    "changePercent": -0.83,
     "ath": 31361.37,
-    "asOf": "01. 12. 2026, 22:00 CET (závěr)"
+    "asOf": "02. 12. 2026, 16:36 CET"
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "srovnání nedostupné",
-    "reason": "MA50 breadth 48,5 % (2026-12-01). RSI14 49,51 (2026-12-01). VXN 27,26 (2026-12-01). NDX -4,76 % vůči MA50."
+    "trend": "↘",
+    "reason": "MA50 breadth 48,5 % (2026-12-01). RSI14 49,51 (2026-12-01). VXN 27,26 (2026-12-01)."
   },
-  "driver": "ADP +76 tis. vs. kons. +80 tis. Citi nově očekává zvýšení sazeb Fedu o 25 bb i v lednu 2027; vyšší náklady kapitálu podle Citi omezí financování AI.",
+  "driver": "SOX −2,5 % v úvodu seance; tlak na AI akcie při US10Y nad 5 %. NVDA pod tlakem kongresových jednání o exportních kontrolách.",
   "news": [
     {
       "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
@@ -34,25 +34,6 @@
       ]
     },
     {
-      "title": "Fed | Citi nově očekává zvýšení o 25 bb také v lednu 2027, dříve poslední zvýšení v prosinci. Podle Citi vyšší náklady kapitálu omezí tempo financování AI infrastruktury. CME FedWatch: 25 bb v prosinci 91,2 %, 50 bb 8,8 %.",
-      "publishedAtPrague": "02. 12. 2026, 14:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/",
-      "eventKey": "citi-fed-january-hike-forecast-20261202",
-      "importanceScore": 76,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/"
-        }
-      ],
-      "time": "02. 12. 2026, 14:39",
-      "publicationTimeVerified": true,
-      "kind": "new",
-      "ndxRelevant": true
-    },
-    {
       "title": "NVDA | Podle zdrojů Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy a výpočetní služby pro 2027 k čínským dodavatelům kvůli novým omezením USA. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware; původní plán nejméně 30 mld. CNY (4,2 mld. USD) na čipy NVDA.",
       "time": "02. 12. 2026, 05:19",
       "publishedAtPrague": "02. 12. 2026, 05:19",
@@ -72,27 +53,31 @@
       ]
     },
     {
-      "title": "ADP listopad | +76 tis. vs. kons. Reuters +80 tis.; říjen revidován z +86 na +67 tis. Základní mzdy +3,3 % y/y, hrubé mzdy +4,8 % y/y.",
-      "publishedAtPrague": "02. 12. 2026, 14:15",
-      "source": "ADP",
-      "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html",
-      "eventKey": "us-adp-november-2026",
-      "importanceScore": 73,
-      "category": "macro",
+      "title": "MRVL Q3 FY27 | Tržby 3,155 mld. USD vs. kons. 3,15 (beat 0,2 %). Upr. EPS 1,11 USD vs. 1,10 (beat 0,9 %). Q4 tržby 3,9 mld. USD vs. kons. LSEG 3,75 (beat 4,0 %); upr. EPS 1,47 vs. 1,36 (beat 8,1 %). Datacentra +75 % y/y. FY28 cíl tržeb přes 22 mld. USD vs. dříve 20 mld. USD a kons. 19,74 mld. USD (beat přes 11,4 %).",
+      "publishedAtPrague": "01. 12. 2026, 22:12",
+      "time": "01. 12. 2026, 22:12",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "earnings",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/",
+      "eventKey": "mrvl-q3-fy2027-earnings-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 86,
       "sourceLinks": [
         {
-          "label": "ADP",
-          "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
+          "label": "Reuters / LSEG",
+          "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/"
         },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/"
+          "label": "Marvell / Business Wire",
+          "url": "https://www.businesswire.com/news/home/20261201757612/en/Marvell-Technology-Inc.-Reports-Third-Quarter-of-Fiscal-Year-2027-Financial-Results-and-Provides-Update-on-Lumentum-Transaction"
+        },
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/marvell-beats-q3-estimates-q4-revenue-outlook-tops-consensus-5059616"
         }
-      ],
-      "time": "02. 12. 2026, 14:15",
-      "publicationTimeVerified": true,
-      "kind": "new",
-      "ndxRelevant": true
+      ]
     },
     {
       "title": "NVDA | Podle Bloomberg News vyžádalo americké ministerstvo spravedlnosti od Nvidia podklady jako od svědka ve vyšetřování možného obcházení exportních omezení přes SMCI a Megaspeed. Nvidia není cílem těchto vyšetřování.",
@@ -133,105 +118,40 @@
       ]
     },
     {
-      "title": "NDX | Premarket podle Reuters: NVDA −2,4 %, AVGO −2,2 %, AMD −4,0 %, MRVL −8,4 %. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb v prosinci cca 10 % vs. cca 5 % předchozí seance.",
-      "time": "02. 12. 2026, 11:54",
-      "publishedAtPrague": "02. 12. 2026, 11:54",
+      "title": "AMZN | AWS představila otevřený model Ergo a inference čip Trainium3SR. Trainium4 plánován na H2 2027; dle AWS 10× výpočetní výkon Trainium3.",
+      "time": "01. 12. 2026, 18:48",
+      "publishedAtPrague": "01. 12. 2026, 18:48",
       "publicationTimeVerified": true,
       "kind": "continuing",
-      "category": "markets",
+      "category": "ai",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
-      "eventKey": "ndx-chip-premarket-pressure-20261202",
+      "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/",
+      "eventKey": "amzn-aws-ergo-trainium3sr-20261201",
       "ndxRelevant": true,
-      "importanceScore": 72,
+      "importanceScore": 82,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+          "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
         }
       ]
     },
     {
-      "title": "AI financování | Analýza Reuters/LSEG (110 dluhopisů): za 3 měsíce medián spreadů projektů datacenter +118 bb, cloudových firem +18 bb, čipových firem +30 bb. CRWV +557 bb; výnos cca 17,5 %. AI dluhové emise 2026 přes 500 mld. USD, hyperscaleři 279 mld. USD.",
-      "time": "02. 12. 2026, 06:03",
-      "publishedAtPrague": "02. 12. 2026, 06:03",
+      "title": "NVDA | CEO v písemném vyjádření pro Kongres uvádí, že firma dodržela exportní omezení USA a podle jeho informací Megaspeed nepřesměrovala čipy do Číny.",
+      "time": "01. 12. 2026, 17:12",
+      "publishedAtPrague": "01. 12. 2026, 17:12",
       "publicationTimeVerified": true,
       "kind": "continuing",
-      "category": "ai_financing",
+      "category": "ai_regulation",
       "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/",
-      "eventKey": "ai-debt-spread-lseg-analysis-20261202",
+      "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/",
+      "eventKey": "nvda-huang-congress-written-statement-20261201",
       "ndxRelevant": true,
-      "importanceScore": 79,
-      "sourceLinks": [
-        {
-          "label": "Reuters / LSEG",
-          "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "TSLA | Listopadové prodeje vozů vyrobených v Číně 85 729 (−1,1 % y/y, +26,4 % m/m), včetně exportu. Říjen +10,3 % y/y.",
-      "time": "02. 12. 2026, 13:34",
-      "publishedAtPrague": "02. 12. 2026, 13:34",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "company",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/",
-      "eventKey": "tsla-china-november-sales-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 69,
+      "importanceScore": 82,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "MRVL Q3 FY27 | Tržby 3,155 mld. USD vs. kons. 3,15 (beat 0,2 %). Upr. EPS 1,11 USD vs. 1,10 (beat 0,9 %). Q4 tržby 3,9 mld. USD vs. kons. LSEG 3,75 (beat 4,0 %); upr. EPS 1,47 vs. 1,36 (beat 8,1 %). Datacentra +75 % y/y. FY28 cíl tržeb přes 22 mld. USD vs. dříve 20 mld. USD a kons. 19,74 mld. USD (beat přes 11,4 %).",
-      "publishedAtPrague": "01. 12. 2026, 22:12",
-      "time": "01. 12. 2026, 22:12",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "earnings",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/",
-      "eventKey": "mrvl-q3-fy2027-earnings-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 86,
-      "sourceLinks": [
-        {
-          "label": "Reuters / LSEG",
-          "url": "https://www.reuters.com/technology/marvell-forecasts-quarterly-revenue-above-estimates-2026-12-01/"
-        },
-        {
-          "label": "Marvell / Business Wire",
-          "url": "https://www.businesswire.com/news/home/20261201757612/en/Marvell-Technology-Inc.-Reports-Third-Quarter-of-Fiscal-Year-2027-Financial-Results-and-Provides-Update-on-Lumentum-Transaction"
-        },
-        {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/marvell-beats-q3-estimates-q4-revenue-outlook-tops-consensus-5059616"
-        }
-      ]
-    },
-    {
-      "title": "AVGO, OpenAI | Podle The Information probíhají jednání se SB Energy o nasazení vlastních čipů Jalapeno (inference) o příkonu cca 300 MW. Financování projektu se projednává; dohoda není potvrzena.",
-      "time": "02. 12. 2026, 02:09",
-      "publishedAtPrague": "02. 12. 2026, 02:09",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_infrastructure",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/",
-      "eventKey": "openai-sb-energy-jalapeno-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
+          "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/"
         }
       ]
     },
@@ -259,40 +179,21 @@
       ]
     },
     {
-      "title": "NVDA | CFO: exportní omezení nemění růstové plány; poptávka převyšuje nabídku. Nevidí známky vrcholu AI CAPEX cloudových firem v letech 2027–2028.",
-      "time": "01. 12. 2026, 16:19",
-      "publishedAtPrague": "01. 12. 2026, 16:19",
+      "title": "AI financování | Analýza Reuters/LSEG (110 dluhopisů): za 3 měsíce medián spreadů projektů datacenter +118 bb, cloudových firem +18 bb, čipových firem +30 bb. CRWV +557 bb; výnos cca 17,5 %. AI dluhové emise 2026 přes 500 mld. USD, hyperscaleři 279 mld. USD.",
+      "time": "02. 12. 2026, 06:03",
+      "publishedAtPrague": "02. 12. 2026, 06:03",
       "publicationTimeVerified": true,
       "kind": "continuing",
-      "category": "ai",
+      "category": "ai_financing",
       "source": "Reuters",
-      "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/",
-      "eventKey": "nvda-cfo-growth-export-curbs-20261201",
+      "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/",
+      "eventKey": "ai-debt-spread-lseg-analysis-20261202",
       "ndxRelevant": true,
-      "importanceScore": 86,
+      "importanceScore": 79,
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/nvidia-cfo-says-export-curbs-leadership-turmoil-have-not-dented-growth-plans-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "AMZN | AWS představila otevřený model Ergo a inference čip Trainium3SR. Trainium4 plánován na H2 2027; dle AWS 10× výpočetní výkon Trainium3.",
-      "time": "01. 12. 2026, 18:48",
-      "publishedAtPrague": "01. 12. 2026, 18:48",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/",
-      "eventKey": "amzn-aws-ergo-trainium3sr-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 82,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/amazon-unveils-new-open-weight-ai-model-faster-chip-annual-conference-2026-12-01/"
+          "label": "Reuters / LSEG",
+          "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
         }
       ]
     },
@@ -316,86 +217,120 @@
       ]
     },
     {
-      "title": "NVDA | CEO v písemném vyjádření pro Kongres uvádí, že firma dodržela exportní omezení USA a podle jeho informací Megaspeed nepřesměrovala čipy do Číny.",
-      "time": "01. 12. 2026, 17:12",
-      "publishedAtPrague": "01. 12. 2026, 17:12",
+      "title": "NVDA | CEO a právní ředitel Tim Teter dnes jednají s Kongresem o exportních kontrolách a prověřování zákazníků.",
+      "time": "02. 12. 2026, 12:03",
+      "publishedAtPrague": "02. 12. 2026, 12:03",
       "publicationTimeVerified": true,
-      "kind": "continuing",
+      "kind": "new",
       "category": "ai_regulation",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/",
-      "eventKey": "nvda-huang-congress-written-statement-20261201",
+      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
+      "eventKey": "nvda-teter-congress-export-controls-20261202",
       "ndxRelevant": true,
-      "importanceScore": 82,
+      "importanceScore": 77,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/nvidia-ceo-statement-ahead-congressional-testimony-2026-12-01/"
+          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
         }
       ]
     },
     {
-      "title": "AAPL | Nejvyšší soud UK zrušil rozhodnutí o licenční platbě Optis 502 mil. USD plus úroky; věc se vrací k novému určení FRAND sazby.",
-      "time": "02. 12. 2026, 11:09",
-      "publishedAtPrague": "02. 12. 2026, 11:09",
+      "title": "AVGO, OpenAI | Podle The Information probíhají jednání se SB Energy o nasazení vlastních čipů Jalapeno (inference) o příkonu cca 300 MW. Financování projektu se projednává; dohoda není potvrzena.",
+      "time": "02. 12. 2026, 02:09",
+      "publishedAtPrague": "02. 12. 2026, 02:09",
       "publicationTimeVerified": true,
       "kind": "continuing",
-      "category": "legal",
+      "category": "ai_infrastructure",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/",
-      "eventKey": "aapl-optis-uk-supreme-court-20261202",
+      "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/",
+      "eventKey": "openai-sb-energy-jalapeno-20261202",
       "ndxRelevant": true,
-      "importanceScore": 59,
+      "importanceScore": 77,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/"
+          "url": "https://www.reuters.com/business/media-telecom/openai-talks-put-its-jalapeo-ai-chips-sb-energy-data-center-information-reports-2026-12-02/"
         }
       ]
     },
     {
-      "title": "USA | JOLTS říjen 7,739 mil. vs. září 7,525 mil. (+214 tis.); míra 4,6 % vs. 4,5 %. BLS hodnotí změnu jako nevýraznou.",
-      "time": "01. 12. 2026, 16:00",
-      "publishedAtPrague": "01. 12. 2026, 16:00",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
+      "title": "Fed | Citi nově očekává zvýšení o 25 bb také v lednu 2027, dříve poslední zvýšení v prosinci. Podle Citi vyšší náklady kapitálu omezí tempo financování AI infrastruktury. CME FedWatch: 25 bb v prosinci 91,2 %, 50 bb 8,8 %.",
+      "publishedAtPrague": "02. 12. 2026, 14:39",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/",
+      "eventKey": "citi-fed-january-hike-forecast-20261202",
+      "importanceScore": 76,
       "category": "macro",
-      "source": "BLS",
-      "url": "https://www.bls.gov/news.release/jolts.nr0.htm",
-      "eventKey": "us-jolts-oct-2026",
-      "ndxRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/"
+        }
+      ],
+      "time": "02. 12. 2026, 14:39",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "ndxRelevant": true
+    },
+    {
+      "title": "ADP listopad | +76 tis. vs. kons. Reuters +80 tis.; říjen revidován z +86 na +67 tis. Základní mzdy +3,3 % y/y, hrubé mzdy +4,8 % y/y.",
+      "publishedAtPrague": "02. 12. 2026, 14:15",
+      "source": "ADP",
+      "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html",
+      "eventKey": "us-adp-november-2026",
       "importanceScore": 73,
+      "category": "macro",
       "sourceLinks": [
         {
-          "label": "BLS",
-          "url": "https://www.bls.gov/news.release/jolts.nr0.htm"
+          "label": "ADP",
+          "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
         },
         {
-          "label": "BLS tabulka 1",
-          "url": "https://www.bls.gov/news.release/jolts.t01.htm"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/"
+        }
+      ],
+      "time": "02. 12. 2026, 14:15",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "ndxRelevant": true
+    },
+    {
+      "title": "NDX | Premarket podle Reuters: NVDA −2,4 %, AVGO −2,2 %, AMD −4,0 %, MRVL −8,4 %. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb v prosinci cca 10 % vs. cca 5 % předchozí seance.",
+      "time": "02. 12. 2026, 11:54",
+      "publishedAtPrague": "02. 12. 2026, 11:54",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "markets",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
+      "eventKey": "ndx-chip-premarket-pressure-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 72,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
         }
       ]
     },
     {
-      "title": "USA | ISM PMI průmyslu listopad 55,4 vs. kons. 55,0 a říjen 55,5; nové objednávky 56,9, ceny 70,2 vs. 75,2.",
-      "time": "01. 12. 2026, 16:04",
-      "publishedAtPrague": "01. 12. 2026, 16:04",
+      "title": "TSLA | Listopadové prodeje vozů vyrobených v Číně 85 729 (−1,1 % y/y, +26,4 % m/m), včetně exportu. Říjen +10,3 % y/y.",
+      "time": "02. 12. 2026, 13:34",
+      "publishedAtPrague": "02. 12. 2026, 13:34",
       "publicationTimeVerified": true,
       "kind": "continuing",
-      "category": "macro",
+      "category": "company",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/",
-      "eventKey": "us-ism-manufacturing-nov-2026",
+      "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/",
+      "eventKey": "tsla-china-november-sales-20261202",
       "ndxRelevant": true,
-      "importanceScore": 70,
+      "importanceScore": 69,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/"
-        },
-        {
-          "label": "ISM – harmonogram",
-          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
+          "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
         }
       ]
     },
@@ -417,18 +352,37 @@
           "url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
         }
       ]
+    },
+    {
+      "title": "AAPL | Nejvyšší soud UK zrušil rozhodnutí o licenční platbě Optis 502 mil. USD plus úroky; věc se vrací k novému určení FRAND sazby.",
+      "time": "02. 12. 2026, 11:09",
+      "publishedAtPrague": "02. 12. 2026, 11:09",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "legal",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/",
+      "eventKey": "aapl-optis-uk-supreme-court-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 59,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/"
+        }
+      ]
     }
   ],
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": -1.7,
-      "impact": "Premarket 2. 12., Reuters"
+      "changePercent": -3.5,
+      "impact": "Úvod seance 2. 12., Reuters"
     },
     {
       "ticker": "MRVL",
-      "changePercent": -7.1,
-      "impact": "Premarket 2. 12., Reuters"
+      "changePercent": -2,
+      "impact": "Úvod seance 2. 12., Reuters"
     }
   ],
   "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
@@ -439,7 +393,7 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Odhad beze změny: NDX pod MA50, breadth 48,5 %, VXN 27,26 (2026-12-01). ADP pod konsenzem, Citi očekává další zvýšení sazeb.",
+    "athReason": "Odhad beze změny: breadth 48,5 %, VXN 27,26 (1. 12.). NDX pod MA50 a SOX v úvodu seance −2,5 %.",
     "downside": "−5 až −10 %",
     "downsideReason": "Modelový 25. percentil koncové ceny; VXN 27,26 (2026-12-01). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
@@ -458,6 +412,20 @@
     "timePrague": "03. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 16:56 CET",
+      "summary": "NDX 27 296,73 b. (−0,83 %; 16:36 CET). SOX −2,5 % v úvodu seance. NVDA −3,5 %, MRVL −2 %. US10Y nad 5 % intradenně.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 14:59 CET",
       "summary": "NDX 27 523,77 b. (+1,69 %; závěr 1. 12.). ADP listopad +76 tis. vs. kons. +80 tis.; říjen revidován na +67 tis. Citi nově čeká zvýšení Fedu i v lednu. NQ=F novější kotace neověřena.",
@@ -9267,6 +9235,14 @@
     {
       "name": "ISM",
       "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+    },
+    {
+      "name": "Reuters NVDA",
+      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
+    },
+    {
+      "name": "ISM",
+      "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar"
     }
   ]
 }
