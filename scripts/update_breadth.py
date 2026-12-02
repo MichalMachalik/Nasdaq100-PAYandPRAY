@@ -13,6 +13,10 @@ from zoneinfo import ZoneInfo
 from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from engine.calendar import last_completed_session
+from engine.core import atomic_json
 
 OUT = Path("data/breadth.json")
 STOCKCURRY_URL = "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
@@ -55,7 +59,7 @@ def expected_cash_date(now):
             return ""
         observed = date.fromisoformat(d["asOf"])
         local = now.astimezone(NY)
-        if 0 <= (local.date()-observed).days <= 7:
+        if 0 <= (local.date()-observed).days <= 7 and observed == last_completed_session(now):
             return observed.isoformat()
     except (OSError, ValueError, KeyError, TypeError):
         pass
@@ -178,7 +182,7 @@ def main():
         snapshot["collectedAtUtc"] = checked_at
     snapshot["checkedAtUtc"] = checked_at
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+    atomic_json(OUT, snapshot)
     print("Published MA50 breadth", snapshot["abovePct"], "above,",
           snapshot["belowPct"], "not above; as of", snapshot["asOf"])
 
