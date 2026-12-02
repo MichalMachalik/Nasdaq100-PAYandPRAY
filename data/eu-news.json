@@ -5,24 +5,6 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "title": "ECB | Kocher připouští další zvýšení sazeb 17. 12. při nezměněném výhledu; HICP listopad 3,7 % vs. kons. 3,9 % a říjen 4,0 %. Očekává možnou revizi prognózy inflace 2027 vzhůru.",
-      "publishedAtPrague": "02. 12. 2026, 12:02",
-      "time": "02. 12. 2026, 12:02",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/",
-      "eventKey": "ecb-kocher-december-rate-outlook-20261202",
-      "euRelevant": true,
-      "importanceScore": 85,
-      "category": "monetary_policy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/"
-        }
-      ]
-    },
-    {
       "title": "ISP, BMPS | Italský antimonopolní úřad schválil převzetí MPS v hodnotě 34,5 mld. EUR s podmínkami. Až 10 z 635 poboček má získat jiný kupující než Unipol; nezávislý dohled nad sdílením informací s Generali.",
       "publishedAtPrague": "02. 12. 2026, 10:19",
       "time": "02. 12. 2026, 10:19",
@@ -41,20 +23,38 @@
       ]
     },
     {
-      "title": "AIR | Podle předběžných dat Cirium dodáno v listopadu cca 83 letadel vs. odhad Jefferies 86. K ročnímu cíli 870 zbývá podle analytiků 166 dodávek v prosinci; historický měsíční rekord 138. Akcie +4,9 % (14:14 CET).",
-      "publishedAtPrague": "02. 12. 2026, 14:43",
-      "time": "02. 12. 2026, 14:43",
+      "title": "EU | Předběžná dohoda Rady a EP o revizi TEN-E: od 2028 vyčlenění 10 % příjmů z přeshraničního přetížení sítí na projekty jeho snížení, postupně 30 % v 2032. Společný plán elektroenergetiky, vodíku a plynu každé 4 roky. Čeká na formální schválení.",
+      "publishedAtPrague": "02. 12. 2026, 01:20",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/",
+      "eventKey": "eu-ten-e-grids-package-provisional-agreement-20261202",
+      "importanceScore": 88,
+      "category": "energy",
+      "time": "02. 12. 2026, 01:20",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/"
+        }
+      ]
+    },
+    {
+      "title": "ECB | Kocher připouští další zvýšení sazeb 17. 12. při nezměněném výhledu; HICP listopad 3,7 % vs. kons. 3,9 % a říjen 4,0 %. Očekává možnou revizi prognózy inflace 2027 vzhůru.",
+      "publishedAtPrague": "02. 12. 2026, 12:02",
+      "time": "02. 12. 2026, 12:02",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/",
-      "eventKey": "airbus-november-deliveries-cirium-20261202",
+      "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/",
+      "eventKey": "ecb-kocher-december-rate-outlook-20261202",
       "euRelevant": true,
-      "importanceScore": 76,
-      "category": "corporate",
+      "importanceScore": 85,
+      "category": "monetary_policy",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/"
+          "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/"
         }
       ]
     },
@@ -81,56 +81,20 @@
       ]
     },
     {
-      "title": "HU | Vláda plánuje od 2027 rozvojový fond v řádu bilionů HUF s využitím prostředků EU na infrastrukturu, energetiku a dostupné bydlení. Cíl deficitu 2027: 4,9 % HDP.",
-      "publishedAtPrague": "02. 12. 2026, 13:27",
-      "time": "02. 12. 2026, 13:27",
+      "title": "SAN | Podle Bloomberg zvažuje Sanofi již v Q1 2027 dluhopisové refinancování překlenovacího úvěru 35 mld. USD na akvizici Insmed; cca 25 mld. USD v dolarových dluhopisech a ekvivalent 10 mld. USD v EUR. Termín nepotvrzen.",
+      "publishedAtPrague": "01. 12. 2026, 17:27",
+      "time": "01. 12. 2026, 17:27",
       "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/hungarys-pm-magyar-unveils-new-deal-fund-spur-growth-2027-2026-12-02/",
-      "eventKey": "hu-new-deal-fund-20261202",
+      "source": "Bloomberg Law",
+      "url": "https://news.bloomberglaw.com/health-law-and-business/sanofi-weighs-35-billion-bond-offering-to-replace-insmed-loan",
+      "eventKey": "sanofi-insmed-bridge-bond-refinancing-20261201",
       "euRelevant": true,
-      "importanceScore": 76,
-      "category": "fiscal",
+      "importanceScore": 82,
+      "category": "finance",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/hungarys-pm-magyar-unveils-new-deal-fund-spur-growth-2027-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "SAF, THEON | Pokročilá jednání o převzetí 70,11 % Theon International za 47 EUR/akcii; omezená exkluzivita. Závazná dohoda dosud nepodepsána.",
-      "publishedAtPrague": "02. 12. 2026, 10:16",
-      "time": "02. 12. 2026, 10:16",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/safran-talks-buy-night-vision-firm-theon-international-bloomberg-news-reports-2026-12-02/",
-      "eventKey": "safran-theon-control-talks-20261202",
-      "euRelevant": true,
-      "importanceScore": 78,
-      "category": "M&A",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/safran-talks-buy-night-vision-firm-theon-international-bloomberg-news-reports-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "TTE | Akvizice německých solárních aktiv Enerparc: 2 GW v provozu, 5 GW ve vývoji, opce na další 3 GW. Součástí je agregace a obchodování s elektřinou; cena nezveřejněna.",
-      "publishedAtPrague": "02. 12. 2026, 09:39",
-      "time": "02. 12. 2026, 09:39",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/",
-      "eventKey": "totalenergies-enerparc-solar-assets-20261202",
-      "euRelevant": true,
-      "importanceScore": 78,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/"
+          "label": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/health-law-and-business/sanofi-weighs-35-billion-bond-offering-to-replace-insmed-loan"
         }
       ]
     },
@@ -171,24 +135,6 @@
       ]
     },
     {
-      "title": "DE | Ministerstva financí a hospodářství se podle Reuters dohodla na parametrech dočasného cenového stropu paliv od začátku 2027. Maximální marže E5 15,3; E10 12,2; diesel 16,1 eurocentu/l.",
-      "publishedAtPrague": "02. 12. 2026, 10:55",
-      "time": "02. 12. 2026, 10:55",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/",
-      "eventKey": "de-fuel-price-cap-parameters-20261202",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
-        }
-      ]
-    },
-    {
       "title": "ARGX | Studie EMPASSION fáze 3 (154 pacientů) splnila primární cíl; empasiprubart proti IVIg zlepšil sílu úchopu o 18,82 kPa ve 24. týdnu (p<0,0001). Splněny i klíčové sekundární cíle.",
       "publishedAtPrague": "02. 12. 2026, 07:00",
       "time": "02. 12. 2026, 07:00",
@@ -211,6 +157,140 @@
       ]
     },
     {
+      "title": "LNG | Podle předběžných dat LSEG export USA v listopadu rekordních 12,06 mil. t; do Evropy 9,33 mil. t vs. 6,89 mil. t v říjnu (+35,4 % m/m), cca 77 % celkového exportu.",
+      "publishedAtPrague": "01. 12. 2026, 18:12",
+      "time": "01. 12. 2026, 18:12",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/us-lng-exports-reach-record-europe-draws-cargoes-asia-2026-12-01/",
+      "eventKey": "us-lng-europe-november-2026",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/us-lng-exports-reach-record-europe-draws-cargoes-asia-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "SAF, THEON | Pokročilá jednání o převzetí 70,11 % Theon International za 47 EUR/akcii; omezená exkluzivita. Závazná dohoda dosud nepodepsána.",
+      "publishedAtPrague": "02. 12. 2026, 10:16",
+      "time": "02. 12. 2026, 10:16",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/safran-talks-buy-night-vision-firm-theon-international-bloomberg-news-reports-2026-12-02/",
+      "eventKey": "safran-theon-control-talks-20261202",
+      "euRelevant": true,
+      "importanceScore": 78,
+      "category": "M&A",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/safran-talks-buy-night-vision-firm-theon-international-bloomberg-news-reports-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "TTE | Akvizice německých solárních aktiv Enerparc: 2 GW v provozu, 5 GW ve vývoji, opce na další 3 GW. Součástí je agregace a obchodování s elektřinou; cena nezveřejněna.",
+      "publishedAtPrague": "02. 12. 2026, 09:39",
+      "time": "02. 12. 2026, 09:39",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/",
+      "eventKey": "totalenergies-enerparc-solar-assets-20261202",
+      "euRelevant": true,
+      "importanceScore": 78,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "RXL | Dokončena akvizice GCG v USA; očekávané tržby GCG 2026 přes 1,1 mld. USD. Původně oznámená EV cca 1,4 mld. USD; posílení infrastruktury datacenter a elektrických sítí.",
+      "publishedAtPrague": "01. 12. 2026, 18:00",
+      "time": "01. 12. 2026, 18:00",
+      "publicationTimeVerified": true,
+      "source": "Rexel IR",
+      "url": "https://www.rexel.com/en/rexel-completes-the-acquisition-of-gcg-a-leading-specialty-infrastructure-platform-in-the-us",
+      "eventKey": "rexel-gcg-closing-20261201",
+      "euRelevant": true,
+      "importanceScore": 77,
+      "category": "M&A",
+      "sourceLinks": [
+        {
+          "label": "Rexel IR",
+          "url": "https://www.rexel.com/en/rexel-completes-the-acquisition-of-gcg-a-leading-specialty-infrastructure-platform-in-the-us"
+        },
+        {
+          "label": "Rexel – původní podmínky",
+          "url": "https://www.rexel.com/en/rexel-to-acquire-gcg"
+        },
+        {
+          "label": "Rexel – čas zveřejnění",
+          "url": "https://rss.globenewswire.com/news-release/2026/12/01/3413324/0/en/rexel-rexel-completes-the-acquisition-of-gcg.html"
+        }
+      ]
+    },
+    {
+      "title": "AIR | Podle předběžných dat Cirium dodáno v listopadu cca 83 letadel vs. odhad Jefferies 86. K ročnímu cíli 870 zbývá podle analytiků 166 dodávek v prosinci; historický měsíční rekord 138. Akcie +4,9 % (14:14 CET).",
+      "publishedAtPrague": "02. 12. 2026, 14:43",
+      "time": "02. 12. 2026, 14:43",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/",
+      "eventKey": "airbus-november-deliveries-cirium-20261202",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "HU | Vláda plánuje od 2027 rozvojový fond v řádu bilionů HUF s využitím prostředků EU na infrastrukturu, energetiku a dostupné bydlení. Cíl deficitu 2027: 4,9 % HDP.",
+      "publishedAtPrague": "02. 12. 2026, 13:27",
+      "time": "02. 12. 2026, 13:27",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/hungarys-pm-magyar-unveils-new-deal-fund-spur-growth-2027-2026-12-02/",
+      "eventKey": "hu-new-deal-fund-20261202",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "fiscal",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/hungarys-pm-magyar-unveils-new-deal-fund-spur-growth-2027-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "ICEYE, AVI | Podle Reuters je ICEYE otevřena účasti italského státu nebo Leonardo na akvizici Avio za 2 mld. EUR; nabídka podmíněna získáním nejméně 66,7 % akcií.",
+      "publishedAtPrague": "01. 12. 2026, 18:00",
+      "time": "01. 12. 2026, 18:00",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/",
+      "eventKey": "iceye-avio-italian-state-role-20261201",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/"
+        }
+      ]
+    },
+    {
       "title": "VOLCAR | Prodeje za září–listopad 150 919 vozů (−17 % y/y); BEV +28 %, PHEV −36 %. Slabá poptávka v Číně a USA, pomalejší náběh EX60 v Evropě.",
       "publishedAtPrague": "02. 12. 2026, 09:08",
       "time": "02. 12. 2026, 09:08",
@@ -229,38 +309,56 @@
       ]
     },
     {
-      "title": "EU | Předběžná dohoda Rady a EP o revizi TEN-E: od 2028 vyčlenění 10 % příjmů z přeshraničního přetížení sítí na projekty jeho snížení, postupně 30 % v 2032. Společný plán elektroenergetiky, vodíku a plynu každé 4 roky. Čeká na formální schválení.",
-      "publishedAtPrague": "02. 12. 2026, 01:20",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/",
-      "eventKey": "eu-ten-e-grids-package-provisional-agreement-20261202",
-      "importanceScore": 88,
-      "category": "energy",
-      "time": "02. 12. 2026, 01:20",
+      "title": "DE | Ministerstva financí a hospodářství se podle Reuters dohodla na parametrech dočasného cenového stropu paliv od začátku 2027. Maximální marže E5 15,3; E10 12,2; diesel 16,1 eurocentu/l.",
+      "publishedAtPrague": "02. 12. 2026, 10:55",
+      "time": "02. 12. 2026, 10:55",
       "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/",
+      "eventKey": "de-fuel-price-cap-parameters-20261202",
       "euRelevant": true,
+      "importanceScore": 73,
+      "category": "energy",
       "sourceLinks": [
         {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
         }
       ]
     },
     {
-      "title": "ECB | Výroční zpráva již neuvádí cíl připravenosti digitálního eura v roce 2029; termín závisí na legislativě. Pilot plateb plánován na H2 2027.",
-      "publishedAtPrague": "02. 12. 2026, 12:14",
-      "time": "02. 12. 2026, 12:14",
+      "title": "EUR/USD | 1,0853 v asijské seanci, poblíž minima od dubna 2025; DXY 104,74. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb vzrostla z 4,7 % na 11,6 %.",
+      "publishedAtPrague": "02. 12. 2026, 03:34",
+      "time": "02. 12. 2026, 03:34",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/ecb-omits-2029-launch-date-digital-euro-talks-hit-snag-2026-12-02/",
-      "eventKey": "ecb-digital-euro-timeline-20261202",
+      "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
+      "eventKey": "eur-usd-fed-repricing-20261202",
       "euRelevant": true,
-      "importanceScore": 69,
-      "category": "regulation",
+      "importanceScore": 73,
+      "category": "fx",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/ecb-omits-2029-launch-date-digital-euro-talks-hit-snag-2026-12-02/"
+          "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "SPM | Podle zdrojů Reuters může fúze Saipem a Subsea7 získat souhlas EU po vyřešení soutěžních výhrad v Norsku. EK dosud nerozhodla.",
+      "publishedAtPrague": "01. 12. 2026, 17:29",
+      "time": "01. 12. 2026, 17:29",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/",
+      "eventKey": "saipem-subsea7-eu-antitrust-remedies-20261201",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "ma",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/"
         }
       ]
     },
@@ -283,24 +381,6 @@
         {
           "label": "ECB – publikační kalendář",
           "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
-        }
-      ]
-    },
-    {
-      "title": "MMG | Pro souhlas EK s převzetím brazilských niklových aktiv Anglo American zvažuje prodej menšinového podílu a poskytnutí odběrových práv na dobu životnosti dolů. Souhlas dosud nezískán.",
-      "publishedAtPrague": "02. 12. 2026, 12:54",
-      "time": "02. 12. 2026, 12:54",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/",
-      "eventKey": "mmg-nickel-eu-structural-remedy-20261202",
-      "euRelevant": true,
-      "importanceScore": 66,
-      "category": "Regulace",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/"
         }
       ]
     },
@@ -341,56 +421,24 @@
       ]
     },
     {
-      "title": "DE | Odhad VDIK: podíl zahraničních výrobců na trhu aut 2026 dosáhne 44,5 % vs. 43 % v 2025; u malých BEV 68,6 % (+13,5 p. b.).",
-      "publishedAtPrague": "02. 12. 2026, 12:10",
-      "time": "02. 12. 2026, 12:10",
+      "title": "NDA FY25/26 | Provozní EBT 516 mil. EUR (+46 % y/y); FCF před dividendou 118 mil. EUR vs. −95 mil. EUR; návrh dividendy 2,10 EUR (+31 %). Výhled FY26/27: provozní EBT 430–530 mil. EUR.",
+      "publishedAtPrague": "02. 12. 2026, 07:00",
+      "time": "02. 12. 2026, 07:00",
       "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/car-imports-into-germany-win-market-share-thanks-small-evs-lobby-group-says-2026-12-02/",
-      "eventKey": "de-vdik-foreign-auto-market-share-20261202",
+      "source": "Aurubis / EQS",
+      "url": "https://www.aurubis.com/en/media/press-releases/press-releases-2026/aurubis-closes-fiscal-year-2025-26-with-significant-earnings-growth",
+      "eventKey": "aurubis-fy202526-results-20261202",
       "euRelevant": true,
-      "importanceScore": 64,
-      "category": "industry",
+      "importanceScore": 72,
+      "category": "earnings",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/car-imports-into-germany-win-market-share-thanks-small-evs-lobby-group-says-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "RNO | Renault žádá úpravu návrhu Made in Europe; podle firemních simulací by označení nemusely získat evropské modely R4, R5 a Twingo.",
-      "publishedAtPrague": "02. 12. 2026, 11:23",
-      "time": "02. 12. 2026, 11:23",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/",
-      "eventKey": "renault-made-in-europe-ev-20261202",
-      "euRelevant": true,
-      "importanceScore": 65,
-      "category": "regulation",
-      "sourceLinks": [
+          "label": "Aurubis IR",
+          "url": "https://www.aurubis.com/en/media/press-releases/press-releases-2026/aurubis-closes-fiscal-year-2025-26-with-significant-earnings-growth"
+        },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "IT | Nezaměstnanost říjen 6,5 % vs. kons. Reuters 6,3 % a září 6,4 %; nejvýše od května 2025. Zaměstnanost +14 tis. m/m, nezaměstnanost mladých 21,8 % vs. 21,0 %.",
-      "publishedAtPrague": "02. 12. 2026, 10:19",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/",
-      "eventKey": "italy-unemployment-october-2026",
-      "importanceScore": 67,
-      "category": "Makro",
-      "time": "02. 12. 2026, 10:19",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/"
+          "label": "Aurubis EQS (čas)",
+          "url": "https://www.tradingview.com/news/eqs:4251fc648094b:0-aurubis-closes-fiscal-year-with-significant-earnings-growth-and-positive-free-cash-flow-highest-dividend-proposal-since-ipo/"
         }
       ]
     },
@@ -417,24 +465,114 @@
       ]
     },
     {
-      "title": "NDA FY25/26 | Provozní EBT 516 mil. EUR (+46 % y/y); FCF před dividendou 118 mil. EUR vs. −95 mil. EUR; návrh dividendy 2,10 EUR (+31 %). Výhled FY26/27: provozní EBT 430–530 mil. EUR.",
-      "publishedAtPrague": "02. 12. 2026, 07:00",
-      "time": "02. 12. 2026, 07:00",
+      "title": "ECB | Výroční zpráva již neuvádí cíl připravenosti digitálního eura v roce 2029; termín závisí na legislativě. Pilot plateb plánován na H2 2027.",
+      "publishedAtPrague": "02. 12. 2026, 12:14",
+      "time": "02. 12. 2026, 12:14",
       "publicationTimeVerified": true,
-      "source": "Aurubis / EQS",
-      "url": "https://www.aurubis.com/en/media/press-releases/press-releases-2026/aurubis-closes-fiscal-year-2025-26-with-significant-earnings-growth",
-      "eventKey": "aurubis-fy202526-results-20261202",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/ecb-omits-2029-launch-date-digital-euro-talks-hit-snag-2026-12-02/",
+      "eventKey": "ecb-digital-euro-timeline-20261202",
       "euRelevant": true,
-      "importanceScore": 72,
-      "category": "earnings",
+      "importanceScore": 69,
+      "category": "regulation",
       "sourceLinks": [
         {
-          "label": "Aurubis IR",
-          "url": "https://www.aurubis.com/en/media/press-releases/press-releases-2026/aurubis-closes-fiscal-year-2025-26-with-significant-earnings-growth"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/ecb-omits-2029-launch-date-digital-euro-talks-hit-snag-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "IT | Nezaměstnanost říjen 6,5 % vs. kons. Reuters 6,3 % a září 6,4 %; nejvýše od května 2025. Zaměstnanost +14 tis. m/m, nezaměstnanost mladých 21,8 % vs. 21,0 %.",
+      "publishedAtPrague": "02. 12. 2026, 10:19",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/",
+      "eventKey": "italy-unemployment-october-2026",
+      "importanceScore": 67,
+      "category": "Makro",
+      "time": "02. 12. 2026, 10:19",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "EL | Dohoda o akvizici 65,12 % italské Mazzucchelli 1849 s možností získat 100 %. Výrobce materiálů pro brýle; dokončení očekáváno v 2027 po souhlasu regulátorů.",
+      "publishedAtPrague": "01. 12. 2026, 19:30",
+      "time": "01. 12. 2026, 19:30",
+      "publicationTimeVerified": true,
+      "source": "EssilorLuxottica IR",
+      "url": "https://www.essilorluxottica.com/en/newsroom/press-releases/essilorluxottica-acquisition-of-mazzucchelli/",
+      "eventKey": "essilorluxottica-mazzucchelli-agreement-20261201",
+      "euRelevant": true,
+      "importanceScore": 67,
+      "category": "M&A",
+      "sourceLinks": [
+        {
+          "label": "EssilorLuxottica IR",
+          "url": "https://www.essilorluxottica.com/en/newsroom/press-releases/essilorluxottica-acquisition-of-mazzucchelli/"
         },
         {
-          "label": "Aurubis EQS (čas)",
-          "url": "https://www.tradingview.com/news/eqs:4251fc648094b:0-aurubis-closes-fiscal-year-with-significant-earnings-growth-and-positive-free-cash-flow-highest-dividend-proposal-since-ipo/"
+          "label": "Euronext – čas zveřejnění",
+          "url": "https://live.euronext.com/nl/listview/company-press-release/015100"
+        }
+      ]
+    },
+    {
+      "title": "MMG | Pro souhlas EK s převzetím brazilských niklových aktiv Anglo American zvažuje prodej menšinového podílu a poskytnutí odběrových práv na dobu životnosti dolů. Souhlas dosud nezískán.",
+      "publishedAtPrague": "02. 12. 2026, 12:54",
+      "time": "02. 12. 2026, 12:54",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/",
+      "eventKey": "mmg-nickel-eu-structural-remedy-20261202",
+      "euRelevant": true,
+      "importanceScore": 66,
+      "category": "Regulace",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "SAN | Podle UGT předložila banka návrh redukce až 2 308 pracovních míst v technologické divizi SGTO ve Španělsku (35 % z 6 577 zaměstnanců). Rozsah je předmětem jednání.",
+      "publishedAtPrague": "01. 12. 2026, 19:11",
+      "time": "01. 12. 2026, 19:11",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/world-at-work/santander-plans-cut-2308-jobs-technology-unit-spain-union-says-2026-12-01/",
+      "eventKey": "santander-sgto-redundancy-proposal-20261201",
+      "euRelevant": true,
+      "importanceScore": 66,
+      "category": "banking",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/world-at-work/santander-plans-cut-2308-jobs-technology-unit-spain-union-says-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "RNO | Renault žádá úpravu návrhu Made in Europe; podle firemních simulací by označení nemusely získat evropské modely R4, R5 a Twingo.",
+      "publishedAtPrague": "02. 12. 2026, 11:23",
+      "time": "02. 12. 2026, 11:23",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/",
+      "eventKey": "renault-made-in-europe-ev-20261202",
+      "euRelevant": true,
+      "importanceScore": 65,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/"
         }
       ]
     },
@@ -453,24 +591,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/india/pernod-takes-india-court-over-bulk-scotch-imports-amid-india-uk-standoff-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "EUR/USD | 1,0853 v asijské seanci, poblíž minima od dubna 2025; DXY 104,74. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb vzrostla z 4,7 % na 11,6 %.",
-      "publishedAtPrague": "02. 12. 2026, 03:34",
-      "time": "02. 12. 2026, 03:34",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
-      "eventKey": "eur-usd-fed-repricing-20261202",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "fx",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
         }
       ]
     },
@@ -511,24 +631,6 @@
       ]
     },
     {
-      "title": "SAN | Podle Bloomberg zvažuje Sanofi již v Q1 2027 dluhopisové refinancování překlenovacího úvěru 35 mld. USD na akvizici Insmed; cca 25 mld. USD v dolarových dluhopisech a ekvivalent 10 mld. USD v EUR. Termín nepotvrzen.",
-      "publishedAtPrague": "01. 12. 2026, 17:27",
-      "time": "01. 12. 2026, 17:27",
-      "publicationTimeVerified": true,
-      "source": "Bloomberg Law",
-      "url": "https://news.bloomberglaw.com/health-law-and-business/sanofi-weighs-35-billion-bond-offering-to-replace-insmed-loan",
-      "eventKey": "sanofi-insmed-bridge-bond-refinancing-20261201",
-      "euRelevant": true,
-      "importanceScore": 82,
-      "category": "finance",
-      "sourceLinks": [
-        {
-          "label": "Bloomberg Law",
-          "url": "https://news.bloomberglaw.com/health-law-and-business/sanofi-weighs-35-billion-bond-offering-to-replace-insmed-loan"
-        }
-      ]
-    },
-    {
       "title": "AIXA | Podepsána dohoda o převzetí 100 % jihokorejské ISAC Research (ALD zařízení); rozšíření nabídky pro polovodiče.",
       "publishedAtPrague": "02. 12. 2026, 04:07",
       "time": "02. 12. 2026, 04:07",
@@ -551,122 +653,38 @@
       ]
     },
     {
-      "title": "LNG | Podle předběžných dat LSEG export USA v listopadu rekordních 12,06 mil. t; do Evropy 9,33 mil. t vs. 6,89 mil. t v říjnu (+35,4 % m/m), cca 77 % celkového exportu.",
-      "publishedAtPrague": "01. 12. 2026, 18:12",
-      "time": "01. 12. 2026, 18:12",
+      "title": "Eurogroup | Předseda Pierrakakis očekává pokles řeckého veřejného dluhu na 136 % HDP v 2026 a 128,5 % v 2027; zdůraznil dokončení bankovní unie a mobilizaci soukromého kapitálu pro AI a obranu.",
+      "publishedAtPrague": "01. 12. 2026, 21:28",
+      "source": "Rada EU",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-the-european-stability-mechanism-luxembourg-1-december-2026/",
+      "eventKey": "eurogroup-esm-greece-debt-projections-20261201",
+      "importanceScore": 65,
+      "category": "fiscal",
+      "time": "01. 12. 2026, 21:28",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Rada EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-the-european-stability-mechanism-luxembourg-1-december-2026/"
+        }
+      ]
+    },
+    {
+      "title": "DE | Odhad VDIK: podíl zahraničních výrobců na trhu aut 2026 dosáhne 44,5 % vs. 43 % v 2025; u malých BEV 68,6 % (+13,5 p. b.).",
+      "publishedAtPrague": "02. 12. 2026, 12:10",
+      "time": "02. 12. 2026, 12:10",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/us-lng-exports-reach-record-europe-draws-cargoes-asia-2026-12-01/",
-      "eventKey": "us-lng-europe-november-2026",
+      "url": "https://www.reuters.com/world/china/car-imports-into-germany-win-market-share-thanks-small-evs-lobby-group-says-2026-12-02/",
+      "eventKey": "de-vdik-foreign-auto-market-share-20261202",
       "euRelevant": true,
-      "importanceScore": 79,
-      "category": "energy",
+      "importanceScore": 64,
+      "category": "industry",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/us-lng-exports-reach-record-europe-draws-cargoes-asia-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "CVC | Podle Reuters jedná s EPF o prodeji nepřímého podílu v QSR Brands indické Devyani; možná valuace QSR 4 mld. MYR (971 mil. USD). Velikost podílu ani dohoda nepotvrzeny.",
-      "publishedAtPrague": "02. 12. 2026, 07:16",
-      "time": "02. 12. 2026, 07:16",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/cvc-epf-talks-sell-malaysian-kfc-pizza-hut-operator-stake-devyani-sources-say-2026-12-02/",
-      "eventKey": "cvc-qsr-stake-talks-20261202",
-      "euRelevant": true,
-      "importanceScore": 58,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/cvc-epf-talks-sell-malaysian-kfc-pizza-hut-operator-stake-devyani-sources-say-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "RXL | Dokončena akvizice GCG v USA; očekávané tržby GCG 2026 přes 1,1 mld. USD. Původně oznámená EV cca 1,4 mld. USD; posílení infrastruktury datacenter a elektrických sítí.",
-      "publishedAtPrague": "01. 12. 2026, 18:00",
-      "time": "01. 12. 2026, 18:00",
-      "publicationTimeVerified": true,
-      "source": "Rexel IR",
-      "url": "https://www.rexel.com/en/rexel-completes-the-acquisition-of-gcg-a-leading-specialty-infrastructure-platform-in-the-us",
-      "eventKey": "rexel-gcg-closing-20261201",
-      "euRelevant": true,
-      "importanceScore": 77,
-      "category": "M&A",
-      "sourceLinks": [
-        {
-          "label": "Rexel IR",
-          "url": "https://www.rexel.com/en/rexel-completes-the-acquisition-of-gcg-a-leading-specialty-infrastructure-platform-in-the-us"
-        },
-        {
-          "label": "Rexel – původní podmínky",
-          "url": "https://www.rexel.com/en/rexel-to-acquire-gcg"
-        },
-        {
-          "label": "Rexel – čas zveřejnění",
-          "url": "https://rss.globenewswire.com/news-release/2026/12/01/3413324/0/en/rexel-rexel-completes-the-acquisition-of-gcg.html"
-        }
-      ]
-    },
-    {
-      "title": "ICEYE, AVI | Podle Reuters je ICEYE otevřena účasti italského státu nebo Leonardo na akvizici Avio za 2 mld. EUR; nabídka podmíněna získáním nejméně 66,7 % akcií.",
-      "publishedAtPrague": "01. 12. 2026, 18:00",
-      "time": "01. 12. 2026, 18:00",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/",
-      "eventKey": "iceye-avio-italian-state-role-20261201",
-      "euRelevant": true,
-      "importanceScore": 76,
-      "category": "ma",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/iceye-open-italian-state-role-avio-deal-rome-reviews-bid-sources-say-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "title": "MUX | Zahájena sekundární nabídka 21,75 mil. akcií Nord Gas Solutions (21,8 % kapitálu), cena 21,5 NOK/akcii, včetně opce až cca 50 mil. EUR. Kotace v Oslu plánována kolem 9. 12.; bez emise nových akcií.",
-      "publishedAtPrague": "02. 12. 2026, 08:00",
-      "time": "02. 12. 2026, 08:00",
-      "publicationTimeVerified": true,
-      "source": "Mutares / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/2421cc8c-c1a1-411e-8f35-0792c3cdd914_en",
-      "eventKey": "mutares-nord-gas-solutions-placement-20261202",
-      "euRelevant": true,
-      "importanceScore": 56,
-      "category": "finance",
-      "sourceLinks": [
-        {
-          "label": "Mutares / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/2421cc8c-c1a1-411e-8f35-0792c3cdd914_en"
-        },
-        {
-          "label": "Mutares IR",
-          "url": "https://mutares.com/en/mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/"
-        }
-      ]
-    },
-    {
-      "title": "EIB | Zavedla ClimateSET jako hlavní nástroj screeningu fyzických klimatických rizik úvěrových projektů; zpřístupní jej i dalším věřitelům.",
-      "publishedAtPrague": "02. 12. 2026, 07:03",
-      "time": "02. 12. 2026, 07:03",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/cop/european-investment-bank-seeks-common-standard-assessing-climate-risks-lending-2026-12-02/",
-      "eventKey": "eib-climateset-launch-20261202",
-      "euRelevant": true,
-      "importanceScore": 57,
-      "category": "finance",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/cop/european-investment-bank-seeks-common-standard-assessing-climate-risks-lending-2026-12-02/"
+          "url": "https://www.reuters.com/world/china/car-imports-into-germany-win-market-share-thanks-small-evs-lobby-group-says-2026-12-02/"
         }
       ]
     },
@@ -689,78 +707,60 @@
       ]
     },
     {
-      "title": "SPM | Podle zdrojů Reuters může fúze Saipem a Subsea7 získat souhlas EU po vyřešení soutěžních výhrad v Norsku. EK dosud nerozhodla.",
-      "publishedAtPrague": "01. 12. 2026, 17:29",
-      "time": "01. 12. 2026, 17:29",
+      "title": "CVC | Podle Reuters jedná s EPF o prodeji nepřímého podílu v QSR Brands indické Devyani; možná valuace QSR 4 mld. MYR (971 mil. USD). Velikost podílu ani dohoda nepotvrzeny.",
+      "publishedAtPrague": "02. 12. 2026, 07:16",
+      "time": "02. 12. 2026, 07:16",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/",
-      "eventKey": "saipem-subsea7-eu-antitrust-remedies-20261201",
+      "url": "https://www.reuters.com/legal/transactional/cvc-epf-talks-sell-malaysian-kfc-pizza-hut-operator-stake-devyani-sources-say-2026-12-02/",
+      "eventKey": "cvc-qsr-stake-talks-20261202",
       "euRelevant": true,
-      "importanceScore": 73,
+      "importanceScore": 58,
       "category": "ma",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/saipem-subsea7-deal-track-eu-approval-if-norway-issues-can-be-resolved-sources-2026-12-01/"
+          "url": "https://www.reuters.com/legal/transactional/cvc-epf-talks-sell-malaysian-kfc-pizza-hut-operator-stake-devyani-sources-say-2026-12-02/"
         }
       ]
     },
     {
-      "title": "Eurogroup | Předseda Pierrakakis očekává pokles řeckého veřejného dluhu na 136 % HDP v 2026 a 128,5 % v 2027; zdůraznil dokončení bankovní unie a mobilizaci soukromého kapitálu pro AI a obranu.",
-      "publishedAtPrague": "01. 12. 2026, 21:28",
-      "source": "Rada EU",
-      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-the-european-stability-mechanism-luxembourg-1-december-2026/",
-      "eventKey": "eurogroup-esm-greece-debt-projections-20261201",
-      "importanceScore": 65,
-      "category": "fiscal",
-      "time": "01. 12. 2026, 21:28",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-the-european-stability-mechanism-luxembourg-1-december-2026/"
-        }
-      ]
-    },
-    {
-      "title": "EL | Dohoda o akvizici 65,12 % italské Mazzucchelli 1849 s možností získat 100 %. Výrobce materiálů pro brýle; dokončení očekáváno v 2027 po souhlasu regulátorů.",
-      "publishedAtPrague": "01. 12. 2026, 19:30",
-      "time": "01. 12. 2026, 19:30",
-      "publicationTimeVerified": true,
-      "source": "EssilorLuxottica IR",
-      "url": "https://www.essilorluxottica.com/en/newsroom/press-releases/essilorluxottica-acquisition-of-mazzucchelli/",
-      "eventKey": "essilorluxottica-mazzucchelli-agreement-20261201",
-      "euRelevant": true,
-      "importanceScore": 67,
-      "category": "M&A",
-      "sourceLinks": [
-        {
-          "label": "EssilorLuxottica IR",
-          "url": "https://www.essilorluxottica.com/en/newsroom/press-releases/essilorluxottica-acquisition-of-mazzucchelli/"
-        },
-        {
-          "label": "Euronext – čas zveřejnění",
-          "url": "https://live.euronext.com/nl/listview/company-press-release/015100"
-        }
-      ]
-    },
-    {
-      "title": "SAN | Podle UGT předložila banka návrh redukce až 2 308 pracovních míst v technologické divizi SGTO ve Španělsku (35 % z 6 577 zaměstnanců). Rozsah je předmětem jednání.",
-      "publishedAtPrague": "01. 12. 2026, 19:11",
-      "time": "01. 12. 2026, 19:11",
+      "title": "EIB | Zavedla ClimateSET jako hlavní nástroj screeningu fyzických klimatických rizik úvěrových projektů; zpřístupní jej i dalším věřitelům.",
+      "publishedAtPrague": "02. 12. 2026, 07:03",
+      "time": "02. 12. 2026, 07:03",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/world-at-work/santander-plans-cut-2308-jobs-technology-unit-spain-union-says-2026-12-01/",
-      "eventKey": "santander-sgto-redundancy-proposal-20261201",
+      "url": "https://www.reuters.com/sustainability/cop/european-investment-bank-seeks-common-standard-assessing-climate-risks-lending-2026-12-02/",
+      "eventKey": "eib-climateset-launch-20261202",
       "euRelevant": true,
-      "importanceScore": 66,
-      "category": "banking",
+      "importanceScore": 57,
+      "category": "finance",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/world-at-work/santander-plans-cut-2308-jobs-technology-unit-spain-union-says-2026-12-01/"
+          "url": "https://www.reuters.com/sustainability/cop/european-investment-bank-seeks-common-standard-assessing-climate-risks-lending-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "MUX | Zahájena sekundární nabídka 21,75 mil. akcií Nord Gas Solutions (21,8 % kapitálu), cena 21,5 NOK/akcii, včetně opce až cca 50 mil. EUR. Kotace v Oslu plánována kolem 9. 12.; bez emise nových akcií.",
+      "publishedAtPrague": "02. 12. 2026, 08:00",
+      "time": "02. 12. 2026, 08:00",
+      "publicationTimeVerified": true,
+      "source": "Mutares / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/2421cc8c-c1a1-411e-8f35-0792c3cdd914_en",
+      "eventKey": "mutares-nord-gas-solutions-placement-20261202",
+      "euRelevant": true,
+      "importanceScore": 56,
+      "category": "finance",
+      "sourceLinks": [
+        {
+          "label": "Mutares / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/2421cc8c-c1a1-411e-8f35-0792c3cdd914_en"
+        },
+        {
+          "label": "Mutares IR",
+          "url": "https://mutares.com/en/mutares-plans-share-placement-and-listing-of-nord-gas-solutions-in-oslo/"
         }
       ]
     }
