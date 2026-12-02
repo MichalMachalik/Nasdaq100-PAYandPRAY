@@ -1,18 +1,18 @@
 {
-  "updatedAtPrague": "02. 12. 2026 20:02 CET",
+  "updatedAtPrague": "02. 12. 2026 20:57 CET",
   "marketStatus": "Cash NDX: otevřeno",
   "ndx": {
-    "value": 27444.51,
-    "changePercent": -0.29,
+    "value": 27455.03,
+    "changePercent": -0.25,
     "ath": 31361.37,
-    "asOf": "02. 12. 2026, 19:43 CET"
+    "asOf": "02. 12. 2026 20:17 CET"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
     "reason": "MA50 breadth 48,5 % (2026-12-01). RSI14 49,51 (2026-12-01). VXN 27,26 (2026-12-01)."
   },
-  "driver": "SOX −2,5 % (17:47 CET, Reuters). US10Y intradenně nad 5 %. NDX −0,29 % (19:43 CET).",
+  "driver": "SOX −2,5 % (17:47 CET). US10Y intradenně nad 5 %. NDX −0,25 % (20:17 CET).",
   "news": [
     {
       "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
@@ -324,7 +324,7 @@
       "time": "02. 12. 2026, 19:08",
       "publishedAtPrague": "02. 12. 2026, 19:08",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai_investment",
       "source": "Reuters",
       "url": "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
@@ -335,25 +335,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI podle The Information očekává cash burn 45 mld. USD za rok 2026.",
-      "publishedAtPrague": "01. 12. 2026, 20:12",
-      "time": "01. 12. 2026, 20:12",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/openai-expects-cash-burn-surge-45-billion-2026-information-reports-2026-12-01/",
-      "eventKey": "openai-cash-burn-20261201",
-      "importanceScore": 79,
-      "category": "ai_financing",
-      "kind": "continuing",
-      "ndxRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/openai-expects-cash-burn-surge-45-billion-2026-information-reports-2026-12-01/"
         }
       ]
     },
@@ -381,7 +362,7 @@
       "time": "02. 12. 2026, 01:46",
       "publishedAtPrague": "02. 12. 2026, 01:46",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "ai_infrastructure",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/",
@@ -417,14 +398,9 @@
   ],
   "leaders": [
     {
-      "ticker": "NVDA",
-      "changePercent": -2.38,
-      "impact": "02. 12. 19:23 CET, Investing.com"
-    },
-    {
       "ticker": "AVGO",
-      "changePercent": 0.04,
-      "impact": "02. 12. 19:42 CET, Investing.com"
+      "changePercent": 0.27,
+      "impact": "02. 12. 20:42 CET, Investing.com"
     }
   ],
   "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
@@ -454,6 +430,24 @@
     "timePrague": "03. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 20:57 CET",
+      "summary": "NDX 27 455,03 b. (−0,25 %; 20:17 CET). SOX −2,5 % (17:47 CET); bez další zásadní potvrzené novinky. VXN 27,26 (1. 12.).",
+      "sourceLinks": [
+        {
+          "label": "NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+        },
+        {
+          "label": "FRED VXN",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 20:02 CET",
       "summary": "NDX 27 444,51 b. (−0,29 %; 19:43 CET). Alphabet investorem v seed kole Discovery Loop (1,2 mld. USD celkem). VXN 27,26 (1. 12.).",
