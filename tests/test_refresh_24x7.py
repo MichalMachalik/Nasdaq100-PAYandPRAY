@@ -18,6 +18,7 @@ sys.path.insert(0, str(SCRIPTS))
 import update_breadth as breadth
 import update_oversold as oversold
 import update_risk_model as risk
+from frontend_bundle import test_bundle as bundle_for_tests
 
 
 class Clock(datetime):
@@ -156,6 +157,7 @@ class DailySourceChecks(unittest.TestCase):
                 "vxnRetrievedAtUtc": self.old_checked,
                 "treasury2yPct": 4.63, "treasury10yPct": 4.92,
                 "treasury30yPct": 5.31, "treasuryAsOf": "2026-11-20",
+                "treasurySource": risk.TREASURY_URL.format(year=2026),
             },
         }
         model["checkedAtUtc"] = self.old_checked
@@ -206,20 +208,17 @@ class DailySourceChecks(unittest.TestCase):
 
 
 class ScheduleAndDisplayChecks(unittest.TestCase):
-    def test_every_existing_data_workflow_runs_all_days_at_least_hourly(self):
+    def test_single_data_publisher_runs_all_days(self):
         files = list((ROOT / ".github/workflows").glob("*.yml"))
-        self.assertGreaterEqual(len(files), 7)
-        for path in files:
-            cron = re.search(r'cron:\s*[\"\x27]([^\"\x27]+)', path.read_text())
-            self.assertIsNotNone(cron, path.name)
-            minute, hour, dom, month, dow = cron.group(1).split()
-            self.assertEqual((hour, dom, month, dow), ("*", "*", "*", "*"), path.name)
-            if path.name == "futures.yml":
-                self.assertEqual(minute, "*/5")
+        scheduled = [p for p in files if re.search(r"^\s*schedule:", p.read_text(), re.M)]
+        self.assertEqual([p.name for p in scheduled], ["hourly-reconcile.yml"])
+        content = scheduled[0].read_text()
+        self.assertIn('cron: "*/5 * * * *"', content)
+        self.assertIn("group: pay-and-pray-publisher", content)
+        self.assertIn("engine.orchestrator", content)
 
     def test_weekend_quote_is_visible_with_original_time_and_stale_label(self):
-        source = (ROOT / "index.html").read_text(encoding="utf-8")
-        scripts = "\n".join(re.findall(r"<script[^>]*>([\s\S]*?)</script>", source))
+        scripts = bundle_for_tests()
         fixture = {"symbol": "NQ=F", "instrumentType": "FUTURES", "price": 25126.5,
                    "changePercent": -5.54, "quotedAtUtc": "2026-11-20T21:59:59Z",
                    "quotedAtPrague": "20. 11. 2026 22:59",

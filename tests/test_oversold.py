@@ -27,9 +27,9 @@ class RsiTest(unittest.TestCase):
     def test_cash_index_only_and_fresh_completed_day(self):
         now=datetime(2026,11,21,9,tzinfo=timezone.utc)
         ny=ZoneInfo("America/New_York")
-        start=datetime(2026,9,17,16,tzinfo=ny)
-        timestamps=[int((start+timedelta(days=i)).timestamp()) for i in range(65)]
-        prices=[26000-(i*19.0) for i in range(65)]
+        days=technical.cash_sessions(datetime(2026,8,1).date(),datetime(2026,11,20).date())[-65:]
+        timestamps=[int(datetime(d.year,d.month,d.day,16,tzinfo=ny).timestamp()) for d in days]
+        prices=[26000-(i*19.0) for i in range(len(days))]
         def chart(symbol):
             return {"chart":{"result":[{"meta":{"symbol":symbol},"timestamp":timestamps,
                 "indicators":{"quote":[{"close":prices}]}}]}}
@@ -51,9 +51,9 @@ class RsiTest(unittest.TestCase):
     def test_unfinished_current_candle_excluded(self):
         ny=ZoneInfo("America/New_York")
         now=datetime(2026,11,20,15,0,tzinfo=ny)
-        timestamps=[int(datetime(2026,9,26,16,tzinfo=ny).timestamp())+86400*i
-                    for i in range(60)]
-        prices=[25000+i for i in range(60)]
+        days=technical.cash_sessions(datetime(2026,8,1).date(),datetime(2026,11,20).date())[-65:]
+        timestamps=[int(datetime(d.year,d.month,d.day,16,tzinfo=ny).timestamp()) for d in days]
+        prices=[25000+i for i in range(len(days))]
         data={"chart":{"result":[{"meta":{"symbol":"^NDX"},
             "timestamp":timestamps,"indicators":{"quote":[{"close":prices}]}}]}}
         series=technical.parse_daily_closes(data,now)

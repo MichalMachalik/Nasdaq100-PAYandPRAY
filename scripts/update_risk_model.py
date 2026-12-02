@@ -14,6 +14,11 @@ import pathlib
 import urllib.request
 from datetime import datetime, date, timezone
 from zoneinfo import ZoneInfo
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+from engine.providers.treasury import current_treasury
+from engine.indicators.risk import calculate_downside_pct
+from engine.core import atomic_json
 
 OUT = pathlib.Path("data/risk-model.json")
 VXN_URL = "https://query1.finance.yahoo.com/v8/finance/chart/%5EVXN?range=1mo&interval=1d"
@@ -121,14 +126,6 @@ def parse_treasury(text, now):
         raise ValueError("No usable fresh US Treasury 2y/10y/30y daily data")
     return max(candidates, key=lambda item: item[0])
 
-def calculate_downside_pct(volatility_pct, months):
-    """25th-percentile lognormal terminal-price decline, not maximum drawdown."""
-    if not 8 <= volatility_pct <= 100 or months not in (1, 3):
-        raise ValueError("Unsupported annual IV or period")
-    s = volatility_pct / 100
-    t = months / 12
-    return 100 * (1 - math.exp(-0.5 * s * s * t - 0.6744897501960817 * s * math.sqrt(t)))
-
 def main():
     now = datetime.now(timezone.utc)
     model = json.loads(OUT.read_text(encoding="utf-8"))
@@ -157,7 +154,7 @@ def main():
     except Exception as exc:
         failures.append(f"VXN: {exc}")
     try:
-        obs, rates = parse_treasury(fetch(TREASURY_URL.format(year=now.year)), now)
+        obs, rates, treasury_source = current_treasury(now, fetch, parse_treasury, TREASURY_URL, market["treasuryAsOf"])
         if obs < market["treasuryAsOf"]:
             raise ValueError("Treasury source predates the published observation")
         if obs >= market["treasuryAsOf"]:
@@ -166,9 +163,10 @@ def main():
             if obs != market["treasuryAsOf"] or tuple(rates) != previous:
                 market.update(treasury2yPct=rates[0], treasury10yPct=rates[1],
                               treasury30yPct=rates[2], treasuryAsOf=obs,
-                              treasurySource="https://home.treasury.gov/",
+                              treasurySource=treasury_source,
                               treasuryRetrievedAtUtc=now.isoformat().replace("+00:00", "Z"))
                 outcomes.append(f"Treasury {obs}: 2Y {rates[0]:.2f}%, 10Y {rates[1]:.2f}%, 30Y {rates[2]:.2f}%")
+            market["treasurySource"] = treasury_source
             market["treasuryCheckedAtUtc"] = checked_at
             checked.append("Treasury")
     except Exception as exc:
@@ -178,8 +176,7 @@ def main():
     if len(checked) == 2:
         model["checkedAtUtc"] = checked_at
     if checked:
-        OUT.write_text(json.dumps(model, ensure_ascii=False, indent=2) + "\n",
-                       encoding="utf-8")
+        atomic_json(OUT, model)
     # A valid unchanged Saturday snapshot is fine. If both feeds failed, surface
     # the failure in Actions; do not overwrite the verified JSON.
     if len(failures) == 2:
@@ -188,7 +185,8 @@ def main():
     print("; ".join(outcomes) if outcomes else "Evidence inputs unchanged; dated source values retained")
     for problem in failures:
         print("Warning:", problem)
+    return "partial" if failures else "ok"
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(2 if main() == "partial" else 0)
 

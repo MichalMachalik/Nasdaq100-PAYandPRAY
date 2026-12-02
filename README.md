@@ -1,91 +1,41 @@
-# Nasdaq-100 · Pay & Pray
+# Pay & Pray 2.0
 
-[Česká verze](#cesky)
+[Dashboard](https://michalmachalik.github.io/Nasdaq100-PAYandPRAY/)
 
-[Open the market dashboard](https://michalmachalik.github.io/Nasdaq100-PAYandPRAY/)
+Statický český finanční dashboard, bez serveru a databáze. HTML je v kořeni kvůli zachování veřejné URL; native ES modules a CSS jsou ve frontend/. Python data engine odděluje zdroje, kalendář, validaci, archivaci a publikaci.
 
-A Czech-language dashboard with automated 24/7 checks for Nasdaq-100 futures, the index's largest companies and market indicators. The site reads published JSON files. Each quote shows either the source timestamp or the retrieval time, depending on what the provider supplies.
+## Architektura
 
-## Data sources and update schedule
+- inbox/: vstupy dvou ChatGPT reportů, pouze veřejná data.
+- engine/: společné časové funkce, kalendář dokončených Nasdaq seancí, Treasury/FRED adapter, výpočet rizika, orchestrace, validace, publisher.
+- scripts/: jednotlivé prověřené finanční adaptéry, zachovány jako kompatibilní vstupní body.
+- config/: pravidla, zdrojový allowlist, instrumenty, redakční politika.
+- schemas/: JSON Schema 2020-12.
+- data/: validované snapshoty, current.json (malý frontend report), status.json (stav každého bloku).
+- archive/reports.json: úplná historie; frontend ji načítá až po otevření.
+- frontend/js/: ES modules common/api/news/history/report/markets/indicators/app; frontend/css/: zachovaná kaskáda tří CSS souborů.
+- .github/workflows/hourly-reconcile.yml: jeden centrální zapisovací proces, pětiminutová plánovaná kontrola i po zápisu vstupu, jednotlivé zdroje se spouštějí pouze při potřebě, bez force push.
+- .github/workflows/ci.yml: Ruff, ESLint, pytest, Node testy, regresní DOM testy a Playwright desktop/mobile.
 
-| File in `data/` | Contents and updates |
-| --- | --- |
-| `futures.json`, `futures-ath.json` | NQ=F futures quotes and the all-time high of the continuous series from Yahoo Finance. The quote is checked every five minutes and the high every hour, including weekends and holidays. |
-| `ndx-constituents.json`, `top10.json` | Nasdaq provides index membership. CompaniesMarketCap supplies market capitalizations for ranking the ten largest companies. A company's rank by size does not determine its index weight. |
-| `markets.json` | Commodity and currency-pair quotes from Trading Economics, with source dates. |
-| `economy.json`, `latest.json` | Central bank rates, year-on-year GDP changes and the current report, each with its own reference period. |
+## Časy a stav
 
-**Obnovit stránku a data** reloads the latest published snapshot. [Scheduled workflows](.github/workflows/) update the files. When a provider omits intraday candles, the script accepts a price only with a matching quote timestamp and compares it with the timestamp of the latest intraday candle. When the market is closed, the dashboard retains the actual time of the last quote. Quotes older than 24 hours are flagged, and the time of the last successful check is stored separately. If the Nasdaq membership list is unavailable, the report can reuse a verified list up to seven days old with its original membership date.
+Datum pozorování není datum kontroly. EU rozlišuje poslední úplnou kontrolu a poslední pokus; partial nikdy neposune timestamp úplného úspěchu. Všechny tržní hodnoty si zachovávají dataci a zdroj. Výpadek jednoho zdroje nesmí blokovat publikování validních ostatních bloků. Částečný nebo neúspěšný stav je v data/status.json a závěru workflow. GitHub plánovač nezaručuje přesné minuty.
 
-Separate checks for the top ten, commodities and FX, RSI, market breadth and VXN/Treasury inputs run hourly around the clock. Daily indicators retain the actual observation date. A successful check with unchanged data updates only `checkedAtUtc` or the individual risk source's check timestamp. It does not create a new report or trading day. A downstream hourly reporting job checks `latest.json` and the macroeconomic references.
+## Lokální spuštění a kontrola
 
-## Run locally
-
-Start a static server from the repository root and open [localhost on port 8000](http://127.0.0.1:8000/).
-
+Python 3.12, Node.js 22.
 ```sh
+python -m pip install -r requirements.txt
+npm install
+ruff check engine scripts tests
+npm run lint
+python -m pytest -q
+python scripts/prepare_site.py
+npm test
+npx playwright install chromium
+npm run test:browser
 python -m http.server 8000 --bind 127.0.0.1
 ```
-
-## Validate before publishing
-
-Validation requires Python 3, Beautiful Soup and Node.js. It checks target HTML elements, GDP reference periods and JavaScript syntax, then renders the actual contents of `data/latest.json` in the test environment.
-
-```sh
-python -m pip install beautifulsoup4 tzdata
-python scripts/prepare_site.py
-python -m unittest discover -s tests
-```
-
-[Source scripts](scripts/) · [Data files](data/)
-
-### License
-
-The current dashboard’s original code, interface and documentation are covered by the [proprietary license](LICENSE.txt). Earlier MIT-licensed versions and third-party market data retain their respective terms.
-
----
-
-<a name="cesky"></a>
-
-## Česká verze
-
-[Otevřít tržní přehled](https://michalmachalik.github.io/Nasdaq100-PAYandPRAY/)
-
-Český dashboard pro sledování futures na Nasdaq-100, největších firem indexu a makroekonomických ukazatelů. Stránka načítá zveřejněné soubory JSON. U kotací zobrazuje čas zdroje nebo čas načtení podle toho, co poskytovatel zpřístupňuje.
-
-### Odkud pocházejí data
-
-| Soubor v `data/` | Obsah a způsob aktualizace |
-| --- | --- |
-| `futures.json`, `futures-ath.json` | Kotace kontraktu NQ=F a historické maximum kontinuální řady z Yahoo Finance. Kotace se kontroluje každých pět minut, historické maximum každou hodinu; obě úlohy běží každý den včetně víkendů a svátků. |
-| `ndx-constituents.json`, `top10.json` | Členství v indexu podle Nasdaq a deset firem podle tržní kapitalizace z CompaniesMarketCap. Pořadí vyjadřuje velikost firmy, váha v indexu se z něj přímo určit nedá. |
-| `markets.json` | Komodity a měnové páry s datem zdrojové kotace z Trading Economics. |
-| `economy.json`, `latest.json` | Sazby centrálních bank, meziroční změny HDP a obsah aktuálního reportu. Mají vlastní referenční období. |
-
-Tlačítko **Obnovit stránku a data** načte poslední publikovaný přehled. Aktualizaci souborů řídí [naplánované úlohy](.github/workflows/). Pokud poskytovatel vynechá intradenní svíčky, skript přijme jeho cenu pouze s odpovídajícím časem kotace a porovná čas této ceny s časem poslední intradenní svíčky. Při zavřeném trhu zůstává skutečný čas poslední kotace; údaj starší než 24 hodin je viditelně označený a čas úspěšné kontroly se ukládá zvlášť. Při výpadku seznamu Nasdaq lze použít poslední ověřené složení indexu staré nejvýše sedm dní. Původní datum členství zůstává v reportu.
-
-Samostatné kontroly Top 10, komodit a FX, RSI, šířky trhu a vstupů VXN/Treasury běží každou hodinu 24/7. Denní indikátory používají skutečné datum pozorování; nezměněná úspěšná kontrola aktualizuje pouze `checkedAtUtc` (u jednotlivých rizikových zdrojů vlastní kontrolní čas). Nová zpráva ani obchodní den se tím nevytváří. Obsah `latest.json` a makroekonomické reference kontroluje navazující hodinový reporting.
-
-### Lokální spuštění
-
-Z kořene repozitáře spusťte statický server a otevřete [localhost na portu 8000](http://127.0.0.1:8000/).
-
-```sh
-python -m http.server 8000 --bind 127.0.0.1
-```
-
-### Kontrola před publikací
-
-Validace vyžaduje Python 3, Beautiful Soup a Node.js. Zkontroluje cílové HTML prvky, období HDP i syntaxi JavaScriptu. Poté vykreslí skutečný obsah `data/latest.json` v testovacím prostředí.
-
-```sh
-python -m pip install beautifulsoup4 tzdata
-python scripts/prepare_site.py
-python -m unittest discover -s tests
-```
-
-[Zdrojové skripty](scripts/) · [Datové soubory](data/)
-
-### Licence
-
-Původní kód, rozhraní a dokumentace aktuálního dashboardu podléhají [proprietární licenci](LICENSE.txt). Dříve vydané verze pod MIT a tržní data od externích poskytovatelů se řídí svými původními podmínkami.
+Pro offline vytvoření kompaktního snapshotu použijte `python -m engine.orchestrator --project-only` (exit 2 znamená částečná/starší data, ne chybu syntaxe). Pro běžnou aktualizaci `python -m engine.orchestrator`; spouští zdroje po stanovených intervalech. Pouze lokální pracovní kopie, bez přístupu k brokerovi.
+Publikování: existující branch-based Pages je zachováno; centrální workflow po validaci explicitně požádá o build. Pokud administrátor přepne Pages Source na GitHub Actions, workflow automaticky použije oddělený validovaný artifact a deploy-pages. Nevyžaduje se nový PAT.
+Zdroje a pravidla: [config/reporting.md](config/reporting.md), [config/sources.json](config/sources.json), [config/rules.json](config/rules.json). Licence [LICENSE.txt](LICENSE.txt) beze změny. GitHub je úložiště a hosting, nikoli finanční zdroj.

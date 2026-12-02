@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "title",
+    "eventKey",
+    "publishedAtPrague",
+    "publicationTimeVerified",
+    "source",
+    "url",
+    "importanceScore"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "eventKey": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publishedAtPrague": {
+      "type": "string",
+      "minLength": 1
+    },
+    "publishedAtUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "publicationTimeVerified": {
+      "const": true
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https://"
+    },
+    "importanceScore": {
+      "type": "integer",
+      "minimum": 40,
+      "maximum": 100
+    },
+    "ndxRelevant": {
+      "type": "boolean"
+    },
+    "euRelevant": {
+      "type": "boolean"
+    },
+    "sourceLinks": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": [
+          "label",
+          "url"
+        ],
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

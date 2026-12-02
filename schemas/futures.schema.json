@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "symbol",
+    "instrumentType",
+    "price",
+    "quotedAtUtc",
+    "checkedAtUtc"
+  ],
+  "properties": {
+    "symbol": {
+      "const": "NQ=F"
+    },
+    "instrumentType": {
+      "const": "FUTURES"
+    },
+    "price": {
+      "type": "number",
+      "exclusiveMinimum": 1000
+    },
+    "quotedAtUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "checkedAtUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "changePercent": {
+      "type": [
+        "number",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

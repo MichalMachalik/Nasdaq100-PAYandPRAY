@@ -1,0 +1,61 @@
+name: Pay & Pray code quality
+on:
+  push:
+    branches: [main, "refactor/**"]
+    paths:
+      - "index.html"
+      - "frontend/**"
+      - "engine/**"
+      - "config/**"
+      - "schemas/**"
+      - "scripts/**"
+      - "tests/**"
+      - "package.json"
+      - "requirements.txt"
+      - "pyproject.toml"
+      - "eslint.config.js"
+      - "playwright.config.js"
+      - ".github/workflows/**"
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: python -m pip install -r requirements.txt
+      - run: npm install --ignore-scripts --no-audit --no-fund
+      - name: Static checks
+        run: |
+          ruff check engine scripts tests
+          npm run lint
+      - name: All offline tests
+        run: |
+          python -m pytest -q
+          python scripts/prepare_site.py
+          npm test
+      - name: Browser regressions (desktop and mobile)
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:browser
+      - name: Validate compact output and Pages artifact
+        run: |
+          set +e
+          python -m engine.orchestrator --project-only
+          status=$?
+          set -e
+          if [ "$status" -ne 0 ] && [ "$status" -ne 2 ]; then exit "$status"; fi
+          python -m engine.build_site
+          test -f _site/index.html
+          test -f _site/archive/reports.json
+          test -f _site/data/current.json

@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "market",
+    "model"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "const": "ndx-evidence-volatility-v1"
+    },
+    "market": {
+      "type": "object",
+      "required": [
+        "vxnPct",
+        "vxnAsOf",
+        "vxnCheckedAtUtc",
+        "treasuryAsOf",
+        "treasuryCheckedAtUtc"
+      ],
+      "properties": {
+        "vxnPct": {
+          "type": "number",
+          "minimum": 8,
+          "maximum": 100
+        },
+        "vxnAsOf": {
+          "type": "string",
+          "format": "date"
+        },
+        "vxnCheckedAtUtc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "treasuryAsOf": {
+          "type": "string",
+          "format": "date"
+        },
+        "treasuryCheckedAtUtc": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "model": {
+      "type": "object",
+      "required": [
+        "percentile",
+        "months"
+      ],
+      "properties": {
+        "percentile": {
+          "const": 25
+        },
+        "months": {
+          "const": [
+            1,
+            3
+          ]
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

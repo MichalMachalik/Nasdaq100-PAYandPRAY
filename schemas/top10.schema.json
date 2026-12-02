@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "companies",
+    "fetchedAtUtc",
+    "constituentsAsOf"
+  ],
+  "properties": {
+    "companies": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": [
+          "ticker",
+          "marketCapUsd",
+          "priceUsd",
+          "indexMembershipVerified"
+        ],
+        "properties": {
+          "ticker": {
+            "type": "string",
+            "minLength": 1
+          },
+          "marketCapUsd": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "priceUsd": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "indexMembershipVerified": {
+            "const": true
+          }
+        }
+      }
+    },
+    "fetchedAtUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "constituentsAsOf": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": true
+}

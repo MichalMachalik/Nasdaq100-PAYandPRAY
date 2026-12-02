@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "quotes",
+    "fetchedAtUtc"
+  ],
+  "properties": {
+    "quotes": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "price",
+          "unit",
+          "changePercent",
+          "quoteDateISO",
+          "fetchedAtUtc",
+          "sourceUrl"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "price": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "changePercent": {
+            "type": "number"
+          },
+          "quoteDateISO": {
+            "type": "string",
+            "format": "date"
+          },
+          "fetchedAtUtc": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "sourceUrl": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        }
+      }
+    },
+    "fetchedAtUtc": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "additionalProperties": true
+}

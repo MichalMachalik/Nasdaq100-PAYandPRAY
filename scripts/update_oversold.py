@@ -16,6 +16,10 @@ import pathlib
 import urllib.request
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
+import sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+from engine.calendar import cash_sessions, last_completed_session
+from engine.core import atomic_json
 
 OUT = pathlib.Path("data/oversold.json")
 URL = "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?range=2y&interval=1d"
@@ -40,6 +44,7 @@ def parse_daily_closes(chart, now):
     closes = quoted[0].get("close") or [] if quoted else []
     by_day = {}
     now_ny = now.astimezone(NY)
+    completed = last_completed_session(now)
     for ts, close in zip(timestamps, closes):
         if not isinstance(ts, (int, float)) or not isinstance(close, (int, float)):
             continue
@@ -47,18 +52,19 @@ def parse_daily_closes(chart, now):
         if not math.isfinite(close) or not 1000 < close < 100000:
             continue
         dt = datetime.fromtimestamp(int(ts), NY)
-        if dt.date() > now_ny.date():
-            continue
-        if dt.date() == now_ny.date() and now_ny.hour < 16:
+        if dt.date() > completed:
             continue
         by_day[dt.date().isoformat()] = close
+    if by_day:
+        valid = {d.isoformat() for d in cash_sessions(min(by_day), completed)}
+        by_day = {k: v for k, v in by_day.items() if k in valid}
     days = sorted(by_day)
     if len(days) < 55:
         raise ValueError("At least 55 completed NDX daily closes are required for MA50 trend")
     last_date = datetime.fromisoformat(days[-1]).date()
     days_old = (now_ny.date() - last_date).days
-    if not 0 <= days_old <= 7:
-        raise ValueError("Cash NDX daily quote is stale")
+    if not 0 <= days_old <= 7 or last_date != completed:
+        raise ValueError("Cash NDX daily quote does not match last completed session")
     return [(d, by_day[d]) for d in days]
 
 def wilder_rsi(closes, period=14):
@@ -211,8 +217,7 @@ def main():
         snapshot["collectedAtUtc"] = checked_at
     snapshot["checkedAtUtc"] = checked_at
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(snapshot, indent=2, ensure_ascii=False)+"\n",
-                   encoding="utf-8")
+    atomic_json(OUT, snapshot)
     print("Checked NDX RSI(14)" if unchanged else "Published NDX RSI(14)",snapshot["value"],"as of",snapshot["asOf"],
           "5d RSI change",snapshot["rsiChangeFiveSessions"])
 
