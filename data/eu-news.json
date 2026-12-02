@@ -27,6 +27,28 @@
       ]
     },
     {
+      "title": "GLE | Mimořádný zpětný odkup akcií za 1,25 mld. EUR za účelem zrušení; schválen ECB. Zahájení nejdříve 4. 12.; dopad na CET1 v Q4 přibližně −30 bb (CET1 13,4 % ke konci Q3).",
+      "publishedAtPrague": "02. 12. 2026, 18:09",
+      "time": "02. 12. 2026, 18:09",
+      "publicationTimeVerified": true,
+      "source": "Société Générale (GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3414241/0/en/societe-generale-extraordinary-share-buy-back-of-eur-1-25-billion.html",
+      "eventKey": "societe-generale-extraordinary-buyback-20261202",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Société Générale (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/02/3414241/0/en/societe-generale-extraordinary-share-buy-back-of-eur-1-25-billion.html"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/societe-generale-announces-125-billion-share-buyback-2026-12-02/"
+        }
+      ]
+    },
+    {
       "eventKey": "eu-moulin-joint-treasury-proposal-20261202",
       "time": "02. 12. 2026, 18:16",
       "publishedAtPrague": "02. 12. 2026, 18:16",
@@ -233,24 +255,6 @@
       ]
     },
     {
-      "title": "DE | Ministerstva financí a hospodářství se podle Reuters dohodla na parametrech dočasného cenového stropu paliv od začátku 2027. Maximální marže E5 15,3; E10 12,2; diesel 16,1 eurocentu/l.",
-      "publishedAtPrague": "02. 12. 2026, 10:55",
-      "time": "02. 12. 2026, 10:55",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/",
-      "eventKey": "de-fuel-price-cap-parameters-20261202",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
-        }
-      ]
-    },
-    {
       "title": "ITX Q3 | Tržby 10,8 mld. EUR (+9,4 % y/y při konstantních kurzech). Hrubý zisk 6,7 mld. EUR (+9,6 % y/y), marže 62,2 %. Listopadové tržby +8 % y/y při konstantních kurzech.",
       "publishedAtPrague": "02. 12. 2026, 07:33",
       "url": "https://www.reuters.com/business/zara-owner-inditex-reports-strong-start-peak-season-trading-2026-12-02/",
@@ -265,6 +269,24 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/zara-owner-inditex-reports-strong-start-peak-season-trading-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "DE | Ministerstva financí a hospodářství se podle Reuters dohodla na parametrech dočasného cenového stropu paliv od začátku 2027. Maximální marže E5 15,3; E10 12,2; diesel 16,1 eurocentu/l.",
+      "publishedAtPrague": "02. 12. 2026, 10:55",
+      "time": "02. 12. 2026, 10:55",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/",
+      "eventKey": "de-fuel-price-cap-parameters-20261202",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
         }
       ]
     },
@@ -475,24 +497,6 @@
       ]
     },
     {
-      "title": "RNO | Renault žádá úpravu návrhu Made in Europe; podle firemních simulací by označení nemusely získat evropské modely R4, R5 a Twingo.",
-      "publishedAtPrague": "02. 12. 2026, 11:23",
-      "time": "02. 12. 2026, 11:23",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/",
-      "eventKey": "renault-made-in-europe-ev-20261202",
-      "euRelevant": true,
-      "importanceScore": 65,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/"
-        }
-      ]
-    },
-    {
       "title": "IT | Nezaměstnanost říjen 6,5 % vs. kons. Reuters 6,3 % a září 6,4 %; nejvýše od května 2025. Zaměstnanost +14 tis. m/m, nezaměstnanost mladých 21,8 % vs. 21,0 %.",
       "publishedAtPrague": "02. 12. 2026, 10:19",
       "source": "Reuters",
@@ -551,6 +555,24 @@
         {
           "label": "Aurubis EQS (čas)",
           "url": "https://www.tradingview.com/news/eqs:4251fc648094b:0-aurubis-closes-fiscal-year-with-significant-earnings-growth-and-positive-free-cash-flow-highest-dividend-proposal-since-ipo/"
+        }
+      ]
+    },
+    {
+      "title": "RNO | Renault žádá úpravu návrhu Made in Europe; podle firemních simulací by označení nemusely získat evropské modely R4, R5 a Twingo.",
+      "publishedAtPrague": "02. 12. 2026, 11:23",
+      "time": "02. 12. 2026, 11:23",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/",
+      "eventKey": "renault-made-in-europe-ev-20261202",
+      "euRelevant": true,
+      "importanceScore": 65,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/"
         }
       ]
     },
@@ -737,28 +759,6 @@
           "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-the-european-stability-mechanism-luxembourg-1-december-2026/"
         }
       ]
-    },
-    {
-      "title": "ASSA ABLOY | Dokončen nákup Rocky Mountain Hardware v USA; tržby 2025 cca 38 mil. USD, 170 zaměstnanců. Podle emitenta pozitivní dopad na EPS od počátku.",
-      "publishedAtPrague": "02. 12. 2026, 08:05",
-      "source": "ASSA ABLOY",
-      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-acquires-rocky-mountain-hardware-in-the-us%2Cc4431812",
-      "eventKey": "assa-abloy-rocky-mountain-hardware-acquisition-20261202",
-      "importanceScore": 49,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "ASSA ABLOY (Cision)",
-          "url": "https://news.cision.com/assa-abloy/r/assa-abloy-acquires-rocky-mountain-hardware-in-the-us%2Cc4431812"
-        },
-        {
-          "label": "ASSA ABLOY IR",
-          "url": "https://www.assaabloy.com/group/en/news-media/press-releases/id.f27514e279669fdd"
-        }
-      ],
-      "time": "02. 12. 2026, 08:05",
-      "publicationTimeVerified": true,
-      "euRelevant": true
     }
   ]
 }
