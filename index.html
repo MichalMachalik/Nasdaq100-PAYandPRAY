@@ -629,6 +629,22 @@ body :is(h1,h2,h3,p,div,span,small,strong,button,a,table,th,td,time,summary,labe
   .technicalgrid .indicator-value,.technicalgrid .breadth-side strong{font-size:25px}
 }
 
+
+/* Full news summaries: never clip, clamp or force a single line on either market. */
+#news,#eu-news,#news .news,#eu-news .news{
+  min-width:0;max-width:100%;height:auto;max-height:none;overflow:visible;
+}
+#news .news .sentence-lines,#eu-news .news .sentence-lines{
+  display:block;width:100%;min-width:0;max-width:100%;height:auto;max-height:none;
+  white-space:pre-line;overflow:visible;overflow-wrap:anywhere;word-break:normal;
+  text-overflow:clip;text-wrap:wrap;-webkit-line-clamp:unset;line-clamp:none;
+}
+#news .sentence-lines :is(.signed-up,.signed-down),
+#eu-news .sentence-lines :is(.signed-up,.signed-down){
+  white-space:normal;overflow-wrap:anywhere;
+}
+#news .news-links,#eu-news .news-links{min-width:0;max-width:100%;overflow-wrap:anywhere}
+
 </style></head>
 <body><div class="wrap">
 <header class="header"><div class="brand"><svg class="aardvark-mark" viewBox="0 0 100 73" role="img" aria-label="Logo Aardvarkland" xmlns="http://www.w3.org/2000/svg">
@@ -984,6 +1000,7 @@ function renderRankedNews(rootId,top,emptyText){
     el.append(stamp);
     const content=document.createElement('span');
     content.className='sentence-lines';
+    // The title contains the complete sourced editorial summary; no length cap.
     renderSigned(content,sentenceBreaks(x.item.title));
     el.append(content);
     // Zdrojové odkazy jsou na samostatném řádku pod titulkem.

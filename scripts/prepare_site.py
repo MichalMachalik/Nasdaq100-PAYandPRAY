@@ -81,6 +81,22 @@ const editorialFixtures=[{"input":"HPE Q4: tržby 14,55 mld. USD vs. kons. 14,43
 context.__editorialFixtures=editorialFixtures;
 vm.runInContext(`for(const f of __editorialFixtures){const got=narrativeParts(sentenceBreaks(f.input)).filter(p=>p.kind).map(p=>[protectNarrativeText(p.text).replace(/[\\u00a0\\u202f]/g,' '),p.kind]);if(JSON.stringify(got)!==JSON.stringify(f.colors))throw Error('Editorial color regression: '+f.input+' => '+JSON.stringify(got));}if(!sentenceBreaks(__editorialFixtures[0].input).includes('\\nUpr. EPS')||sentenceBreaks(__editorialFixtures[0].input).includes('upr.\\nEPS'))throw Error('Abbreviation split');if(!protectNarrativeText('Upr. EPS 1,43 USD').includes('Upr.\\u00a0EPS'))throw Error('Nonbreaking abbreviation');`,context);
 console.log('PASS: editorial HPE, abbreviations, directional percentages, points and neutral ranges');
+
+/* Test complete long summaries in both actual news containers, not just syntax. */
+const fullNews="GLE | Mimořádný zpětný odkup akcií za 1,25 mld. EUR za účelem zrušení; schválen ECB. Zahájení nejdříve 4. 12.; dopad na CET1 v Q4 přibližně −30 bb (CET1 13,4 % ke konci Q3). "+("Další ověřený ekonomický údaj. ".repeat(30))+"KONEC CELÉ ZPRÁVY.";
+context.__longNews={item:{title:fullNews,publishedAtPrague:'02. 12. 2026, 18:09',sourceLinks:[]},score:76,base:76,ageMs:0};
+const flatten=n=>[n.textContent||'',...(n.children||[]).map(flatten)].join('');
+for(const id of ['news','eu-news']){
+  if(!nodes[id])throw Error('Missing news DOM target: '+id);
+  vm.runInContext('renderRankedNews('+JSON.stringify(id)+',[__longNews],"")',context);
+  const article=nodes[id].children[0];
+  const content=article.children.find(n=>n.className==='sentence-lines');
+  const actual=flatten(content).replace(/\\s+/gu,' ').trim();
+  const expected=fullNews.replace('EUR','€').replace('−30 bb','30 bb').replace(/\\s+/gu,' ').trim();
+  if(actual!==expected||!actual.endsWith('KONEC CELÉ ZPRÁVY.'))throw Error('News summary truncated or altered: '+id);
+}
+console.log('PASS: complete long summaries in Nasdaq TOP 5 and EU TOP 10');
+
 vm.runInContext("if(rsiState(42)[0]!=='Mírná převaha poklesové dynamiky'||rsiState(20)[1]!=='green'||rsiState(80)[1]!=='red'||vxnState(36.31)[1]!=='amber'||vxnState(45)[1]!=='red'||cashObservationDate({asOf:'23. 11. 2026 – závěr Nasdaq'})!=='2026-11-23')throw Error('Indicator gauge regression');",context);
 for(const id of ['rsi-pointer','rsi-track','rsi-state','rsi-date','vxn-value','vxn-pointer','vxn-track','vxn-state','vxn-date','breadth-source-link','breadth-freshness'])if(!nodes[id])throw Error('Missing indicator DOM target: '+id);
 console.log('PASS: RSI/VXN gauges, dated observation and breadth source controls');
