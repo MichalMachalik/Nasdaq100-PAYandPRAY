@@ -9,7 +9,7 @@ import { fetchJSON } from './api.js';
 const RISK_Z25=RULES.risk.z25;
 const downsideTerminalPct=(annualVolPct,months)=>{
   const sigma=annualVolPct/100,years=months/12;
-  return 100*(1-Math.exp(-0.5*sigma*sigma*years-RISK_Z25*sigma*Math.sqrt(years)));
+  return 100*(1-Math.exp(-0.5*sigma*sigma*years+RISK_Z25*sigma*Math.sqrt(years)));
 };
 function cashObservationDate(ndx){
   const t=String(ndx?.asOf||'').trim();

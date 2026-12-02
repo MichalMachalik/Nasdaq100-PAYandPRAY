@@ -23,3 +23,21 @@ def last_completed_session(now, delay_minutes=20):
     if completed.empty:
         raise ValueError("No completed Nasdaq session in calendar window")
     return completed.index[-1].date()
+
+
+def futures_session_open(now):
+    """CME equity calendar; an unavailable calendar is unknown, not closed."""
+    try:
+        cal = mcal.get_calendar("CME_Equity")
+        day = now.astimezone(NY).date()
+        schedule = cal.schedule(start_date=day - timedelta(days=2), end_date=day + timedelta(days=2), interruptions=True)
+        for _, row in schedule.iterrows():
+            if row["market_open"] <= now < row["market_close"]:
+                if "break_start" in row and "break_end" in row and row["break_start"] <= now < row["break_end"]:
+                    continue
+                interrupted = any(k.startswith("interruption_start_") and row[k] <= now < row.get(k.replace("start", "end")) for k in row.index)
+                if not interrupted:
+                    return True
+        return False
+    except Exception:
+        return None

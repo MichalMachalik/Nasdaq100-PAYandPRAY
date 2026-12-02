@@ -4,7 +4,7 @@ import os
 import subprocess
 import sys
 from pathlib import Path
-from engine.calendar import last_completed_session
+from engine.calendar import last_completed_session, futures_session_open
 from engine.core import ROOT, age_minutes, atomic_json, config, iso_utc, parse_utc, read_json, utc_now
 from engine.publisher import publish_reports
 from engine.validation import validate
@@ -50,7 +50,9 @@ def inspect(block, now, previous=None):
         if not -2 <= age_minutes(m.get("vxnCheckedAtUtc"), now) <= RULES["freshness"]["sourceCheckMinutes"]:
             details.append("VXN source check stale")
     if name == "futures" and age_minutes(d.get("quotedAtUtc"), now) > RULES["freshness"]["sourceCheckMinutes"]:
-        details.append("Last actual futures quote is older than 65 minutes; may be a closed session")
+        opened = futures_session_open(now)
+        if opened is not False:
+            details.append("Last futures quote is older than 65 minutes; session open or calendar unavailable")
     result = {"status": "partial" if details else "stale" if stale else "ok",
               "lastSuccessAtUtc": iso_utc(oldest) if oldest and all(parse_utc(t) for t in times) else None,
               "lastAttemptAtUtc": (previous or {}).get("lastAttemptAtUtc"),
@@ -73,7 +75,13 @@ def refresh(block, now, previous, force=False, project_only=False):
     except Exception as exc:
         status, times = {"status": "failed", "details": [str(exc).split("\n")[0][:180]]}, []
     due = force or not times or any(not -2 <= age_minutes(t, now) < block["intervalMinutes"] for t in times)
-    if not due or project_only:
+    if project_only or not due:
+        return status
+    # Failed external feeds get a bounded retry delay, independently of other sources.
+    prior = previous or {}
+    if not force and prior.get("status") in ("failed", "partial") and 0 <= age_minutes(prior.get("lastAttemptAtUtc"), now) < min(15, block["intervalMinutes"]):
+        status["status"] = prior["status"]
+        status["details"] = list(dict.fromkeys(status.get("details", []) + prior.get("details", [])))
         return status
     paths = [ROOT / p for p in block["outputs"]]
     before = {p: p.read_bytes() if p.exists() else None for p in paths}
