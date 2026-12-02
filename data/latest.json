@@ -1,18 +1,18 @@
 {
-  "updatedAtPrague": "02. 12. 2026 20:57 CET",
-  "marketStatus": "Cash NDX: otevřeno",
+  "updatedAtPrague": "02. 12. 2026 22:00 CET",
+  "marketStatus": "Cash NDX: uzavřeno; závěr 2. 12. zatím neověřen",
   "ndx": {
-    "value": 27455.03,
+    "value": 27454.54,
     "changePercent": -0.25,
     "ath": 31361.37,
-    "asOf": "02. 12. 2026 20:17 CET"
+    "asOf": "02. 12. 2026 21:34 CET (intradenní)"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
     "reason": "MA50 breadth 48,5 % (2026-12-01). RSI14 49,51 (2026-12-01). VXN 27,26 (2026-12-01)."
   },
-  "driver": "SOX −2,5 % (17:47 CET). US10Y intradenně nad 5 %. NDX −0,25 % (20:17 CET).",
+  "driver": "SOX −1,8 % v odpolední seanci. NVDA −2,93 % (21:56 CET). US10Y intradenně nad 5 %.",
   "news": [
     {
       "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
@@ -133,25 +133,6 @@
       ]
     },
     {
-      "title": "ASML | Nizozemský premiér odmítl návrh amerického MATCH Act o exportu zařízení pro výrobu čipů do Číny; téma chce projednat na G20. Návrh dosud nepřijat.",
-      "time": "02. 12. 2026, 14:31",
-      "publishedAtPrague": "02. 12. 2026, 14:31",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "regulation",
-      "source": "Reuters (KFGO)",
-      "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/",
-      "eventKey": "asml-nl-match-act-jetten-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 70,
-      "sourceLinks": [
-        {
-          "label": "Reuters (KFGO)",
-          "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
-        }
-      ]
-    },
-    {
       "title": "Fed | CME FedWatch: pravděpodobnost zvýšení sazeb o 50 bb v prosinci 11,6 % vs. 4,7 % předchozí den. US10Y v asijské seanci 5,0764 %; DXY 104,74.",
       "publishedAtPrague": "02. 12. 2026, 03:34",
       "time": "02. 12. 2026, 03:34",
@@ -186,6 +167,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "ASML | Nizozemský premiér odmítl návrh amerického MATCH Act o exportu zařízení pro výrobu čipů do Číny; téma chce projednat na G20. Návrh dosud nepřijat.",
+      "time": "02. 12. 2026, 14:31",
+      "publishedAtPrague": "02. 12. 2026, 14:31",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "regulation",
+      "source": "Reuters (KFGO)",
+      "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/",
+      "eventKey": "asml-nl-match-act-jetten-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 70,
+      "sourceLinks": [
+        {
+          "label": "Reuters (KFGO)",
+          "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
         }
       ]
     },
@@ -339,6 +339,25 @@
       ]
     },
     {
+      "title": "TSLA | Nasazení autonomních Cybercab v Miami oznámeno na 10. 12.; třetí město po předchozím rozšíření do Dallasu.",
+      "time": "02. 12. 2026, 20:19",
+      "publishedAtPrague": "02. 12. 2026, 20:19",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "company",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews",
+      "eventKey": "tsla-cybercab-miami-launch-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 53,
+      "sourceLinks": [
+        {
+          "label": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews"
+        }
+      ]
+    },
+    {
       "title": "AAPL | Nejvyšší soud UK zrušil rozhodnutí o licenční platbě Optis 502 mil. USD plus úroky; věc se vrací k novému určení FRAND sazby.",
       "time": "02. 12. 2026, 11:09",
       "publishedAtPrague": "02. 12. 2026, 11:09",
@@ -375,32 +394,18 @@
           "url": "https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/"
         }
       ]
-    },
-    {
-      "title": "AMZN potvrdil další redukci pracovních míst napříč divizemi; podle zdroje Reuters méně než 1 000 zaměstnanců.",
-      "publishedAtPrague": "01. 12. 2026, 21:16",
-      "time": "01. 12. 2026, 21:16",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/",
-      "eventKey": "amzn-corporate-job-cuts-20261201",
-      "importanceScore": 63,
-      "category": "corporate",
-      "kind": "continuing",
-      "ndxRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/"
-        }
-      ]
     }
   ],
   "leaders": [
     {
+      "ticker": "NVDA",
+      "changePercent": -2.93,
+      "impact": "02. 12. 21:56 CET, Google Finance"
+    },
+    {
       "ticker": "AVGO",
-      "changePercent": 0.27,
-      "impact": "02. 12. 20:42 CET, Investing.com"
+      "changePercent": 0.06,
+      "impact": "02. 12. 21:50 CET, Google Finance"
     }
   ],
   "macro": "US10Y | 30. 11.: 4,93 % | 27. 11.: 4,94 % | −1 bb",
@@ -426,10 +431,28 @@
     }
   },
   "catalyst": {
-    "event": "ISM PMI služby USA, listopad",
+    "event": "NVDA | veřejné slyšení Senátu k exportním kontrolám AI čipů",
     "timePrague": "03. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 22:00 CET",
+      "summary": "NDX 27 454,54 b. (−0,25 %; 21:34 CET, intradenní). SOX −1,8 %. TSLA oznámila nasazení Cybercab v Miami na 10. 12.",
+      "sourceLinks": [
+        {
+          "label": "NDX",
+          "url": "https://www.investing.com/indices/nq-100"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+        },
+        {
+          "label": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 20:57 CET",
       "summary": "NDX 27 455,03 b. (−0,25 %; 20:17 CET). SOX −2,5 % (17:47 CET); bez další zásadní potvrzené novinky. VXN 27,26 (1. 12.).",
@@ -7599,6 +7622,10 @@
     {
       "time": "02. 12. 2026 20:02 CET",
       "ndx": 27444.51
+    },
+    {
+      "time": "02. 12. 2026 22:00 CET",
+      "ndx": 27454.54
     }
   ],
   "sources": [
@@ -9361,6 +9388,10 @@
     {
       "name": "Reuters",
       "url": "https://www.reuters.com/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/"
+    },
+    {
+      "name": "MarketWatch TSLA",
+      "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews"
     }
   ]
 }
