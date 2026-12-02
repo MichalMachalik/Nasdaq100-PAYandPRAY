@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "02. 12. 2026 12:01 CET",
+  "updatedAtPrague": "02. 12. 2026 13:02 CET",
   "marketStatus": "Cash NDX: uzavřeno",
   "ndx": {
     "value": 27523.77,
@@ -9,10 +9,10 @@
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "→",
-    "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 27,26 (1. 12.). NDX −4,76 % pod MA50."
+    "trend": "srovnání nedostupné",
+    "reason": "MA50 breadth 48,5 % (2026-12-01). RSI14 49,51 (2026-12-01). VXN 27,26 (2026-12-01). NDX -4,76 % vůči MA50."
   },
-  "driver": "Čipy | Premarket NVDA −2,4 %, AVGO −2,2 %, AMD −4,0 %. FedWatch: pravděpodobnost zvýšení o 50 bb cca 10 %.",
+  "driver": "Čipy | Pokračující tlak před otevřením: NVDA −2,4 %, AVGO −2,2 % (Reuters 11:54 CET). FedWatch: pravděpodobnost zvýšení sazeb o 50 bb cca 10 %.",
   "news": [
     {
       "title": "NVDA | Podle zdrojů Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy a výpočetní služby pro 2027 k čínským dodavatelům kvůli novým omezením USA. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware; původní plán nejméně 30 mld. CNY (4,2 mld. USD) na čipy NVDA.",
@@ -76,7 +76,7 @@
       "time": "02. 12. 2026, 11:54",
       "publishedAtPrague": "02. 12. 2026, 11:54",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "markets",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
@@ -259,7 +259,7 @@
       "time": "02. 12. 2026, 11:09",
       "publishedAtPrague": "02. 12. 2026, 11:09",
       "publicationTimeVerified": true,
-      "kind": "new",
+      "kind": "continuing",
       "category": "legal",
       "source": "Reuters",
       "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/",
@@ -458,6 +458,24 @@
     "timePrague": "02. 12. 2026 14:15 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 13:02 CET",
+      "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). Pokračuje tlak na čipy před otevřením; FedWatch cca 10 % pro zvýšení o 50 bb. US10Y 4,93 % (30. 11.). Bez další zásadní kvalifikované novinky v prověřených zdrojích.",
+      "sourceLinks": [
+        {
+          "label": "Yahoo Finance NDX",
+          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
+        },
+        {
+          "label": "Reuters premarket",
+          "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+        },
+        {
+          "label": "FRED US10Y",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 12:01 CET",
       "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). Premarket NVDA −2,4 %, AVGO −2,2 %. FedWatch: pravděpodobnost zvýšení sazeb o 50 bb cca 10 %. US10Y 4,93 % (30. 11.).",
@@ -7482,6 +7500,10 @@
     }
   ],
   "sources": [
+    {
+      "name": "ADP kalendář",
+      "url": "https://www.investing.com/news/stock-market-news/adp-jobs-report-and-oil-inventories-headline-wednesdays-economic-slate-93CH-5059410"
+    },
     {
       "name": "Reuters AAPL",
       "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/"
