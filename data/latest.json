@@ -10,7 +10,7 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→ beze změny po závěru",
-    "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 30,46 (30. 11.). NDX −4,76 % pod MA50."
+    "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 27,26 (1. 12.). NDX −4,76 % pod MA50."
   },
   "driver": "US10Y v asijské seanci 5,0764 %. CME FedWatch: pravděpodobnost prosincového zvýšení sazeb o 50 bb vzrostla z 4,7 % na 11,6 %.",
   "news": [
@@ -443,17 +443,17 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Odhad beze změny: NDX pod MA50, breadth 48,5 %, VXN 30,46 (2026-11-30).",
-    "downside": "−6 až −11 %",
-    "downsideReason": "Modelový 25. percentil koncové ceny; VXN 30,46 (2026-11-30). Referenční NDX modelu 2026-11-20.",
+    "athReason": "Odhad beze změny: NDX pod MA50, breadth 48,5 %, VXN 27,26 (2026-12-01).",
+    "downside": "−5 až −10 %",
+    "downsideReason": "Modelový 25. percentil koncové ceny; VXN 27,26 (2026-12-01). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
-      "vxnAsOf": "2026-11-30",
+      "vxnAsOf": "2026-12-01",
       "cashNdxReferenceAsOf": "2026-11-20",
       "modelQuantile": 0.25,
-      "month1Pct": 6.1,
-      "month3Pct": 10.8,
+      "month1Pct": 5.5,
+      "month3Pct": 9.6,
       "warning": "Modelová 25% hladina koncové ceny při nulovém očekávaném jednoduchém výnosu a konstantní opční volatilitě; nikoli empiricky kalibrovaná pravděpodobnost ani záruka."
     }
   },
