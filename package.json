@@ -1,0 +1,14 @@
+{
+  "name": "pay-and-pray",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "eslint frontend/js tests/browser",
+    "test": "node --test tests/frontend.test.js",
+    "test:browser": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.52.0",
+    "eslint": "9.28.0"
+  }
+}

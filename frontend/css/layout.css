@@ -1,0 +1,110 @@
+/* Sorted Nasdaq-100 market cap listing. No heavy dashboard panels. */
+.top10-scroll{overflow-x:auto;max-width:100%}
+.top10-table{border-collapse:collapse;width:100%;font:14px/1.35 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.top10-table th{font-size:11px;color:#767676;font-weight:600;text-align:right;white-space:nowrap;padding:8px 8px 11px;border-bottom:1px solid #dedede}
+.top10-table th:first-child,.top10-table td:first-child{text-align:center;width:34px;color:#777}
+.top10-table th:nth-child(2){text-align:left}
+.top10-table td{border-bottom:1px solid #eee;padding:10px 8px;text-align:right;white-space:nowrap}
+.top10-table td:nth-child(2){text-align:left}
+.top10-name{display:flex;align-items:center;gap:10px;min-width:155px}
+.top10-logo{width:30px;height:30px;object-fit:contain;flex:0 0 30px}
+.top10-fallback{display:none;width:30px;height:30px;align-items:center;justify-content:center;border:1px solid #eee;border-radius:50%;font-size:10px;font-weight:700}
+.top10-company{font-weight:600;color:#242424;font-size:13px}
+.top10-ticker{font-size:11px;color:#858585}
+.top10-table .up{color:var(--green)}.top10-table .down{color:var(--red)}
+.top10-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:#777;font:11px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;margin-top:10px}
+.top10-meta a{color:#777;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.top10-table{font-size:12px}.top10-table td{padding:9px 5px}.top10-name{min-width:125px;gap:7px}.top10-logo,.top10-fallback{width:24px;height:24px;flex-basis:24px}.top10-company{font-size:12px}.top10-table th{padding:7px 5px}}
+.signed-up{color:var(--green);font-weight:600}.signed-down{color:var(--red);font-weight:600}
+/* Stable editorial lines and nonbreaking directional figures. */
+.news .sentence-lines{display:block;text-align:left;white-space:pre-line;line-height:1.6;overflow-wrap:break-word;text-wrap:pretty}
+.signed-up,.signed-down{white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* Editorial sources: a separate quiet line below each news item. */
+.news-links{display:flex;flex-wrap:wrap;align-items:center;gap:3px 14px;margin-top:5px;font:12px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.news-links a{display:inline-block;color:#727272;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#b0b0b0}
+.news-links a:hover{color:#242424}
+.history-entry .history-summary{display:inline;overflow-wrap:anywhere}
+.history-entry a{color:#666;font:12px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#aaa}
+.history-entry time{display:block;margin:0 0 3px}
+
+/* Futures hero: centre price and percentage as one balanced group. */
+.futures-hero .headline{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:nowrap;
+  gap:clamp(14px,3.8vw,34px);
+  width:100%;
+  margin:11px auto 9px;
+}
+.futures-hero .headline>.metric,
+.futures-hero .headline>.side,
+.futures-hero .headline .small-stat{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 auto;
+  min-width:0;
+}
+.futures-hero .headline>.side{gap:0}
+.futures-hero #futures-price{
+  font-size:clamp(32px,6.5vw,48px);
+  line-height:1.08;
+  margin:0;
+}
+.futures-hero #futures-change{
+  font-size:clamp(19px,3.7vw,25px);
+  line-height:1.08;
+  margin:0;
+}
+@media(max-width:650px){
+  .futures-hero .headline{gap:clamp(10px,3vw,20px)}
+  .futures-hero #futures-price{font-size:clamp(25px,8vw,38px)}
+  .futures-hero #futures-change{font-size:clamp(16px,5vw,21px)}
+}
+
+/* Futures quote: whole block centered, with price and delta forming one optical unit. */
+.futures-hero{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  width:100%;
+}
+.futures-hero .hero-label,
+.futures-hero .futures-time,
+.futures-hero .futures-provider{
+  text-align:center;
+  max-width:100%;
+}
+.futures-hero .headline{
+  display:flex;
+  width:fit-content;
+  max-width:100%;
+  margin:13px auto 10px;
+  align-items:center;
+  justify-content:center;
+  gap:clamp(12px,3vw,26px);
+  flex-wrap:nowrap;
+}
+.futures-hero .headline>.metric,
+.futures-hero .headline>.side,
+.futures-hero .headline .small-stat{
+  align-self:center;
+  align-items:center;
+  justify-content:center;
+  margin:0;
+}
+.futures-hero #futures-price,
+.futures-hero #futures-change{
+  display:block;
+  margin:0;
+  line-height:1.1;
+}
+.futures-hero .futures-provider{margin-top:5px}
+@media(max-width:390px){
+  .futures-hero .headline{gap:10px;margin:11px auto 9px}
+  .futures-hero #futures-price{font-size:clamp(24px,7vw,32px)}
+  .futures-hero #futures-change{font-size:clamp(16px,4.7vw,19px)}
+}

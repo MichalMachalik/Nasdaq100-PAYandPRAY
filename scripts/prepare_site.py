@@ -6,6 +6,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 from bs4 import BeautifulSoup
+from frontend_bundle import test_bundle
 
 PAGE = Path('index.html')
 
@@ -36,7 +37,7 @@ def prepare():
     if len(ids) != len(set(ids)):
         raise ValueError('Duplicate DOM ids')
     required = {'news','top10-body','top10-time','macro','driver','forecast-ath',
-                'forecast-down','futures-price','refresh','updated','archive','commodity-rows','fx-rows','commodities-updated','fx-updated','policy-rates','quarterly-gdp'}
+                'forecast-down','futures-price','refresh','updated','archive','eu-news','data-health','commodity-rows','fx-rows','commodities-updated','fx-updated','policy-rates','quarterly-gdp'}
     if not required.issubset(ids):
         raise ValueError('Missing dashboard DOM targets: '+str(required-set(ids)))
     # Validate the period and comparison for each quarterly growth figure.
@@ -53,9 +54,7 @@ def prepare():
         raise ValueError('GDP values missing')
     if html.count('</html>') != 1 or html.count('</body>') != 1:
         raise ValueError('Duplicate document endings')
-    scripts = [node.get_text() for node in soup.select('script:not([src])')
-               if node.get('type', '') not in ('application/json','application/ld+json')]
-    code = '\n'.join(scripts)
+    code = test_bundle()
     if "rows('leaders'" in code:
         raise ValueError('Obsolete market mover renderer remains')
     if 'function loadTop10' not in code or 'function loadFutures' not in code or 'function loadMarkets' not in code or 'function loadEconomy' not in code:
@@ -106,7 +105,7 @@ console.log('PASS: report renderer, macro, forecasts and DOM targets');
         harness.write_text(prefix,encoding='utf-8')
         subprocess.run(['node',str(harness),str(check),json.dumps(ids),'data/latest.json'],check=True)
     if html != original:
-        PAGE.write_text(html, encoding='utf-8')
+        raise ValueError('Legacy HTML migration would change source; migrate explicitly')
     print('PASS: no standalone AI regulation, intact Top 10, commodities, FX and quote loaders')
 
 

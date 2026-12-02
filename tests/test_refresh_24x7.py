@@ -18,6 +18,7 @@ sys.path.insert(0, str(SCRIPTS))
 import update_breadth as breadth
 import update_oversold as oversold
 import update_risk_model as risk
+from frontend_bundle import test_bundle
 
 
 class Clock(datetime):
@@ -218,8 +219,7 @@ class ScheduleAndDisplayChecks(unittest.TestCase):
                 self.assertEqual(minute, "*/5")
 
     def test_weekend_quote_is_visible_with_original_time_and_stale_label(self):
-        source = (ROOT / "index.html").read_text(encoding="utf-8")
-        scripts = "\n".join(re.findall(r"<script[^>]*>([\s\S]*?)</script>", source))
+        scripts = test_bundle()
         fixture = {"symbol": "NQ=F", "instrumentType": "FUTURES", "price": 25126.5,
                    "changePercent": -5.54, "quotedAtUtc": "2026-11-20T21:59:59Z",
                    "quotedAtPrague": "20. 11. 2026 22:59",
