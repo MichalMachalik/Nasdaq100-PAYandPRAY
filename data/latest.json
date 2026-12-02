@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "02. 12. 2026 06:03 CET",
+  "updatedAtPrague": "02. 12. 2026 07:04 CET",
   "marketStatus": "Cash NDX: uzavřeno",
   "ndx": {
     "value": 27523.77,
@@ -9,10 +9,10 @@
   },
   "sentiment": {
     "label": "Medvědí",
-    "trend": "→ beze změny",
-    "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 27,26 (1. 12.). NDX −4,76 % pod MA50."
+    "trend": "srovnání nedostupné",
+    "reason": "MA50 breadth 48,5 % (1. 12.). RSI14 49,51 (1. 12.). VXN 27,26 (1. 12.). NDX -4,76 % pod MA50."
   },
-  "driver": "NVDA | Podle zdrojů Reuters čínští hyperscaleři přesouvají část rozpočtů na čipy pro 2027 k domácím dodavatelům kvůli zpřísnění exportních omezení USA.",
+  "driver": "AI financování | Analýza Reuters/LSEG: spready dluhopisů projektů datacenter se za 3 měsíce rozšířily o 118 bb; cloudové firmy +18 bb, čipové firmy +30 bb.",
   "news": [
     {
       "title": "NVDA | Podle zdrojů Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy a výpočetní služby pro 2027 k čínským dodavatelům kvůli novým omezením USA. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware; původní plán nejméně 30 mld. CNY (4,2 mld. USD) na čipy NVDA.",
@@ -68,6 +68,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
+        }
+      ]
+    },
+    {
+      "title": "AI financování | Analýza Reuters/LSEG (110 dluhopisů): za 3 měsíce medián spreadů projektů datacenter +118 bb, cloudových firem +18 bb, čipových firem +30 bb. CRWV +557 bb; výnos cca 17,5 %. AI dluhové emise 2026 přes 500 mld. USD, hyperscaleři 279 mld. USD.",
+      "time": "02. 12. 2026, 06:03",
+      "publishedAtPrague": "02. 12. 2026, 06:03",
+      "publicationTimeVerified": true,
+      "kind": "new",
+      "category": "ai_financing",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/",
+      "eventKey": "ai-debt-spread-lseg-analysis-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 79,
+      "sourceLinks": [
+        {
+          "label": "Reuters / LSEG",
+          "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
         }
       ]
     },
@@ -217,25 +236,6 @@
       ]
     },
     {
-      "title": "NVDA | Reuters: interní evidence Megaspeed zahrnuje 110 transakcí a smluvních schválení za 13,3 mld. USD (2024–2025); nejde o potvrzené tržby. Nvidia spolupracuje s kongresovým vyšetřováním.",
-      "time": "01. 12. 2026, 09:11",
-      "publishedAtPrague": "01. 12. 2026, 09:11",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
-      "eventKey": "nvda-megaspeed-contract-records-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 86,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/"
-        }
-      ]
-    },
-    {
       "title": "AMZN | Plán soukromé emise konvertibilních dluhopisů 13 mld. USD se splatností 2030, opce dalších 2 mld. USD. Část výnosu na capped calls, zbytek mj. na splátky dluhu, investice a CAPEX.",
       "time": "01. 12. 2026, 14:52",
       "publishedAtPrague": "01. 12. 2026, 14:52",
@@ -251,6 +251,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/transactional/amazon-aims-raise-13-billion-through-convertible-bonds-sale-2026-12-01/"
+        }
+      ]
+    },
+    {
+      "title": "NVDA | Reuters: interní evidence Megaspeed zahrnuje 110 transakcí a smluvních schválení za 13,3 mld. USD (2024–2025); nejde o potvrzené tržby. Nvidia spolupracuje s kongresovým vyšetřováním.",
+      "time": "01. 12. 2026, 09:11",
+      "publishedAtPrague": "01. 12. 2026, 09:11",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+      "eventKey": "nvda-megaspeed-contract-records-20261201",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/"
         }
       ]
     },
@@ -402,25 +421,6 @@
           "url": "https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/"
         }
       ]
-    },
-    {
-      "title": "USA, AMZN, WMT | NRF: během Cyber Week nakupovalo cca 220 mil. zákazníků vs. odhad 182,7 mil. a loni 203 mil.; online 132 mil., průměrná útrata za sváteční nákupy 346,73 USD.",
-      "publishedAtPrague": "01. 12. 2026, 17:28",
-      "time": "01. 12. 2026, 17:28",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/about-220-million-shopped-during-cyber-week-this-year-trade-body-nrf-says-2026-12-01/",
-      "eventKey": "us-nrf-cyber-week-shoppers-20261201",
-      "ndxRelevant": true,
-      "importanceScore": 65,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters / NRF",
-          "url": "https://www.reuters.com/world/us/about-220-million-shopped-during-cyber-week-this-year-trade-body-nrf-says-2026-12-01/"
-        }
-      ]
     }
   ],
   "leaders": [
@@ -462,6 +462,20 @@
     "timePrague": "02. 12. 2026 14:15 CET"
   },
   "archive": [
+    {
+      "time": "02. 12. 2026 07:04 CET",
+      "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). Analýza Reuters/LSEG: spready dluhopisů projektů datacenter +118 bb za 3 měsíce, cloud +18 bb, čipy +30 bb.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaqomx.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters / LSEG",
+          "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
+        }
+      ]
+    },
     {
       "time": "02. 12. 2026 06:03 CET",
       "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). Podle Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy NVDA pro 2027 k čínským dodavatelům. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware.",
@@ -7382,6 +7396,10 @@
     }
   ],
   "sources": [
+    {
+      "name": "Reuters / LSEG – AI financování",
+      "url": "https://www.reuters.com/legal/transactional/ai-debt-selloff-exposes-growing-divide-financing-its-growth-2026-12-02/"
+    },
     {
       "name": "Reuters – čínské rozpočty NVDA",
       "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/"
