@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "03. 12. 2026 02:58 CET",
+  "updatedAtPrague": "03. 12. 2026 04:02 CET",
   "marketStatus": "Cash NDX: uzavřeno; ověřený závěr 2. 12.",
   "ndx": {
     "value": 27367.56,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 50,5 % (2026-12-02). RSI14 48,43 (2026-12-02). VXN 27,26 (2026-12-01)."
+    "reason": "MA50 breadth 50,5 % (2026-12-02). RSI14 48,43 (2026-12-02). VXN 26,46 (2026-12-02)."
   },
-  "driver": "NVDA −3,00 % při závěru 2. 12.; Reuters uvádí další pokles přibližně 1 % po závěru před senátním slyšením. Očekávání vyšších sazeb Fedu přetrvává.",
+  "driver": "NVDA −3,00 % při závěru 2. 12. V asijské seanci futures S&P 500 −0,5 % pod tlakem polovodičů; FedWatch 91,3 % pro zvýšení sazeb o 25 bb dne 9. 12.",
   "news": [
     {
       "title": "NVDA | Předseda zpravodajského výboru Sněmovny reprezentantů Rick Crawford požádal CEO Jensen Huang o výpověď na neveřejném jednání v režimu utajení 9. 12. Výbor oznámil žádost 2. 12.; účast zatím nepotvrzena.",
@@ -106,6 +106,26 @@
           "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/"
         }
       ]
+    },
+    {
+      "title": "USA | V asijské seanci futures S&P 500 klesly o 0,5 % pod tlakem polovodičů. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu 9. 12. o 25 bb 91,3 %, o 50 bb 8,7 %. US10Y 5,068 % (−0,6 bb).",
+      "eventKey": "us-asia-session-chip-pressure-fed-pricing-20261203",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T01:44:00Z",
+      "publishedAtPrague": "03. 12. 2026, 02:44",
+      "time": "03. 12. 2026, 02:44",
+      "importanceScore": 65,
+      "category": "market",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
     },
     {
       "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
@@ -408,17 +428,17 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Odhad beze změny: NDX -5,08 % pod MA50 (2026-12-02), VXN 27,26 (2026-12-01).",
-    "downside": "−5,5 až −9,6 %",
-    "downsideReason": "Modelový 25. percentil koncové ceny; VXN 27,26 (2026-12-01). Referenční NDX modelu 2026-11-20.",
+    "athReason": "Odhad beze změny: NDX -5,08 % pod MA50 (2026-12-02), VXN 26,46 (2026-12-02).",
+    "downside": "−5,3 až −9,3 %",
+    "downsideReason": "Modelový 25. percentil koncové ceny; VXN 26,46 (2026-12-02). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
-      "vxnAsOf": "2026-12-01",
+      "vxnAsOf": "2026-12-02",
       "cashNdxReferenceAsOf": "2026-11-20",
       "modelQuantile": 0.25,
-      "month1Pct": 5.5,
-      "month3Pct": 9.6,
+      "month1Pct": 5.3,
+      "month3Pct": 9.3,
       "warning": "Modelová 25% hladina koncové ceny při nulovém očekávaném jednoduchém výnosu a konstantní opční volatilitě; nikoli empiricky kalibrovaná pravděpodobnost ani záruka."
     }
   },
@@ -427,6 +447,24 @@
     "timePrague": "03. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "03. 12. 2026 04:02 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 % proti závěru FRED. Futures S&P 500 v asijské seanci −0,5 %; FedWatch 91,3 % pro zvýšení sazeb o 25 bb dne 9. 12.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
+        }
+      ]
+    },
     {
       "time": "03. 12. 2026 02:58 CET",
       "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 % proti závěru FRED z 1. 12. TSLA podle The Information ukončila vývoj AI4.5; OpenAI a SpaceX dohodly zachování modelů v Grok Build.",
@@ -668,24 +706,6 @@
         {
           "label": "Reuters TSLA",
           "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
-        }
-      ]
-    },
-    {
-      "time": "02. 12. 2026 13:02 CET",
-      "summary": "NDX 27 523,77 b. (+1,69 %, závěr 1. 12.). Pokračuje tlak na čipy před otevřením; FedWatch cca 10 % pro zvýšení o 50 bb. US10Y 4,93 % (30. 11.). Bez další zásadní kvalifikované novinky v prověřených zdrojích.",
-      "sourceLinks": [
-        {
-          "label": "Yahoo Finance NDX",
-          "url": "https://finance.yahoo.com/quote/%5ENDX/history/"
-        },
-        {
-          "label": "Reuters premarket",
-          "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
-        },
-        {
-          "label": "FRED US10Y",
-          "url": "https://fred.stlouisfed.org/series/DGS10"
         }
       ]
     }
@@ -2940,7 +2960,11 @@
     {
       "name": "Reuters SPCX",
       "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/"
+    },
+    {
+      "name": "Reuters – asijská seance",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
     }
   ],
-  "reportAtUtc": "2026-12-03T01:58:54Z"
+  "reportAtUtc": "2026-12-03T03:02:24Z"
 }
