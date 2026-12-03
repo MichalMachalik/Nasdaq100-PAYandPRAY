@@ -1,12 +1,12 @@
 {
-  "updatedAtPrague": "03. 12. 2026 16:02 CET",
-  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 3. 12. 16:01:49 CET.",
+  "updatedAtPrague": "03. 12. 2026 17:02 CET",
+  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 03. 12. 2026 16:30:00 CET (intradenní cash).",
   "ndx": {
-    "value": 27431.16,
-    "changePercent": 0.23,
+    "value": 27489.99,
+    "changePercent": 0.45,
     "ath": 31361.37,
-    "asOf": "03. 12. 2026 16:01:49 CET (intradenní cash)",
-    "quotedAtUtc": "2026-12-03T15:01:49Z",
+    "asOf": "03. 12. 2026 16:30:00 CET (intradenní cash)",
+    "quotedAtUtc": "2026-12-03T15:30:00Z",
     "source": "Investing.com",
     "sourceUrl": "https://www.investing.com/indices/nq-100-components",
     "isDailyClose": false,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.); VXN 26,46 (2. 12., potvrzeno Cboe/FRED). NDX při posledním závěru 5,08 % pod MA50."
   },
-  "driver": "Americké akcie otevřely níže, ale NDX se vrátil do mírného plusu. Trh sleduje veřejné slyšení CEO NVIDIA o exportních kontrolách; nízký počet nových žádostí o podporu v USA nadále podporuje argument pro restriktivní Fed.",
+  "driver": "NDX v kladném teritoriu, zatímco NVIDIA a Microsoft oslabují. Senát prověřuje vývoz AI čipů NVIDIA do Číny; konečný výsledek slyšení není potvrzen.",
   "news": [
     {
       "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
@@ -41,7 +41,7 @@
     },
     {
       "eventKey": "nvda-senate-public-export-hearing-20261203",
-      "title": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady.",
+      "title": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady. Při veřejném slyšení Huang uvedl, že se nedomnívá, že poskytl citlivé informace; senátoři zkoumají účinnost exportních kontrol a požadují podrobnosti o geografickém vykazování tržeb. Výsledek slyšení ani nová omezení zatím nejsou potvrzeny.",
       "publishedAtUtc": "2026-12-03T11:02:00Z",
       "publishedAtPrague": "03. 12. 2026, 12:02",
       "time": "03. 12. 2026, 12:02",
@@ -451,14 +451,14 @@
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": -1.7,
-      "impact": "Intradenní akcie 3. 12. 15:56:20 CET.",
+      "changePercent": -2.06,
+      "impact": "Intradenní akcie 3. 12. 16:29:08 CET.",
       "sourceUrl": "https://www.investing.com/indices/nq-100-components"
     },
     {
-      "ticker": "AMD",
-      "changePercent": 4.93,
-      "impact": "Intradenní akcie 3. 12. 15:55:47 CET.",
+      "ticker": "MSFT",
+      "changePercent": -2.1,
+      "impact": "Intradenní akcie 3. 12. 16:28:44 CET.",
       "sourceUrl": "https://www.investing.com/indices/nq-100-components"
     }
   ],
@@ -490,16 +490,16 @@
   },
   "archive": [
     {
-      "time": "03. 12. 2026 16:02 CET",
-      "summary": "NDX 27 431,16 b. (+0,23 %, 16:01:49 CET). Návrat do plusu po slabším otevření, slyšení NVIDIA plánováno na 16:00 CET, VXN 26,46 potvrzen FRED.",
+      "time": "03. 12. 2026 17:02 CET",
+      "summary": "NDX 27 489,99 b. (+0,45 %, 16:30 CET). Senátní slyšení NVIDIA pokračuje; NVDA a MSFT oslabují. VXN 26,46 (2. 12.).",
       "sourceLinks": [
         {
           "label": "Investing.com",
           "url": "https://www.investing.com/indices/nq-100-components"
         },
         {
-          "label": "Senát USA",
-          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
         },
         {
           "label": "FRED VXN",
@@ -2832,7 +2832,7 @@
       "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774"
     },
     {
-      "name": "Reuters NVDA",
+      "name": "Reuters – průběh slyšení NVIDIA",
       "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
     },
     {
@@ -2840,5 +2840,5 @@
       "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
     }
   ],
-  "reportAtUtc": "2026-12-03T15:02:35Z"
+  "reportAtUtc": "2026-12-03T16:02:09Z"
 }
