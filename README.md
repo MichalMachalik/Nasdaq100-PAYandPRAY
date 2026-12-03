@@ -187,7 +187,7 @@ Oba žebříčky používají stejný výpočet priority. Základní redakční 
 Pro základní skóre $B$ a stáří zprávy $t$ v hodinách platí:
 
 $$
-S(B,t) = \operatorname{round}\left[B\left(1-0.78125\left(1-2^{-t/24}\right)\right)\right]
+S(B,t) = \left\lfloor B\left(1-0.78125\left(1-2^{-t/24}\right)\right)+0.5\right\rfloor
 $$
 
 | Parametr | Nasdaq-100 | EU |
