@@ -184,26 +184,6 @@
       "kind": "continuing"
     },
     {
-      "eventKey": "rapidus-2nm-phased-production-delay-20261203",
-      "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
-      "publishedAtUtc": "2026-12-03T06:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 07:40",
-      "time": "03. 12. 2026, 07:40",
-      "importanceScore": 64,
-      "category": "semiconductors",
-      "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new"
-    },
-    {
       "title": "TSLA | Podle The Information Tesla ukončila vývoj čipu AI4.5 kvůli nedostatečné propustnosti paměti. Zvažuje adaptaci AI5/AI6 pro vozidla nebo jejich úspornější verze; Tesla zprávu Reuters bezprostředně nekomentovala.",
       "eventKey": "tsla-ai45-chip-development-reported-cancellation-20261203",
       "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
@@ -222,6 +202,26 @@
       ],
       "ndxRelevant": true,
       "kind": "continuing"
+    },
+    {
+      "eventKey": "rapidus-2nm-phased-production-delay-20261203",
+      "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
+      "publishedAtUtc": "2026-12-03T06:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 07:40",
+      "time": "03. 12. 2026, 07:40",
+      "importanceScore": 64,
+      "category": "semiconductors",
+      "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
     },
     {
       "title": "MSFT, SNOW | Snowflake rozšířil pětiletý závazek vůči Azure z původní 1 mld. USD na několik mld. USD; integrace Cortex AI s Foundry a Copilot. Q3 tržby 1,74 mld. USD vs. kons. 1,65 (beat 5,5 %), +43 % y/y; upr. EPS 0,57 USD vs. 0,60 (miss 5,0 %). FY27 produktové tržby výhled 6,23 vs. dříve 6,07 mld. USD; Q4 1,719–1,724 vs. kons. 1,65 mld. USD (střed beat 4,3 %).",
@@ -418,30 +418,6 @@
       "kind": "continuing",
       "ndxRelevant": true,
       "publishedAtUtc": "2026-12-02T13:39:00.000Z"
-    },
-    {
-      "title": "ADP listopad | +76 tis. vs. kons. Reuters +80 tis.; říjen revidován z +86 na +67 tis. Základní mzdy +3,3 % y/y, hrubé mzdy +4,8 % y/y.",
-      "publishedAtPrague": "02. 12. 2026, 14:15",
-      "source": "ADP",
-      "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html",
-      "eventKey": "us-adp-november-2026",
-      "importanceScore": 73,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "ADP",
-          "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/"
-        }
-      ],
-      "time": "02. 12. 2026, 14:15",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "ndxRelevant": true,
-      "publishedAtUtc": "2026-12-02T13:15:00.000Z"
     }
   ],
   "leaders": [
