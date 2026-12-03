@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 12:02 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Amazon objednal 120 dalších startů pro satelity Leo; Reuters upozorňuje na riziko návratnosti investic AI a revizí očekávaných zisků.",
+      "sourceLinks": [
+        {
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Reuters Amazon",
+          "url": "https://www.reuters.com/business/aerospace-defense/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-2026-12-03/"
+        },
+        {
+          "label": "Reuters AI CAPEX",
+          "url": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 10:58 CET",
       "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Podle výboru Sněmovny USA NVIDIA předala připomínky čínských firem k podmínkám prodeje H200. US10Y 5,06 % (1. 12.).",
       "sourceLinks": [

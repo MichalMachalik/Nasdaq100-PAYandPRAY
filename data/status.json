@@ -1,47 +1,47 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-03T10:28:22.185734Z",
+  "generatedAtUtc": "2026-12-03T11:04:20.753043Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T10:26:41.499282Z",
-      "lastAttemptAtUtc": "2026-12-03T10:26:41.399530Z",
+      "lastSuccessAtUtc": "2026-12-03T11:03:24.378843Z",
+      "lastAttemptAtUtc": "2026-12-03T11:03:24.116513Z",
       "details": []
     },
     "top10": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T10:01:07.145318Z",
-      "lastAttemptAtUtc": "2026-12-03T10:01:05.187731Z",
+      "lastSuccessAtUtc": "2026-12-03T11:03:27.295325Z",
+      "lastAttemptAtUtc": "2026-12-03T11:03:24.389421Z",
       "details": []
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T10:01:07.267892Z",
-      "lastAttemptAtUtc": "2026-12-03T10:01:07.166768Z",
+      "lastSuccessAtUtc": "2026-12-03T11:03:27.405190Z",
+      "lastAttemptAtUtc": "2026-12-03T11:03:27.313613Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T10:01:09.277389Z",
-      "lastAttemptAtUtc": "2026-12-03T10:01:09.167419Z",
+      "lastSuccessAtUtc": "2026-12-03T11:03:29.686071Z",
+      "lastAttemptAtUtc": "2026-12-03T11:03:29.434642Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T10:01:09.680187Z",
-      "lastAttemptAtUtc": "2026-12-03T10:01:09.392566Z",
+      "lastSuccessAtUtc": "2026-12-03T11:03:30.053500Z",
+      "lastAttemptAtUtc": "2026-12-03T11:03:29.785507Z",
       "details": []
     },
     "breadth": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T10:01:10.258529Z",
-      "lastAttemptAtUtc": "2026-12-03T10:01:09.973169Z",
+      "lastSuccessAtUtc": "2026-12-03T11:03:30.736323Z",
+      "lastAttemptAtUtc": "2026-12-03T11:03:30.466119Z",
       "details": []
     },
     "risk-model": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-12-02T20:58:30Z",
-      "lastAttemptAtUtc": "2026-12-03T10:26:41.636556Z",
+      "lastAttemptAtUtc": "2026-12-03T11:03:33.527163Z",
       "details": [
         "Treasury source check stale",
         "One or more providers failed; last verified values retained"
@@ -49,18 +49,18 @@
     },
     "report": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T09:58:43Z",
+      "lastSuccessAtUtc": "2026-12-03T11:02:14Z",
       "details": []
     },
     "eu-news": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-03T10:25:03Z"
+      "lastAttemptAtUtc": "2026-12-03T11:02:14Z"
     },
     "economy": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T09:58:43Z",
+      "lastSuccessAtUtc": "2026-12-03T11:02:14Z",
       "details": []
     }
   }

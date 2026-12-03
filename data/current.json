@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "03. 12. 2026 10:58 CET",
+  "updatedAtPrague": "03. 12. 2026 12:02 CET",
   "marketStatus": "Cash NDX: uzavřeno; ověřený závěr 2. 12.",
   "ndx": {
     "value": 27367.56,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 50,5 % (2026-12-02). RSI14 48,43 (2026-12-02). VXN 26,46 (2026-12-02)."
+    "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.); VXN 26,46 (2. 12., poslední hodnota updateru Yahoo, FRED zatím 27,26 z 1. 12.). NDX 5,08 % pod MA50."
   },
-  "driver": "Evropské technologie ráno rostly o 0,9 % (Reuters, 3. 12., 09:13 CET); nová zjištění o konzultacích exportních podmínek H200 zvyšují regulatorní nejistotu před slyšením NVIDIA.",
+  "driver": "Před slyšením NVIDIA přetrvává regulatorní nejistota; Reuters 3. 12. (11:01 CET) upozorňuje na závislost očekávaného růstu zisků technologií na výdajích hyperscalerů a návratnosti AI investic.",
   "news": [
     {
       "eventKey": "nvda-china-h200-export-guardrails-feedback-20261203",
@@ -33,6 +33,46 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
+      "eventKey": "amzn-leo-blue-origin-120-launches-20261203",
+      "title": "AMZN | Amazon objednal od Blue Origin 120 dalších startů pro více než 5 000 satelitů Leo od roku 2029, nad rámec 100 dříve objednaných startů; cena kontraktu nebyla zveřejněna. Z původních 3 236 satelitů je na orbitě přibližně 13 %. Rozšíření zvyšuje kapitálové závazky a konkurenční tlak na Starlink; harmonogram závisí na dostupnosti nosičů.",
+      "publishedAtUtc": "2026-12-03T10:37:00Z",
+      "publishedAtPrague": "03. 12. 2026, 11:37",
+      "time": "03. 12. 2026, 11:37",
+      "importanceScore": 82,
+      "category": "company",
+      "url": "https://www.reuters.com/business/aerospace-defense/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
+      "eventKey": "us-ai-earnings-capex-valuation-risk-20261203",
+      "title": "USA | Podle LSEG očekávají analytici růst zisků S&P 500 v roce 2027 o 16,5 % po 37 % v roce 2026; technologický sektor o 42 %. Barclays odhaduje růst CAPEX šesti velkých hyperscalerů ze 767 mld. USD v roce 2026 na 1,3 bil. USD v roce 2027. Reuters upozorňuje na riziko revizí zisků při slabší návratnosti AI investic a dražším financování; jde o očekávání, nikoli realizované výsledky.",
+      "publishedAtUtc": "2026-12-03T10:01:00Z",
+      "publishedAtPrague": "03. 12. 2026, 11:01",
+      "time": "03. 12. 2026, 11:01",
+      "importanceScore": 78,
+      "category": "macro",
+      "url": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -212,6 +252,46 @@
       "kind": "continuing"
     },
     {
+      "eventKey": "google-heureka-antitrust-payment-20261203",
+      "title": "GOOGL / ČR | Heureka potvrdila přijetí platby od Googlu v celkové výši 423 mil. Kč včetně nákladů (10 mil. EUR plus úroky a náklady) po rozsudku v antimonopolním sporu za období 2013–2017. Plánuje další kroky na Slovensku, v Maďarsku, Rumunsku a ČR za jiné období; pro Alphabet jde o další právní riziko v EU.",
+      "publishedAtUtc": "2026-12-03T10:04:00Z",
+      "publishedAtPrague": "03. 12. 2026, 11:04",
+      "time": "03. 12. 2026, 11:04",
+      "importanceScore": 55,
+      "category": "regulation",
+      "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
+      "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
+      "time": "02. 12. 2026, 13:23",
+      "publishedAtPrague": "02. 12. 2026, 13:23",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
+      "eventKey": "fed-reuters-economist-poll-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T12:23:00.000Z"
+    },
+    {
       "title": "Makro | Asijské akcie mimo Japonsko podle Reuters přidaly v ranní seanci 3. 12. 1,1 %, v čele s Koreou a Tchaj-wanem. Podle CME FedWatch citovaného Reuters trh očekával zvýšení sazeb Fedu 9. 12. o 25 bb s pravděpodobností 91,3 %, zbývající pravděpodobnost připadala na 50 bb. Vyšší diskontní sazby a nejistota kolem exportu čipů zůstávají rizikem pro Nasdaq-100.",
       "eventKey": "us-asia-session-chip-pressure-fed-pricing-20261203",
       "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
@@ -234,26 +314,6 @@
       "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "continuing"
-    },
-    {
-      "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
-      "time": "02. 12. 2026, 13:23",
-      "publishedAtPrague": "02. 12. 2026, 13:23",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
-      "eventKey": "fed-reuters-economist-poll-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 86,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T12:23:00.000Z"
     },
     {
       "title": "SPCX | OpenAI a SpaceX uzavřely dohodu o zachování modelů OpenAI v nástroji Grok Build (dříve Cursor) a rozšíření přístupu k modelům Astra. Dohoda ruší dřívější plán ukončení poskytování modelů a zavádí přísnější podmínky jejich využití; finanční parametry nebyly zveřejněny.",
@@ -358,86 +418,6 @@
       "kind": "continuing",
       "ndxRelevant": true,
       "publishedAtUtc": "2026-12-02T13:15:00.000Z"
-    },
-    {
-      "title": "NVDA | Po neveřejném výslechu právního ředitele Tima Tetera 2. 12. zákonodárci uvedli, že některé jeho odpovědi byly v rozporu s výpovědí CEO. Otázky dodržování exportních omezení AI čipů do Číny podle výborů zůstávají otevřené. Nvidia uvedla, že Teter popsal kontrolní program a nová bezpečnostní opatření; ministr spravedlnosti uvedl, že firma spolupracuje a není cílem vyšetřování.",
-      "time": "02. 12. 2026, 12:03",
-      "publishedAtPrague": "02. 12. 2026, 12:03",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
-      "eventKey": "nvda-teter-congress-export-controls-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T11:03:00.000Z"
-    },
-    {
-      "title": "NVDA | Senátní bankovní výbor potvrdil výslech ministra obchodu Lutnicka k exportním kontrolám AI čipů na 17. 12.",
-      "time": "02. 12. 2026, 17:33",
-      "publishedAtPrague": "02. 12. 2026, 17:33",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/",
-      "eventKey": "nvda-lutnick-senate-hearing-date-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 66,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T16:33:00.000Z"
-    },
-    {
-      "title": "ASML | Nizozemský premiér odmítl návrh amerického MATCH Act o exportu zařízení pro výrobu čipů do Číny; téma chce projednat na G20. Návrh dosud nepřijat.",
-      "time": "02. 12. 2026, 14:31",
-      "publishedAtPrague": "02. 12. 2026, 14:31",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "regulation",
-      "source": "Reuters (KFGO)",
-      "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/",
-      "eventKey": "asml-nl-match-act-jetten-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 70,
-      "sourceLinks": [
-        {
-          "label": "Reuters (KFGO)",
-          "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T13:31:00.000Z"
-    },
-    {
-      "title": "TSLA | Listopadové prodeje vozů vyrobených v Číně 85 729 (−1,1 % y/y, +26,4 % m/m), včetně exportu. Říjen +10,3 % y/y.",
-      "time": "02. 12. 2026, 13:34",
-      "publishedAtPrague": "02. 12. 2026, 13:34",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "company",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/",
-      "eventKey": "tsla-china-november-sales-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 69,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T12:34:00.000Z"
     }
   ],
   "leaders": [
@@ -2250,7 +2230,19 @@
     {
       "name": "Reuters – NVIDIA H200",
       "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/"
+    },
+    {
+      "name": "Reuters Amazon Leo",
+      "url": "https://www.reuters.com/business/aerospace-defense/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-2026-12-03/"
+    },
+    {
+      "name": "Reuters AI CAPEX",
+      "url": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/"
+    },
+    {
+      "name": "Reuters Heureka",
+      "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/"
     }
   ],
-  "reportAtUtc": "2026-12-03T09:58:43Z"
+  "reportAtUtc": "2026-12-03T11:02:14Z"
 }
