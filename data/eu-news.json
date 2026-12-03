@@ -6,7 +6,7 @@
   "news": [
     {
       "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
-      "title": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys.",
+      "title": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys. Meta předběžné závěry odmítá a hodlá pokračovat v jednání s regulátorem.",
       "publishedAtUtc": "2026-12-03T11:03:00Z",
       "publishedAtPrague": "03. 12. 2026, 12:03",
       "time": "03. 12. 2026, 12:03",
@@ -18,6 +18,10 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/tech/eu-says-meta-might-be-breaching-digital-services-act-over-scam-ad-risks-9e0738d5"
         }
       ],
       "publicationTimeVerified": true,
@@ -195,25 +199,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "vw-audi-us-factory-board-meetings-20261203",
-      "title": "DE | Podle zdroje Reuters má dozorčí rada Audi 7. 12. projednat plán montážního závodu v Georgii za 4 mld. USD; jednání dozorčí rady VW 10. 12. může investici řešit podle výsledku prvního jednání. Cílem je omezit dopad amerických cel; odbory se obávají přesunu výroby při restrukturalizaci v Německu.",
-      "publishedAtUtc": "2026-12-03T10:07:00Z",
-      "publishedAtPrague": "03. 12. 2026, 11:07",
-      "time": "03. 12. 2026, 11:07",
-      "importanceScore": 73,
-      "category": "company",
-      "url": "https://www.reuters.com/world/audi-volkswagen-hold-board-meetings-us-plant-next-week-source-says-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/audi-volkswagen-hold-board-meetings-us-plant-next-week-source-says-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "france-services-pmi-november-20261203",
       "title": "Francie | Listopadový PMI služeb vzrostl na 47,7 z říjnových 46,2, ale signalizuje desátý pokles za jedenáct měsíců. Nové zakázky klesly čtvrtý měsíc a zaměstnanost sedmý měsíc v řadě, zatímco exportní tržby rostly nejrychleji od dubna 2022. Kompozitní PMI vzrostl na 47,1 z 46,6; slabá domácí poptávka a nejistota před prezidentskou volbou přetrvávají. Růst účtovaných cen byl nejpomalejší za osm měsíců.",
       "publishedAtUtc": "2026-12-03T08:53:00Z",
@@ -246,6 +231,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/transactional/safran-buy-70-stake-theon-valuing-night-vision-firm-392-billion-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "vw-audi-us-factory-board-meetings-20261203",
+      "title": "DE | Podle zdroje Reuters má dozorčí rada Audi 7. 12. projednat plán montážního závodu v Georgii za 4 mld. USD; jednání dozorčí rady VW 10. 12. může investici řešit podle výsledku prvního jednání. Cílem je omezit dopad amerických cel; odbory se obávají přesunu výroby při restrukturalizaci v Německu.",
+      "publishedAtUtc": "2026-12-03T10:07:00Z",
+      "publishedAtPrague": "03. 12. 2026, 11:07",
+      "time": "03. 12. 2026, 11:07",
+      "importanceScore": 73,
+      "category": "company",
+      "url": "https://www.reuters.com/world/audi-volkswagen-hold-board-meetings-us-plant-next-week-source-says-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/audi-volkswagen-hold-board-meetings-us-plant-next-week-source-says-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -621,25 +625,6 @@
       "euRelevant": true
     },
     {
-      "title": "EDPR, ENGIE | Ocean Winds žádá Portugalsko o zahájení aukcí plovoucích větrných elektráren. Návrh první aukce 175 MW; portugalský cíl 2 GW do 2030. Datacentrum Start Campus má plánovaný příkon 1,2 GW.",
-      "publishedAtPrague": "02. 12. 2026, 20:20",
-      "time": "02. 12. 2026, 20:20",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/ocean-winds-urges-portugal-launch-floating-wind-auction-meet-data-centre-demand-2026-12-02/",
-      "eventKey": "portugal-ocean-winds-auction-20261202",
-      "euRelevant": true,
-      "importanceScore": 62,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/ocean-winds-urges-portugal-launch-floating-wind-auction-meet-data-centre-demand-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T19:20:00.000Z"
-    },
-    {
       "eventKey": "eu-dora-ai-supervision-outlook-20261202",
       "time": "02. 12. 2026, 18:11",
       "publishedAtPrague": "02. 12. 2026, 18:11",
@@ -657,9 +642,28 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T17:11:00.000Z"
+    },
+    {
+      "title": "EDPR, ENGIE | Ocean Winds žádá Portugalsko o zahájení aukcí plovoucích větrných elektráren. Návrh první aukce 175 MW; portugalský cíl 2 GW do 2030. Datacentrum Start Campus má plánovaný příkon 1,2 GW.",
+      "publishedAtPrague": "02. 12. 2026, 20:20",
+      "time": "02. 12. 2026, 20:20",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/ocean-winds-urges-portugal-launch-floating-wind-auction-meet-data-centre-demand-2026-12-02/",
+      "eventKey": "portugal-ocean-winds-auction-20261202",
+      "euRelevant": true,
+      "importanceScore": 62,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/ocean-winds-urges-portugal-launch-floating-wind-auction-meet-data-centre-demand-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T19:20:00.000Z"
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-03T11:16:57Z",
-  "lastAttemptAtUtc": "2026-12-03T16:17:11Z"
+  "lastAttemptAtUtc": "2026-12-03T17:00:21Z"
 }

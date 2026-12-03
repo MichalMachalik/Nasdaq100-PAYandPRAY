@@ -3,8 +3,8 @@
   "sourceUrl": "https://companiesmarketcap.com/",
   "market": "Nasdaq-100",
   "currency": "USD",
-  "fetchedAtUtc": "2026-12-03T16:02:46.061128Z",
-  "fetchedAtPrague": "03. 12. 2026 17:02",
+  "fetchedAtUtc": "2026-12-03T17:01:29.149474Z",
+  "fetchedAtPrague": "03. 12. 2026 18:01",
   "timestampKind": "retrieval; quote time not supplied by source",
   "constituentsSourceUrl": "https://api.nasdaq.com/api/quote/list-type/nasdaq100",
   "constituentsAsOf": "2026-12-03",
@@ -17,9 +17,9 @@
     {
       "ticker": "AAPL",
       "name": "Apple",
-      "marketCapUsd": 5014000000000,
-      "priceUsd": 345.06,
-      "changePercent": -1.68,
+      "marketCapUsd": 5016000000000,
+      "priceUsd": 345.23,
+      "changePercent": -1.63,
       "sourceUrl": "https://companiesmarketcap.com/apple/marketcap/",
       "indexMembershipVerified": true
     },
@@ -27,7 +27,7 @@
       "ticker": "NVDA",
       "name": "NVIDIA",
       "marketCapUsd": 3651000000000,
-      "priceUsd": 151.23,
+      "priceUsd": 151.24,
       "changePercent": -0.32,
       "sourceUrl": "https://companiesmarketcap.com/nvidia/marketcap/",
       "indexMembershipVerified": true
@@ -35,45 +35,45 @@
     {
       "ticker": "GOOG",
       "name": "Alphabet (Google)",
-      "marketCapUsd": 3540000000000,
-      "priceUsd": 288.02,
-      "changePercent": -0.16,
+      "marketCapUsd": 3536000000000,
+      "priceUsd": 287.64,
+      "changePercent": -0.29,
       "sourceUrl": "https://companiesmarketcap.com/alphabet-google/marketcap/",
       "indexMembershipVerified": true
     },
     {
       "ticker": "MSFT",
       "name": "Microsoft",
-      "marketCapUsd": 3470000000000,
-      "priceUsd": 467.33,
-      "changePercent": -1.93,
+      "marketCapUsd": 3479000000000,
+      "priceUsd": 468.6,
+      "changePercent": -1.67,
       "sourceUrl": "https://companiesmarketcap.com/microsoft/marketcap/",
       "indexMembershipVerified": true
     },
     {
       "ticker": "AMZN",
       "name": "Amazon",
-      "marketCapUsd": 2798000000000,
-      "priceUsd": 258.76,
-      "changePercent": -1.41,
+      "marketCapUsd": 2806000000000,
+      "priceUsd": 259.55,
+      "changePercent": -1.11,
       "sourceUrl": "https://companiesmarketcap.com/amazon/marketcap/",
       "indexMembershipVerified": true
     },
     {
       "ticker": "SPCX",
       "name": "SpaceX",
-      "marketCapUsd": 1898000000000,
-      "priceUsd": 139.81,
-      "changePercent": -0.04,
+      "marketCapUsd": 1874000000000,
+      "priceUsd": 137.99,
+      "changePercent": -1.34,
       "sourceUrl": "https://companiesmarketcap.com/spacex/marketcap/",
       "indexMembershipVerified": true
     },
     {
       "ticker": "TSLA",
       "name": "Tesla",
-      "marketCapUsd": 1683000000000,
-      "priceUsd": 425.88,
-      "changePercent": 0.3,
+      "marketCapUsd": 1695000000000,
+      "priceUsd": 429.0,
+      "changePercent": 1.04,
       "sourceUrl": "https://companiesmarketcap.com/tesla/marketcap/",
       "indexMembershipVerified": true
     },
@@ -81,7 +81,7 @@
       "ticker": "AVGO",
       "name": "Broadcom",
       "marketCapUsd": 1640000000000,
-      "priceUsd": 343.6,
+      "priceUsd": 343.61,
       "changePercent": 0.95,
       "sourceUrl": "https://companiesmarketcap.com/broadcom/marketcap/",
       "indexMembershipVerified": true
@@ -89,18 +89,18 @@
     {
       "ticker": "META",
       "name": "Meta Platforms (Facebook)",
-      "marketCapUsd": 1622000000000,
-      "priceUsd": 634.82,
-      "changePercent": -1.78,
+      "marketCapUsd": 1615000000000,
+      "priceUsd": 631.87,
+      "changePercent": -2.23,
       "sourceUrl": "https://companiesmarketcap.com/meta-platforms/marketcap/",
       "indexMembershipVerified": true
     },
     {
       "ticker": "WMT",
       "name": "Walmart",
-      "marketCapUsd": 994950000000,
-      "priceUsd": 125.65,
-      "changePercent": -0.78,
+      "marketCapUsd": 996850000000,
+      "priceUsd": 125.89,
+      "changePercent": -0.59,
       "sourceUrl": "https://companiesmarketcap.com/walmart/marketcap/",
       "indexMembershipVerified": true
     }

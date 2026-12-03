@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 18:00 CET",
+      "summary": "NDX 27 646,65 b. (+1,02 %, 17:39:09 CET). MU +7,24 %, NVDA −1,13 %; Huang uvedl, že se podle něj pašují počítače obsahující čipy NVIDIA. VXN 26,46 (2. 12.).",
+      "sourceLinks": [
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/indices/nq-100-components"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/remote-access-vs-smuggling-two-ways-of-getting-chips-R3ttrOdlOhkZ8bYUrfcw"
+        },
+        {
+          "label": "FRED VXN",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 17:02 CET",
       "summary": "NDX 27 489,99 b. (+0,45 %, 16:30 CET). Senátní slyšení NVIDIA pokračuje; NVDA a MSFT oslabují. VXN 26,46 (2. 12.).",
       "sourceLinks": [

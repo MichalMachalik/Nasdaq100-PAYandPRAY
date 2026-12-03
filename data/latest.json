@@ -1,12 +1,12 @@
 {
-  "updatedAtPrague": "03. 12. 2026 17:02 CET",
-  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 03. 12. 2026 16:30:00 CET (intradenní cash).",
+  "updatedAtPrague": "03. 12. 2026 18:00 CET",
+  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 03. 12. 2026 17:39:09 CET (intradenní cash).",
   "ndx": {
-    "value": 27489.99,
-    "changePercent": 0.45,
+    "value": 27646.65,
+    "changePercent": 1.02,
     "ath": 31361.37,
-    "asOf": "03. 12. 2026 16:30:00 CET (intradenní cash)",
-    "quotedAtUtc": "2026-12-03T15:30:00Z",
+    "asOf": "03. 12. 2026 17:39:09 CET (intradenní cash)",
+    "quotedAtUtc": "2026-12-03T16:39:09Z",
     "source": "Investing.com",
     "sourceUrl": "https://www.investing.com/indices/nq-100-components",
     "isDailyClose": false,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.); VXN 26,46 (2. 12., potvrzeno Cboe/FRED). NDX při posledním závěru 5,08 % pod MA50."
   },
-  "driver": "NDX v kladném teritoriu, zatímco NVIDIA a Microsoft oslabují. Senát prověřuje vývoz AI čipů NVIDIA do Číny; konečný výsledek slyšení není potvrzen.",
+  "driver": "NDX roste; silný růst Micronu a dalších výrobců polovodičů kontrastuje s poklesem NVIDIA. Slyšení o exportních kontrolách pokračuje; nové omezení nepotvrzeno.",
   "news": [
     {
       "eventKey": "us-initial-jobless-claims-week-20261128",
@@ -45,7 +45,7 @@
     },
     {
       "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
-      "title": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys.",
+      "title": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys. Meta předběžné závěry odmítá a hodlá pokračovat v jednání s regulátorem.",
       "publishedAtUtc": "2026-12-03T11:03:00Z",
       "publishedAtPrague": "03. 12. 2026, 12:03",
       "time": "03. 12. 2026, 12:03",
@@ -57,6 +57,10 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/tech/eu-says-meta-might-be-breaching-digital-services-act-over-scam-ad-risks-9e0738d5"
         }
       ],
       "publicationTimeVerified": true,
@@ -65,7 +69,7 @@
     },
     {
       "eventKey": "nvda-senate-public-export-hearing-20261203",
-      "title": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady. Při veřejném slyšení Huang uvedl, že se nedomnívá, že poskytl citlivé informace; senátoři zkoumají účinnost exportních kontrol a požadují podrobnosti o geografickém vykazování tržeb. Výsledek slyšení ani nová omezení zatím nejsou potvrzeny.",
+      "title": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady. Při veřejném slyšení Huang uvedl, že se nedomnívá, že poskytl citlivé informace; senátoři zkoumají účinnost exportních kontrol a požadují podrobnosti o geografickém vykazování tržeb. Výsledek slyšení ani nová omezení zatím nejsou potvrzeny. Podle WSJ Huang při veřejném slyšení uvedl, že se podle něj do Číny pašují počítače obsahující čipy NVIDIA. Jde o výpověď, nikoli rozhodnutí o porušení zákona nebo nová exportní pravidla.",
       "publishedAtUtc": "2026-12-03T11:02:00Z",
       "publishedAtPrague": "03. 12. 2026, 12:02",
       "time": "03. 12. 2026, 12:02",
@@ -81,6 +85,10 @@
         {
           "label": "Senát USA",
           "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/remote-access-vs-smuggling-two-ways-of-getting-chips-R3ttrOdlOhkZ8bYUrfcw"
         }
       ],
       "publicationTimeVerified": true,
@@ -232,26 +240,6 @@
       "kind": "continuing"
     },
     {
-      "eventKey": "rapidus-2nm-phased-production-delay-20261203",
-      "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
-      "publishedAtUtc": "2026-12-03T06:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 07:40",
-      "time": "03. 12. 2026, 07:40",
-      "importanceScore": 64,
-      "category": "semiconductors",
-      "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new"
-    },
-    {
       "title": "TSLA | Podle The Information Tesla ukončila vývoj čipu AI4.5 kvůli nedostatečné propustnosti paměti. Zvažuje adaptaci AI5/AI6 pro vozidla nebo jejich úspornější verze; Tesla zprávu Reuters bezprostředně nekomentovala.",
       "eventKey": "tsla-ai45-chip-development-reported-cancellation-20261203",
       "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
@@ -294,6 +282,26 @@
       ],
       "kind": "continuing",
       "publishedAtUtc": "2026-12-02T21:21:00.000Z"
+    },
+    {
+      "eventKey": "rapidus-2nm-phased-production-delay-20261203",
+      "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
+      "publishedAtUtc": "2026-12-03T06:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 07:40",
+      "time": "03. 12. 2026, 07:40",
+      "importanceScore": 64,
+      "category": "semiconductors",
+      "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
     },
     {
       "title": "MSFT, GOOGL, AMZN, AAPL a další technologické firmy včetně Anthropic a OpenAI podpořily vládní doporučení USA k urychlenému přechodu na postkvantové šifrovací standardy NIST. NSA uvedla, že nespecifikované objevy předních AI firem představují závažné riziko pro kryptografickou ochranu citlivých informací.",
@@ -430,15 +438,15 @@
   ],
   "leaders": [
     {
-      "ticker": "NVDA",
-      "changePercent": -2.06,
-      "impact": "Intradenní akcie 3. 12. 16:29:08 CET.",
+      "ticker": "MU",
+      "changePercent": 7.24,
+      "impact": "Intradenní akcie 3. 12. 17:34:38 CET.",
       "sourceUrl": "https://www.investing.com/indices/nq-100-components"
     },
     {
-      "ticker": "MSFT",
-      "changePercent": -2.1,
-      "impact": "Intradenní akcie 3. 12. 16:28:44 CET.",
+      "ticker": "NVDA",
+      "changePercent": -1.13,
+      "impact": "Intradenní akcie 3. 12. 17:34:31 CET.",
       "sourceUrl": "https://www.investing.com/indices/nq-100-components"
     }
   ],
@@ -469,6 +477,24 @@
     "timePrague": "04. 12. 2026 14:30 CET"
   },
   "archive": [
+    {
+      "time": "03. 12. 2026 18:00 CET",
+      "summary": "NDX 27 646,65 b. (+1,02 %, 17:39:09 CET). MU +7,24 %, NVDA −1,13 %; Huang uvedl, že se podle něj pašují počítače obsahující čipy NVIDIA. VXN 26,46 (2. 12.).",
+      "sourceLinks": [
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/indices/nq-100-components"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/remote-access-vs-smuggling-two-ways-of-getting-chips-R3ttrOdlOhkZ8bYUrfcw"
+        },
+        {
+          "label": "FRED VXN",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ]
+    },
     {
       "time": "03. 12. 2026 17:02 CET",
       "summary": "NDX 27 489,99 b. (+0,45 %, 16:30 CET). Senátní slyšení NVIDIA pokračuje; NVDA a MSFT oslabují. VXN 26,46 (2. 12.).",
@@ -718,24 +744,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/government/ai-cyberattacks-stir-business-leaders-who-should-shoulder-costs-2026-12-03/"
-        }
-      ]
-    },
-    {
-      "time": "03. 12. 2026 04:02 CET",
-      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 % proti závěru FRED. Futures S&P 500 v asijské seanci −0,5 %; FedWatch 91,3 % pro zvýšení sazeb o 25 bb dne 9. 12.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "FRED NDX",
-          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
         }
       ]
     }
@@ -3070,7 +3078,15 @@
     {
       "name": "BLS NFP",
       "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    },
+    {
+      "name": "WSJ – slyšení NVIDIA",
+      "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/remote-access-vs-smuggling-two-ways-of-getting-chips-R3ttrOdlOhkZ8bYUrfcw"
+    },
+    {
+      "name": "WSJ – Meta DSA",
+      "url": "https://www.wsj.com/tech/eu-says-meta-might-be-breaching-digital-services-act-over-scam-ad-risks-9e0738d5"
     }
   ],
-  "reportAtUtc": "2026-12-03T16:02:09Z"
+  "reportAtUtc": "2026-12-03T17:00:21Z"
 }
