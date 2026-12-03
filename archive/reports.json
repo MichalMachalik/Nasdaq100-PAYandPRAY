@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 09:03 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Asijské akcie mimo Japonsko +1,1 %; CME FedWatch podle Reuters: 91,3 % pro zvýšení sazeb o 25 bb. US10Y 5,06 % (1. 12.).",
+      "sourceLinks": [
+        {
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Reuters Morning Bid",
+          "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/"
+        },
+        {
+          "label": "FRED US10Y",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 08:01 CET",
       "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. NVDA: podle zákonodárce dohoda o nepřesunutí klíčové technologie do USA podmínila čínský souhlas s akvizicí Mellanox za 7 mld. USD. US10Y 5,06 % (1. 12.).",
       "sourceLinks": [
