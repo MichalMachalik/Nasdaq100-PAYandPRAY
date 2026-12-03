@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 22:59 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12.); předsedkyně Tesly na valné hromadě potvrdila, že s výborem SpaceX zatím nebylo dosaženo dohody. US10Y 5,07 % (2. 12., +1 bb).",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/tesla-shareholders-set-meet-spacex-merger-talks-loom-2026-12-03/"
+        },
+        {
+          "label": "FRED US10Y",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 21:58 CET",
       "summary": "NDX 27 582,28 b. (+0,78 %, 21:44:21 CET); Micron +5,80 % (21:29 CET). Cognition získala přes 3 mld. USD při ocenění 78 mld. USD.",
       "sourceLinks": [
