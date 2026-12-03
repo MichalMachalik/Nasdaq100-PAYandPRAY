@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-03T14:20:36.763988Z",
+  "generatedAtUtc": "2026-12-03T14:21:15.295590Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -56,7 +56,7 @@
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-03T14:09:49Z"
+      "lastAttemptAtUtc": "2026-12-03T14:18:45Z"
     },
     "economy": {
       "status": "ok",
