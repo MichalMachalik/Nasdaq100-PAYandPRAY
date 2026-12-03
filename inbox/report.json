@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "03. 12. 2026 13:59 CET",
+  "updatedAtPrague": "03. 12. 2026 15:04 CET",
   "marketStatus": "Cash NDX: uzavřeno; ověřený závěr 2. 12.",
   "ndx": {
     "value": 27367.56,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.); VXN 26,46 (2. 12., poslední hodnota updateru Yahoo, FRED zatím 27,26 z 1. 12.). NDX 5,08 % pod MA50."
   },
-  "driver": "Před slyšením CEO NVIDIA a při očekávání dalšího zpřísnění Fedu je nálada opatrná. Propad kryptoměn po varování před riziky šifrování kontrastuje s růstem kyberbezpečnostních titulů; Reuters 3. 12. (původní publikace 08:36 a 12:18 CET, průběžně aktualizováno).",
+  "driver": "Nové americké žádosti o podporu klesly na 181 tis. proti konsenzu 195 tis.; nízké propouštění podporuje restriktivní postoj Fedu. Před slyšením CEO NVIDIA zůstává regulatorní riziko a technologické akcie v premarketu oslabují (Reuters 3. 12.).",
   "news": [
     {
       "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
@@ -33,6 +33,26 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
+      "eventKey": "us-initial-jobless-claims-week-20261128",
+      "title": "USA | Nové žádosti o podporu v nezaměstnanosti za týden do 28. 11. klesly o 10 000 na sezonně očištěných 181 000, nejníže od května 1969; konsenzus Reuters byl 195 000. Pokračující žádosti za týden do 21. 11. vzrostly o 44 000 na 1,730 mil. Sváteční týden může údaje zkreslovat. Nízký počet nových žádostí podporuje argument pro restriktivní Fed, což je riziko pro valuace NDX.",
+      "publishedAtUtc": "2026-12-03T13:44:00Z",
+      "publishedAtPrague": "03. 12. 2026, 14:44",
+      "time": "03. 12. 2026, 14:44",
+      "importanceScore": 82,
+      "category": "macro",
+      "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -316,26 +336,6 @@
       "kind": "new"
     },
     {
-      "title": "Fed | Citi nově očekává zvýšení o 25 bb také v lednu 2027, dříve poslední zvýšení v prosinci. Podle Citi vyšší náklady kapitálu omezí tempo financování AI infrastruktury. CME FedWatch: 25 bb v prosinci 91,2 %, 50 bb 8,8 %.",
-      "publishedAtPrague": "02. 12. 2026, 14:39",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/",
-      "eventKey": "citi-fed-january-hike-forecast-20261202",
-      "importanceScore": 76,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/"
-        }
-      ],
-      "time": "02. 12. 2026, 14:39",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "ndxRelevant": true,
-      "publishedAtUtc": "2026-12-02T13:39:00.000Z"
-    },
-    {
       "title": "Makro | Asijské akcie mimo Japonsko podle Reuters přidaly v ranní seanci 3. 12. 1,1 %, v čele s Koreou a Tchaj-wanem. Podle CME FedWatch citovaného Reuters trh očekával zvýšení sazeb Fedu 9. 12. o 25 bb s pravděpodobností 91,3 %, zbývající pravděpodobnost připadala na 50 bb. Vyšší diskontní sazby a nejistota kolem exportu čipů zůstávají rizikem pro Nasdaq-100.",
       "eventKey": "us-asia-session-chip-pressure-fed-pricing-20261203",
       "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
@@ -378,30 +378,6 @@
       ],
       "ndxRelevant": true,
       "kind": "continuing"
-    },
-    {
-      "title": "ADP listopad | +76 tis. vs. kons. Reuters +80 tis.; říjen revidován z +86 na +67 tis. Základní mzdy +3,3 % y/y, hrubé mzdy +4,8 % y/y.",
-      "publishedAtPrague": "02. 12. 2026, 14:15",
-      "source": "ADP",
-      "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html",
-      "eventKey": "us-adp-november-2026",
-      "importanceScore": 73,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "ADP",
-          "url": "https://www.prnewswire.com/news-releases/adp-national-employment-report-private-sector-employment-increased-by-76-000-jobs-in-november-302955374.html"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/us-private-payrolls-increase-moderately-november-adp-says-2026-12-02/"
-        }
-      ],
-      "time": "02. 12. 2026, 14:15",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "ndxRelevant": true,
-      "publishedAtUtc": "2026-12-02T13:15:00.000Z"
     },
     {
       "title": "AMZN | Amazon Leo investuje téměř 2 mld. USD do výroby satelitů v Seattlu a výzkumného kampusu v Bellevue. Nový závod má více než ztrojnásobit výrobní kapacitu od roku 2028; projekt podpoří přes 1 400 pracovních míst, na orbitě již přes 400 satelitů.",
@@ -447,14 +423,14 @@
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": -1.3,
-      "impact": "Premarket 3. 12., Reuters (publikace 12:18 CET; čas jednotlivé kotace neuveden). Závěr 2. 12. −3,00 %.",
+      "changePercent": -2.6,
+      "impact": "Premarket 3. 12., aktualizovaný článek Reuters (původní publikace 12:18 CET; čas jednotlivé kotace neuveden).",
       "sourceUrl": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
     },
     {
-      "ticker": "MSTR",
-      "changePercent": -14,
-      "impact": "Premarket 3. 12., Reuters (publikace 12:18 CET; čas jednotlivé kotace neuveden). Tlak na kryptoměnové expozice.",
+      "ticker": "MU",
+      "changePercent": 2,
+      "impact": "Premarket 3. 12., Reuters; Goldman Sachs zvýšil doporučení na buy. Čas jednotlivé kotace neuveden.",
       "sourceUrl": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
     }
   ],
@@ -486,19 +462,19 @@
   },
   "archive": [
     {
-      "time": "03. 12. 2026 13:59 CET",
-      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Před slyšením NVIDIA přetrvává regulatorní riziko; po varování před riziky šifrování klesly kryptoměny a akcie s kryptoměnovou expozicí. Kyberbezpečnostní akcie naopak posílily.",
+      "time": "03. 12. 2026 15:04 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Nové žádosti o podporu v USA 181 tis. proti konsenzu 195 tis.; regulatorní riziko před slyšením NVIDIA a pokles technologických akcií v premarketu.",
       "sourceLinks": [
         {
           "label": "FRED NDX",
           "url": "https://fred.stlouisfed.org/series/NASDAQ100"
         },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
+          "label": "Reuters – žádosti o podporu",
+          "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/"
         },
         {
-          "label": "Reuters",
+          "label": "Reuters – premarket",
           "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
         }
       ]
@@ -2808,7 +2784,7 @@
       "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
     },
     {
-      "name": "Reuters americký premarket",
+      "name": "Reuters – premarket 3. 12.",
       "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
     },
     {
@@ -2818,7 +2794,11 @@
     {
       "name": "Reuters šifrování",
       "url": "https://www.reuters.com/technology/dont-panic-cryptography-experts-urge-action-not-alarm-over-ai-warnings-2026-12-03/"
+    },
+    {
+      "name": "Reuters – žádosti o podporu 3. 12.",
+      "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/"
     }
   ],
-  "reportAtUtc": "2026-12-03T12:59:11Z"
+  "reportAtUtc": "2026-12-03T14:04:38Z"
 }
