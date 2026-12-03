@@ -66,25 +66,6 @@
       ]
     },
     {
-      "title": "EUR/USD | Euro v asijské seanci oslabilo na 1,0832, nejnižší úroveň od dubna 2025. DXY dosáhl 104,9; trhy podle Reuters očekávají tři zvýšení sazeb Fedu do poloviny roku 2027.",
-      "eventKey": "eur-usd-21-month-low-20261203",
-      "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T00:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 01:40",
-      "time": "03. 12. 2026, 01:40",
-      "importanceScore": 64,
-      "category": "fx",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "title": "GLE | Société Générale oznámila mimořádný zpětný odkup vlastních akcií za 1,25 mld. EUR s jejich následným zrušením. Program získal potřebná povolení včetně ECB. Zahájení nejdříve 4. 12.; očekávaný dopad na CET1 v Q4 je snížení přibližně o 30 bb (CET1 13,4 % ke konci Q3).",
       "publishedAtPrague": "02. 12. 2026, 18:09",
       "time": "02. 12. 2026, 18:09",
@@ -108,23 +89,23 @@
       "publishedAtUtc": "2026-12-02T17:09:00.000Z"
     },
     {
-      "eventKey": "eu-moulin-joint-treasury-proposal-20261202",
-      "time": "02. 12. 2026, 18:16",
-      "publishedAtPrague": "02. 12. 2026, 18:16",
-      "title": "EU | Guvernér Banque de France Moulin navrhuje společnou evropskou státní pokladnu pro financování obrany, energetiky, klimatu, kvantových technologií a AI. Cílem je likvidní společný bezpečný dluhový instrument, posílení mezinárodní role eura a snížení nákladů financování. Dosavadní společné emise několika institucí dosahují cca 1 bil. EUR, trh je však roztříštěný. Návrh vyžaduje změnu smluv EU a rozhodnutí členských států; Německo a některé další severoevropské státy jsou zdrženlivé nebo proti. Moulin navrhuje realizaci jako cíl do konce desetiletí, nikoli schválené opatření.",
-      "url": "https://www.reuters.com/business/finance/eu-needs-joint-treasury-issue-debt-frances-moulin-says-2026-12-02/",
-      "importanceScore": 74,
-      "category": "fiscal",
+      "title": "EUR/USD | Euro v asijské seanci oslabilo na 1,0832, nejnižší úroveň od dubna 2025. DXY dosáhl 104,9; trhy podle Reuters očekávají tři zvýšení sazeb Fedu do poloviny roku 2027.",
+      "eventKey": "eur-usd-21-month-low-20261203",
+      "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T00:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 01:40",
+      "time": "03. 12. 2026, 01:40",
+      "importanceScore": 64,
+      "category": "fx",
       "source": "Reuters",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/eu-needs-joint-treasury-issue-debt-frances-moulin-says-2026-12-02/"
+          "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T17:16:00.000Z"
+      "publicationTimeVerified": true,
+      "euRelevant": true
     },
     {
       "title": "ECB | Kocher připouští další zvýšení sazeb 17. 12. při nezměněném výhledu; HICP listopad 3,7 % vs. kons. 3,9 % a říjen 4,0 %. Očekává možnou revizi prognózy inflace 2027 vzhůru. Kocher jako rizika uvádí mzdy, nízké zásoby plynu, volatilní ropu a ceny potravin. Tržní očekávání mírně více než dvou dalších zvýšení nepovažuje za nepřiměřené; rozhodnou nová data, energetika a mzdová jednání.",
@@ -163,6 +144,25 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T09:19:00.000Z"
+    },
+    {
+      "eventKey": "eu-moulin-joint-treasury-proposal-20261202",
+      "time": "02. 12. 2026, 18:16",
+      "publishedAtPrague": "02. 12. 2026, 18:16",
+      "title": "EU | Guvernér Banque de France Moulin navrhuje společnou evropskou státní pokladnu pro financování obrany, energetiky, klimatu, kvantových technologií a AI. Cílem je likvidní společný bezpečný dluhový instrument, posílení mezinárodní role eura a snížení nákladů financování. Dosavadní společné emise několika institucí dosahují cca 1 bil. EUR, trh je však roztříštěný. Návrh vyžaduje změnu smluv EU a rozhodnutí členských států; Německo a některé další severoevropské státy jsou zdrženlivé nebo proti. Moulin navrhuje realizaci jako cíl do konce desetiletí, nikoli schválené opatření.",
+      "url": "https://www.reuters.com/business/finance/eu-needs-joint-treasury-issue-debt-frances-moulin-says-2026-12-02/",
+      "importanceScore": 74,
+      "category": "fiscal",
+      "source": "Reuters",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/eu-needs-joint-treasury-issue-debt-frances-moulin-says-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T17:16:00.000Z"
     },
     {
       "title": "ASML | Nizozemský premiér v Paříži odmítl návrh amerického MATCH Act omezující export zařízení pro výrobu čipů do Číny; chce jej projednat na G20. Návrh může být součástí obranného zákona USA v prosinci.",
@@ -224,6 +224,25 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T13:43:00.000Z"
+    },
+    {
+      "title": "EU | Rada EU a Evropský parlament dosáhly dohody o revizi TEN-E. Provozovatelé sítí mají od roku 2028 směrovat 10 % příjmů z přetížení do přeshraničních projektů snižujících přetížení; podíl má růst o 5 p. b. ročně na 30 % v roce 2032. EK odhaduje náklady přetížení v EU na 5,2 mld. EUR v roce 2022 a až 26 mld. EUR v roce 2030. Společný scénář rozvoje sítí elektřiny, vodíku a plynu do roku 2050 se má aktualizovat každé čtyři roky. Dohoda vyžaduje formální schválení obou institucí.",
+      "publishedAtPrague": "02. 12. 2026, 13:09",
+      "time": "02. 12. 2026, 13:09",
+      "publishedAtUtc": "2026-12-02T12:09:09Z",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/eu-countries-european-parliament-strike-deal-revise-power-grid-rules-2026-12-02/",
+      "eventKey": "eu-ten-e-grid-congestion-reinvestment-agreement-20261202",
+      "euRelevant": true,
+      "importanceScore": 79,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/eu-countries-european-parliament-strike-deal-revise-power-grid-rules-2026-12-02/"
+        }
+      ]
     },
     {
       "title": "Eurozóna | Nezaměstnanost říjen 6,6 % vs. kons. WSJ 6,5 % a září 6,5 %. EU 6,2 % beze změny m/m; ČR 3,0 % vs. 2,9 %. V eurozóně bylo 11,632 mil. nezaměstnaných (+47 tis. m/m; +507 tis. y/y), v EU 13,870 mil. (+6 tis. m/m; +512 tis. y/y). Nezaměstnanost do 25 let v eurozóně 15,7 % vs. 15,6 % a v EU 15,9 % vs. 15,8 % v září.",
@@ -310,25 +329,6 @@
       "publishedAtUtc": "2026-12-02T09:16:00.000Z"
     },
     {
-      "title": "TTE | Akvizice německých solárních aktiv Enerparc: 2 GW v provozu, 5 GW ve vývoji, opce na další 3 GW. Součástí je agregace a obchodování s elektřinou; cena nezveřejněna.",
-      "publishedAtPrague": "02. 12. 2026, 09:39",
-      "time": "02. 12. 2026, 09:39",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/",
-      "eventKey": "totalenergies-enerparc-solar-assets-20261202",
-      "euRelevant": true,
-      "importanceScore": 78,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T08:39:00.000Z"
-    },
-    {
       "title": "EDPR, ENGIE | Ocean Winds žádá Portugalsko o zahájení aukcí plovoucích větrných elektráren. Návrh první aukce 175 MW; portugalský cíl 2 GW do 2030. Datacentrum Start Campus má plánovaný příkon 1,2 GW.",
       "publishedAtPrague": "02. 12. 2026, 20:20",
       "time": "02. 12. 2026, 20:20",
@@ -367,6 +367,25 @@
       "publishedAtUtc": "2026-12-02T17:11:00.000Z"
     },
     {
+      "title": "TTE | Akvizice německých solárních aktiv Enerparc: 2 GW v provozu, 5 GW ve vývoji, opce na další 3 GW. Součástí je agregace a obchodování s elektřinou; cena nezveřejněna.",
+      "publishedAtPrague": "02. 12. 2026, 09:39",
+      "time": "02. 12. 2026, 09:39",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/",
+      "eventKey": "totalenergies-enerparc-solar-assets-20261202",
+      "euRelevant": true,
+      "importanceScore": 78,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T08:39:00.000Z"
+    },
+    {
       "title": "AEQUITA | Dokončena akvizice evropské petrochemie SABIC; převzatý byznys má roční tržby přes 5 mld. EUR a cca 1 900 zaměstnanců. Sloučená Velogy: cca 8 mld. EUR tržeb, osm závodů v šesti evropských zemích. Převzaté závody jsou v Nizozemsku, Německu, Belgii a Británii. Velogy s více než 3 200 zaměstnanci se podle samostatné dohody stane výhradním evropským distributorem polymerů a chemikálií SABIC.",
       "publishedAtPrague": "02. 12. 2026, 08:01",
       "source": "AEQUITA / EQS / RNS",
@@ -384,25 +403,6 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T07:01:00.000Z"
-    },
-    {
-      "title": "DE | Ministerstva financí a hospodářství se podle Reuters dohodla na parametrech dočasného cenového stropu paliv od začátku 2027. Maximální marže E5 15,3; E10 12,2; diesel 16,1 eurocentu/l.",
-      "publishedAtPrague": "02. 12. 2026, 10:55",
-      "time": "02. 12. 2026, 10:55",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/",
-      "eventKey": "de-fuel-price-cap-parameters-20261202",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T09:55:00.000Z"
     },
     {
       "title": "ITX Q3 | Tržby 10,8 mld. EUR (+9,4 % y/y při konstantních kurzech). Hrubý zisk 6,7 mld. EUR (+9,6 % y/y), marže 62,2 %. Listopadové tržby +8 % y/y při konstantních kurzech.",
@@ -447,23 +447,23 @@
       "publishedAtUtc": "2026-12-02T06:00:00.000Z"
     },
     {
-      "title": "VOLCAR | Prodeje za září–listopad 150 919 vozů (−17 % y/y); BEV +28 %, PHEV −36 %. Slabá poptávka v Číně a USA, pomalejší náběh EX60 v Evropě.",
-      "publishedAtPrague": "02. 12. 2026, 09:08",
-      "time": "02. 12. 2026, 09:08",
+      "title": "DE | Ministerstva financí a hospodářství se podle Reuters dohodla na parametrech dočasného cenového stropu paliv od začátku 2027. Maximální marže E5 15,3; E10 12,2; diesel 16,1 eurocentu/l.",
+      "publishedAtPrague": "02. 12. 2026, 10:55",
+      "time": "02. 12. 2026, 10:55",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/",
-      "eventKey": "volvo-cars-sales-sep-nov-20261202",
+      "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/",
+      "eventKey": "de-fuel-price-cap-parameters-20261202",
       "euRelevant": true,
-      "importanceScore": 74,
-      "category": "corporate",
+      "importanceScore": 73,
+      "category": "energy",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/"
+          "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T08:08:00.000Z"
+      "publishedAtUtc": "2026-12-02T09:55:00.000Z"
     },
     {
       "title": "ECB | Výroční zpráva již neuvádí cíl připravenosti digitálního eura v roce 2029; termín závisí na legislativě. Pilot plateb plánován na H2 2027.",
@@ -508,23 +508,23 @@
       "publishedAtUtc": "2026-12-02T09:00:00.000Z"
     },
     {
-      "title": "MMG | Pro souhlas EK s převzetím brazilských niklových aktiv Anglo American zvažuje prodej menšinového podílu a poskytnutí odběrových práv na dobu životnosti dolů. Souhlas dosud nezískán.",
-      "publishedAtPrague": "02. 12. 2026, 12:54",
-      "time": "02. 12. 2026, 12:54",
+      "title": "VOLCAR | Prodeje za září–listopad 150 919 vozů (−17 % y/y); BEV +28 %, PHEV −36 %. Slabá poptávka v Číně a USA, pomalejší náběh EX60 v Evropě.",
+      "publishedAtPrague": "02. 12. 2026, 09:08",
+      "time": "02. 12. 2026, 09:08",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/",
-      "eventKey": "mmg-nickel-eu-structural-remedy-20261202",
+      "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/",
+      "eventKey": "volvo-cars-sales-sep-nov-20261202",
       "euRelevant": true,
-      "importanceScore": 66,
-      "category": "Regulace",
+      "importanceScore": 74,
+      "category": "corporate",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/"
+          "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T11:54:00.000Z"
+      "publishedAtUtc": "2026-12-02T08:08:00.000Z"
     },
     {
       "title": "STOXX 600 | Závěr 2. 12. +1,1 % na 656,02 b., dvoutýdenní maximum. Obranný sektor přidal přibližně 3 %; Theon +44 % po potvrzení jednání o převzetí kontrolního podílu společností Safran, Airbus +6,4 % po předběžných datech o dodávkách.",
@@ -584,23 +584,23 @@
       "publishedAtUtc": "2026-12-02T14:42:00.000Z"
     },
     {
-      "title": "Německo | Vláda schválila novelu umožňující jednorázově vrátit nepředzkoumané lokality pro mořské větrné elektrárny z aukcí 2023–2024. Smluvní pokuty zůstávají splatné v plné výši, provozovatelé získají paušální kompenzaci. Vrácené lokality mají být znovu soutěženy do limitu 4 GW ročně bez účasti předchozích držitelů a jejich spřízněných firem. Návrh rozkládá část plateb z aukcí do delšího období, ruší spoluúčast při opožděném připojení k síti a u vybraných projektů prodlužuje provozní dobu z 25 na 35 let. Vyžaduje souhlas parlamentu.",
-      "publishedAtPrague": "02. 12. 2026, 11:53",
-      "time": "02. 12. 2026, 11:53",
-      "publishedAtUtc": "2026-12-02T10:53:00Z",
+      "title": "MMG | Pro souhlas EK s převzetím brazilských niklových aktiv Anglo American zvažuje prodej menšinového podílu a poskytnutí odběrových práv na dobu životnosti dolů. Souhlas dosud nezískán.",
+      "publishedAtPrague": "02. 12. 2026, 12:54",
+      "time": "02. 12. 2026, 12:54",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/germany-opens-one-time-return-window-offshore-wind-sites-2026-12-02/",
-      "eventKey": "de-offshore-wind-return-cabinet-20261202",
+      "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/",
+      "eventKey": "mmg-nickel-eu-structural-remedy-20261202",
       "euRelevant": true,
       "importanceScore": 66,
-      "category": "energy",
+      "category": "Regulace",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/germany-opens-one-time-return-window-offshore-wind-sites-2026-12-02/"
+          "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/"
         }
-      ]
+      ],
+      "publishedAtUtc": "2026-12-02T11:54:00.000Z"
     },
     {
       "title": "ERA | Eramet oznámil úspěšné dokončení navýšení kapitálu o cca 500 mil. EUR. Hrubý výnos 499,99 mil. EUR, emise 34 506 054 akcií za 14,49 EUR; poptávka 525,07 mil. EUR (105 % emise). Francouzská státní agentura APE upsala 321,73 mil. EUR (64,35 % emise). Čistý výnos sníží zadlužení a má zajistit plnění bankovních kovenantů. Vypořádání a zahájení obchodování nových akcií na Euronext Paris očekáváno 4. 12. Přeměna akcií Sorame-CEIR na akcie na doručitele a zánik dvojích hlasovacích práv čekají na regulatorní souhlas.",
@@ -626,42 +626,23 @@
       "publishedAtUtc": "2026-12-02T07:00:00.000Z"
     },
     {
-      "title": "DE | Odhad VDIK: podíl zahraničních výrobců na trhu aut 2026 dosáhne 44,5 % vs. 43 % v 2025; u malých BEV 68,6 % (+13,5 p. b.).",
-      "publishedAtPrague": "02. 12. 2026, 12:10",
-      "time": "02. 12. 2026, 12:10",
+      "title": "Německo | Vláda schválila novelu umožňující jednorázově vrátit nepředzkoumané lokality pro mořské větrné elektrárny z aukcí 2023–2024. Smluvní pokuty zůstávají splatné v plné výši, provozovatelé získají paušální kompenzaci. Vrácené lokality mají být znovu soutěženy do limitu 4 GW ročně bez účasti předchozích držitelů a jejich spřízněných firem. Návrh rozkládá část plateb z aukcí do delšího období, ruší spoluúčast při opožděném připojení k síti a u vybraných projektů prodlužuje provozní dobu z 25 na 35 let. Vyžaduje souhlas parlamentu.",
+      "publishedAtPrague": "02. 12. 2026, 11:53",
+      "time": "02. 12. 2026, 11:53",
+      "publishedAtUtc": "2026-12-02T10:53:00Z",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/car-imports-into-germany-win-market-share-thanks-small-evs-lobby-group-says-2026-12-02/",
-      "eventKey": "de-vdik-foreign-auto-market-share-20261202",
+      "url": "https://www.reuters.com/business/energy/germany-opens-one-time-return-window-offshore-wind-sites-2026-12-02/",
+      "eventKey": "de-offshore-wind-return-cabinet-20261202",
       "euRelevant": true,
-      "importanceScore": 64,
-      "category": "industry",
+      "importanceScore": 66,
+      "category": "energy",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/car-imports-into-germany-win-market-share-thanks-small-evs-lobby-group-says-2026-12-02/"
+          "url": "https://www.reuters.com/business/energy/germany-opens-one-time-return-window-offshore-wind-sites-2026-12-02/"
         }
-      ],
-      "publishedAtUtc": "2026-12-02T11:10:00.000Z"
-    },
-    {
-      "title": "RNO | Renault žádá úpravu návrhu Made in Europe; podle firemních simulací by označení nemusely získat evropské modely R4, R5 a Twingo.",
-      "publishedAtPrague": "02. 12. 2026, 11:23",
-      "time": "02. 12. 2026, 11:23",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/",
-      "eventKey": "renault-made-in-europe-ev-20261202",
-      "euRelevant": true,
-      "importanceScore": 65,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T10:23:00.000Z"
+      ]
     },
     {
       "title": "IT | Nezaměstnanost říjen 6,5 % vs. kons. Reuters 6,3 % a září 6,4 %; nejvýše od května 2025. Zaměstnanost +14 tis. m/m, nezaměstnanost mladých 21,8 % vs. 21,0 %.",
@@ -729,6 +710,44 @@
       "publishedAtUtc": "2026-12-02T06:00:00.000Z"
     },
     {
+      "title": "DE | Odhad VDIK: podíl zahraničních výrobců na trhu aut 2026 dosáhne 44,5 % vs. 43 % v 2025; u malých BEV 68,6 % (+13,5 p. b.).",
+      "publishedAtPrague": "02. 12. 2026, 12:10",
+      "time": "02. 12. 2026, 12:10",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/car-imports-into-germany-win-market-share-thanks-small-evs-lobby-group-says-2026-12-02/",
+      "eventKey": "de-vdik-foreign-auto-market-share-20261202",
+      "euRelevant": true,
+      "importanceScore": 64,
+      "category": "industry",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/car-imports-into-germany-win-market-share-thanks-small-evs-lobby-group-says-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:10:00.000Z"
+    },
+    {
+      "title": "RNO | Renault žádá úpravu návrhu Made in Europe; podle firemních simulací by označení nemusely získat evropské modely R4, R5 a Twingo.",
+      "publishedAtPrague": "02. 12. 2026, 11:23",
+      "time": "02. 12. 2026, 11:23",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/",
+      "eventKey": "renault-made-in-europe-ev-20261202",
+      "euRelevant": true,
+      "importanceScore": 65,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T10:23:00.000Z"
+    },
+    {
       "title": "RI | Pernod Ricard napadl u indického soudu požadavek na záruky při dovozu skotských koncentrátů: 223,9 % sporného dodatečného cla. Firma uvádí riziko omezení úvěrových linek a výroby v Indii.",
       "publishedAtPrague": "02. 12. 2026, 10:08",
       "time": "02. 12. 2026, 10:08",
@@ -784,28 +803,9 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T07:15:00.000Z"
-    },
-    {
-      "title": "ASSA ABLOY | Dokončen nákup Gunnebo Entrance Control; tržby 2025 cca 151 mil. EUR, 670 zaměstnanců. Konsolidace od 1. 12.; zpočátku mírně dilutivní vliv na EPS.",
-      "publishedAtPrague": "02. 12. 2026, 08:00",
-      "time": "02. 12. 2026, 08:00",
-      "publicationTimeVerified": true,
-      "source": "ASSA ABLOY / Cision",
-      "url": "https://news.cision.com/se/assa-abloy/r/assa-abloy-s-forvarv-av-gunnebo-entrance-control-genomfort%2Cc4431764",
-      "eventKey": "assa-abloy-gunnebo-entrance-control-closing-20261202",
-      "euRelevant": true,
-      "importanceScore": 65,
-      "category": "M&A",
-      "sourceLinks": [
-        {
-          "label": "ASSA ABLOY / Cision",
-          "url": "https://news.cision.com/se/assa-abloy/r/assa-abloy-s-forvarv-av-gunnebo-entrance-control-genomfort%2Cc4431764"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T07:00:00.000Z"
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-02T21:22:04Z",
-  "lastAttemptAtUtc": "2026-12-03T03:02:24Z"
+  "lastAttemptAtUtc": "2026-12-03T03:23:46Z"
 }
