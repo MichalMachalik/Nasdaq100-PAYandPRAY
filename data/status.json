@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-03T15:19:17.478391Z",
+  "generatedAtUtc": "2026-12-03T15:20:37.646687Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -41,7 +41,7 @@
     "risk-model": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-12-02T20:58:30Z",
-      "lastAttemptAtUtc": "2026-12-03T15:04:19.436748Z",
+      "lastAttemptAtUtc": "2026-12-03T15:19:50.764120Z",
       "details": [
         "Treasury source check stale",
         "One or more providers failed; last verified values retained"
