@@ -374,25 +374,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "ukraine-euro-reference-currency-transition-20261203",
-      "title": "EU / Ukrajina | Ukrajinská centrální banka zahájila přípravy na nahrazení dolaru eurem jako referenční měnou pro oficiální kurz hřivny. Změna nastane nejdříve ve druhé polovině roku 2027 po dokončení provozních a technických příprav; datum oznámí banka předem. Cílem je posílit hospodářské vazby s EU a přizpůsobit kurzovou politiku struktuře ukrajinské ekonomiky.",
-      "publishedAtUtc": "2026-12-03T13:10:00Z",
-      "publishedAtPrague": "03. 12. 2026, 14:10",
-      "importanceScore": 61,
-      "category": "macro",
-      "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/",
-      "time": "03. 12. 2026, 14:10",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "husqvarna-cost-cutting-jobs-20261203",
       "title": "HUSQ | Švédská Husqvarna plánuje zrušit přibližně 1 000 pracovních míst celosvětově v roce 2027, většinu v prvním pololetí, v rámci programu s cílem ročních úspor 4 mld. SEK do konce 2030. Reaguje na slabší poptávku; konečný rozsah závisí na místních konzultacích a jednáních. Relevantní pro nákladovou základnu a ziskovost evropského výrobce.",
       "publishedAtUtc": "2026-12-03T11:47:00Z",
@@ -425,6 +406,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/le-pens-economic-strategist-warns-markets-will-punish-failure-cut-deficit-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "ukraine-euro-reference-currency-transition-20261203",
+      "title": "EU / Ukrajina | Ukrajinská centrální banka zahájila přípravy na nahrazení dolaru eurem jako referenční měnou pro oficiální kurz hřivny. Změna nastane nejdříve ve druhé polovině roku 2027 po dokončení provozních a technických příprav; datum oznámí banka předem. Cílem je posílit hospodářské vazby s EU a přizpůsobit kurzovou politiku struktuře ukrajinské ekonomiky.",
+      "publishedAtUtc": "2026-12-03T13:10:00Z",
+      "publishedAtPrague": "03. 12. 2026, 14:10",
+      "importanceScore": 61,
+      "category": "macro",
+      "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/",
+      "time": "03. 12. 2026, 14:10",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
