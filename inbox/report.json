@@ -1,14 +1,14 @@
 {
-  "updatedAtPrague": "03. 12. 2026 19:00 CET",
-  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 03. 12. 2026 18:39:55 CET (intradenní cash).",
+  "updatedAtPrague": "03. 12. 2026 20:02 CET",
+  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 03. 12. 2026 19:42:18 CET.",
   "ndx": {
-    "value": 27681.6,
-    "changePercent": 1.15,
+    "value": 27550.13,
+    "changePercent": 0.67,
     "ath": 31361.37,
-    "asOf": "03. 12. 2026 18:39:55 CET (intradenní cash)",
-    "quotedAtUtc": "2026-12-03T17:39:55Z",
-    "source": "Investing.com",
-    "sourceUrl": "https://www.investing.com/indices/nq-100-components",
+    "asOf": "03. 12. 2026 19:42:18 CET (intradenní cash)",
+    "quotedAtUtc": "2026-12-03T18:42:18Z",
+    "source": "Google Finance",
+    "sourceUrl": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ",
     "isDailyClose": false,
     "state": "open"
   },
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.); VXN 26,46 (2. 12., potvrzeno Cboe/FRED). NDX při posledním závěru 5,08 % pod MA50."
   },
-  "driver": "Polovodiče podporují růst NDX; Micron +6,96 %, NVIDIA −0,43 %. Senát požaduje uchování relevantních dokumentů NVIDIA; regulatorní riziko přetrvává.",
+  "driver": "Polovodiče podporují NDX, ale index ustoupil z předchozího hodinového snímku. Micron +5,21 % (20:01:54 CET), NVIDIA −1,36 % (19:31:42 CET); regulatorní riziko vývozu AI čipů přetrvává.",
   "news": [
     {
       "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
@@ -221,7 +221,7 @@
     },
     {
       "eventKey": "us-premarket-nvda-senate-cyber-crypto-20261203",
-      "title": "USA | Americké akcie otevřely 3. 12. níže: Dow Jones −0,79 %, S&P 500 −0,60 % a Nasdaq Composite −0,49 %. Reuters poukazuje na regulatorní nejistotu před slyšením CEO NVIDIA a propad kryptoměn při obavách o šifrování. Nasdaq Composite není cash NDX.",
+      "title": "USA | Americké akcie otevřely 3. 12. níže: Dow Jones −0,79 %, S&P 500 −0,60 % a Nasdaq Composite −0,49 %. Reuters poukazuje na regulatorní nejistotu před slyšením CEO NVIDIA a propad kryptoměn při obavách o šifrování. Nasdaq Composite není cash NDX. V průběhu seance Reuters v 11:47 ET zaznamenal růst Nasdaq Composite o 0,54 %; polovodičový SOX byl v poslední uvedené kotaci o 4,4 % výše. Růst polovodičů tlumí slabost velkých technologických titulů.",
       "publishedAtUtc": "2026-12-03T11:18:00Z",
       "publishedAtPrague": "03. 12. 2026, 12:18",
       "time": "03. 12. 2026, 12:18",
@@ -459,15 +459,15 @@
   "leaders": [
     {
       "ticker": "MU",
-      "changePercent": 6.96,
-      "impact": "Intradenní akcie 3. 12. 18:38:28 CET.",
-      "sourceUrl": "https://www.investing.com/indices/nq-100-components"
+      "changePercent": 5.21,
+      "impact": "Intradenní akcie 3. 12. 20:01:54 CET.",
+      "sourceUrl": "https://www.google.com/finance/quote/MU:NASDAQ"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -0.43,
-      "impact": "Intradenní akcie 3. 12. 18:38:19 CET.",
-      "sourceUrl": "https://www.investing.com/indices/nq-100-components"
+      "changePercent": -1.36,
+      "impact": "Intradenní akcie 3. 12. 19:31:42 CET.",
+      "sourceUrl": "https://www.google.com/finance/quote/NVDA:NASDAQ"
     }
   ],
   "macro": "US10Y | 1. 12.: 5,06 % | 30. 11.: 4,93 % | +13 bb",
@@ -498,20 +498,20 @@
   },
   "archive": [
     {
-      "time": "03. 12. 2026 19:00 CET",
-      "summary": "NDX 27 681,60 b. (+1,15 %, 18:39:55 CET); MU +6,96 %, NVDA −0,43 %. Senát požaduje uchování relevantních dokumentů NVIDIA; akcionáři Tesly se sejdou ve 22:00 CET, fúze se SpaceX není na programu hlasování.",
+      "time": "03. 12. 2026 20:02 CET",
+      "summary": "NDX 27 550,13 b. (+0,67 %, 19:42:18 CET); MU +5,21 % (20:01:54), NVDA −1,36 % (19:31:42). Polovodiče zůstávají v plusu, růst indexu zpomalil oproti poslednímu reportu.",
       "sourceLinks": [
         {
-          "label": "Investing.com",
-          "url": "https://www.investing.com/indices/nq-100-components"
+          "label": "Google Finance NDX",
+          "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
         },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
+          "label": "Google Finance MU",
+          "url": "https://www.google.com/finance/quote/MU:NASDAQ"
         },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/tesla-shareholders-set-meet-spacex-merger-talks-loom-2026-12-03/"
+          "label": "Google Finance NVDA",
+          "url": "https://www.google.com/finance/quote/NVDA:NASDAQ"
         }
       ]
     }
@@ -1232,7 +1232,7 @@
       "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
     },
     {
-      "name": "Google Finance – NVDA 17.11. 15:48:56 CET",
+      "name": "Google Finance NVDA",
       "url": "https://www.google.com/finance/quote/NVDA:NASDAQ"
     },
     {
@@ -2820,7 +2820,7 @@
       "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
     },
     {
-      "name": "Reuters – premarket 3. 12.",
+      "name": "Reuters – seance 3. 12.",
       "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
     },
     {
@@ -2858,7 +2858,11 @@
     {
       "name": "Reuters",
       "url": "https://www.reuters.com/legal/transactional/tesla-shareholders-set-meet-spacex-merger-talks-loom-2026-12-03/"
+    },
+    {
+      "name": "Google Finance MU",
+      "url": "https://www.google.com/finance/quote/MU:NASDAQ"
     }
   ],
-  "reportAtUtc": "2026-12-03T18:00:36Z"
+  "reportAtUtc": "2026-12-03T19:02:11Z"
 }
