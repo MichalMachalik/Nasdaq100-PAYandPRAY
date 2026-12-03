@@ -62,25 +62,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "eurozone-services-pmi-november-20261203",
-      "title": "Eurozóna | Listopadový PMI služeb S&P Global zůstal na 51,4 proti předběžným 51,2; kompozitní PMI vzrostl na 51,9 z 51,7. Nové zakázky druhý měsíc stagnovaly a exportní objednávky klesaly rychleji. Služby snižovaly zaměstnanost nejrychleji za téměř šest let, růst vstupních i prodejních cen zpomalil na tříměsíční minimum. S&P Global odhaduje z průzkumu růst HDP ve 4. čtvrtletí kolem 0,3 % q/q, nikoli oficiální výsledek.",
-      "publishedAtUtc": "2026-12-03T09:05:00Z",
-      "publishedAtPrague": "03. 12. 2026, 10:05",
-      "time": "03. 12. 2026, 10:05",
-      "importanceScore": 82,
-      "category": "macro",
-      "url": "https://www.reuters.com/world/europe/euro-zone-services-growth-constrained-by-high-costs-political-uncertainty-pmi-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/euro-zone-services-growth-constrained-by-high-costs-political-uncertainty-pmi-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "eu-industrial-accelerator-act-local-content-debate-20261203",
       "title": "EU | Členské státy se neshodly na okruhu partnerských zemí v pravidlech Industrial Accelerator Act pro veřejné nákupy a dotace v odvětvích hliníku, cementu, oceli a čistých technologií včetně elektromobilů. Irsko usiluje o dohodu do 9. 12.; poslední návrh připouští evropské země včetně Británie u elektromobilů a Japonsko a Jižní Koreu u komponent. Francie širší zahrnutí komponent odmítá, Španělsko podporuje užší okruh. Výsledná pravidla ovlivní přístup dodavatelů k veřejné podpoře a konkurenceschopnost evropského průmyslu; nejde o schválenou dohodu.",
       "publishedAtUtc": "2026-12-03T13:47:00Z",
@@ -94,6 +75,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/sustainability/climate-energy/made-or-with-europe-eu-members-are-split-over-trusted-partners-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "eurozone-services-pmi-november-20261203",
+      "title": "Eurozóna | Listopadový PMI služeb S&P Global zůstal na 51,4 proti předběžným 51,2; kompozitní PMI vzrostl na 51,9 z 51,7. Nové zakázky druhý měsíc stagnovaly a exportní objednávky klesaly rychleji. Služby snižovaly zaměstnanost nejrychleji za téměř šest let, růst vstupních i prodejních cen zpomalil na tříměsíční minimum. S&P Global odhaduje z průzkumu růst HDP ve 4. čtvrtletí kolem 0,3 % q/q, nikoli oficiální výsledek.",
+      "publishedAtUtc": "2026-12-03T09:05:00Z",
+      "publishedAtPrague": "03. 12. 2026, 10:05",
+      "time": "03. 12. 2026, 10:05",
+      "importanceScore": 82,
+      "category": "macro",
+      "url": "https://www.reuters.com/world/europe/euro-zone-services-growth-constrained-by-high-costs-political-uncertainty-pmi-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/euro-zone-services-growth-constrained-by-high-costs-political-uncertainty-pmi-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -233,25 +233,6 @@
       "euRelevant": true
     },
     {
-      "title": "EU | Německá baseload elektřina s dodáním 3. 12. zdražila o 135 % proti 2. 12. na 558,05 EUR/MWh, nejvýše od září 2022. Ceny výrazně stouply také v Dánsku, Maďarsku a Itálii kvůli očekávanému vysokému odběru a nízké výrobě z větru.",
-      "eventKey": "eu-power-prices-cold-low-wind-20261203",
-      "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828",
-      "publishedAtUtc": "2026-12-03T05:00:24Z",
-      "publishedAtPrague": "03. 12. 2026, 06:00",
-      "time": "03. 12. 2026, 06:00",
-      "importanceScore": 82,
-      "category": "energy",
-      "source": "Financial Times",
-      "sourceLinks": [
-        {
-          "label": "Financial Times",
-          "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "vw-audi-us-factory-board-meetings-20261203",
       "title": "DE | Podle zdroje Reuters má dozorčí rada Audi 7. 12. projednat plán montážního závodu v Georgii za 4 mld. USD; jednání dozorčí rady VW 10. 12. může investici řešit podle výsledku prvního jednání. Cílem je omezit dopad amerických cel; odbory se obávají přesunu výroby při restrukturalizaci v Německu.",
       "publishedAtUtc": "2026-12-03T10:07:00Z",
@@ -271,6 +252,25 @@
       "euRelevant": true
     },
     {
+      "title": "EU | Německá baseload elektřina s dodáním 3. 12. zdražila o 135 % proti 2. 12. na 558,05 EUR/MWh, nejvýše od září 2022. Ceny výrazně stouply také v Dánsku, Maďarsku a Itálii kvůli očekávanému vysokému odběru a nízké výrobě z větru.",
+      "eventKey": "eu-power-prices-cold-low-wind-20261203",
+      "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828",
+      "publishedAtUtc": "2026-12-03T05:00:24Z",
+      "publishedAtPrague": "03. 12. 2026, 06:00",
+      "time": "03. 12. 2026, 06:00",
+      "importanceScore": 82,
+      "category": "energy",
+      "source": "Financial Times",
+      "sourceLinks": [
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "orlen-unipetrol-czech-windfall-tax-eu-challenge-20261203",
       "title": "PKN | Orlen Unipetrol požádal Evropskou komisi o posouzení plánované české mimořádné daně z rafinerií z hlediska pravidel hospodářské soutěže a státní podpory. Návrh pro roky 2026–2027 počítá s 50% zdaněním nárůstu hrubé rafinérské marže proti roku 2025; ministerstvo financí očekává v roce 2026 nejméně 5,5 mld. Kč. Jediný český rafinér namítá selektivní dopad na svou skupinu a ohrožení modernizačních investic; zahraniční konkurenti a dovozci stejnému zatížení nepodléhají. EK zatím o podnětu nerozhodla.",
       "publishedAtUtc": "2026-12-03T09:01:00Z",
@@ -284,25 +284,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/energy/orlens-czech-refining-unit-takes-windfall-tax-fight-eu-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "stm-picadvanced-acquisition-20261203",
-      "title": "STMicroelectronics | Dohodla koupi portugalské PICadvanced, která navrhuje, prototypuje a testuje fotonické a související elektronické čipy. Rozšíření kompetencí má podpořit rychlé optické spoje v AI datacentrech; ST vyrábí křemíkovou fotoniku na 300mm waferech ve Francii. Cena nezveřejněna, uzavření transakce očekává do konce 2026 při splnění běžných podmínek.",
-      "publishedAtUtc": "2026-12-03T07:19:00Z",
-      "publishedAtPrague": "03. 12. 2026, 08:19",
-      "time": "03. 12. 2026, 08:19",
-      "importanceScore": 72,
-      "category": "semiconductors",
-      "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -341,6 +322,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/spanish-services-growth-slowed-sharply-ahead-election-pmi-shows-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "stm-picadvanced-acquisition-20261203",
+      "title": "STMicroelectronics | Dohodla koupi portugalské PICadvanced, která navrhuje, prototypuje a testuje fotonické a související elektronické čipy. Rozšíření kompetencí má podpořit rychlé optické spoje v AI datacentrech; ST vyrábí křemíkovou fotoniku na 300mm waferech ve Francii. Cena nezveřejněna, uzavření transakce očekává do konce 2026 při splnění běžných podmínek.",
+      "publishedAtUtc": "2026-12-03T07:19:00Z",
+      "publishedAtPrague": "03. 12. 2026, 08:19",
+      "time": "03. 12. 2026, 08:19",
+      "importanceScore": 72,
+      "category": "semiconductors",
+      "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -405,7 +405,7 @@
     },
     {
       "eventKey": "eu-stoxx600-open-tech-industrials-20261203",
-      "title": "EU akcie | STOXX 600 v 09:13 CET vzrostl o 0,3 % na 658,02 bodu; technologický sektor přidal 0,9 %, AT&S 4 % a Soitec 2,7 %. Trh čeká na veřejné slyšení NVIDIA v americkém Senátu a nové signály o sazbách. V 10:42 CET STOXX 600 přidával 0,2 % na 657,37 bodu. Průmyslové akcie rostly o 1,2 %, Daimler Truck o 4 % po zprávě o listopadovém růstu objednávek těžkých nákladních vozů v Severní Americe; Alstom o 2,6 % po získání britských zakázek za 1,7 mld. GBP. Zdravotnictví +0,6 % na rekord, Novo Nordisk +3,9 %; banky a finanční služby ztrácely přes 1 %.",
+      "title": "EU akcie | STOXX 600 v 09:13 CET vzrostl o 0,3 % na 658,02 bodu; technologický sektor přidal 0,9 %, AT&S 4 % a Soitec 2,7 %. Trh čeká na veřejné slyšení NVIDIA v americkém Senátu a nové signály o sazbách. V 10:42 CET STOXX 600 přidával 0,2 % na 657,37 bodu. Průmyslové akcie rostly o 1,2 %, Daimler Truck o 4 % po zprávě o listopadovém růstu objednávek těžkých nákladních vozů v Severní Americe; Alstom o 2,6 % po získání britských zakázek za 1,7 mld. GBP. Zdravotnictví +0,6 % na rekord, Novo Nordisk +3,9 %; banky a finanční služby ztrácely přes 1 %. Volvo přidávalo 2,3 % a GSK 3,3 % po zvýšení doporučení J.P. Morgan z underweight na neutral.",
       "publishedAtUtc": "2026-12-03T08:28:00Z",
       "publishedAtPrague": "03. 12. 2026, 09:28",
       "time": "03. 12. 2026, 09:28",
@@ -722,5 +722,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-03T11:16:57Z",
-  "lastAttemptAtUtc": "2026-12-03T15:02:35Z"
+  "lastAttemptAtUtc": "2026-12-03T15:17:34Z"
 }
