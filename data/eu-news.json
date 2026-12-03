@@ -5,6 +5,25 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "eurozone-services-pmi-november-20261203",
+      "title": "Eurozóna | Listopadový PMI služeb S&P Global zůstal na 51,4 proti předběžným 51,2; kompozitní PMI vzrostl na 51,9 z 51,7. Nové zakázky druhý měsíc stagnovaly a exportní objednávky klesaly rychleji. Služby snižovaly zaměstnanost nejrychleji za téměř šest let, růst vstupních i prodejních cen zpomalil na tříměsíční minimum. S&P Global odhaduje z průzkumu růst HDP ve 4. čtvrtletí kolem 0,3 % q/q, nikoli oficiální výsledek.",
+      "publishedAtUtc": "2026-12-03T09:05:00Z",
+      "publishedAtPrague": "03. 12. 2026, 10:05",
+      "time": "03. 12. 2026, 10:05",
+      "importanceScore": 82,
+      "category": "macro",
+      "url": "https://www.reuters.com/world/europe/euro-zone-services-growth-constrained-by-high-costs-political-uncertainty-pmi-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/euro-zone-services-growth-constrained-by-high-costs-political-uncertainty-pmi-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "italy-services-pmi-november-20261203",
       "title": "Itálie | Listopadový PMI služeb S&P Global klesl na 49,1 z říjnových 52,0 proti konsenzu Reuters 51,7; první pokles aktivity po pěti měsících růstu. Zaměstnanost 49,8 z 50,8, nové zakázky 49,9 z 53,5; kompozitní PMI 49,2 z 50,8. Cenové tlaky zmírnily, ale vstupní ceny zůstávají v expanzi (64,5).",
       "publishedAtUtc": "2026-12-03T08:47:00Z",
@@ -18,6 +37,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/italy-service-sector-contracts-first-time-six-months-pmi-shows-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "germany-services-pmi-november-20261203",
+      "title": "Německo | Listopadový PMI služeb vzrostl na 55,1 z říjnových 52,5 proti předběžným 54,0, nejrychlejší expanze za více než tři roky. Domácí zakázky podpořily obnovu růstu nového obchodu, exportní zakázky klesaly nejrychleji od června. Zaměstnanost klesala druhý měsíc, vstupní cenové tlaky zpomalily na pětiměsíční minimum, růst účtovaných cen však mírně zrychlil.",
+      "publishedAtUtc": "2026-12-03T09:00:00Z",
+      "publishedAtPrague": "03. 12. 2026, 10:00",
+      "time": "03. 12. 2026, 10:00",
+      "importanceScore": 76,
+      "category": "macro",
+      "url": "https://www.reuters.com/world/europe/german-services-sector-growth-hits-highest-more-than-three-years-pmi-shows-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/german-services-sector-growth-hits-highest-more-than-three-years-pmi-shows-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -260,6 +298,25 @@
       "publishedAtUtc": "2026-12-02T17:09:00.000Z"
     },
     {
+      "title": "ECB | Kocher připouští další zvýšení sazeb 17. 12. při nezměněném výhledu; HICP listopad 3,7 % vs. kons. 3,9 % a říjen 4,0 %. Očekává možnou revizi prognózy inflace 2027 vzhůru. Kocher jako rizika uvádí mzdy, nízké zásoby plynu, volatilní ropu a ceny potravin. Tržní očekávání mírně více než dvou dalších zvýšení nepovažuje za nepřiměřené; rozhodnou nová data, energetika a mzdová jednání. Kocher nevylučuje ani zvýšení povinných minimálních rezerv bank po další analýze; vyšší neúročené rezervy by snížily úrokové náklady ECB a zpřísnily podmínky financování.",
+      "publishedAtPrague": "02. 12. 2026, 12:02",
+      "time": "02. 12. 2026, 12:02",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/",
+      "eventKey": "ecb-kocher-december-rate-outlook-20261202",
+      "euRelevant": true,
+      "importanceScore": 85,
+      "category": "monetary_policy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:02:46Z"
+    },
+    {
       "title": "EUR/USD | Euro v asijské seanci oslabilo na 1,0832, nejnižší úroveň od dubna 2025. DXY dosáhl 104,9; trhy podle Reuters očekávají tři zvýšení sazeb Fedu do poloviny roku 2027. Podle následně aktualizované zprávy Reuters EUR/USD dosáhl 1,0825 a DXY 104,97; trh plně započítává zvýšení sazeb Fedu o 25 bb příští týden a přibližně 9% pravděpodobnost zvýšení o 50 bb.",
       "eventKey": "eur-usd-21-month-low-20261203",
       "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
@@ -298,23 +355,23 @@
       "publishedAtUtc": "2026-12-02T17:16:00.000Z"
     },
     {
-      "title": "ECB | Kocher připouští další zvýšení sazeb 17. 12. při nezměněném výhledu; HICP listopad 3,7 % vs. kons. 3,9 % a říjen 4,0 %. Očekává možnou revizi prognózy inflace 2027 vzhůru. Kocher jako rizika uvádí mzdy, nízké zásoby plynu, volatilní ropu a ceny potravin. Tržní očekávání mírně více než dvou dalších zvýšení nepovažuje za nepřiměřené; rozhodnou nová data, energetika a mzdová jednání. Kocher nevylučuje ani zvýšení povinných minimálních rezerv bank po další analýze; vyšší neúročené rezervy by snížily úrokové náklady ECB a zpřísnily podmínky financování.",
-      "publishedAtPrague": "02. 12. 2026, 12:02",
-      "time": "02. 12. 2026, 12:02",
+      "title": "ECB | Vujčić odmítá automatické uvolnění kapitálových rezerv bank při recesi, pokud nejsou banky kapitálově omezené a systémová rizika zůstávají zvýšená. Rozhodnutí zůstává na národních úřadech. Mezi rostoucí rizika řadí vysoké valuace, růst veřejného dluhu a geopolitické napětí; podporuje včasnou a postupnou tvorbu kapitálových rezerv v růstové fázi cyklu.",
+      "publishedAtPrague": "02. 12. 2026, 18:31",
+      "time": "02. 12. 2026, 18:31",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/",
-      "eventKey": "ecb-kocher-december-rate-outlook-20261202",
+      "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/",
+      "eventKey": "ecb-vujcic-bank-capital-buffers-20261202",
       "euRelevant": true,
-      "importanceScore": 85,
-      "category": "monetary_policy",
+      "importanceScore": 72,
+      "category": "regulation",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/"
+          "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T11:02:46Z"
+      "publishedAtUtc": "2026-12-02T17:31:00.000Z"
     },
     {
       "title": "ASML | Nizozemský premiér v Paříži odmítl návrh amerického MATCH Act omezující export zařízení pro výrobu čipů do Číny; chce jej projednat na G20. Návrh může být součástí obranného zákona USA v prosinci.",
@@ -340,23 +397,23 @@
       "publishedAtUtc": "2026-12-02T13:31:00.000Z"
     },
     {
-      "title": "ECB | Vujčić odmítá automatické uvolnění kapitálových rezerv bank při recesi, pokud nejsou banky kapitálově omezené a systémová rizika zůstávají zvýšená. Rozhodnutí zůstává na národních úřadech. Mezi rostoucí rizika řadí vysoké valuace, růst veřejného dluhu a geopolitické napětí; podporuje včasnou a postupnou tvorbu kapitálových rezerv v růstové fázi cyklu.",
-      "publishedAtPrague": "02. 12. 2026, 18:31",
-      "time": "02. 12. 2026, 18:31",
+      "title": "AIR | Podle předběžných dat Cirium dodáno v listopadu cca 83 letadel vs. odhad Jefferies 86. K ročnímu cíli 870 zbývá podle analytiků 166 dodávek v prosinci; historický měsíční rekord 138. Akcie +4,9 % (14:14 CET).",
+      "publishedAtPrague": "02. 12. 2026, 14:43",
+      "time": "02. 12. 2026, 14:43",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/",
-      "eventKey": "ecb-vujcic-bank-capital-buffers-20261202",
+      "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/",
+      "eventKey": "airbus-november-deliveries-cirium-20261202",
       "euRelevant": true,
-      "importanceScore": 72,
-      "category": "regulation",
+      "importanceScore": 76,
+      "category": "corporate",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/"
+          "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T17:31:00.000Z"
+      "publishedAtUtc": "2026-12-02T13:43:00.000Z"
     },
     {
       "title": "EU | Rada EU a Evropský parlament dosáhly dohody o revizi TEN-E. Provozovatelé sítí mají od roku 2028 směrovat 10 % příjmů z přetížení do přeshraničních projektů snižujících přetížení; podíl má růst o 5 p. b. ročně na 30 % v roce 2032. EK odhaduje náklady přetížení v EU na 5,2 mld. EUR v roce 2022 a až 26 mld. EUR v roce 2030. Společný scénář rozvoje sítí elektřiny, vodíku a plynu do roku 2050 se má aktualizovat každé čtyři roky. Dohoda vyžaduje formální schválení obou institucí.",
@@ -380,48 +437,6 @@
           "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/"
         }
       ]
-    },
-    {
-      "title": "Eurozóna | Nezaměstnanost říjen 6,6 % vs. kons. WSJ 6,5 % a září 6,5 %. EU 6,2 % beze změny m/m; ČR 3,0 % vs. 2,9 %. V eurozóně bylo 11,632 mil. nezaměstnaných (+47 tis. m/m; +507 tis. y/y), v EU 13,870 mil. (+6 tis. m/m; +512 tis. y/y). Nezaměstnanost do 25 let v eurozóně 15,7 % vs. 15,6 % a v EU 15,9 % vs. 15,8 % v září.",
-      "publishedAtPrague": "02. 12. 2026, 11:00",
-      "time": "02. 12. 2026, 11:00",
-      "publicationTimeVerified": true,
-      "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-02122026-ap",
-      "eventKey": "eurostat-unemployment-oct-2026",
-      "euRelevant": true,
-      "importanceScore": 82,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Eurostat",
-          "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-02122026-ap"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/economy/jobs/eurozone-unemployment-rises-unexpectedly-aa28b5a6"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T10:00:00.000Z"
-    },
-    {
-      "title": "AIR | Podle předběžných dat Cirium dodáno v listopadu cca 83 letadel vs. odhad Jefferies 86. K ročnímu cíli 870 zbývá podle analytiků 166 dodávek v prosinci; historický měsíční rekord 138. Akcie +4,9 % (14:14 CET).",
-      "publishedAtPrague": "02. 12. 2026, 14:43",
-      "time": "02. 12. 2026, 14:43",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/",
-      "eventKey": "airbus-november-deliveries-cirium-20261202",
-      "euRelevant": true,
-      "importanceScore": 76,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T13:43:00.000Z"
     },
     {
       "title": "HU | Vláda plánuje od 2027 rozvojový fond v řádu bilionů HUF s využitím prostředků EU na infrastrukturu, energetiku a dostupné bydlení. Cíl deficitu 2027: 4,9 % HDP.",
@@ -523,25 +538,6 @@
       "publishedAtUtc": "2026-12-02T17:11:00.000Z"
     },
     {
-      "title": "DE | Ministerstva financí a hospodářství se podle Reuters dohodla na parametrech dočasného cenového stropu paliv od začátku 2027. Maximální marže E5 15,3; E10 12,2; diesel 16,1 eurocentu/l.",
-      "publishedAtPrague": "02. 12. 2026, 10:55",
-      "time": "02. 12. 2026, 10:55",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/",
-      "eventKey": "de-fuel-price-cap-parameters-20261202",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T09:55:00.000Z"
-    },
-    {
       "title": "ECB | Výroční zpráva již neuvádí cíl připravenosti digitálního eura v roce 2029; termín závisí na legislativě. Pilot plateb plánován na H2 2027. Piero Cipollone dříve podmiňoval připravenost na rok 2029 přijetím legislativy do konce roku 2026. Zákonodárci musí mimo jiné vyřešit možnost více účtů u různých poskytovatelů. Pilot má zahrnovat platby jednotlivcům i firmám; odděleně se budou testovat podmíněné platby a transakce mezi zařízeními.",
       "publishedAtPrague": "02. 12. 2026, 12:14",
       "time": "02. 12. 2026, 12:14",
@@ -559,6 +555,25 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T11:14:00.000Z"
+    },
+    {
+      "title": "MMG | Pro souhlas EK s převzetím brazilských niklových aktiv Anglo American zvažuje prodej menšinového podílu a poskytnutí odběrových práv na dobu životnosti dolů. Souhlas dosud nezískán.",
+      "publishedAtPrague": "02. 12. 2026, 12:54",
+      "time": "02. 12. 2026, 12:54",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/",
+      "eventKey": "mmg-nickel-eu-structural-remedy-20261202",
+      "euRelevant": true,
+      "importanceScore": 66,
+      "category": "Regulace",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:54:00.000Z"
     },
     {
       "title": "DE | Ministr financí Klingbeil v návrzích Deutschland 2035 prosazuje investice do sítí, akumulace a OZE s cílem snížit ceny elektřiny a vznik státní bytové společnosti. Financování ani závazný harmonogram nezveřejněny.",
@@ -597,25 +612,6 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T14:42:00.000Z"
-    },
-    {
-      "title": "MMG | Pro souhlas EK s převzetím brazilských niklových aktiv Anglo American zvažuje prodej menšinového podílu a poskytnutí odběrových práv na dobu životnosti dolů. Souhlas dosud nezískán.",
-      "publishedAtPrague": "02. 12. 2026, 12:54",
-      "time": "02. 12. 2026, 12:54",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/",
-      "eventKey": "mmg-nickel-eu-structural-remedy-20261202",
-      "euRelevant": true,
-      "importanceScore": 66,
-      "category": "Regulace",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T11:54:00.000Z"
     },
     {
       "title": "Německo | Vláda schválila novelu umožňující jednorázově vrátit nepředzkoumané lokality pro mořské větrné elektrárny z aukcí 2023–2024. Smluvní pokuty zůstávají splatné v plné výši, provozovatelé získají paušální kompenzaci. Vrácené lokality mají být znovu soutěženy do limitu 4 GW ročně bez účasti předchozích držitelů a jejich spřízněných firem. Návrh rozkládá část plateb z aukcí do delšího období, ruší spoluúčast při opožděném připojení k síti a u vybraných projektů prodlužuje provozní dobu z 25 na 35 let. Vyžaduje souhlas parlamentu.",
@@ -677,5 +673,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-02T21:22:04Z",
-  "lastAttemptAtUtc": "2026-12-03T09:17:36Z"
+  "lastAttemptAtUtc": "2026-12-03T09:58:43Z"
 }

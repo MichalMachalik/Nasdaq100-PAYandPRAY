@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "03. 12. 2026 10:00 CET",
+  "updatedAtPrague": "03. 12. 2026 10:58 CET",
   "marketStatus": "Cash NDX: uzavřeno; ověřený závěr 2. 12.",
   "ndx": {
     "value": 27367.56,
@@ -17,8 +17,28 @@
     "trend": "→",
     "reason": "MA50 breadth 50,5 % (2026-12-02). RSI14 48,43 (2026-12-02). VXN 26,46 (2026-12-02)."
   },
-  "driver": "Evropské technologie +0,9 % v ranní seanci (Reuters, 3. 12.); globální akcie pokračují v oživení, rizikem zůstávají sazby Fedu a dnešní slyšení NVIDIA.",
+  "driver": "Evropské technologie ráno rostly o 0,9 % (Reuters, 3. 12., 09:13 CET); nová zjištění o konzultacích exportních podmínek H200 zvyšují regulatorní nejistotu před slyšením NVIDIA.",
   "news": [
+    {
+      "eventKey": "nvda-china-h200-export-guardrails-feedback-20261203",
+      "title": "NVDA | Podle shrnutí výpovědi právního ředitele Tima Tetera, které zveřejnil zahraniční výbor Sněmovny reprezentantů USA, NVIDIA předala americkým úřadům připomínky Alibaba a ByteDance k navrhovaným podmínkám pro prodej čipů H200 do Číny; možná se zapojily i Tencent a Baidu. Není jasné, zda ministerstvo obchodu změny přijalo. Rizikem pro NVIDIA je další zpřísnění dohledu nad exportem a podmínkami prodeje.",
+      "publishedAtUtc": "2026-12-03T09:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 10:40",
+      "time": "03. 12. 2026, 10:40",
+      "importanceScore": 85,
+      "category": "regulation",
+      "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
     {
       "title": "NVDA | Podle předsedy sněmovního výboru Johna Moolenaara právní ředitel Tim Teter uvedl, že NVIDIA se zavázala nepřesunout klíčovou technologii do USA, aby získala souhlas Číny s akvizicí Mellanox za 7 mld. USD v roce 2020. Rozsah a současná platnost závazku nejsou upřesněny. Čínské antimonopolní šetření dosud nemá konečný závěr.",
       "publishedAtUtc": "2026-12-03T06:08:00Z",
@@ -192,6 +212,26 @@
       "kind": "continuing"
     },
     {
+      "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
+      "time": "02. 12. 2026, 13:23",
+      "publishedAtPrague": "02. 12. 2026, 13:23",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
+      "eventKey": "fed-reuters-economist-poll-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T12:23:00.000Z"
+    },
+    {
       "title": "Makro | Asijské akcie mimo Japonsko podle Reuters přidaly v ranní seanci 3. 12. 1,1 %, v čele s Koreou a Tchaj-wanem. Podle CME FedWatch citovaného Reuters trh očekával zvýšení sazeb Fedu 9. 12. o 25 bb s pravděpodobností 91,3 %, zbývající pravděpodobnost připadala na 50 bb. Vyšší diskontní sazby a nejistota kolem exportu čipů zůstávají rizikem pro Nasdaq-100.",
       "eventKey": "us-asia-session-chip-pressure-fed-pricing-20261203",
       "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
@@ -214,26 +254,6 @@
       "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "continuing"
-    },
-    {
-      "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
-      "time": "02. 12. 2026, 13:23",
-      "publishedAtPrague": "02. 12. 2026, 13:23",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
-      "eventKey": "fed-reuters-economist-poll-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 86,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T12:23:00.000Z"
     },
     {
       "title": "SPCX | OpenAI a SpaceX uzavřely dohodu o zachování modelů OpenAI v nástroji Grok Build (dříve Cursor) a rozšíření přístupu k modelům Astra. Dohoda ruší dřívější plán ukončení poskytování modelů a zavádí přísnější podmínky jejich využití; finanční parametry nebyly zveřejněny.",
@@ -316,6 +336,26 @@
       "publishedAtUtc": "2026-12-02T13:39:00.000Z"
     },
     {
+      "title": "NVDA | Po neveřejném výslechu právního ředitele Tima Tetera 2. 12. zákonodárci uvedli, že některé jeho odpovědi byly v rozporu s výpovědí CEO. Otázky dodržování exportních omezení AI čipů do Číny podle výborů zůstávají otevřené. Nvidia uvedla, že Teter popsal kontrolní program a nová bezpečnostní opatření; ministr spravedlnosti uvedl, že firma spolupracuje a není cílem vyšetřování.",
+      "time": "02. 12. 2026, 12:03",
+      "publishedAtPrague": "02. 12. 2026, 12:03",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
+      "eventKey": "nvda-teter-congress-export-controls-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:03:00.000Z"
+    },
+    {
       "title": "ADP listopad | +76 tis. vs. kons. Reuters +80 tis.; říjen revidován z +86 na +67 tis. Základní mzdy +3,3 % y/y, hrubé mzdy +4,8 % y/y.",
       "publishedAtPrague": "02. 12. 2026, 14:15",
       "source": "ADP",
@@ -338,26 +378,6 @@
       "kind": "continuing",
       "ndxRelevant": true,
       "publishedAtUtc": "2026-12-02T13:15:00.000Z"
-    },
-    {
-      "title": "NVDA | Po neveřejném výslechu právního ředitele Tima Tetera 2. 12. zákonodárci uvedli, že některé jeho odpovědi byly v rozporu s výpovědí CEO. Otázky dodržování exportních omezení AI čipů do Číny podle výborů zůstávají otevřené. Nvidia uvedla, že Teter popsal kontrolní program a nová bezpečnostní opatření; ministr spravedlnosti uvedl, že firma spolupracuje a není cílem vyšetřování.",
-      "time": "02. 12. 2026, 12:03",
-      "publishedAtPrague": "02. 12. 2026, 12:03",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
-      "eventKey": "nvda-teter-congress-export-controls-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T11:03:00.000Z"
     },
     {
       "title": "NVDA | Senátní bankovní výbor potvrdil výslech ministra obchodu Lutnicka k exportním kontrolám AI čipů na 17. 12.",
@@ -418,26 +438,6 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T12:34:00.000Z"
-    },
-    {
-      "title": "GOOGL | Šéf AI infrastruktury Googlu Amin Vahdat na Reuters NEXT neupřesnil, kdo má nést náklady škod způsobených zneužitím AI. Uvedl, že AI může urychlit hledání a opravy softwarových zranitelností. Reuters uvádí podzimní útok s využitím AI na více než 100 firemních webů.",
-      "eventKey": "ai-cyber-liability-google-reuters-next-20261203",
-      "url": "https://www.reuters.com/legal/government/ai-cyberattacks-stir-business-leaders-who-should-shoulder-costs-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T00:29:00Z",
-      "publishedAtPrague": "03. 12. 2026, 01:29",
-      "time": "03. 12. 2026, 01:29",
-      "importanceScore": 52,
-      "category": "cybersecurity",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/ai-cyberattacks-stir-business-leaders-who-should-shoulder-costs-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
     }
   ],
   "leaders": [
@@ -475,6 +475,24 @@
     "timePrague": "03. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "03. 12. 2026 10:58 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Podle výboru Sněmovny USA NVIDIA předala připomínky čínských firem k podmínkám prodeje H200. US10Y 5,06 % (1. 12.).",
+      "sourceLinks": [
+        {
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Reuters NVIDIA",
+          "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/"
+        },
+        {
+          "label": "FRED US10Y",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        }
+      ]
+    },
     {
       "time": "03. 12. 2026 10:00 CET",
       "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Evropské technologie v ranní seanci +0,9 %, před slyšením NVDA. Rapidus odkládá část produkce pokročilých čipů. US10Y 5,06 % (1. 12.).",
@@ -724,24 +742,6 @@
         {
           "label": "MarketWatch",
           "url": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_latestnews"
-        }
-      ]
-    },
-    {
-      "time": "02. 12. 2026 20:57 CET",
-      "summary": "NDX 27 455,03 b. (−0,25 %; 20:17 CET). SOX −2,5 % (17:47 CET); bez další zásadní potvrzené novinky. VXN 27,26 (1. 12.).",
-      "sourceLinks": [
-        {
-          "label": "NDX",
-          "url": "https://www.investing.com/indices/nq-100"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
-        },
-        {
-          "label": "FRED VXN",
-          "url": "https://fred.stlouisfed.org/series/VXNCLS"
         }
       ]
     }
@@ -2602,7 +2602,7 @@
       "url": "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/"
     },
     {
-      "name": "Senate Banking Committee",
+      "name": "Senát USA – slyšení",
       "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
     },
     {
@@ -3028,7 +3028,11 @@
     {
       "name": "Reuters evropská seance",
       "url": "https://www.reuters.com/markets/europe/european-shares-gain-industrials-tech-boost-ahead-huang-testimony-economic-data-2026-12-03/"
+    },
+    {
+      "name": "Reuters – NVIDIA H200",
+      "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/"
     }
   ],
-  "reportAtUtc": "2026-12-03T09:00:48Z"
+  "reportAtUtc": "2026-12-03T09:58:43Z"
 }
