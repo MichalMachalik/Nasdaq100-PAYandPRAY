@@ -1,23 +1,23 @@
 {
-  "updatedAtPrague": "03. 12. 2026 21:58 CET",
-  "marketStatus": "Cash NDX: otevřeno; 03. 12. 2026 21:44:21 CET (intradenní cash); závěr 3. 12. zatím nepotvrzen.",
+  "updatedAtPrague": "03. 12. 2026 22:59 CET",
+  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 potvrzen Nasdaq a Google Finance (zdrojový čas 22:46:39 CET).",
   "ndx": {
-    "value": 27582.28,
-    "changePercent": 0.78,
+    "value": 27610.99,
+    "changePercent": 0.89,
     "ath": 31361.37,
-    "asOf": "03. 12. 2026 21:44:21 CET (intradenní cash)",
-    "quotedAtUtc": "2026-12-03T20:44:21Z",
-    "source": "Google Finance",
+    "asOf": "03. 12. 2026 22:46:39 CET (potvrzený denní závěr; čas zveřejněné kotace)",
+    "quotedAtUtc": "2026-12-03T21:46:39Z",
+    "source": "Google Finance / Nasdaq",
     "sourceUrl": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ",
-    "isDailyClose": false,
-    "state": "open"
+    "isDailyClose": true,
+    "state": "closed"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.); VXN 26,46 (2. 12., potvrzeno Cboe/FRED). NDX při posledním závěru 5,08 % pod MA50."
+    "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.; nový závěr ještě nepromítnut); VXN 26,46 (2. 12., Cboe/FRED). NDX při závěru 2. 12. 5,08 % pod MA50."
   },
-  "driver": "Polovodiče podporují NDX; Micron +5,80 % (21:29:00 CET), NVIDIA −1,23 % (21:33:53 CET). NDX proti předchozí hodině mírně výše. Před NFP a rozhodnutím Fedu přetrvává měnová nejistota.",
+  "driver": "NDX uzavřel +0,89 %; polovodiče podpořily index (SOX +3,90 %), Micron +5,78 % a NVIDIA −0,76 % při závěru. Před listopadovým NFP přetrvává měnová nejistota.",
   "news": [
     {
       "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
@@ -45,7 +45,7 @@
     },
     {
       "eventKey": "tsla-spcx-merger-annual-meeting-20261203",
-      "title": "TSLA | Akcionáři Tesly se dnes sejdou v 22:00 CET; podle Reuters se zvláštní výbory Tesly a SpaceX zabývají možnou fúzí formou výměny akcií. Spojená společnost by podle Reuters měla hodnotu přibližně 3,5 bil. USD. Fúze není na programu hlasování, dohoda zatím nebyla oznámena; nejistota směnného poměru a schválení akcionáři ovlivňuje valuaci obou firem.",
+      "title": "TSLA | Na valné hromadě předsedkyně Robyn Denholm uvedla, že zvláštní výbor Tesly stále nedospěl k dohodě se SpaceX o možné fúzi formou výměny akcií. Výbory a poradci řeší složité otázky; dohodu nelze zaručit. Podle Reuters by kombinovaná společnost měla hodnotu přibližně 3,5 bil. USD. Fúze nebyla na programu hlasování; případná transakce vyžaduje souhlas většiny všech akcií Tesly. Nejistota směnného poměru ovlivňuje valuaci obou firem.",
       "publishedAtUtc": "2026-12-03T16:00:00Z",
       "publishedAtPrague": "03. 12. 2026, 17:00",
       "time": "03. 12. 2026, 17:00",
@@ -320,30 +320,6 @@
       "kind": "continuing"
     },
     {
-      "title": "MSFT, SNOW | Snowflake rozšířil pětiletý závazek vůči Azure z původní 1 mld. USD na několik mld. USD; integrace Cortex AI s Foundry a Copilot. Q3 tržby 1,74 mld. USD vs. kons. 1,65 (beat 5,5 %), +43 % y/y; upr. EPS 0,57 USD vs. 0,60 (miss 5,0 %). FY27 produktové tržby výhled 6,23 vs. dříve 6,07 mld. USD; Q4 1,719–1,724 vs. kons. 1,65 mld. USD (střed beat 4,3 %).",
-      "time": "02. 12. 2026, 22:21",
-      "publishedAtPrague": "02. 12. 2026, 22:21",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
-      "eventKey": "snowflake-microsoft-azure-expansion-20261202",
-      "importanceScore": 78,
-      "category": "earnings",
-      "ndxRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/business/earnings/snowflake-raises-full-year-view-as-ai-demand-boosts-revenue-0c6474bc"
-        }
-      ],
-      "kind": "continuing",
-      "publishedAtUtc": "2026-12-02T21:21:00.000Z"
-    },
-    {
       "title": "TSLA | Podle The Information Tesla ukončila vývoj čipu AI4.5 kvůli nedostatečné propustnosti paměti. Zvažuje adaptaci AI5/AI6 pro vozidla nebo jejich úspornější verze; Tesla zprávu Reuters bezprostředně nekomentovala.",
       "eventKey": "tsla-ai45-chip-development-reported-cancellation-20261203",
       "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
@@ -459,18 +435,18 @@
   "leaders": [
     {
       "ticker": "MU",
-      "changePercent": 5.8,
-      "impact": "Intradenní akcie 3. 12. 21:29:00 CET.",
+      "changePercent": 5.78,
+      "impact": "Závěr akcie 3. 12. 22:00:01 CET.",
       "sourceUrl": "https://www.google.com/finance/quote/MU:NASDAQ"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -1.23,
-      "impact": "Intradenní akcie 3. 12. 21:33:53 CET.",
+      "changePercent": -0.76,
+      "impact": "Závěr akcie 3. 12. 22:00:00 CET.",
       "sourceUrl": "https://www.google.com/finance/quote/NVDA:NASDAQ"
     }
   ],
-  "macro": "US10Y | 1. 12.: 5,06 % | 30. 11.: 4,93 % | +13 bb",
+  "macro": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb",
   "regulation": null,
   "technical": {
     "support": null,
@@ -498,20 +474,20 @@
   },
   "archive": [
     {
-      "time": "03. 12. 2026 21:58 CET",
-      "summary": "NDX 27 582,28 b. (+0,78 %, 21:44:21 CET); Micron +5,80 % (21:29 CET). Cognition získala přes 3 mld. USD při ocenění 78 mld. USD.",
+      "time": "03. 12. 2026 22:59 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12.); předsedkyně Tesly na valné hromadě potvrdila, že s výborem SpaceX zatím nebylo dosaženo dohody. US10Y 5,07 % (2. 12., +1 bb).",
       "sourceLinks": [
         {
-          "label": "Google Finance NDX",
-          "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
-        },
-        {
-          "label": "Google Finance MU",
-          "url": "https://www.google.com/finance/quote/MU:NASDAQ"
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"
+          "url": "https://www.reuters.com/legal/transactional/tesla-shareholders-set-meet-spacex-merger-talks-loom-2026-12-03/"
+        },
+        {
+          "label": "FRED US10Y",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
         }
       ]
     }
@@ -1156,7 +1132,7 @@
       "url": "https://www.census.gov/retail/release_schedule.html"
     },
     {
-      "name": "Nasdaq oficiální cash NDX závěr 17.11.",
+      "name": "Nasdaq NDX",
       "url": "https://indexes.nasdaq.com/index/Overview/NDX"
     },
     {
@@ -2276,7 +2252,7 @@
       "url": "https://www.reuters.com/business/wall-st-week-ahead-sliding-stock-market-confronts-jobs-data-rate-view-next-tests-2026-11-27/"
     },
     {
-      "name": "BLS – prosincový kalendář",
+      "name": "BLS",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
     },
     {
@@ -2880,5 +2856,5 @@
       "url": "https://www.reuters.com/world/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh-2026-12-03/"
     }
   ],
-  "reportAtUtc": "2026-12-03T20:58:38.861Z"
+  "reportAtUtc": "2026-12-03T21:59:40Z"
 }
