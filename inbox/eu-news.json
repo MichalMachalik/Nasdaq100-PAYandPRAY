@@ -43,19 +43,19 @@
       "euRelevant": true
     },
     {
-      "title": "EU | Německá baseload elektřina s dodáním 3. 12. zdražila o 135 % proti 2. 12. na 558,05 EUR/MWh, nejvýše od září 2022. Ceny výrazně stouply také v Dánsku, Maďarsku a Itálii kvůli očekávanému vysokému odběru a nízké výrobě z větru.",
-      "eventKey": "eu-power-prices-cold-low-wind-20261203",
-      "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828",
-      "publishedAtUtc": "2026-12-03T05:00:24Z",
-      "publishedAtPrague": "03. 12. 2026, 06:00",
-      "time": "03. 12. 2026, 06:00",
-      "importanceScore": 82,
-      "category": "energy",
-      "source": "Financial Times",
+      "eventKey": "spain-portugal-quantum-payment-security-20261203",
+      "title": "ES/PT | Banco de España koordinuje s portugalskou centrální bankou přechod finančního sektoru na postkvantové šifrování. Ve zprávě o finanční stabilitě varuje před narušením platební infrastruktury a šířením systémového rizika; mezi další hrozby řadí vysoké valuace AI firem, výnosy státních dluhopisů a fiskální rizika. Relevantní pro náklady bank na zabezpečení a stabilitu evropských finančních trhů.",
+      "publishedAtUtc": "2026-12-03T12:03:00Z",
+      "publishedAtPrague": "03. 12. 2026, 13:03",
+      "time": "03. 12. 2026, 13:03",
+      "importanceScore": 75,
+      "category": "regulation",
+      "url": "https://www.reuters.com/business/finance/spain-portugal-eye-quantum-proof-encryption-protect-payments-2026-12-03/",
+      "source": "Reuters",
       "sourceLinks": [
         {
-          "label": "Financial Times",
-          "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/spain-portugal-eye-quantum-proof-encryption-protect-payments-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -75,44 +75,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/italy-service-sector-contracts-first-time-six-months-pmi-shows-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "safran-theon-majority-acquisition-agreement-20261203",
-      "title": "SAF / THEON | Safran se dohodl na koupi 70,1 % akcií řecké Theon International za základní cenu 47 EUR za akcii; ocenění vlastního kapitálu 3,65 mld. EUR, EV 3,92 mld. EUR a prémie 62 % k tříměsíčnímu VWAP. Transakci financuje vlastní hotovostí, dokončení nákupu podílu očekává ve druhé polovině 2027 a následně plánuje získat plnou kontrolu. Očekává roční přínos k provoznímu zisku 100 mil. EUR pět let po dokončení; akvizice rozšiřuje obrannou optoelektroniku a systémy využívající AI.",
-      "publishedAtUtc": "2026-12-03T07:02:00Z",
-      "publishedAtPrague": "03. 12. 2026, 08:02",
-      "time": "03. 12. 2026, 08:02",
-      "importanceScore": 79,
-      "category": "corporate",
-      "url": "https://www.reuters.com/legal/transactional/safran-buy-70-stake-theon-valuing-night-vision-firm-392-billion-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/safran-buy-70-stake-theon-valuing-night-vision-firm-392-billion-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "spain-portugal-quantum-payment-security-20261203",
-      "title": "ES/PT | Banco de España koordinuje s portugalskou centrální bankou přechod finančního sektoru na postkvantové šifrování. Ve zprávě o finanční stabilitě varuje před narušením platební infrastruktury a šířením systémového rizika; mezi další hrozby řadí vysoké valuace AI firem, výnosy státních dluhopisů a fiskální rizika. Relevantní pro náklady bank na zabezpečení a stabilitu evropských finančních trhů.",
-      "publishedAtUtc": "2026-12-03T12:03:00Z",
-      "publishedAtPrague": "03. 12. 2026, 13:03",
-      "time": "03. 12. 2026, 13:03",
-      "importanceScore": 75,
-      "category": "regulation",
-      "url": "https://www.reuters.com/business/finance/spain-portugal-eye-quantum-proof-encryption-protect-payments-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/spain-portugal-eye-quantum-proof-encryption-protect-payments-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -157,6 +119,44 @@
       "euRelevant": true
     },
     {
+      "eventKey": "safran-theon-majority-acquisition-agreement-20261203",
+      "title": "SAF / THEON | Safran se dohodl na koupi 70,1 % akcií řecké Theon International za základní cenu 47 EUR za akcii; ocenění vlastního kapitálu 3,65 mld. EUR, EV 3,92 mld. EUR a prémie 62 % k tříměsíčnímu VWAP. Transakci financuje vlastní hotovostí, dokončení nákupu podílu očekává ve druhé polovině 2027 a následně plánuje získat plnou kontrolu. Očekává roční přínos k provoznímu zisku 100 mil. EUR pět let po dokončení; akvizice rozšiřuje obrannou optoelektroniku a systémy využívající AI.",
+      "publishedAtUtc": "2026-12-03T07:02:00Z",
+      "publishedAtPrague": "03. 12. 2026, 08:02",
+      "time": "03. 12. 2026, 08:02",
+      "importanceScore": 79,
+      "category": "corporate",
+      "url": "https://www.reuters.com/legal/transactional/safran-buy-70-stake-theon-valuing-night-vision-firm-392-billion-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/safran-buy-70-stake-theon-valuing-night-vision-firm-392-billion-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "title": "EU | Německá baseload elektřina s dodáním 3. 12. zdražila o 135 % proti 2. 12. na 558,05 EUR/MWh, nejvýše od září 2022. Ceny výrazně stouply také v Dánsku, Maďarsku a Itálii kvůli očekávanému vysokému odběru a nízké výrobě z větru.",
+      "eventKey": "eu-power-prices-cold-low-wind-20261203",
+      "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828",
+      "publishedAtUtc": "2026-12-03T05:00:24Z",
+      "publishedAtPrague": "03. 12. 2026, 06:00",
+      "time": "03. 12. 2026, 06:00",
+      "importanceScore": 82,
+      "category": "energy",
+      "source": "Financial Times",
+      "sourceLinks": [
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "vw-audi-us-factory-board-meetings-20261203",
       "title": "DE | Podle zdroje Reuters má dozorčí rada Audi 7. 12. projednat plán montážního závodu v Georgii za 4 mld. USD; jednání dozorčí rady VW 10. 12. může investici řešit podle výsledku prvního jednání. Cílem je omezit dopad amerických cel; odbory se obávají přesunu výroby při restrukturalizaci v Německu.",
       "publishedAtUtc": "2026-12-03T10:07:00Z",
@@ -195,42 +195,19 @@
       "euRelevant": true
     },
     {
-      "title": "ECB | Lane podporuje možnost zvýšení sazeb 17. 12.; růst dlouhých výnosů přičítá především vyšší termínové prémii, nikoli odkotvení inflačních očekávání. Vyšší prémie může omezit potřebu dalšího zpřísňování. Lane považuje zvýšení DFR z 2,50 % na 2,75 % za přiměřené a větší krok odmítá. HICP v listopadu 3,7 % y/y; vrchol inflačních tlaků očekává počátkem 2027, za rok inflaci přibližně uprostřed pásma 2–3 % a návrat k cíli v roce 2028. Vyšší termínovou prémii spojuje s emisemi vlád a AI firem, nižší poptávkou pojišťoven a penzijních fondů a ukončením nákupů ECB.",
-      "publishedAtPrague": "02. 12. 2026, 17:09",
-      "time": "02. 12. 2026, 17:09",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/ecb-chief-economist-tells-die-zeit-he-backs-december-rate-hike-2026-12-02/",
-      "eventKey": "ecb-lane-december-policy-term-premium-20261202",
-      "euRelevant": true,
-      "importanceScore": 86,
-      "category": "monetary_policy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/ecb-chief-economist-tells-die-zeit-he-backs-december-rate-hike-2026-12-02/"
-        },
-        {
-          "label": "Reuters – výnosy",
-          "url": "https://www.reuters.com/business/finance/ecbs-lane-sees-no-sign-unmoored-inflation-expectations-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T16:09:00.000Z"
-    },
-    {
-      "eventKey": "stm-picadvanced-acquisition-20261203",
-      "title": "STMicroelectronics | Dohodla koupi portugalské PICadvanced, která navrhuje, prototypuje a testuje fotonické a související elektronické čipy. Rozšíření kompetencí má podpořit rychlé optické spoje v AI datacentrech; ST vyrábí křemíkovou fotoniku na 300mm waferech ve Francii. Cena nezveřejněna, uzavření transakce očekává do konce 2026 při splnění běžných podmínek.",
-      "publishedAtUtc": "2026-12-03T07:19:00Z",
-      "publishedAtPrague": "03. 12. 2026, 08:19",
-      "time": "03. 12. 2026, 08:19",
-      "importanceScore": 72,
-      "category": "semiconductors",
-      "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/",
+      "eventKey": "google-heureka-antitrust-payment-20261203",
+      "title": "GOOGL / ČR | Heureka potvrdila přijetí platby od Googlu v celkové výši 423 mil. Kč včetně nákladů (10 mil. EUR plus úroky a náklady) po rozsudku v antimonopolním sporu za období 2013–2017. Plánuje další kroky na Slovensku, v Maďarsku, Rumunsku a ČR za jiné období; pro Alphabet jde o další právní riziko v EU.",
+      "publishedAtUtc": "2026-12-03T10:04:00Z",
+      "publishedAtPrague": "03. 12. 2026, 11:04",
+      "time": "03. 12. 2026, 11:04",
+      "importanceScore": 67,
+      "category": "regulation",
+      "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/"
+          "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -256,38 +233,19 @@
       "euRelevant": true
     },
     {
-      "title": "EU | ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP a Siemens podpořily v Paříži osm průmyslových AI projektů. Návrh evropské návrhářské firmy na čipy má spojit poptávku automobilek, letectví, obrany a robotiky; první návrhy čipů jsou cíleny na 2028. Deklarace zahrnuje rozsáhlou výpočetní infrastrukturu a odhaduje potenciální příspěvek k evropskému HDP až 150 mld. EUR ročně v letech 2030–2035; nejde o závaznou investici, objem financování nezveřejněn.",
-      "publishedAtPrague": "02. 12. 2026, 21:42",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/european-leaders-back-industrial-ai-projects-paris-tech-summit-2026-12-02/",
-      "eventKey": "eu-industrial-ai-paris-eight-projects-20261202",
-      "importanceScore": 79,
-      "category": "industry",
-      "time": "02. 12. 2026, 21:42",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/european-leaders-back-industrial-ai-projects-paris-tech-summit-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T20:42:00.000Z"
-    },
-    {
-      "eventKey": "google-heureka-antitrust-payment-20261203",
-      "title": "GOOGL / ČR | Heureka potvrdila přijetí platby od Googlu v celkové výši 423 mil. Kč včetně nákladů (10 mil. EUR plus úroky a náklady) po rozsudku v antimonopolním sporu za období 2013–2017. Plánuje další kroky na Slovensku, v Maďarsku, Rumunsku a ČR za jiné období; pro Alphabet jde o další právní riziko v EU.",
-      "publishedAtUtc": "2026-12-03T10:04:00Z",
-      "publishedAtPrague": "03. 12. 2026, 11:04",
-      "time": "03. 12. 2026, 11:04",
-      "importanceScore": 67,
-      "category": "regulation",
-      "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/",
+      "eventKey": "stm-picadvanced-acquisition-20261203",
+      "title": "STMicroelectronics | Dohodla koupi portugalské PICadvanced, která navrhuje, prototypuje a testuje fotonické a související elektronické čipy. Rozšíření kompetencí má podpořit rychlé optické spoje v AI datacentrech; ST vyrábí křemíkovou fotoniku na 300mm waferech ve Francii. Cena nezveřejněna, uzavření transakce očekává do konce 2026 při splnění běžných podmínek.",
+      "publishedAtUtc": "2026-12-03T07:19:00Z",
+      "publishedAtPrague": "03. 12. 2026, 08:19",
+      "time": "03. 12. 2026, 08:19",
+      "importanceScore": 72,
+      "category": "semiconductors",
+      "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/"
+          "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -313,25 +271,6 @@
       "euRelevant": true
     },
     {
-      "title": "Brent | Únorové futures 95,53 USD/barel (+0,21 %) v 03:05 CET. Třetí den růstu evropského ropného benchmarku; přeprava přes Hormuz v listopadu přesáhla 80 % předválečného objemu, útoky na lodní dopravu zůstaly blízko říjnového maxima. V 04:57 CET Brent 95,37 USD/barel; EIA oznámila vyšší než očekávaný přírůstek komerčních zásob ropy v USA. Strategické rezervy USA koncem listopadu klesly na 270,5 mil. barelů, minimum od srpna 1982.",
-      "eventKey": "brent-hormuz-supply-risk-20261203",
-      "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T02:13:32Z",
-      "publishedAtPrague": "03. 12. 2026, 03:13",
-      "time": "03. 12. 2026, 03:13",
-      "importanceScore": 72,
-      "category": "energy",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "eu-stoxx600-open-tech-industrials-20261203",
       "title": "EU akcie | STOXX 600 v 09:13 CET vzrostl o 0,3 % na 658,02 bodu; technologický sektor přidal 0,9 %, AT&S 4 % a Soitec 2,7 %. Trh čeká na veřejné slyšení NVIDIA v americkém Senátu a nové signály o sazbách. V 10:42 CET STOXX 600 přidával 0,2 % na 657,37 bodu. Průmyslové akcie rostly o 1,2 %, Daimler Truck o 4 % po zprávě o listopadovém růstu objednávek těžkých nákladních vozů v Severní Americe; Alstom o 2,6 % po získání britských zakázek za 1,7 mld. GBP. Zdravotnictví +0,6 % na rekord, Novo Nordisk +3,9 %; banky a finanční služby ztrácely přes 1 %.",
       "publishedAtUtc": "2026-12-03T08:28:00Z",
@@ -351,50 +290,65 @@
       "euRelevant": true
     },
     {
-      "title": "ASML | Nizozemský premiér v Paříži odmítl návrh amerického MATCH Act omezující export zařízení pro výrobu čipů do Číny; chce jej projednat na G20. Návrh může být součástí obranného zákona USA v prosinci.",
-      "publishedAtPrague": "02. 12. 2026, 14:31",
-      "time": "02. 12. 2026, 14:31",
-      "publicationTimeVerified": true,
-      "source": "Reuters (KFGO)",
-      "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/",
-      "eventKey": "asml-nl-match-act-jetten-20261202",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "trade",
+      "title": "Brent | Únorové futures 95,53 USD/barel (+0,21 %) v 03:05 CET. Třetí den růstu evropského ropného benchmarku; přeprava přes Hormuz v listopadu přesáhla 80 % předválečného objemu, útoky na lodní dopravu zůstaly blízko říjnového maxima. V 04:57 CET Brent 95,37 USD/barel; EIA oznámila vyšší než očekávaný přírůstek komerčních zásob ropy v USA. Strategické rezervy USA koncem listopadu klesly na 270,5 mil. barelů, minimum od srpna 1982.",
+      "eventKey": "brent-hormuz-supply-risk-20261203",
+      "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T02:13:32Z",
+      "publishedAtPrague": "03. 12. 2026, 03:13",
+      "time": "03. 12. 2026, 03:13",
+      "importanceScore": 72,
+      "category": "energy",
+      "source": "Reuters",
       "sourceLinks": [
-        {
-          "label": "Reuters (KFGO)",
-          "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
-        },
-        {
-          "label": "Reuters (WQXC)",
-          "url": "https://wqxc.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T13:31:00.000Z"
-    },
-    {
-      "title": "GLE | Société Générale oznámila mimořádný zpětný odkup vlastních akcií za 1,25 mld. EUR s jejich následným zrušením. Program získal potřebná povolení včetně ECB. Zahájení nejdříve 4. 12.; očekávaný dopad na CET1 v Q4 je snížení přibližně o 30 bb (CET1 13,4 % ke konci Q3).",
-      "publishedAtPrague": "02. 12. 2026, 18:09",
-      "time": "02. 12. 2026, 18:09",
-      "publicationTimeVerified": true,
-      "source": "Société Générale (GlobeNewswire)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/02/3414241/0/en/societe-generale-extraordinary-share-buy-back-of-eur-1-25-billion.html",
-      "eventKey": "societe-generale-extraordinary-buyback-20261202",
-      "euRelevant": true,
-      "importanceScore": 76,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Société Générale (GlobeNewswire)",
-          "url": "https://www.globenewswire.com/news-release/2026/12/02/3414241/0/en/societe-generale-extraordinary-share-buy-back-of-eur-1-25-billion.html"
-        },
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/societe-generale-announces-125-billion-share-buyback-2026-12-02/"
+          "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T17:09:00.000Z"
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "title": "EU | ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP a Siemens podpořily v Paříži osm průmyslových AI projektů. Návrh evropské návrhářské firmy na čipy má spojit poptávku automobilek, letectví, obrany a robotiky; první návrhy čipů jsou cíleny na 2028. Deklarace zahrnuje rozsáhlou výpočetní infrastrukturu a odhaduje potenciální příspěvek k evropskému HDP až 150 mld. EUR ročně v letech 2030–2035; nejde o závaznou investici, objem financování nezveřejněn.",
+      "publishedAtPrague": "02. 12. 2026, 21:42",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/european-leaders-back-industrial-ai-projects-paris-tech-summit-2026-12-02/",
+      "eventKey": "eu-industrial-ai-paris-eight-projects-20261202",
+      "importanceScore": 79,
+      "category": "industry",
+      "time": "02. 12. 2026, 21:42",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/european-leaders-back-industrial-ai-projects-paris-tech-summit-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T20:42:00.000Z"
+    },
+    {
+      "title": "ECB | Lane podporuje možnost zvýšení sazeb 17. 12.; růst dlouhých výnosů přičítá především vyšší termínové prémii, nikoli odkotvení inflačních očekávání. Vyšší prémie může omezit potřebu dalšího zpřísňování. Lane považuje zvýšení DFR z 2,50 % na 2,75 % za přiměřené a větší krok odmítá. HICP v listopadu 3,7 % y/y; vrchol inflačních tlaků očekává počátkem 2027, za rok inflaci přibližně uprostřed pásma 2–3 % a návrat k cíli v roce 2028. Vyšší termínovou prémii spojuje s emisemi vlád a AI firem, nižší poptávkou pojišťoven a penzijních fondů a ukončením nákupů ECB.",
+      "publishedAtPrague": "02. 12. 2026, 17:09",
+      "time": "02. 12. 2026, 17:09",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/ecb-chief-economist-tells-die-zeit-he-backs-december-rate-hike-2026-12-02/",
+      "eventKey": "ecb-lane-december-policy-term-premium-20261202",
+      "euRelevant": true,
+      "importanceScore": 86,
+      "category": "monetary_policy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/ecb-chief-economist-tells-die-zeit-he-backs-december-rate-hike-2026-12-02/"
+        },
+        {
+          "label": "Reuters – výnosy",
+          "url": "https://www.reuters.com/business/finance/ecbs-lane-sees-no-sign-unmoored-inflation-expectations-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T16:09:00.000Z"
     },
     {
       "title": "BYD | Automobilka oznámila zvýšení investic v Maďarsku a prohloubení spolupráce s místními dodavateli. S premiérem projednala rozšíření závodu na autobusy v Komáromu; objem investice nezveřejnila. Jednání předsedy BYD Wang Chuanfu s premiérem Péterem Magyarem proběhlo 2. 12. v Budapešti; harmonogram investice ani parametry rozšíření závodu nebyly zveřejněny.",
@@ -435,6 +389,48 @@
       ]
     },
     {
+      "title": "GLE | Société Générale oznámila mimořádný zpětný odkup vlastních akcií za 1,25 mld. EUR s jejich následným zrušením. Program získal potřebná povolení včetně ECB. Zahájení nejdříve 4. 12.; očekávaný dopad na CET1 v Q4 je snížení přibližně o 30 bb (CET1 13,4 % ke konci Q3).",
+      "publishedAtPrague": "02. 12. 2026, 18:09",
+      "time": "02. 12. 2026, 18:09",
+      "publicationTimeVerified": true,
+      "source": "Société Générale (GlobeNewswire)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3414241/0/en/societe-generale-extraordinary-share-buy-back-of-eur-1-25-billion.html",
+      "eventKey": "societe-generale-extraordinary-buyback-20261202",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Société Générale (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/02/3414241/0/en/societe-generale-extraordinary-share-buy-back-of-eur-1-25-billion.html"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/societe-generale-announces-125-billion-share-buyback-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T17:09:00.000Z"
+    },
+    {
+      "title": "EUR/USD | Euro v asijské seanci oslabilo na 1,0832, nejnižší úroveň od dubna 2025. DXY dosáhl 104,9; trhy podle Reuters očekávají tři zvýšení sazeb Fedu do poloviny roku 2027. Podle následně aktualizované zprávy Reuters EUR/USD dosáhl 1,0825 a DXY 104,97; trh plně započítává zvýšení sazeb Fedu o 25 bb příští týden a přibližně 9% pravděpodobnost zvýšení o 50 bb.",
+      "eventKey": "eur-usd-21-month-low-20261203",
+      "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T00:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 01:40",
+      "time": "03. 12. 2026, 01:40",
+      "importanceScore": 64,
+      "category": "fx",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "eu-moulin-joint-treasury-proposal-20261202",
       "time": "02. 12. 2026, 18:16",
       "publishedAtPrague": "02. 12. 2026, 18:16",
@@ -454,23 +450,27 @@
       "publishedAtUtc": "2026-12-02T17:16:00.000Z"
     },
     {
-      "title": "AIR | Podle předběžných dat Cirium dodáno v listopadu cca 83 letadel vs. odhad Jefferies 86. K ročnímu cíli 870 zbývá podle analytiků 166 dodávek v prosinci; historický měsíční rekord 138. Akcie +4,9 % (14:14 CET).",
-      "publishedAtPrague": "02. 12. 2026, 14:43",
-      "time": "02. 12. 2026, 14:43",
+      "title": "ASML | Nizozemský premiér v Paříži odmítl návrh amerického MATCH Act omezující export zařízení pro výrobu čipů do Číny; chce jej projednat na G20. Návrh může být součástí obranného zákona USA v prosinci.",
+      "publishedAtPrague": "02. 12. 2026, 14:31",
+      "time": "02. 12. 2026, 14:31",
       "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/",
-      "eventKey": "airbus-november-deliveries-cirium-20261202",
+      "source": "Reuters (KFGO)",
+      "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/",
+      "eventKey": "asml-nl-match-act-jetten-20261202",
       "euRelevant": true,
-      "importanceScore": 76,
-      "category": "corporate",
+      "importanceScore": 79,
+      "category": "trade",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/"
+          "label": "Reuters (KFGO)",
+          "url": "https://kfgo.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
+        },
+        {
+          "label": "Reuters (WQXC)",
+          "url": "https://wqxc.com/2026/12/02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T13:43:00.000Z"
+      "publishedAtUtc": "2026-12-02T13:31:00.000Z"
     },
     {
       "title": "ECB | Vujčić odmítá automatické uvolnění kapitálových rezerv bank při recesi, pokud nejsou banky kapitálově omezené a systémová rizika zůstávají zvýšená. Rozhodnutí zůstává na národních úřadech. Mezi rostoucí rizika řadí vysoké valuace, růst veřejného dluhu a geopolitické napětí; podporuje včasnou a postupnou tvorbu kapitálových rezerv v růstové fázi cyklu.",
@@ -492,19 +492,38 @@
       "publishedAtUtc": "2026-12-02T17:31:00.000Z"
     },
     {
-      "title": "EUR/USD | Euro v asijské seanci oslabilo na 1,0832, nejnižší úroveň od dubna 2025. DXY dosáhl 104,9; trhy podle Reuters očekávají tři zvýšení sazeb Fedu do poloviny roku 2027. Podle následně aktualizované zprávy Reuters EUR/USD dosáhl 1,0825 a DXY 104,97; trh plně započítává zvýšení sazeb Fedu o 25 bb příští týden a přibližně 9% pravděpodobnost zvýšení o 50 bb.",
-      "eventKey": "eur-usd-21-month-low-20261203",
-      "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T00:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 01:40",
-      "time": "03. 12. 2026, 01:40",
-      "importanceScore": 64,
-      "category": "fx",
+      "title": "AIR | Podle předběžných dat Cirium dodáno v listopadu cca 83 letadel vs. odhad Jefferies 86. K ročnímu cíli 870 zbývá podle analytiků 166 dodávek v prosinci; historický měsíční rekord 138. Akcie +4,9 % (14:14 CET).",
+      "publishedAtPrague": "02. 12. 2026, 14:43",
+      "time": "02. 12. 2026, 14:43",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/",
+      "eventKey": "airbus-november-deliveries-cirium-20261202",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T13:43:00.000Z"
+    },
+    {
+      "title": "EU | V ranním přehledu Reuters 3. 12. panevropské akciové futures +0,1 %, DAX futures beze změny. Dnes budou zveřejněny finální listopadové PMI služeb eurozóny a říjnové PPI eurozóny. Podle citovaného CME FedWatch připisovaly futures 91,3 % zvýšení sazeb Fedu o 25 bb příští týden a zbývající pravděpodobnost zvýšení o 50 bb; dolarový index dosáhl 105,02 (+0,2 %), což je relevantní pro evropské exportéry a kurz eura.",
+      "eventKey": "eu-market-futures-morning-20261203",
+      "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T05:33:20Z",
+      "publishedAtPrague": "03. 12. 2026, 06:33",
+      "time": "03. 12. 2026, 06:33",
+      "importanceScore": 52,
+      "category": "markets",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/"
+          "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -534,25 +553,6 @@
       "publishedAtUtc": "2026-12-02T16:02:00.000Z"
     },
     {
-      "eventKey": "eu-dora-ai-supervision-outlook-20261202",
-      "time": "02. 12. 2026, 18:11",
-      "publishedAtPrague": "02. 12. 2026, 18:11",
-      "title": "EU | Orgány dohledu očekávají budoucí zařazení samostatných poskytovatelů AI pod dohled DORA. Dosud je označeno 19 kritických poskytovatelů včetně AWS, Google Cloud a Microsoft; termín nové klasifikace nestanoven. Samostatné AI firmy zatím mezi určenými poskytovateli nejsou. ESRB označuje systémové kybernetické riziko za hlavní systémovou hrozbu pro finanční sektor; orgány dohledu zdůrazňují riziko souběžného výpadku více finančních institucí při koncentraci technologických dodavatelů.",
-      "url": "https://www.reuters.com/legal/litigation/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-2026-12-02/",
-      "importanceScore": 65,
-      "category": "regulation",
-      "source": "Reuters",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T17:11:00.000Z"
-    },
-    {
       "title": "EDPR, ENGIE | Ocean Winds žádá Portugalsko o zahájení aukcí plovoucích větrných elektráren. Návrh první aukce 175 MW; portugalský cíl 2 GW do 2030. Datacentrum Start Campus má plánovaný příkon 1,2 GW.",
       "publishedAtPrague": "02. 12. 2026, 20:20",
       "time": "02. 12. 2026, 20:20",
@@ -572,23 +572,42 @@
       "publishedAtUtc": "2026-12-02T19:20:00.000Z"
     },
     {
-      "title": "EU | V ranním přehledu Reuters 3. 12. panevropské akciové futures +0,1 %, DAX futures beze změny. Dnes budou zveřejněny finální listopadové PMI služeb eurozóny a říjnové PPI eurozóny. Podle citovaného CME FedWatch připisovaly futures 91,3 % zvýšení sazeb Fedu o 25 bb příští týden a zbývající pravděpodobnost zvýšení o 50 bb; dolarový index dosáhl 105,02 (+0,2 %), což je relevantní pro evropské exportéry a kurz eura.",
-      "eventKey": "eu-market-futures-morning-20261203",
-      "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T05:33:20Z",
-      "publishedAtPrague": "03. 12. 2026, 06:33",
-      "time": "03. 12. 2026, 06:33",
-      "importanceScore": 52,
-      "category": "markets",
+      "eventKey": "eu-dora-ai-supervision-outlook-20261202",
+      "time": "02. 12. 2026, 18:11",
+      "publishedAtPrague": "02. 12. 2026, 18:11",
+      "title": "EU | Orgány dohledu očekávají budoucí zařazení samostatných poskytovatelů AI pod dohled DORA. Dosud je označeno 19 kritických poskytovatelů včetně AWS, Google Cloud a Microsoft; termín nové klasifikace nestanoven. Samostatné AI firmy zatím mezi určenými poskytovateli nejsou. ESRB označuje systémové kybernetické riziko za hlavní systémovou hrozbu pro finanční sektor; orgány dohledu zdůrazňují riziko souběžného výpadku více finančních institucí při koncentraci technologických dodavatelů.",
+      "url": "https://www.reuters.com/legal/litigation/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-2026-12-02/",
+      "importanceScore": 65,
+      "category": "regulation",
       "source": "Reuters",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/"
+          "url": "https://www.reuters.com/legal/litigation/ai-companies-will-likely-come-under-eu-financial-supervision-regulators-say-2026-12-02/"
         }
       ],
+      "publishedAtUtc": "2026-12-02T17:11:00.000Z"
+    },
+    {
+      "title": "DE | Ministr financí Klingbeil v návrzích Deutschland 2035 prosazuje investice do sítí, akumulace a OZE s cílem snížit ceny elektřiny a vznik státní bytové společnosti. Financování ani závazný harmonogram nezveřejněny.",
+      "publishedAtPrague": "02. 12. 2026, 17:11",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/germanys-klingbeil-urges-europe-chart-own-course-ai-2026-12-02/",
+      "eventKey": "de-klingbeil-deutschland2035-investment-proposals-20261202",
+      "importanceScore": 60,
+      "category": "fiscal",
+      "time": "02. 12. 2026, 17:11",
       "publicationTimeVerified": true,
-      "euRelevant": true
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/germanys-klingbeil-urges-europe-chart-own-course-ai-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T16:11:00.000Z"
     },
     {
       "title": "ENEL | Brazílie plánuje 8. 12. jednání o distribuční koncesi v Rio de Janeiru, která vyprší 9. 12. Obnovení smlouvy dosud nevyřešeno.",
@@ -610,26 +629,45 @@
       "publishedAtUtc": "2026-12-02T14:42:00.000Z"
     },
     {
-      "title": "DE | Ministr financí Klingbeil v návrzích Deutschland 2035 prosazuje investice do sítí, akumulace a OZE s cílem snížit ceny elektřiny a vznik státní bytové společnosti. Financování ani závazný harmonogram nezveřejněny.",
-      "publishedAtPrague": "02. 12. 2026, 17:11",
+      "eventKey": "ukraine-euro-reference-currency-transition-20261203",
+      "title": "EU / Ukrajina | Ukrajinská centrální banka zahájila přípravy na nahrazení dolaru eurem jako referenční měnou pro oficiální kurz hřivny. Změna nastane nejdříve ve druhé polovině roku 2027 po dokončení provozních a technických příprav; datum oznámí banka předem. Cílem je posílit hospodářské vazby s EU a přizpůsobit kurzovou politiku struktuře ukrajinské ekonomiky.",
+      "publishedAtUtc": "2026-12-03T13:10:00Z",
+      "publishedAtPrague": "03. 12. 2026, 14:10",
+      "importanceScore": 61,
+      "category": "macro",
+      "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/",
+      "time": "03. 12. 2026, 14:10",
       "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/germanys-klingbeil-urges-europe-chart-own-course-ai-2026-12-02/",
-      "eventKey": "de-klingbeil-deutschland2035-investment-proposals-20261202",
-      "importanceScore": 60,
-      "category": "fiscal",
-      "time": "02. 12. 2026, 17:11",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/germanys-klingbeil-urges-europe-chart-own-course-ai-2026-12-02/"
+          "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T16:11:00.000Z"
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "redeia-chair-transition-20261203",
+      "title": "RED / Španělsko | Předsedkyně společnosti Redeia Beatriz Corredor odejde, dosud však nepodala rezignaci a povede představenstvo v přechodném období očekávaném do začátku roku 2027. Společnost vlastní provozovatele přenosové soustavy Red Eléctrica; španělský stát drží přes SEPI přibližně 20 % akcií. Změna vedení přichází po kritice řízení soustavy v souvislosti s výpadkem elektřiny ve Španělsku a Portugalsku v dubnu 2025, jehož spouštěčem bylo podle vyšetřování přepětí. Jde o změnu správy strategické energetické infrastruktury.",
+      "publishedAtUtc": "2026-12-03T12:55:00Z",
+      "publishedAtPrague": "03. 12. 2026, 13:55",
+      "importanceScore": 54,
+      "category": "corporate",
+      "url": "https://www.reuters.com/markets/commodities/corredor-set-leave-spains-redeia-will-stay-during-transition-2026-12-03/",
+      "time": "03. 12. 2026, 13:55",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/commodities/corredor-set-leave-spains-redeia-will-stay-during-transition-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-03T11:16:57Z",
-  "lastAttemptAtUtc": "2026-12-03T12:59:11Z"
+  "lastAttemptAtUtc": "2026-12-03T13:18:37Z"
 }
