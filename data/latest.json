@@ -172,26 +172,6 @@
       "kind": "continuing"
     },
     {
-      "title": "USA | V asijské seanci futures S&P 500 klesly o 0,5 % pod tlakem polovodičů. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu 9. 12. o 25 bb 91,3 %, o 50 bb 8,7 %. US10Y 5,068 % (−0,6 bb).",
-      "eventKey": "us-asia-session-chip-pressure-fed-pricing-20261203",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T01:44:00Z",
-      "publishedAtPrague": "03. 12. 2026, 02:44",
-      "time": "03. 12. 2026, 02:44",
-      "importanceScore": 65,
-      "category": "market",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
       "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
       "time": "02. 12. 2026, 13:23",
       "publishedAtPrague": "02. 12. 2026, 13:23",
@@ -210,6 +190,26 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T12:23:00.000Z"
+    },
+    {
+      "title": "USA | V asijské seanci futures S&P 500 klesly o 0,5 % pod tlakem polovodičů. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu 9. 12. o 25 bb 91,3 %, o 50 bb 8,7 %. US10Y 5,068 % (−0,6 bb).",
+      "eventKey": "us-asia-session-chip-pressure-fed-pricing-20261203",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T01:44:00Z",
+      "publishedAtPrague": "03. 12. 2026, 02:44",
+      "time": "03. 12. 2026, 02:44",
+      "importanceScore": 65,
+      "category": "market",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "continuing"
     },
     {
       "title": "SPCX | OpenAI a SpaceX uzavřely dohodu o zachování modelů OpenAI v nástroji Grok Build (dříve Cursor) a rozšíření přístupu k modelům Astra. Dohoda ruší dřívější plán ukončení poskytování modelů a zavádí přísnější podmínky jejich využití; finanční parametry nebyly zveřejněny.",
@@ -292,26 +292,6 @@
       "publishedAtUtc": "2026-12-02T13:39:00.000Z"
     },
     {
-      "title": "NVDA | Po neveřejném výslechu právního ředitele Tima Tetera 2. 12. zákonodárci uvedli, že některé jeho odpovědi byly v rozporu s výpovědí CEO. Otázky dodržování exportních omezení AI čipů do Číny podle výborů zůstávají otevřené. Nvidia uvedla, že Teter popsal kontrolní program a nová bezpečnostní opatření; ministr spravedlnosti uvedl, že firma spolupracuje a není cílem vyšetřování.",
-      "time": "02. 12. 2026, 12:03",
-      "publishedAtPrague": "02. 12. 2026, 12:03",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
-      "eventKey": "nvda-teter-congress-export-controls-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T11:03:00.000Z"
-    },
-    {
       "title": "ADP listopad | +76 tis. vs. kons. Reuters +80 tis.; říjen revidován z +86 na +67 tis. Základní mzdy +3,3 % y/y, hrubé mzdy +4,8 % y/y.",
       "publishedAtPrague": "02. 12. 2026, 14:15",
       "source": "ADP",
@@ -334,6 +314,26 @@
       "kind": "continuing",
       "ndxRelevant": true,
       "publishedAtUtc": "2026-12-02T13:15:00.000Z"
+    },
+    {
+      "title": "NVDA | Po neveřejném výslechu právního ředitele Tima Tetera 2. 12. zákonodárci uvedli, že některé jeho odpovědi byly v rozporu s výpovědí CEO. Otázky dodržování exportních omezení AI čipů do Číny podle výborů zůstávají otevřené. Nvidia uvedla, že Teter popsal kontrolní program a nová bezpečnostní opatření; ministr spravedlnosti uvedl, že firma spolupracuje a není cílem vyšetřování.",
+      "time": "02. 12. 2026, 12:03",
+      "publishedAtPrague": "02. 12. 2026, 12:03",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
+      "eventKey": "nvda-teter-congress-export-controls-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:03:00.000Z"
     },
     {
       "title": "NVDA | Senátní bankovní výbor potvrdil výslech ministra obchodu Lutnicka k exportním kontrolám AI čipů na 17. 12.",
@@ -376,26 +376,6 @@
       "publishedAtUtc": "2026-12-02T13:31:00.000Z"
     },
     {
-      "title": "TSLA | Listopadové prodeje vozů vyrobených v Číně 85 729 (−1,1 % y/y, +26,4 % m/m), včetně exportu. Říjen +10,3 % y/y.",
-      "time": "02. 12. 2026, 13:34",
-      "publishedAtPrague": "02. 12. 2026, 13:34",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "company",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/",
-      "eventKey": "tsla-china-november-sales-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 69,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T12:34:00.000Z"
-    },
-    {
       "title": "NDX | Premarket podle Reuters: NVDA −2,4 %, AVGO −2,2 %, AMD −4,0 %, MRVL −8,4 %. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb v prosinci cca 10 % vs. cca 5 % předchozí seance.",
       "time": "02. 12. 2026, 11:54",
       "publishedAtPrague": "02. 12. 2026, 11:54",
@@ -414,6 +394,26 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T10:54:00.000Z"
+    },
+    {
+      "title": "TSLA | Listopadové prodeje vozů vyrobených v Číně 85 729 (−1,1 % y/y, +26,4 % m/m), včetně exportu. Říjen +10,3 % y/y.",
+      "time": "02. 12. 2026, 13:34",
+      "publishedAtPrague": "02. 12. 2026, 13:34",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "company",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/",
+      "eventKey": "tsla-china-november-sales-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 69,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T12:34:00.000Z"
     },
     {
       "title": "GOOGL | Šéf AI infrastruktury Googlu Amin Vahdat na Reuters NEXT neupřesnil, kdo má nést náklady škod způsobených zneužitím AI. Uvedl, že AI může urychlit hledání a opravy softwarových zranitelností. Reuters uvádí podzimní útok s využitím AI na více než 100 firemních webů.",
