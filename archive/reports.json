@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 01:04 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.). NVDA −3,00 %. US10Y 5,06 % (1. 12.), +13 bb. Bez dalších zásadních ověřených novinek.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+        },
+        {
+          "label": "FRED US10Y",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 00:32 CET",
       "summary": "NDX 27 367,56 b. (závěr 2. 12., Nasdaq). CRM Q4 výhled tržeb 12,14–12,29 mld. USD vs. kons. 12,34; po závěru −11 %. US10Y 5,06 % (1. 12., FRED).",
       "sourceLinks": [

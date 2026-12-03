@@ -70,6 +70,25 @@
       "publishedAtUtc": "2026-12-02T17:09:00.000Z"
     },
     {
+      "eventKey": "eu-moulin-joint-treasury-proposal-20261202",
+      "time": "02. 12. 2026, 18:16",
+      "publishedAtPrague": "02. 12. 2026, 18:16",
+      "title": "EU | Guvernér Banque de France Moulin navrhuje společnou evropskou státní pokladnu pro financování obrany, energetiky a technologií. Dosavadní společné emise cca 1 bil. EUR; návrh vyžaduje změnu smluv EU.",
+      "url": "https://www.reuters.com/business/finance/eu-needs-joint-treasury-issue-debt-frances-moulin-says-2026-12-02/",
+      "importanceScore": 74,
+      "category": "fiscal",
+      "source": "Reuters",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/eu-needs-joint-treasury-issue-debt-frances-moulin-says-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T17:16:00.000Z"
+    },
+    {
       "title": "ECB | Kocher připouští další zvýšení sazeb 17. 12. při nezměněném výhledu; HICP listopad 3,7 % vs. kons. 3,9 % a říjen 4,0 %. Očekává možnou revizi prognózy inflace 2027 vzhůru. Kocher jako rizika uvádí mzdy, nízké zásoby plynu, volatilní ropu a ceny potravin. Tržní očekávání mírně více než dvou dalších zvýšení nepovažuje za nepřiměřené; rozhodnou nová data, energetika a mzdová jednání.",
       "publishedAtPrague": "02. 12. 2026, 12:02",
       "time": "02. 12. 2026, 12:02",
@@ -108,44 +127,6 @@
       "publishedAtUtc": "2026-12-02T09:19:00.000Z"
     },
     {
-      "eventKey": "eu-moulin-joint-treasury-proposal-20261202",
-      "time": "02. 12. 2026, 18:16",
-      "publishedAtPrague": "02. 12. 2026, 18:16",
-      "title": "EU | Guvernér Banque de France Moulin navrhuje společnou evropskou státní pokladnu pro financování obrany, energetiky a technologií. Dosavadní společné emise cca 1 bil. EUR; návrh vyžaduje změnu smluv EU.",
-      "url": "https://www.reuters.com/business/finance/eu-needs-joint-treasury-issue-debt-frances-moulin-says-2026-12-02/",
-      "importanceScore": 74,
-      "category": "fiscal",
-      "source": "Reuters",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/eu-needs-joint-treasury-issue-debt-frances-moulin-says-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T17:16:00.000Z"
-    },
-    {
-      "title": "ECB | Vujčić odmítá automatické uvolnění kapitálových rezerv bank při recesi, pokud nejsou banky kapitálově omezené a systémová rizika zůstávají zvýšená. Rozhodnutí zůstává na národních úřadech. Mezi rostoucí rizika řadí vysoké valuace, růst veřejného dluhu a geopolitické napětí; podporuje včasnou a postupnou tvorbu kapitálových rezerv v růstové fázi cyklu.",
-      "publishedAtPrague": "02. 12. 2026, 18:31",
-      "time": "02. 12. 2026, 18:31",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/",
-      "eventKey": "ecb-vujcic-bank-capital-buffers-20261202",
-      "euRelevant": true,
-      "importanceScore": 72,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T17:31:00.000Z"
-    },
-    {
       "title": "ASML | Nizozemský premiér v Paříži odmítl návrh amerického MATCH Act omezující export zařízení pro výrobu čipů do Číny; chce jej projednat na G20. Návrh může být součástí obranného zákona USA v prosinci.",
       "publishedAtPrague": "02. 12. 2026, 14:31",
       "time": "02. 12. 2026, 14:31",
@@ -167,6 +148,25 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T13:31:00.000Z"
+    },
+    {
+      "title": "ECB | Vujčić odmítá automatické uvolnění kapitálových rezerv bank při recesi, pokud nejsou banky kapitálově omezené a systémová rizika zůstávají zvýšená. Rozhodnutí zůstává na národních úřadech. Mezi rostoucí rizika řadí vysoké valuace, růst veřejného dluhu a geopolitické napětí; podporuje včasnou a postupnou tvorbu kapitálových rezerv v růstové fázi cyklu.",
+      "publishedAtPrague": "02. 12. 2026, 18:31",
+      "time": "02. 12. 2026, 18:31",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/",
+      "eventKey": "ecb-vujcic-bank-capital-buffers-20261202",
+      "euRelevant": true,
+      "importanceScore": 72,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T17:31:00.000Z"
     },
     {
       "title": "AIR | Podle předběžných dat Cirium dodáno v listopadu cca 83 letadel vs. odhad Jefferies 86. K ročnímu cíli 870 zbývá podle analytiků 166 dodávek v prosinci; historický měsíční rekord 138. Akcie +4,9 % (14:14 CET).",
@@ -272,25 +272,6 @@
       "publishedAtUtc": "2026-12-02T09:16:00.000Z"
     },
     {
-      "title": "TTE | Akvizice německých solárních aktiv Enerparc: 2 GW v provozu, 5 GW ve vývoji, opce na další 3 GW. Součástí je agregace a obchodování s elektřinou; cena nezveřejněna.",
-      "publishedAtPrague": "02. 12. 2026, 09:39",
-      "time": "02. 12. 2026, 09:39",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/",
-      "eventKey": "totalenergies-enerparc-solar-assets-20261202",
-      "euRelevant": true,
-      "importanceScore": 78,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T08:39:00.000Z"
-    },
-    {
       "title": "EDPR, ENGIE | Ocean Winds žádá Portugalsko o zahájení aukcí plovoucích větrných elektráren. Návrh první aukce 175 MW; portugalský cíl 2 GW do 2030. Datacentrum Start Campus má plánovaný příkon 1,2 GW.",
       "publishedAtPrague": "02. 12. 2026, 20:20",
       "time": "02. 12. 2026, 20:20",
@@ -329,6 +310,25 @@
       "publishedAtUtc": "2026-12-02T17:11:00.000Z"
     },
     {
+      "title": "TTE | Akvizice německých solárních aktiv Enerparc: 2 GW v provozu, 5 GW ve vývoji, opce na další 3 GW. Součástí je agregace a obchodování s elektřinou; cena nezveřejněna.",
+      "publishedAtPrague": "02. 12. 2026, 09:39",
+      "time": "02. 12. 2026, 09:39",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/",
+      "eventKey": "totalenergies-enerparc-solar-assets-20261202",
+      "euRelevant": true,
+      "importanceScore": 78,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T08:39:00.000Z"
+    },
+    {
       "title": "AEQUITA | Dokončena akvizice evropské petrochemie SABIC; převzatý byznys má roční tržby přes 5 mld. EUR a cca 1 900 zaměstnanců. Sloučená Velogy: cca 8 mld. EUR tržeb, osm závodů v šesti evropských zemích. Převzaté závody jsou v Nizozemsku, Německu, Belgii a Británii. Velogy s více než 3 200 zaměstnanci se podle samostatné dohody stane výhradním evropským distributorem polymerů a chemikálií SABIC.",
       "publishedAtPrague": "02. 12. 2026, 08:01",
       "source": "AEQUITA / EQS / RNS",
@@ -348,25 +348,6 @@
       "publishedAtUtc": "2026-12-02T07:01:00.000Z"
     },
     {
-      "title": "ITX Q3 | Tržby 10,8 mld. EUR (+9,4 % y/y při konstantních kurzech). Hrubý zisk 6,7 mld. EUR (+9,6 % y/y), marže 62,2 %. Listopadové tržby +8 % y/y při konstantních kurzech.",
-      "publishedAtPrague": "02. 12. 2026, 07:33",
-      "url": "https://www.reuters.com/business/zara-owner-inditex-reports-strong-start-peak-season-trading-2026-12-02/",
-      "eventKey": "inditex-q3-2026-results-20261202",
-      "importanceScore": 79,
-      "category": "earnings",
-      "time": "02. 12. 2026, 07:33",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/zara-owner-inditex-reports-strong-start-peak-season-trading-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T06:33:00.000Z"
-    },
-    {
       "title": "DE | Ministerstva financí a hospodářství se podle Reuters dohodla na parametrech dočasného cenového stropu paliv od začátku 2027. Maximální marže E5 15,3; E10 12,2; diesel 16,1 eurocentu/l.",
       "publishedAtPrague": "02. 12. 2026, 10:55",
       "time": "02. 12. 2026, 10:55",
@@ -384,6 +365,25 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T09:55:00.000Z"
+    },
+    {
+      "title": "ITX Q3 | Tržby 10,8 mld. EUR (+9,4 % y/y při konstantních kurzech). Hrubý zisk 6,7 mld. EUR (+9,6 % y/y), marže 62,2 %. Listopadové tržby +8 % y/y při konstantních kurzech.",
+      "publishedAtPrague": "02. 12. 2026, 07:33",
+      "url": "https://www.reuters.com/business/zara-owner-inditex-reports-strong-start-peak-season-trading-2026-12-02/",
+      "eventKey": "inditex-q3-2026-results-20261202",
+      "importanceScore": 79,
+      "category": "earnings",
+      "time": "02. 12. 2026, 07:33",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/zara-owner-inditex-reports-strong-start-peak-season-trading-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T06:33:00.000Z"
     },
     {
       "title": "ARGX | Studie EMPASSION fáze 3 (154 pacientů) splnila primární cíl; empasiprubart proti IVIg zlepšil sílu úchopu o 18,82 kPa ve 24. týdnu (p<0,0001). Splněny i klíčové sekundární cíle.",
@@ -428,6 +428,25 @@
       "publishedAtUtc": "2026-12-02T00:20:00.000Z"
     },
     {
+      "title": "VOLCAR | Prodeje za září–listopad 150 919 vozů (−17 % y/y); BEV +28 %, PHEV −36 %. Slabá poptávka v Číně a USA, pomalejší náběh EX60 v Evropě.",
+      "publishedAtPrague": "02. 12. 2026, 09:08",
+      "time": "02. 12. 2026, 09:08",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/",
+      "eventKey": "volvo-cars-sales-sep-nov-20261202",
+      "euRelevant": true,
+      "importanceScore": 74,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T08:08:00.000Z"
+    },
+    {
       "title": "ECB | Výroční zpráva již neuvádí cíl připravenosti digitálního eura v roce 2029; termín závisí na legislativě. Pilot plateb plánován na H2 2027.",
       "publishedAtPrague": "02. 12. 2026, 12:14",
       "time": "02. 12. 2026, 12:14",
@@ -470,23 +489,23 @@
       "publishedAtUtc": "2026-12-02T09:00:00.000Z"
     },
     {
-      "title": "VOLCAR | Prodeje za září–listopad 150 919 vozů (−17 % y/y); BEV +28 %, PHEV −36 %. Slabá poptávka v Číně a USA, pomalejší náběh EX60 v Evropě.",
-      "publishedAtPrague": "02. 12. 2026, 09:08",
-      "time": "02. 12. 2026, 09:08",
+      "title": "MMG | Pro souhlas EK s převzetím brazilských niklových aktiv Anglo American zvažuje prodej menšinového podílu a poskytnutí odběrových práv na dobu životnosti dolů. Souhlas dosud nezískán.",
+      "publishedAtPrague": "02. 12. 2026, 12:54",
+      "time": "02. 12. 2026, 12:54",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/",
-      "eventKey": "volvo-cars-sales-sep-nov-20261202",
+      "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/",
+      "eventKey": "mmg-nickel-eu-structural-remedy-20261202",
       "euRelevant": true,
-      "importanceScore": 74,
-      "category": "corporate",
+      "importanceScore": 66,
+      "category": "Regulace",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/"
+          "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T08:08:00.000Z"
+      "publishedAtUtc": "2026-12-02T11:54:00.000Z"
     },
     {
       "title": "STOXX 600 | 649,86 b. (+0,2 %; 09:07 CET) po čtyřech růstových seancích. ITX +2,6 % po výsledcích a listopadových tržbách +8 % při konstantních kurzech. Závěr: 656,02 b. (+1,1 %), dvoutýdenní maximum a pátá růstová seance. Obranný sektor téměř +3 %; THEON +44 % po zprávě o jednání se Safran, Exosens +16 %, Airbus +6,4 %, Argenx +16,7 %, Inditex +1,8 %.",
@@ -546,25 +565,6 @@
       "publishedAtUtc": "2026-12-02T14:42:00.000Z"
     },
     {
-      "title": "MMG | Pro souhlas EK s převzetím brazilských niklových aktiv Anglo American zvažuje prodej menšinového podílu a poskytnutí odběrových práv na dobu životnosti dolů. Souhlas dosud nezískán.",
-      "publishedAtPrague": "02. 12. 2026, 12:54",
-      "time": "02. 12. 2026, 12:54",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/",
-      "eventKey": "mmg-nickel-eu-structural-remedy-20261202",
-      "euRelevant": true,
-      "importanceScore": 66,
-      "category": "Regulace",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T11:54:00.000Z"
-    },
-    {
       "title": "ERA | Eramet oznámil úspěšné dokončení navýšení kapitálu o cca 500 mil. EUR. Hrubý výnos 499,99 mil. EUR, emise 34 506 054 akcií za 14,49 EUR; poptávka 525,07 mil. EUR (105 % emise). Francouzská státní agentura APE upsala 321,73 mil. EUR (64,35 % emise). Čistý výnos sníží zadlužení a má zajistit plnění bankovních kovenantů. Vypořádání a zahájení obchodování nových akcií na Euronext Paris očekáváno 4. 12. Přeměna akcií Sorame-CEIR na akcie na doručitele a zánik dvojích hlasovacích práv čekají na regulatorní souhlas.",
       "publishedAtPrague": "02. 12. 2026, 08:00",
       "time": "02. 12. 2026, 08:00",
@@ -586,6 +586,48 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T07:00:00.000Z"
+    },
+    {
+      "title": "IT | Nezaměstnanost říjen 6,5 % vs. kons. Reuters 6,3 % a září 6,4 %; nejvýše od května 2025. Zaměstnanost +14 tis. m/m, nezaměstnanost mladých 21,8 % vs. 21,0 %.",
+      "publishedAtPrague": "02. 12. 2026, 10:19",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/",
+      "eventKey": "italy-unemployment-october-2026",
+      "importanceScore": 67,
+      "category": "Makro",
+      "time": "02. 12. 2026, 10:19",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T09:19:00.000Z"
+    },
+    {
+      "title": "HO, LDO, CSCO | Thales Alenia Space a Cisco zahájily spolupráci na evropské orbitální výpočetní infrastruktuře. První kapacity plánovány do 2030, plný provoz začátkem 30. let; finanční parametry nezveřejněny.",
+      "publishedAtPrague": "02. 12. 2026, 07:33",
+      "time": "02. 12. 2026, 07:33",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/thales-alenia-space-cisco-announce-orbit-ai-partnership-2026-12-02/",
+      "eventKey": "thales-leonardo-cisco-orbital-computing-20261202",
+      "euRelevant": true,
+      "importanceScore": 71,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/thales-alenia-space-cisco-announce-orbit-ai-partnership-2026-12-02/"
+        },
+        {
+          "label": "Thales Alenia Space",
+          "url": "https://www.thalesaleniaspace.com/en/press-releases/cisco-and-thales-alenia-space-announce-strategic-cooperation-design-europes-first"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T06:33:00.000Z"
     },
     {
       "title": "NDA FY25/26 | Provozní EBT 516 mil. EUR (+46 % y/y); FCF před dividendou 118 mil. EUR vs. −95 mil. EUR; návrh dividendy 2,10 EUR (+31 %). Výhled FY26/27: provozní EBT 430–530 mil. EUR.",
@@ -647,48 +689,6 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T10:23:00.000Z"
-    },
-    {
-      "title": "IT | Nezaměstnanost říjen 6,5 % vs. kons. Reuters 6,3 % a září 6,4 %; nejvýše od května 2025. Zaměstnanost +14 tis. m/m, nezaměstnanost mladých 21,8 % vs. 21,0 %.",
-      "publishedAtPrague": "02. 12. 2026, 10:19",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/",
-      "eventKey": "italy-unemployment-october-2026",
-      "importanceScore": 67,
-      "category": "Makro",
-      "time": "02. 12. 2026, 10:19",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T09:19:00.000Z"
-    },
-    {
-      "title": "HO, LDO, CSCO | Thales Alenia Space a Cisco zahájily spolupráci na evropské orbitální výpočetní infrastruktuře. První kapacity plánovány do 2030, plný provoz začátkem 30. let; finanční parametry nezveřejněny.",
-      "publishedAtPrague": "02. 12. 2026, 07:33",
-      "time": "02. 12. 2026, 07:33",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/thales-alenia-space-cisco-announce-orbit-ai-partnership-2026-12-02/",
-      "eventKey": "thales-leonardo-cisco-orbital-computing-20261202",
-      "euRelevant": true,
-      "importanceScore": 71,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/thales-alenia-space-cisco-announce-orbit-ai-partnership-2026-12-02/"
-        },
-        {
-          "label": "Thales Alenia Space",
-          "url": "https://www.thalesaleniaspace.com/en/press-releases/cisco-and-thales-alenia-space-announce-strategic-cooperation-design-europes-first"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T06:33:00.000Z"
     },
     {
       "title": "RI | Pernod Ricard napadl u indického soudu požadavek na záruky při dovozu skotských koncentrátů: 223,9 % sporného dodatečného cla. Firma uvádí riziko omezení úvěrových linek a výroby v Indii.",
@@ -807,5 +807,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-02T21:22:04Z",
-  "lastAttemptAtUtc": "2026-12-02T23:32:34Z"
+  "lastAttemptAtUtc": "2026-12-03T00:04:11Z"
 }
