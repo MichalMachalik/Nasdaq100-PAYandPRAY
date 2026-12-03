@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 07:03 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Americké technologické firmy podpořily urychlený přechod na postkvantové šifrování NIST. CME FedWatch 91,3 % pro zvýšení sazeb o 25 bb.",
+      "sourceLinks": [
+        {
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/"
+        },
+        {
+          "label": "Reuters – ranní trhy",
+          "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 06:03 CET",
       "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 % proti závěru FRED. Po výslechu právního ředitele NVDA přetrvávají otázky exportní compliance; dnes veřejné slyšení CEO v Senátu.",
       "sourceLinks": [

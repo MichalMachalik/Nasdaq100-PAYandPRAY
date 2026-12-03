@@ -7,98 +7,98 @@
     "currencies": "https://tradingeconomics.com/currencies"
   },
   "timestampKind": "retrieval timestamp is separate from trading day",
-  "fetchedAtUtc": "2026-12-03T05:04:28.829417Z",
-  "fetchedAtPrague": "03. 12. 2026 06:04",
+  "fetchedAtUtc": "2026-12-03T06:05:07.054079Z",
+  "fetchedAtPrague": "03. 12. 2026 07:05",
   "quotes": [
     {
       "id": "WTI",
       "unit": "USD/bbl",
-      "price": 86.822,
-      "changePercent": -0.19,
+      "price": 86.513,
+      "changePercent": -0.55,
       "quoteDate": "Dec/03",
       "quoteDateISO": "2026-12-03",
       "sourceUrl": "https://tradingeconomics.com/commodity/crude-oil",
-      "fetchedAtUtc": "2026-12-03T05:04:28.829417Z"
+      "fetchedAtUtc": "2026-12-03T06:05:07.054079Z"
     },
     {
       "id": "Brent",
       "unit": "USD/bbl",
-      "price": 95.044,
-      "changePercent": -0.3,
+      "price": 94.557,
+      "changePercent": -0.81,
       "quoteDate": "Dec/03",
       "quoteDateISO": "2026-12-03",
       "sourceUrl": "https://tradingeconomics.com/commodity/brent-crude-oil",
-      "fetchedAtUtc": "2026-12-03T05:04:28.829417Z"
+      "fetchedAtUtc": "2026-12-03T06:05:07.054079Z"
     },
     {
       "id": "Natural Gas",
       "unit": "USD/MMBtu",
-      "price": 3.4863,
-      "changePercent": -1.85,
+      "price": 3.4923,
+      "changePercent": -1.68,
       "quoteDate": "Dec/03",
       "quoteDateISO": "2026-12-03",
       "sourceUrl": "https://tradingeconomics.com/commodity/natural-gas",
-      "fetchedAtUtc": "2026-12-03T05:04:28.829417Z"
+      "fetchedAtUtc": "2026-12-03T06:05:07.054079Z"
     },
     {
       "id": "Gasoline",
       "unit": "USD/gal",
-      "price": 2.5631,
-      "changePercent": -0.46,
+      "price": 2.5526,
+      "changePercent": -0.87,
       "quoteDate": "Dec/03",
       "quoteDateISO": "2026-12-03",
       "sourceUrl": "https://tradingeconomics.com/commodity/gasoline",
-      "fetchedAtUtc": "2026-12-03T05:04:28.829417Z"
+      "fetchedAtUtc": "2026-12-03T06:05:07.054079Z"
     },
     {
       "id": "EU Gas",
       "unit": "EUR/MWh",
-      "price": 86.03,
-      "changePercent": -1.71,
+      "price": 85.56,
+      "changePercent": -2.25,
       "quoteDate": "Dec/03",
       "quoteDateISO": "2026-12-03",
       "sourceUrl": "https://tradingeconomics.com/commodity/eu-natural-gas",
-      "fetchedAtUtc": "2026-12-03T05:04:28.829417Z"
+      "fetchedAtUtc": "2026-12-03T06:05:07.054079Z"
     },
     {
       "id": "Gold",
       "unit": "USD/oz",
-      "price": 3653.12,
-      "changePercent": -0.21,
+      "price": 3647.53,
+      "changePercent": -0.36,
       "quoteDate": "Dec/03",
       "quoteDateISO": "2026-12-03",
       "sourceUrl": "https://tradingeconomics.com/commodity/gold",
-      "fetchedAtUtc": "2026-12-03T05:04:28.829417Z"
+      "fetchedAtUtc": "2026-12-03T06:05:07.054079Z"
     },
     {
       "id": "EUR/USD",
       "unit": "EUR/USD",
-      "price": 1.08171,
-      "changePercent": -0.19,
+      "price": 1.08188,
+      "changePercent": -0.18,
       "quoteDate": "Dec/03",
       "quoteDateISO": "2026-12-03",
       "sourceUrl": "https://tradingeconomics.com/euro-area/currency",
-      "fetchedAtUtc": "2026-12-03T05:04:28.829417Z"
+      "fetchedAtUtc": "2026-12-03T06:05:07.054079Z"
     },
     {
       "id": "EUR/CZK",
       "unit": "EUR/CZK",
-      "price": 24.3265,
-      "changePercent": 0.01,
+      "price": 24.3274,
+      "changePercent": 0.02,
       "quoteDate": "Dec/03",
       "quoteDateISO": "2026-12-03",
       "sourceUrl": "https://tradingeconomics.com/eurczk:cur",
-      "fetchedAtUtc": "2026-12-03T05:04:28.829417Z"
+      "fetchedAtUtc": "2026-12-03T06:05:07.054079Z"
     },
     {
       "id": "USD/CZK",
       "unit": "USD/CZK",
-      "price": 22.4877,
-      "changePercent": 0.19,
+      "price": 22.4855,
+      "changePercent": 0.18,
       "quoteDate": "Dec/03",
       "quoteDateISO": "2026-12-03",
       "sourceUrl": "https://tradingeconomics.com/czech-republic/currency",
-      "fetchedAtUtc": "2026-12-03T05:04:28.829417Z"
+      "fetchedAtUtc": "2026-12-03T06:05:07.054079Z"
     }
   ]
 }
