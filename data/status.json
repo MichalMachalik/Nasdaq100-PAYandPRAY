@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-03T06:19:24.112689Z",
+  "generatedAtUtc": "2026-12-03T06:21:10.739845Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -41,7 +41,7 @@
     "risk-model": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-12-02T20:58:30Z",
-      "lastAttemptAtUtc": "2026-12-03T06:05:13.223362Z",
+      "lastAttemptAtUtc": "2026-12-03T06:20:23.466027Z",
       "details": [
         "Treasury source check stale",
         "One or more providers failed; last verified values retained"
@@ -56,7 +56,7 @@
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-03T06:03:44Z"
+      "lastAttemptAtUtc": "2026-12-03T06:17:46Z"
     },
     "economy": {
       "status": "ok",
