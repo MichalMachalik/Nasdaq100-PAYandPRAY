@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-03T19:05:47.475948Z",
+  "generatedAtUtc": "2026-12-03T19:25:06.836718Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T19:04:14.730805Z",
-      "lastAttemptAtUtc": "2026-12-03T19:04:14.589117Z",
+      "lastSuccessAtUtc": "2026-12-03T19:24:17.245659Z",
+      "lastAttemptAtUtc": "2026-12-03T19:24:16.978319Z",
       "details": []
     },
     "top10": {
@@ -34,8 +34,8 @@
     },
     "breadth": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-03T19:24:17.396680Z",
       "lastSuccessAtUtc": "2026-12-03T18:02:59.173123Z",
-      "lastAttemptAtUtc": "2026-12-03T19:04:22.398646Z",
       "details": [
         "source updater exit 1:  \"/home/runner/work/Pay-and-Pray/Pay-and-Pray/scripts/update_breadth.py\", line 178, in main"
       ]
@@ -43,7 +43,7 @@
     "risk-model": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-12-02T20:58:30Z",
-      "lastAttemptAtUtc": "2026-12-03T19:04:24.649175Z",
+      "lastAttemptAtUtc": "2026-12-03T19:24:19.767820Z",
       "details": [
         "Treasury source check stale",
         "One or more providers failed; last verified values retained"
@@ -58,7 +58,7 @@
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-03T19:02:11Z"
+      "lastAttemptAtUtc": "2026-12-03T19:21:38Z"
     },
     "economy": {
       "status": "ok",
