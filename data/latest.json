@@ -208,26 +208,6 @@
       "publishedAtUtc": "2026-12-02T13:39:00.000Z"
     },
     {
-      "title": "NVDA | CEO a právní ředitel Tim Teter dnes jednají s Kongresem o exportních kontrolách a prověřování zákazníků.",
-      "time": "02. 12. 2026, 12:03",
-      "publishedAtPrague": "02. 12. 2026, 12:03",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
-      "eventKey": "nvda-teter-congress-export-controls-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T11:03:00.000Z"
-    },
-    {
       "title": "ADP listopad | +76 tis. vs. kons. Reuters +80 tis.; říjen revidován z +86 na +67 tis. Základní mzdy +3,3 % y/y, hrubé mzdy +4,8 % y/y.",
       "publishedAtPrague": "02. 12. 2026, 14:15",
       "source": "ADP",
@@ -250,6 +230,26 @@
       "kind": "continuing",
       "ndxRelevant": true,
       "publishedAtUtc": "2026-12-02T13:15:00.000Z"
+    },
+    {
+      "title": "NVDA | CEO a právní ředitel Tim Teter dnes jednají s Kongresem o exportních kontrolách a prověřování zákazníků.",
+      "time": "02. 12. 2026, 12:03",
+      "publishedAtPrague": "02. 12. 2026, 12:03",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
+      "eventKey": "nvda-teter-congress-export-controls-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:03:00.000Z"
     },
     {
       "title": "NVDA | Podle zdrojů Reuters Tencent, Alibaba a ByteDance přesouvají část rozpočtů na čipy a výpočetní služby pro 2027 k čínským dodavatelům kvůli novým omezením USA. Tencent zvažuje přesun až poloviny rozpočtu na NVDA a související hardware; původní plán nejméně 30 mld. CNY (4,2 mld. USD) na čipy NVDA.",
@@ -352,26 +352,6 @@
       "publishedAtUtc": "2026-12-02T02:41:00.000Z"
     },
     {
-      "title": "Fed | CME FedWatch: pravděpodobnost zvýšení sazeb o 50 bb v prosinci 11,6 % vs. 4,7 % předchozí den. US10Y v asijské seanci 5,0764 %; DXY 104,74.",
-      "publishedAtPrague": "02. 12. 2026, 03:34",
-      "time": "02. 12. 2026, 03:34",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
-      "eventKey": "fed-repricing-us10y-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 84,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T02:34:00.000Z"
-    },
-    {
       "title": "TSLA | Listopadové prodeje vozů vyrobených v Číně 85 729 (−1,1 % y/y, +26,4 % m/m), včetně exportu. Říjen +10,3 % y/y.",
       "time": "02. 12. 2026, 13:34",
       "publishedAtPrague": "02. 12. 2026, 13:34",
@@ -410,6 +390,26 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T05:03:00.000Z"
+    },
+    {
+      "title": "Fed | CME FedWatch: pravděpodobnost zvýšení sazeb o 50 bb v prosinci 11,6 % vs. 4,7 % předchozí den. US10Y v asijské seanci 5,0764 %; DXY 104,74.",
+      "publishedAtPrague": "02. 12. 2026, 03:34",
+      "time": "02. 12. 2026, 03:34",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
+      "eventKey": "fed-repricing-us10y-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 84,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T02:34:00.000Z"
     },
     {
       "title": "AAPL | Nejvyšší soud Spojeného království zrušil rozhodnutí o úhradě 502 mil. USD plus úroky společnosti Optis za licenci k patentům 4G; nižší soud musí nově stanovit licenční sazbu FRAND. Původní rozhodnutí vycházelo nesprávně z licenční smlouvy s Googlem.",

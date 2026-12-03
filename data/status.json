@@ -1,47 +1,47 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-03T02:13:22.381130Z",
+  "generatedAtUtc": "2026-12-03T02:26:54.650581Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T02:13:22.184276Z",
-      "lastAttemptAtUtc": "2026-12-03T02:13:21.958081Z",
+      "lastSuccessAtUtc": "2026-12-03T02:25:58.814843Z",
+      "lastAttemptAtUtc": "2026-12-03T02:25:58.617953Z",
       "details": []
     },
     "top10": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T01:19:06.691290Z",
-      "lastAttemptAtUtc": "2026-12-03T01:19:04.893606Z",
+      "lastSuccessAtUtc": "2026-12-03T02:26:02.929117Z",
+      "lastAttemptAtUtc": "2026-12-03T02:25:58.824969Z",
       "details": []
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T01:19:06.867842Z",
-      "lastAttemptAtUtc": "2026-12-03T01:19:06.714293Z",
+      "lastSuccessAtUtc": "2026-12-03T02:26:03.039393Z",
+      "lastAttemptAtUtc": "2026-12-03T02:26:02.946372Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T01:19:08.096701Z",
-      "lastAttemptAtUtc": "2026-12-03T01:19:07.949450Z",
+      "lastSuccessAtUtc": "2026-12-03T02:26:04.880558Z",
+      "lastAttemptAtUtc": "2026-12-03T02:26:04.702596Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T01:19:08.665925Z",
-      "lastAttemptAtUtc": "2026-12-03T01:19:08.268936Z",
+      "lastSuccessAtUtc": "2026-12-03T02:26:05.220573Z",
+      "lastAttemptAtUtc": "2026-12-03T02:26:04.974641Z",
       "details": []
     },
     "breadth": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T01:19:09.419383Z",
-      "lastAttemptAtUtc": "2026-12-03T01:19:09.013589Z",
+      "lastSuccessAtUtc": "2026-12-03T02:26:05.815205Z",
+      "lastAttemptAtUtc": "2026-12-03T02:26:05.566791Z",
       "details": []
     },
     "risk-model": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-12-02T20:58:30Z",
-      "lastAttemptAtUtc": "2026-12-03T02:00:43.351565Z",
+      "lastAttemptAtUtc": "2026-12-03T02:26:07.330865Z",
       "details": [
         "Treasury source check stale",
         "One or more providers failed; last verified values retained"
@@ -56,7 +56,7 @@
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-03T01:58:54Z"
+      "lastAttemptAtUtc": "2026-12-03T02:25:14Z"
     },
     "economy": {
       "status": "ok",
