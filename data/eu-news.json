@@ -138,25 +138,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "vw-audi-us-factory-board-meetings-20261203",
-      "title": "DE | Podle zdroje Reuters má dozorčí rada Audi 7. 12. projednat plán montážního závodu v Georgii za 4 mld. USD; jednání dozorčí rady VW 10. 12. může investici řešit podle výsledku prvního jednání. Cílem je omezit dopad amerických cel; odbory se obávají přesunu výroby při restrukturalizaci v Německu.",
-      "publishedAtUtc": "2026-12-03T10:07:00Z",
-      "publishedAtPrague": "03. 12. 2026, 11:07",
-      "time": "03. 12. 2026, 11:07",
-      "importanceScore": 73,
-      "category": "company",
-      "url": "https://www.reuters.com/world/audi-volkswagen-hold-board-meetings-us-plant-next-week-source-says-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/audi-volkswagen-hold-board-meetings-us-plant-next-week-source-says-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "safran-theon-majority-acquisition-agreement-20261203",
       "title": "SAF / THEON | Safran se dohodl na koupi 70,1 % akcií řecké Theon International za základní cenu 47 EUR za akcii; ocenění vlastního kapitálu 3,65 mld. EUR, EV 3,92 mld. EUR a prémie 62 % k tříměsíčnímu VWAP. Transakci financuje vlastní hotovostí, dokončení nákupu podílu očekává ve druhé polovině 2027 a následně plánuje získat plnou kontrolu. Očekává roční přínos k provoznímu zisku 100 mil. EUR pět let po dokončení; akvizice rozšiřuje obrannou optoelektroniku a systémy využívající AI.",
       "publishedAtUtc": "2026-12-03T07:02:00Z",
@@ -189,6 +170,25 @@
         {
           "label": "Financial Times",
           "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "vw-audi-us-factory-board-meetings-20261203",
+      "title": "DE | Podle zdroje Reuters má dozorčí rada Audi 7. 12. projednat plán montážního závodu v Georgii za 4 mld. USD; jednání dozorčí rady VW 10. 12. může investici řešit podle výsledku prvního jednání. Cílem je omezit dopad amerických cel; odbory se obávají přesunu výroby při restrukturalizaci v Německu.",
+      "publishedAtUtc": "2026-12-03T10:07:00Z",
+      "publishedAtPrague": "03. 12. 2026, 11:07",
+      "time": "03. 12. 2026, 11:07",
+      "importanceScore": 73,
+      "category": "company",
+      "url": "https://www.reuters.com/world/audi-volkswagen-hold-board-meetings-us-plant-next-week-source-says-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/audi-volkswagen-hold-board-meetings-us-plant-next-week-source-says-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -271,25 +271,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "ukraine-euro-reference-currency-transition-20261203",
-      "title": "EU / Ukrajina | Ukrajinská centrální banka zahájila přípravy na nahrazení dolaru eurem jako referenční měnou pro oficiální kurz hřivny. Změna nastane nejdříve ve druhé polovině roku 2027 po dokončení provozních a technických příprav; datum oznámí banka předem. Cílem je posílit hospodářské vazby s EU a přizpůsobit kurzovou politiku struktuře ukrajinské ekonomiky.",
-      "publishedAtUtc": "2026-12-03T13:10:00Z",
-      "publishedAtPrague": "03. 12. 2026, 14:10",
-      "importanceScore": 61,
-      "category": "macro",
-      "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/",
-      "time": "03. 12. 2026, 14:10",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "fr-rn-fiscal-plan-market-risk-20261203",
       "title": "FR | Ekonomický stratég RN varuje před reakcí dluhopisových trhů bez snížení deficitu, letos odhadovaného na 5,4 % HDP. Plán RN předpokládá čisté úspory 140 mld. EUR za pět let včetně 19,5 mld. EUR z nižšího příspěvku do rozpočtu EU; část opatření vyžaduje souhlas partnerů či ústavní změnu. Jde o politický návrh, nikoli schválený rozpočet.",
       "publishedAtUtc": "2026-12-03T10:18:00Z",
@@ -303,6 +284,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/le-pens-economic-strategist-warns-markets-will-punish-failure-cut-deficit-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "ukraine-euro-reference-currency-transition-20261203",
+      "title": "EU / Ukrajina | Ukrajinská centrální banka zahájila přípravy na nahrazení dolaru eurem jako referenční měnou pro oficiální kurz hřivny. Změna nastane nejdříve ve druhé polovině roku 2027 po dokončení provozních a technických příprav; datum oznámí banka předem. Cílem je posílit hospodářské vazby s EU a přizpůsobit kurzovou politiku struktuře ukrajinské ekonomiky.",
+      "publishedAtUtc": "2026-12-03T13:10:00Z",
+      "publishedAtPrague": "03. 12. 2026, 14:10",
+      "importanceScore": 61,
+      "category": "macro",
+      "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/",
+      "time": "03. 12. 2026, 14:10",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
