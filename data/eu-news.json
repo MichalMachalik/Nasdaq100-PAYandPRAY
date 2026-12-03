@@ -5,7 +5,7 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "title": "Brent | Únorové futures 95,53 USD/barel (+0,21 %) v 03:05 CET. Třetí den růstu evropského ropného benchmarku; přeprava přes Hormuz v listopadu přesáhla 80 % předválečného objemu, útoky na lodní dopravu zůstaly blízko říjnového maxima.",
+      "title": "Brent | Únorové futures 95,53 USD/barel (+0,21 %) v 03:05 CET. Třetí den růstu evropského ropného benchmarku; přeprava přes Hormuz v listopadu přesáhla 80 % předválečného objemu, útoky na lodní dopravu zůstaly blízko říjnového maxima. V 04:57 CET Brent 95,37 USD/barel; EIA oznámila vyšší než očekávaný přírůstek komerčních zásob ropy v USA. Strategické rezervy USA koncem listopadu klesly na 270,5 mil. barelů, minimum od srpna 1982.",
       "eventKey": "brent-hormuz-supply-risk-20261203",
       "url": "https://www.reuters.com/business/energy/oil-rises-third-day-gulf-shipping-attacks-increase-supply-worries-2026-12-03/",
       "publishedAtUtc": "2026-12-03T02:13:32Z",
@@ -108,7 +108,7 @@
       "publishedAtUtc": "2026-12-02T17:09:00.000Z"
     },
     {
-      "title": "EUR/USD | Euro v asijské seanci oslabilo na 1,0832, nejnižší úroveň od dubna 2025. DXY dosáhl 104,9; trhy podle Reuters očekávají tři zvýšení sazeb Fedu do poloviny roku 2027.",
+      "title": "EUR/USD | Euro v asijské seanci oslabilo na 1,0832, nejnižší úroveň od dubna 2025. DXY dosáhl 104,9; trhy podle Reuters očekávají tři zvýšení sazeb Fedu do poloviny roku 2027. Podle následně aktualizované zprávy Reuters EUR/USD dosáhl 1,0825 a DXY 104,97; trh plně započítává zvýšení sazeb Fedu o 25 bb příští týden a přibližně 9% pravděpodobnost zvýšení o 50 bb.",
       "eventKey": "eur-usd-21-month-low-20261203",
       "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
       "publishedAtUtc": "2026-12-03T00:40:00Z",
@@ -428,25 +428,6 @@
       "publishedAtUtc": "2026-12-02T07:01:00.000Z"
     },
     {
-      "title": "DE | Ministerstva financí a hospodářství se podle Reuters dohodla na parametrech dočasného cenového stropu paliv od začátku 2027. Maximální marže E5 15,3; E10 12,2; diesel 16,1 eurocentu/l.",
-      "publishedAtPrague": "02. 12. 2026, 10:55",
-      "time": "02. 12. 2026, 10:55",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/",
-      "eventKey": "de-fuel-price-cap-parameters-20261202",
-      "euRelevant": true,
-      "importanceScore": 73,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T09:55:00.000Z"
-    },
-    {
       "title": "ITX Q3 | Tržby 10,8 mld. EUR (+9,4 % y/y při konstantních kurzech). Hrubý zisk 6,7 mld. EUR (+9,6 % y/y), marže 62,2 %. Listopadové tržby +8 % y/y při konstantních kurzech.",
       "publishedAtPrague": "02. 12. 2026, 07:33",
       "url": "https://www.reuters.com/business/zara-owner-inditex-reports-strong-start-peak-season-trading-2026-12-02/",
@@ -489,23 +470,23 @@
       "publishedAtUtc": "2026-12-02T06:00:00.000Z"
     },
     {
-      "title": "VOLCAR | Prodeje za září–listopad 150 919 vozů (−17 % y/y); BEV +28 %, PHEV −36 %. Slabá poptávka v Číně a USA, pomalejší náběh EX60 v Evropě.",
-      "publishedAtPrague": "02. 12. 2026, 09:08",
-      "time": "02. 12. 2026, 09:08",
+      "title": "DE | Ministerstva financí a hospodářství se podle Reuters dohodla na parametrech dočasného cenového stropu paliv od začátku 2027. Maximální marže E5 15,3; E10 12,2; diesel 16,1 eurocentu/l.",
+      "publishedAtPrague": "02. 12. 2026, 10:55",
+      "time": "02. 12. 2026, 10:55",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/",
-      "eventKey": "volvo-cars-sales-sep-nov-20261202",
+      "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/",
+      "eventKey": "de-fuel-price-cap-parameters-20261202",
       "euRelevant": true,
-      "importanceScore": 74,
-      "category": "corporate",
+      "importanceScore": 73,
+      "category": "energy",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/"
+          "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T08:08:00.000Z"
+      "publishedAtUtc": "2026-12-02T09:55:00.000Z"
     },
     {
       "title": "ECB | Výroční zpráva již neuvádí cíl připravenosti digitálního eura v roce 2029; termín závisí na legislativě. Pilot plateb plánován na H2 2027.",
@@ -548,6 +529,25 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T09:00:00.000Z"
+    },
+    {
+      "title": "VOLCAR | Prodeje za září–listopad 150 919 vozů (−17 % y/y); BEV +28 %, PHEV −36 %. Slabá poptávka v Číně a USA, pomalejší náběh EX60 v Evropě.",
+      "publishedAtPrague": "02. 12. 2026, 09:08",
+      "time": "02. 12. 2026, 09:08",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/",
+      "eventKey": "volvo-cars-sales-sep-nov-20261202",
+      "euRelevant": true,
+      "importanceScore": 74,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/volvo-cars-september-november-sales-volumes-down-17-year-on-year-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T08:08:00.000Z"
     },
     {
       "title": "MMG | Pro souhlas EK s převzetím brazilských niklových aktiv Anglo American zvažuje prodej menšinového podílu a poskytnutí odběrových práv na dobu životnosti dolů. Souhlas dosud nezískán.",
@@ -668,44 +668,6 @@
       "publishedAtUtc": "2026-12-02T07:00:00.000Z"
     },
     {
-      "title": "DE | Odhad VDIK: podíl zahraničních výrobců na trhu aut 2026 dosáhne 44,5 % vs. 43 % v 2025; u malých BEV 68,6 % (+13,5 p. b.).",
-      "publishedAtPrague": "02. 12. 2026, 12:10",
-      "time": "02. 12. 2026, 12:10",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/china/car-imports-into-germany-win-market-share-thanks-small-evs-lobby-group-says-2026-12-02/",
-      "eventKey": "de-vdik-foreign-auto-market-share-20261202",
-      "euRelevant": true,
-      "importanceScore": 64,
-      "category": "industry",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/car-imports-into-germany-win-market-share-thanks-small-evs-lobby-group-says-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T11:10:00.000Z"
-    },
-    {
-      "title": "RNO | Renault žádá úpravu návrhu Made in Europe; podle firemních simulací by označení nemusely získat evropské modely R4, R5 a Twingo.",
-      "publishedAtPrague": "02. 12. 2026, 11:23",
-      "time": "02. 12. 2026, 11:23",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/",
-      "eventKey": "renault-made-in-europe-ev-20261202",
-      "euRelevant": true,
-      "importanceScore": 65,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T10:23:00.000Z"
-    },
-    {
       "title": "IT | Nezaměstnanost říjen 6,5 % vs. kons. Reuters 6,3 % a září 6,4 %; nejvýše od května 2025. Zaměstnanost +14 tis. m/m, nezaměstnanost mladých 21,8 % vs. 21,0 %.",
       "publishedAtPrague": "02. 12. 2026, 10:19",
       "source": "Reuters",
@@ -771,6 +733,44 @@
       "publishedAtUtc": "2026-12-02T06:00:00.000Z"
     },
     {
+      "title": "DE | Odhad VDIK: podíl zahraničních výrobců na trhu aut 2026 dosáhne 44,5 % vs. 43 % v 2025; u malých BEV 68,6 % (+13,5 p. b.).",
+      "publishedAtPrague": "02. 12. 2026, 12:10",
+      "time": "02. 12. 2026, 12:10",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/car-imports-into-germany-win-market-share-thanks-small-evs-lobby-group-says-2026-12-02/",
+      "eventKey": "de-vdik-foreign-auto-market-share-20261202",
+      "euRelevant": true,
+      "importanceScore": 64,
+      "category": "industry",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/car-imports-into-germany-win-market-share-thanks-small-evs-lobby-group-says-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:10:00.000Z"
+    },
+    {
+      "title": "RNO | Renault žádá úpravu návrhu Made in Europe; podle firemních simulací by označení nemusely získat evropské modely R4, R5 a Twingo.",
+      "publishedAtPrague": "02. 12. 2026, 11:23",
+      "time": "02. 12. 2026, 11:23",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/",
+      "eventKey": "renault-made-in-europe-ev-20261202",
+      "euRelevant": true,
+      "importanceScore": 65,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T10:23:00.000Z"
+    },
+    {
       "title": "RI | Pernod Ricard napadl u indického soudu požadavek na záruky při dovozu skotských koncentrátů: 223,9 % sporného dodatečného cla. Firma uvádí riziko omezení úvěrových linek a výroby v Indii.",
       "publishedAtPrague": "02. 12. 2026, 10:08",
       "time": "02. 12. 2026, 10:08",
@@ -811,5 +811,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-02T21:22:04Z",
-  "lastAttemptAtUtc": "2026-12-03T04:03:18Z"
+  "lastAttemptAtUtc": "2026-12-03T04:17:49Z"
 }
