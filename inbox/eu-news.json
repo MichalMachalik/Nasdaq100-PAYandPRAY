@@ -238,7 +238,7 @@
     },
     {
       "eventKey": "eu-stoxx600-open-tech-industrials-20261203",
-      "title": "EU akcie | STOXX 600 v 09:13 CET vzrostl o 0,3 % na 658,02 bodu; technologický sektor přidal 0,9 %, AT&S 4 % a Soitec 2,7 %. Trh čeká na veřejné slyšení NVIDIA v americkém Senátu a nové signály o sazbách.",
+      "title": "EU akcie | STOXX 600 v 09:13 CET vzrostl o 0,3 % na 658,02 bodu; technologický sektor přidal 0,9 %, AT&S 4 % a Soitec 2,7 %. Trh čeká na veřejné slyšení NVIDIA v americkém Senátu a nové signály o sazbách. V 10:42 CET STOXX 600 přidával 0,2 % na 657,37 bodu. Průmyslové akcie rostly o 1,2 %, Daimler Truck o 4 % po zprávě o listopadovém růstu objednávek těžkých nákladních vozů v Severní Americe; Alstom o 2,6 % po získání britských zakázek za 1,7 mld. GBP. Zdravotnictví +0,6 % na rekord, Novo Nordisk +3,9 %; banky a finanční služby ztrácely přes 1 %.",
       "publishedAtUtc": "2026-12-03T08:28:00Z",
       "publishedAtPrague": "03. 12. 2026, 09:28",
       "time": "03. 12. 2026, 09:28",
@@ -254,29 +254,6 @@
       ],
       "publicationTimeVerified": true,
       "euRelevant": true
-    },
-    {
-      "title": "Eurozóna | Nezaměstnanost říjen 6,6 % vs. kons. WSJ 6,5 % a září 6,5 %. EU 6,2 % beze změny m/m; ČR 3,0 % vs. 2,9 %. V eurozóně bylo 11,632 mil. nezaměstnaných (+47 tis. m/m; +507 tis. y/y), v EU 13,870 mil. (+6 tis. m/m; +512 tis. y/y). Nezaměstnanost do 25 let v eurozóně 15,7 % vs. 15,6 % a v EU 15,9 % vs. 15,8 % v září.",
-      "publishedAtPrague": "02. 12. 2026, 11:00",
-      "time": "02. 12. 2026, 11:00",
-      "publicationTimeVerified": true,
-      "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-02122026-ap",
-      "eventKey": "eurostat-unemployment-oct-2026",
-      "euRelevant": true,
-      "importanceScore": 82,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Eurostat",
-          "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-02122026-ap"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/economy/jobs/eurozone-unemployment-rises-unexpectedly-aa28b5a6"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T10:00:00.000Z"
     },
     {
       "title": "ASML | Nizozemský premiér v Paříži odmítl návrh amerického MATCH Act omezující export zařízení pro výrobu čipů do Číny; chce jej projednat na G20. Návrh může být součástí obranného zákona USA v prosinci.",
@@ -637,25 +614,6 @@
       "publishedAtUtc": "2026-12-02T14:42:00.000Z"
     },
     {
-      "title": "RNO | Renault žádá úpravu návrhu Made in Europe; podle firemních simulací by označení nemusely získat evropské modely R4, R5 a Twingo.",
-      "publishedAtPrague": "02. 12. 2026, 11:23",
-      "time": "02. 12. 2026, 11:23",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/",
-      "eventKey": "renault-made-in-europe-ev-20261202",
-      "euRelevant": true,
-      "importanceScore": 65,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/climate-energy/renault-fears-30-r5-r4-twingos-could-be-denied-made-europe-tag-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T10:23:00.000Z"
-    },
-    {
       "title": "DE | Odhad VDIK: podíl zahraničních výrobců na trhu aut 2026 dosáhne 44,5 % vs. 43 % v 2025; u malých BEV 68,6 % (+13,5 p. b.).",
       "publishedAtPrague": "02. 12. 2026, 12:10",
       "time": "02. 12. 2026, 12:10",
@@ -696,5 +654,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-02T21:22:04Z",
-  "lastAttemptAtUtc": "2026-12-03T09:58:43Z"
+  "lastAttemptAtUtc": "2026-12-03T10:25:03Z"
 }
