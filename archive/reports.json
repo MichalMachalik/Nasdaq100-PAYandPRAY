@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 21:02 CET",
+      "summary": "NDX 27 554,88 b. (+0,68 %, 20:44:04 CET); NVIDIA −1,67 % (20:31:03 CET). Po slyšení zůstává riziko exportních omezení AI čipů.",
+      "sourceLinks": [
+        {
+          "label": "Google Finance NDX",
+          "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
+        },
+        {
+          "label": "Google Finance NVDA",
+          "url": "https://www.google.com/finance/quote/NVDA:NASDAQ"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 20:02 CET",
       "summary": "NDX 27 550,13 b. (+0,67 %, 19:42:18 CET); MU +5,21 % (20:01:54), NVDA −1,36 % (19:31:42). Polovodiče zůstávají v plusu, růst indexu zpomalil oproti poslednímu reportu.",
       "sourceLinks": [
