@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 17:02 CET",
+      "summary": "NDX 27 489,99 b. (+0,45 %, 16:30 CET). Senátní slyšení NVIDIA pokračuje; NVDA a MSFT oslabují. VXN 26,46 (2. 12.).",
+      "sourceLinks": [
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/indices/nq-100-components"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
+        },
+        {
+          "label": "FRED VXN",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 16:02 CET",
       "summary": "NDX 27 431,16 b. (+0,23 %, 16:01:49 CET). Návrat do plusu po slabším otevření, slyšení NVIDIA plánováno na 16:00 CET, VXN 26,46 potvrzen FRED.",
       "sourceLinks": [
