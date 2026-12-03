@@ -233,25 +233,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "fr-rn-fiscal-plan-market-risk-20261203",
-      "title": "FR | Ekonomický stratég RN varuje před reakcí dluhopisových trhů bez snížení deficitu, letos odhadovaného na 5,4 % HDP. Plán RN předpokládá čisté úspory 140 mld. EUR za pět let včetně 19,5 mld. EUR z nižšího příspěvku do rozpočtu EU; část opatření vyžaduje souhlas partnerů či ústavní změnu. Jde o politický návrh, nikoli schválený rozpočet.",
-      "publishedAtUtc": "2026-12-03T10:18:00Z",
-      "publishedAtPrague": "03. 12. 2026, 11:18",
-      "time": "03. 12. 2026, 11:18",
-      "importanceScore": 66,
-      "category": "fiscal",
-      "url": "https://www.reuters.com/markets/europe/le-pens-economic-strategist-warns-markets-will-punish-failure-cut-deficit-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/le-pens-economic-strategist-warns-markets-will-punish-failure-cut-deficit-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "google-heureka-antitrust-payment-20261203",
       "title": "GOOGL / ČR | Heureka potvrdila přijetí platby od Googlu v celkové výši 423 mil. Kč včetně nákladů (10 mil. EUR plus úroky a náklady) po rozsudku v antimonopolním sporu za období 2013–2017. Plánuje další kroky na Slovensku, v Maďarsku, Rumunsku a ČR za jiné období; pro Alphabet jde o další právní riziko v EU.",
       "publishedAtUtc": "2026-12-03T10:04:00Z",
@@ -303,6 +284,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "fr-rn-fiscal-plan-market-risk-20261203",
+      "title": "FR | Ekonomický stratég RN varuje před reakcí dluhopisových trhů bez snížení deficitu, letos odhadovaného na 5,4 % HDP. Plán RN předpokládá čisté úspory 140 mld. EUR za pět let včetně 19,5 mld. EUR z nižšího příspěvku do rozpočtu EU; část opatření vyžaduje souhlas partnerů či ústavní změnu. Jde o politický návrh, nikoli schválený rozpočet.",
+      "publishedAtUtc": "2026-12-03T10:18:00Z",
+      "publishedAtPrague": "03. 12. 2026, 11:18",
+      "time": "03. 12. 2026, 11:18",
+      "importanceScore": 66,
+      "category": "fiscal",
+      "url": "https://www.reuters.com/markets/europe/le-pens-economic-strategist-warns-markets-will-punish-failure-cut-deficit-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/le-pens-economic-strategist-warns-markets-will-punish-failure-cut-deficit-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,

@@ -1,12 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-03T14:11:46.994317Z",
+  "generatedAtUtc": "2026-12-03T14:12:36.790787Z",
   "blocks": {
     "futures": {
-      "status": "ok",
+      "status": "failed",
+      "lastAttemptAtUtc": "2026-12-03T14:12:36.472287Z",
       "lastSuccessAtUtc": "2026-12-03T14:06:54.960283Z",
-      "lastAttemptAtUtc": "2026-12-03T14:06:54.804942Z",
-      "details": []
+      "details": [
+        "source updater exit 1: Quote update FAILED (no new data published): Both Yahoo chart hosts unavailable: HTTP Error 429: Too Many Requests; HTTP Error 429: Too Many Requests"
+      ]
     },
     "top10": {
       "status": "ok",
