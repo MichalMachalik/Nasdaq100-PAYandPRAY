@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "03. 12. 2026 15:04 CET",
+  "updatedAtPrague": "03. 12. 2026 15:09 CET",
   "marketStatus": "Cash NDX: uzavřeno; ověřený závěr 2. 12.",
   "ndx": {
     "value": 27367.56,
@@ -17,11 +17,11 @@
     "trend": "→",
     "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.); VXN 26,46 (2. 12., poslední hodnota updateru Yahoo, FRED zatím 27,26 z 1. 12.). NDX 5,08 % pod MA50."
   },
-  "driver": "Nové americké žádosti o podporu klesly na 181 tis. proti konsenzu 195 tis.; nízké propouštění podporuje restriktivní postoj Fedu. Před slyšením CEO NVIDIA zůstává regulatorní riziko a technologické akcie v premarketu oslabují (Reuters 3. 12.).",
+  "driver": "Nové žádosti o podporu v USA za týden do 28. 11. klesly na 181 tis. (WSJ: konsenzus 196 tis.); pokračující žádosti vzrostly na 1,730 mil. Nízké propouštění podporuje restriktivní Fed. Před veřejným slyšením CEO NVIDIA zůstává regulatorní riziko.",
   "news": [
     {
       "eventKey": "us-initial-jobless-claims-week-20261128",
-      "title": "USA | Nové žádosti o podporu v nezaměstnanosti za týden do 28. 11. klesly o 10 000 na sezonně očištěných 181 000, nejníže od května 1969; konsenzus Reuters byl 195 000. Pokračující žádosti za týden do 21. 11. vzrostly o 44 000 na 1,730 mil. Sváteční týden může údaje zkreslovat. Nízký počet nových žádostí podporuje argument pro restriktivní Fed, což je riziko pro valuace NDX.",
+      "title": "USA | Nové žádosti o podporu v nezaměstnanosti za týden do 28. 11. klesly o 10 000 na sezonně očištěných 181 000, nejníže od května 1969; konsenzus Reuters byl 195 000. Pokračující žádosti za týden do 21. 11. vzrostly o 44 000 na 1,730 mil. Sváteční týden může údaje zkreslovat. Nízký počet nových žádostí podporuje argument pro restriktivní Fed, což je riziko pro valuace NDX. WSJ nezávisle potvrdil 181 000 nových a 1,730 mil. pokračujících žádostí; jeho vlastní konsenzus byl 196 000.",
       "publishedAtUtc": "2026-12-03T13:44:00Z",
       "publishedAtPrague": "03. 12. 2026, 14:44",
       "time": "03. 12. 2026, 14:44",
@@ -33,6 +33,10 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774"
         }
       ],
       "publicationTimeVerified": true,
@@ -462,6 +466,24 @@
   },
   "archive": [
     {
+      "time": "03. 12. 2026 15:09 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. WSJ potvrdil 181 tis. nových žádostí o podporu, pod vlastním konsenzem 196 tis.; pokračující žádosti 1,730 mil. Veřejné slyšení NVIDIA v 16:00 CET.",
+      "sourceLinks": [
+        {
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774"
+        },
+        {
+          "label": "Senát USA",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 15:04 CET",
       "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Nové žádosti o podporu v USA 181 tis. proti konsenzu 195 tis.; regulatorní riziko před slyšením NVIDIA a pokles technologických akcií v premarketu.",
       "sourceLinks": [
@@ -702,24 +724,6 @@
         {
           "label": "Nasdaq NDX",
           "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
-        },
-        {
-          "label": "FRED US10Y",
-          "url": "https://fred.stlouisfed.org/series/DGS10"
-        }
-      ]
-    },
-    {
-      "time": "03. 12. 2026 01:04 CET",
-      "summary": "NDX 27 367,56 b. (závěr 2. 12.). NVDA −3,00 %. US10Y 5,06 % (1. 12.), +13 bb. Bez dalších zásadních ověřených novinek.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/Index/Overview/NDX"
         },
         {
           "label": "Reuters",
@@ -3050,7 +3054,11 @@
     {
       "name": "Reuters – žádosti o podporu 3. 12.",
       "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/"
+    },
+    {
+      "name": "WSJ – žádosti o podporu",
+      "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774"
     }
   ],
-  "reportAtUtc": "2026-12-03T14:04:38Z"
+  "reportAtUtc": "2026-12-03T14:09:49Z"
 }

@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 15:09 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. WSJ potvrdil 181 tis. nových žádostí o podporu, pod vlastním konsenzem 196 tis.; pokračující žádosti 1,730 mil. Veřejné slyšení NVIDIA v 16:00 CET.",
+      "sourceLinks": [
+        {
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774"
+        },
+        {
+          "label": "Senát USA",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 15:04 CET",
       "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Nové žádosti o podporu v USA 181 tis. proti konsenzu 195 tis.; regulatorní riziko před slyšením NVIDIA a pokles technologických akcií v premarketu.",
       "sourceLinks": [
