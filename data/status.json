@@ -1,12 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-03T23:05:02.938452Z",
+  "generatedAtUtc": "2026-12-03T23:05:38.584486Z",
   "blocks": {
     "futures": {
-      "status": "ok",
+      "status": "partial",
       "lastSuccessAtUtc": "2026-12-03T23:04:07.235808Z",
       "lastAttemptAtUtc": "2026-12-03T23:04:07.112547Z",
-      "details": []
+      "details": [
+        "Last futures quote is older than 65 minutes; session open or calendar unavailable"
+      ]
     },
     "top10": {
       "status": "ok",
