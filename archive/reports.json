@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 21:58 CET",
+      "summary": "NDX 27 582,28 b. (+0,78 %, 21:44:21 CET); Micron +5,80 % (21:29 CET). Cognition získala přes 3 mld. USD při ocenění 78 mld. USD.",
+      "sourceLinks": [
+        {
+          "label": "Google Finance NDX",
+          "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
+        },
+        {
+          "label": "Google Finance MU",
+          "url": "https://www.google.com/finance/quote/MU:NASDAQ"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 21:02 CET",
       "summary": "NDX 27 554,88 b. (+0,68 %, 20:44:04 CET); NVIDIA −1,67 % (20:31:03 CET). Po slyšení zůstává riziko exportních omezení AI čipů.",
       "sourceLinks": [
