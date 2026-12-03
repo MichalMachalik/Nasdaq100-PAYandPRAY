@@ -160,26 +160,6 @@
       "kind": "continuing"
     },
     {
-      "eventKey": "rapidus-2nm-phased-production-delay-20261203",
-      "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
-      "publishedAtUtc": "2026-12-03T06:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 07:40",
-      "time": "03. 12. 2026, 07:40",
-      "importanceScore": 64,
-      "category": "semiconductors",
-      "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new"
-    },
-    {
       "title": "TSLA | Podle The Information Tesla ukončila vývoj čipu AI4.5 kvůli nedostatečné propustnosti paměti. Zvažuje adaptaci AI5/AI6 pro vozidla nebo jejich úspornější verze; Tesla zprávu Reuters bezprostředně nekomentovala.",
       "eventKey": "tsla-ai45-chip-development-reported-cancellation-20261203",
       "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
@@ -198,6 +178,26 @@
       ],
       "ndxRelevant": true,
       "kind": "continuing"
+    },
+    {
+      "eventKey": "rapidus-2nm-phased-production-delay-20261203",
+      "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
+      "publishedAtUtc": "2026-12-03T06:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 07:40",
+      "time": "03. 12. 2026, 07:40",
+      "importanceScore": 64,
+      "category": "semiconductors",
+      "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
     },
     {
       "title": "MSFT, SNOW | Snowflake rozšířil pětiletý závazek vůči Azure z původní 1 mld. USD na několik mld. USD; integrace Cortex AI s Foundry a Copilot. Q3 tržby 1,74 mld. USD vs. kons. 1,65 (beat 5,5 %), +43 % y/y; upr. EPS 0,57 USD vs. 0,60 (miss 5,0 %). FY27 produktové tržby výhled 6,23 vs. dříve 6,07 mld. USD; Q4 1,719–1,724 vs. kons. 1,65 mld. USD (střed beat 4,3 %).",
@@ -290,26 +290,6 @@
       "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "continuing"
-    },
-    {
-      "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
-      "time": "02. 12. 2026, 13:23",
-      "publishedAtPrague": "02. 12. 2026, 13:23",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
-      "eventKey": "fed-reuters-economist-poll-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 86,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T12:23:00.000Z"
     },
     {
       "title": "Makro | Asijské akcie mimo Japonsko podle Reuters přidaly v ranní seanci 3. 12. 1,1 %, v čele s Koreou a Tchaj-wanem. Podle CME FedWatch citovaného Reuters trh očekával zvýšení sazeb Fedu 9. 12. o 25 bb s pravděpodobností 91,3 %, zbývající pravděpodobnost připadala na 50 bb. Vyšší diskontní sazby a nejistota kolem exportu čipů zůstávají rizikem pro Nasdaq-100.",
