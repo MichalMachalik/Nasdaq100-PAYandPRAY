@@ -24,6 +24,25 @@
       "euRelevant": true
     },
     {
+      "eventKey": "france-services-pmi-november-20261203",
+      "title": "Francie | Listopadový PMI služeb vzrostl na 47,7 z říjnových 46,2, ale signalizuje desátý pokles za jedenáct měsíců. Nové zakázky klesly čtvrtý měsíc a zaměstnanost sedmý měsíc v řadě, zatímco exportní tržby rostly nejrychleji od dubna 2022. Kompozitní PMI vzrostl na 47,1 z 46,6; slabá domácí poptávka a nejistota před prezidentskou volbou přetrvávají. Růst účtovaných cen byl nejpomalejší za osm měsíců.",
+      "publishedAtUtc": "2026-12-03T08:53:00Z",
+      "publishedAtPrague": "03. 12. 2026, 09:53",
+      "time": "03. 12. 2026, 09:53",
+      "importanceScore": 76,
+      "category": "macro",
+      "url": "https://www.reuters.com/markets/europe/french-services-activity-contracts-10th-time-11-months-pmi-shows-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/french-services-activity-contracts-10th-time-11-months-pmi-shows-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "title": "EU | Německá baseload elektřina s dodáním 3. 12. zdražila o 135 % proti 2. 12. na 558,05 EUR/MWh, nejvýše od září 2022. Ceny výrazně stouply také v Dánsku, Maďarsku a Itálii kvůli očekávanému vysokému odběru a nízké výrobě z větru.",
       "eventKey": "eu-power-prices-cold-low-wind-20261203",
       "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828",
@@ -43,6 +62,25 @@
       "euRelevant": true
     },
     {
+      "eventKey": "orlen-unipetrol-czech-windfall-tax-eu-challenge-20261203",
+      "title": "PKN | Orlen Unipetrol požádal Evropskou komisi o posouzení plánované české mimořádné daně z rafinerií z hlediska pravidel hospodářské soutěže a státní podpory. Návrh pro roky 2026–2027 počítá s 50% zdaněním nárůstu hrubé rafinérské marže proti roku 2025; ministerstvo financí očekává v roce 2026 nejméně 5,5 mld. Kč. Jediný český rafinér namítá selektivní dopad na svou skupinu a ohrožení modernizačních investic; zahraniční konkurenti a dovozci stejnému zatížení nepodléhají. EK zatím o podnětu nerozhodla.",
+      "publishedAtUtc": "2026-12-03T09:01:00Z",
+      "publishedAtPrague": "03. 12. 2026, 10:01",
+      "time": "03. 12. 2026, 10:01",
+      "importanceScore": 73,
+      "category": "regulation",
+      "url": "https://www.reuters.com/business/energy/orlens-czech-refining-unit-takes-windfall-tax-fight-eu-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/energy/orlens-czech-refining-unit-takes-windfall-tax-fight-eu-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "stm-picadvanced-acquisition-20261203",
       "title": "STMicroelectronics | Dohodla koupi portugalské PICadvanced, která navrhuje, prototypuje a testuje fotonické a související elektronické čipy. Rozšíření kompetencí má podpořit rychlé optické spoje v AI datacentrech; ST vyrábí křemíkovou fotoniku na 300mm waferech ve Francii. Cena nezveřejněna, uzavření transakce očekává do konce 2026 při splnění běžných podmínek.",
       "publishedAtUtc": "2026-12-03T07:19:00Z",
@@ -56,6 +94,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "spain-services-pmi-november-20261203",
+      "title": "Španělsko | Listopadový PMI služeb klesl na 51,5 z říjnových 57,2, nejpomalejší expanze za šest měsíců. Generální stávka a nejistota před volbami 29. 11. oslabily poptávku; nové zakázky rostly nejpomaleji od května, exportní zakázky klesly třetí měsíc a zaměstnanost rostla nejpomaleji od ledna 2023. Inflace vstupních nákladů klesla na tříměsíční minimum a růst prodejních cen zpomalil na nejnižší tempo od srpna.",
+      "publishedAtUtc": "2026-12-03T08:17:00Z",
+      "publishedAtPrague": "03. 12. 2026, 09:17",
+      "time": "03. 12. 2026, 09:17",
+      "importanceScore": 70,
+      "category": "macro",
+      "url": "https://www.reuters.com/markets/europe/spanish-services-growth-slowed-sharply-ahead-election-pmi-shows-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/spanish-services-growth-slowed-sharply-ahead-election-pmi-shows-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -203,44 +260,6 @@
       "publishedAtUtc": "2026-12-02T17:09:00.000Z"
     },
     {
-      "title": "ECB | Kocher připouští další zvýšení sazeb 17. 12. při nezměněném výhledu; HICP listopad 3,7 % vs. kons. 3,9 % a říjen 4,0 %. Očekává možnou revizi prognózy inflace 2027 vzhůru. Kocher jako rizika uvádí mzdy, nízké zásoby plynu, volatilní ropu a ceny potravin. Tržní očekávání mírně více než dvou dalších zvýšení nepovažuje za nepřiměřené; rozhodnou nová data, energetika a mzdová jednání. Kocher nevylučuje ani zvýšení povinných minimálních rezerv bank po další analýze; vyšší neúročené rezervy by snížily úrokové náklady ECB a zpřísnily podmínky financování.",
-      "publishedAtPrague": "02. 12. 2026, 12:02",
-      "time": "02. 12. 2026, 12:02",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/",
-      "eventKey": "ecb-kocher-december-rate-outlook-20261202",
-      "euRelevant": true,
-      "importanceScore": 85,
-      "category": "monetary_policy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T11:02:46Z"
-    },
-    {
-      "title": "ISP, BMPS | Italský antimonopolní úřad schválil nabídku Intesa Sanpaolo na převzetí MPS za 34,5 mld. EUR; podle aktuálního vyjádření Intesa mají čtyři z 635 poboček určených k prodeji Unipolu získat jiného kupujícího. ECB transakci schválila v říjnu, souhlas italské vlády se ještě očekává. Hotovostní a akciová nabídka běží od 24. 11. do 22. 1. Intesa prostřednictvím MPS získá 13% podíl v Generali a může nominovat až tři nezávislé členy její rady, nikoli CEO ani předsedu; dodržování omezení sdílení informací bude kontrolovat nezávislý správce.",
-      "publishedAtPrague": "02. 12. 2026, 10:19",
-      "time": "02. 12. 2026, 10:19",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/italys-intesa-secures-antitrust-approval-monte-dei-paschi-takeover-2026-12-02/",
-      "eventKey": "intesa-mps-antitrust-approval-20261202",
-      "euRelevant": true,
-      "importanceScore": 88,
-      "category": "mergers_acquisitions",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/italys-intesa-secures-antitrust-approval-monte-dei-paschi-takeover-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T09:19:00.000Z"
-    },
-    {
       "title": "EUR/USD | Euro v asijské seanci oslabilo na 1,0832, nejnižší úroveň od dubna 2025. DXY dosáhl 104,9; trhy podle Reuters očekávají tři zvýšení sazeb Fedu do poloviny roku 2027. Podle následně aktualizované zprávy Reuters EUR/USD dosáhl 1,0825 a DXY 104,97; trh plně započítává zvýšení sazeb Fedu o 25 bb příští týden a přibližně 9% pravděpodobnost zvýšení o 50 bb.",
       "eventKey": "eur-usd-21-month-low-20261203",
       "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
@@ -279,23 +298,23 @@
       "publishedAtUtc": "2026-12-02T17:16:00.000Z"
     },
     {
-      "title": "ECB | Vujčić odmítá automatické uvolnění kapitálových rezerv bank při recesi, pokud nejsou banky kapitálově omezené a systémová rizika zůstávají zvýšená. Rozhodnutí zůstává na národních úřadech. Mezi rostoucí rizika řadí vysoké valuace, růst veřejného dluhu a geopolitické napětí; podporuje včasnou a postupnou tvorbu kapitálových rezerv v růstové fázi cyklu.",
-      "publishedAtPrague": "02. 12. 2026, 18:31",
-      "time": "02. 12. 2026, 18:31",
+      "title": "ECB | Kocher připouští další zvýšení sazeb 17. 12. při nezměněném výhledu; HICP listopad 3,7 % vs. kons. 3,9 % a říjen 4,0 %. Očekává možnou revizi prognózy inflace 2027 vzhůru. Kocher jako rizika uvádí mzdy, nízké zásoby plynu, volatilní ropu a ceny potravin. Tržní očekávání mírně více než dvou dalších zvýšení nepovažuje za nepřiměřené; rozhodnou nová data, energetika a mzdová jednání. Kocher nevylučuje ani zvýšení povinných minimálních rezerv bank po další analýze; vyšší neúročené rezervy by snížily úrokové náklady ECB a zpřísnily podmínky financování.",
+      "publishedAtPrague": "02. 12. 2026, 12:02",
+      "time": "02. 12. 2026, 12:02",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/",
-      "eventKey": "ecb-vujcic-bank-capital-buffers-20261202",
+      "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/",
+      "eventKey": "ecb-kocher-december-rate-outlook-20261202",
       "euRelevant": true,
-      "importanceScore": 72,
-      "category": "regulation",
+      "importanceScore": 85,
+      "category": "monetary_policy",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/"
+          "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T17:31:00.000Z"
+      "publishedAtUtc": "2026-12-02T11:02:46Z"
     },
     {
       "title": "ASML | Nizozemský premiér v Paříži odmítl návrh amerického MATCH Act omezující export zařízení pro výrobu čipů do Číny; chce jej projednat na G20. Návrh může být součástí obranného zákona USA v prosinci.",
@@ -321,23 +340,23 @@
       "publishedAtUtc": "2026-12-02T13:31:00.000Z"
     },
     {
-      "title": "AIR | Podle předběžných dat Cirium dodáno v listopadu cca 83 letadel vs. odhad Jefferies 86. K ročnímu cíli 870 zbývá podle analytiků 166 dodávek v prosinci; historický měsíční rekord 138. Akcie +4,9 % (14:14 CET).",
-      "publishedAtPrague": "02. 12. 2026, 14:43",
-      "time": "02. 12. 2026, 14:43",
+      "title": "ECB | Vujčić odmítá automatické uvolnění kapitálových rezerv bank při recesi, pokud nejsou banky kapitálově omezené a systémová rizika zůstávají zvýšená. Rozhodnutí zůstává na národních úřadech. Mezi rostoucí rizika řadí vysoké valuace, růst veřejného dluhu a geopolitické napětí; podporuje včasnou a postupnou tvorbu kapitálových rezerv v růstové fázi cyklu.",
+      "publishedAtPrague": "02. 12. 2026, 18:31",
+      "time": "02. 12. 2026, 18:31",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/",
-      "eventKey": "airbus-november-deliveries-cirium-20261202",
+      "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/",
+      "eventKey": "ecb-vujcic-bank-capital-buffers-20261202",
       "euRelevant": true,
-      "importanceScore": 76,
-      "category": "corporate",
+      "importanceScore": 72,
+      "category": "regulation",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/"
+          "url": "https://www.reuters.com/legal/transactional/bank-buffers-still-needed-even-downturn-ecb-vp-says-2026-12-02/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T13:43:00.000Z"
+      "publishedAtUtc": "2026-12-02T17:31:00.000Z"
     },
     {
       "title": "EU | Rada EU a Evropský parlament dosáhly dohody o revizi TEN-E. Provozovatelé sítí mají od roku 2028 směrovat 10 % příjmů z přetížení do přeshraničních projektů snižujících přetížení; podíl má růst o 5 p. b. ročně na 30 % v roce 2032. EK odhaduje náklady přetížení v EU na 5,2 mld. EUR v roce 2022 a až 26 mld. EUR v roce 2030. Společný scénář rozvoje sítí elektřiny, vodíku a plynu do roku 2050 se má aktualizovat každé čtyři roky. Dohoda vyžaduje formální schválení obou institucí.",
@@ -386,6 +405,25 @@
       "publishedAtUtc": "2026-12-02T10:00:00.000Z"
     },
     {
+      "title": "AIR | Podle předběžných dat Cirium dodáno v listopadu cca 83 letadel vs. odhad Jefferies 86. K ročnímu cíli 870 zbývá podle analytiků 166 dodávek v prosinci; historický měsíční rekord 138. Akcie +4,9 % (14:14 CET).",
+      "publishedAtPrague": "02. 12. 2026, 14:43",
+      "time": "02. 12. 2026, 14:43",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/",
+      "eventKey": "airbus-november-deliveries-cirium-20261202",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T13:43:00.000Z"
+    },
+    {
       "title": "HU | Vláda plánuje od 2027 rozvojový fond v řádu bilionů HUF s využitím prostředků EU na infrastrukturu, energetiku a dostupné bydlení. Cíl deficitu 2027: 4,9 % HDP.",
       "publishedAtPrague": "02. 12. 2026, 13:27",
       "time": "02. 12. 2026, 13:27",
@@ -422,25 +460,6 @@
       ],
       "publicationTimeVerified": true,
       "euRelevant": true
-    },
-    {
-      "title": "SAF, THEON | Pokročilá jednání o převzetí 70,11 % Theon International za 47 EUR/akcii; omezená exkluzivita. Závazná dohoda dosud nepodepsána.",
-      "publishedAtPrague": "02. 12. 2026, 10:16",
-      "time": "02. 12. 2026, 10:16",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/safran-talks-buy-night-vision-firm-theon-international-bloomberg-news-reports-2026-12-02/",
-      "eventKey": "safran-theon-control-talks-20261202",
-      "euRelevant": true,
-      "importanceScore": 78,
-      "category": "M&A",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/safran-talks-buy-night-vision-firm-theon-international-bloomberg-news-reports-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T09:16:00.000Z"
     },
     {
       "title": "THEON | Dokončena akvizice francouzské HGH Systèmes Infrarouges prostřednictvím SAS Stéropès po získání všech požadovaných schválení. Původně oznámená EV cca 300 mil. EUR; financováno plně nezajištěným syndikovaným úvěrem koordinovaným Alpha Bank. HGH rozšiřuje elektrooptiku, ISR a detekci dronů; při oznámení záměru měla tržby cca 40 mil. EUR, EBITDA marži přes 40 % a backlog cca 70 mil. EUR. Tehdejší výhled přínosu pro EPS v roce 2027 byl ve středních jednotkách procent.",
@@ -654,47 +673,9 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T10:23:00.000Z"
-    },
-    {
-      "title": "IT | Nezaměstnanost říjen 6,5 % vs. kons. Reuters 6,3 % a září 6,4 %; nejvýše od května 2025. Zaměstnanost +14 tis. m/m, nezaměstnanost mladých 21,8 % vs. 21,0 %.",
-      "publishedAtPrague": "02. 12. 2026, 10:19",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/",
-      "eventKey": "italy-unemployment-october-2026",
-      "importanceScore": 67,
-      "category": "Makro",
-      "time": "02. 12. 2026, 10:19",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T09:19:00.000Z"
-    },
-    {
-      "title": "RI | Pernod Ricard napadl u indického soudu požadavek na záruky při dovozu skotských koncentrátů: 223,9 % sporného dodatečného cla. Firma uvádí riziko omezení úvěrových linek a výroby v Indii.",
-      "publishedAtPrague": "02. 12. 2026, 10:08",
-      "time": "02. 12. 2026, 10:08",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/india/pernod-takes-india-court-over-bulk-scotch-imports-amid-india-uk-standoff-2026-12-02/",
-      "eventKey": "pernod-india-scotch-customs-lawsuit-disclosure-20261202",
-      "euRelevant": true,
-      "importanceScore": 65,
-      "category": "trade",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/india/pernod-takes-india-court-over-bulk-scotch-imports-amid-india-uk-standoff-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T09:08:00.000Z"
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-02T21:22:04Z",
-  "lastAttemptAtUtc": "2026-12-03T09:00:48Z"
+  "lastAttemptAtUtc": "2026-12-03T09:17:36Z"
 }
