@@ -5,6 +5,25 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
+      "title": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys.",
+      "publishedAtUtc": "2026-12-03T11:03:00Z",
+      "publishedAtPrague": "03. 12. 2026, 12:03",
+      "time": "03. 12. 2026, 12:03",
+      "importanceScore": 86,
+      "category": "regulation",
+      "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "eurozone-services-pmi-november-20261203",
       "title": "Eurozóna | Listopadový PMI služeb S&P Global zůstal na 51,4 proti předběžným 51,2; kompozitní PMI vzrostl na 51,9 z 51,7. Nové zakázky druhý měsíc stagnovaly a exportní objednávky klesaly rychleji. Služby snižovaly zaměstnanost nejrychleji za téměř šest let, růst vstupních i prodejních cen zpomalil na tříměsíční minimum. S&P Global odhaduje z průzkumu růst HDP ve 4. čtvrtletí kolem 0,3 % q/q, nikoli oficiální výsledek.",
       "publishedAtUtc": "2026-12-03T09:05:00Z",
@@ -557,25 +576,6 @@
       "publishedAtUtc": "2026-12-02T19:20:00.000Z"
     },
     {
-      "title": "MMG | Pro souhlas EK s převzetím brazilských niklových aktiv Anglo American zvažuje prodej menšinového podílu a poskytnutí odběrových práv na dobu životnosti dolů. Souhlas dosud nezískán.",
-      "publishedAtPrague": "02. 12. 2026, 12:54",
-      "time": "02. 12. 2026, 12:54",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/",
-      "eventKey": "mmg-nickel-eu-structural-remedy-20261202",
-      "euRelevant": true,
-      "importanceScore": 66,
-      "category": "Regulace",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T11:54:00.000Z"
-    },
-    {
       "title": "EU | V ranním přehledu Reuters 3. 12. panevropské akciové futures +0,1 %, DAX futures beze změny. Dnes budou zveřejněny finální listopadové PMI služeb eurozóny a říjnové PPI eurozóny. Podle citovaného CME FedWatch připisovaly futures 91,3 % zvýšení sazeb Fedu o 25 bb příští týden a zbývající pravděpodobnost zvýšení o 50 bb; dolarový index dosáhl 105,02 (+0,2 %), což je relevantní pro evropské exportéry a kurz eura.",
       "eventKey": "eu-market-futures-morning-20261203",
       "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/",
@@ -635,5 +635,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-03T11:16:57Z",
-  "lastAttemptAtUtc": "2026-12-03T11:16:57Z"
+  "lastAttemptAtUtc": "2026-12-03T11:57:45Z"
 }
