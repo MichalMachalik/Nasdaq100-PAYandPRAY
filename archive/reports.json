@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 06:03 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 % proti závěru FRED. Po výslechu právního ředitele NVDA přetrvávají otázky exportní compliance; dnes veřejné slyšení CEO v Senátu.",
+      "sourceLinks": [
+        {
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
+        },
+        {
+          "label": "Senate Banking Committee",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 05:03 CET",
       "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 % proti závěru FRED. Reuters NEXT: Google neupřesnil odpovědnost za škody při zneužití AI; AI může urychlit opravy zranitelností.",
       "sourceLinks": [
