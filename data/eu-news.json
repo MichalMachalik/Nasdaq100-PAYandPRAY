@@ -237,25 +237,6 @@
       "euRelevant": true
     },
     {
-      "title": "EU | Německá baseload elektřina s dodáním 3. 12. zdražila o 135 % proti 2. 12. na 558,05 EUR/MWh, nejvýše od září 2022. Ceny výrazně stouply také v Dánsku, Maďarsku a Itálii kvůli očekávanému vysokému odběru a nízké výrobě z větru.",
-      "eventKey": "eu-power-prices-cold-low-wind-20261203",
-      "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828",
-      "publishedAtUtc": "2026-12-03T05:00:24Z",
-      "publishedAtPrague": "03. 12. 2026, 06:00",
-      "time": "03. 12. 2026, 06:00",
-      "importanceScore": 82,
-      "category": "energy",
-      "source": "Financial Times",
-      "sourceLinks": [
-        {
-          "label": "Financial Times",
-          "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "vw-audi-us-factory-board-meetings-20261203",
       "title": "DE | Podle zdroje Reuters má dozorčí rada Audi 7. 12. projednat plán montážního závodu v Georgii za 4 mld. USD; jednání dozorčí rady VW 10. 12. může investici řešit podle výsledku prvního jednání. Cílem je omezit dopad amerických cel; odbory se obávají přesunu výroby při restrukturalizaci v Německu.",
       "publishedAtUtc": "2026-12-03T10:07:00Z",
@@ -292,6 +273,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/transactional/safran-buy-70-stake-theon-valuing-night-vision-firm-392-billion-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "title": "EU | Německá baseload elektřina s dodáním 3. 12. zdražila o 135 % proti 2. 12. na 558,05 EUR/MWh, nejvýše od září 2022. Ceny výrazně stouply také v Dánsku, Maďarsku a Itálii kvůli očekávanému vysokému odběru a nízké výrobě z větru.",
+      "eventKey": "eu-power-prices-cold-low-wind-20261203",
+      "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828",
+      "publishedAtUtc": "2026-12-03T05:00:24Z",
+      "publishedAtPrague": "03. 12. 2026, 06:00",
+      "time": "03. 12. 2026, 06:00",
+      "importanceScore": 82,
+      "category": "energy",
+      "source": "Financial Times",
+      "sourceLinks": [
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828"
         }
       ],
       "publicationTimeVerified": true,
