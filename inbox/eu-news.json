@@ -241,25 +241,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "morocco-eu-made-in-europe-auto-procurement-20261203",
-      "title": "EU | Maroko žádá výjimku z návrhu Made in Europe, který by omezil přístup vozidel vyrobených v Maroku k veřejným zakázkám a pobídkám EU. Podle tamní asociace zaměstnavatelů pochází 60 % dílů těchto vozidel z Evropy; marocký automobilový vývoz včetně Renaultu a Stellantisu dosáhl v roce 2025 154,4 mld. MAD (15,4 mld. USD). Riziko pro integrované evropské dodavatelské řetězce; návrh zatím není schválen.",
-      "publishedAtUtc": "2026-12-03T19:08:00Z",
-      "publishedAtPrague": "03. 12. 2026 20:08",
-      "time": "03. 12. 2026 20:08",
-      "importanceScore": 68,
-      "category": "trade",
-      "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "france-services-pmi-november-20261203",
       "title": "Francie | Listopadový PMI služeb vzrostl na 47,7 z říjnových 46,2, ale signalizuje desátý pokles za jedenáct měsíců. Nové zakázky klesly čtvrtý měsíc a zaměstnanost sedmý měsíc v řadě, zatímco exportní tržby rostly nejrychleji od dubna 2022. Kompozitní PMI vzrostl na 47,1 z 46,6; slabá domácí poptávka a nejistota před prezidentskou volbou přetrvávají. Růst účtovaných cen byl nejpomalejší za osm měsíců.",
       "publishedAtUtc": "2026-12-03T08:53:00Z",
@@ -368,6 +349,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/world-at-work/asml-cut-441-jobs-dutch-tech-unit-not-1300-was-earlier-announced-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "alstom-southeastern-metro-contracts-20261203",
+      "title": "ALSTOM | Francouzský výrobce získal britské kontrakty za přibližně 1,7 mld. GBP (1,9 mld. EUR): dodávku 149 elektrických vlakových jednotek pro Southeastern za 1,6 mld. GBP a osmiletý servis za přibližně 140 mil. GBP. Zakázka bude zaúčtována do objednávek ve třetím fiskálním čtvrtletí 2026/27; posiluje zakázkovou knihu evropského železničního průmyslu.",
+      "publishedAtUtc": "2026-12-03T07:00:00Z",
+      "publishedAtPrague": "03. 12. 2026, 08:00",
+      "time": "03. 12. 2026, 08:00",
+      "importanceScore": 73,
+      "category": "corporate",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414470/0/en/alstom-s-a-alstom-secures-1-7-billion-1-9-billion-contracts-for-transformation-of-southeastern-s-metro-fleet-in-the-united-kingdom.html",
+      "source": "Alstom / GlobeNewswire",
+      "sourceLinks": [
+        {
+          "label": "Alstom / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/03/3414470/0/en/alstom-s-a-alstom-secures-1-7-billion-1-9-billion-contracts-for-transformation-of-southeastern-s-metro-fleet-in-the-united-kingdom.html"
         }
       ],
       "publicationTimeVerified": true,
@@ -627,5 +627,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-03T11:16:57Z",
-  "lastAttemptAtUtc": "2026-12-03T20:58:38.861Z"
+  "lastAttemptAtUtc": "2026-12-03T21:20:57Z"
 }
