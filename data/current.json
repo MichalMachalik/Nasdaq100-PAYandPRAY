@@ -192,26 +192,6 @@
       "kind": "continuing"
     },
     {
-      "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
-      "time": "02. 12. 2026, 13:23",
-      "publishedAtPrague": "02. 12. 2026, 13:23",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
-      "eventKey": "fed-reuters-economist-poll-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 86,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T12:23:00.000Z"
-    },
-    {
       "title": "Makro | Asijské akcie mimo Japonsko podle Reuters přidaly v ranní seanci 3. 12. 1,1 %, v čele s Koreou a Tchaj-wanem. Podle CME FedWatch citovaného Reuters trh očekával zvýšení sazeb Fedu 9. 12. o 25 bb s pravděpodobností 91,3 %, zbývající pravděpodobnost připadala na 50 bb. Vyšší diskontní sazby a nejistota kolem exportu čipů zůstávají rizikem pro Nasdaq-100.",
       "eventKey": "us-asia-session-chip-pressure-fed-pricing-20261203",
       "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
@@ -234,6 +214,26 @@
       "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "continuing"
+    },
+    {
+      "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
+      "time": "02. 12. 2026, 13:23",
+      "publishedAtPrague": "02. 12. 2026, 13:23",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
+      "eventKey": "fed-reuters-economist-poll-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T12:23:00.000Z"
     },
     {
       "title": "SPCX | OpenAI a SpaceX uzavřely dohodu o zachování modelů OpenAI v nástroji Grok Build (dříve Cursor) a rozšíření přístupu k modelům Astra. Dohoda ruší dřívější plán ukončení poskytování modelů a zavádí přísnější podmínky jejich využití; finanční parametry nebyly zveřejněny.",
