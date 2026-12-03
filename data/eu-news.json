@@ -24,6 +24,44 @@
       "euRelevant": true
     },
     {
+      "eventKey": "italy-bank-tax-review-ecb-20261203",
+      "title": "Itálie | Vláda je připravena přehodnotit plánované zvýšení daní bank a pojišťoven v rozpočtu na rok 2027 po varování ECB před omezením úvěrů a výdajů na IT a kyberbezpečnost. Soubor opatření má finančnímu sektoru přinést dodatečnou daňovou zátěž 5,9 mld. EUR v roce 2027 a celkem 12 mld. EUR do roku 2029; případné úpravy zatím nejsou schválené.",
+      "publishedAtUtc": "2026-12-03T14:19:00Z",
+      "publishedAtPrague": "03. 12. 2026, 15:19",
+      "time": "03. 12. 2026, 15:19",
+      "importanceScore": 76,
+      "category": "fiscal",
+      "url": "https://www.reuters.com/business/finance/italy-ready-review-tax-hikes-banks-following-ecb-criticism-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/italy-ready-review-tax-hikes-banks-following-ecb-criticism-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "commerzbank-unicredit-confidence-vote-20261203",
+      "title": "Commerzbank | Na 4. 2. 2027 svolá hlasování akcionářů o důvěře každému ze sedmi členů představenstva zvlášť, jak požaduje UniCredit po získání téměř 50% podílu. UniCredit zatím nerozhodla, zda bude hlasovat proti všem sedmi. Spor zvyšuje nejistotu ohledně řízení banky a další konsolidace evropského bankovního sektoru.",
+      "publishedAtUtc": "2026-12-03T14:43:00Z",
+      "publishedAtPrague": "03. 12. 2026, 15:43",
+      "time": "03. 12. 2026, 15:43",
+      "importanceScore": 74,
+      "category": "corporate",
+      "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "eurozone-services-pmi-november-20261203",
       "title": "Eurozóna | Listopadový PMI služeb S&P Global zůstal na 51,4 proti předběžným 51,2; kompozitní PMI vzrostl na 51,9 z 51,7. Nové zakázky druhý měsíc stagnovaly a exportní objednávky klesaly rychleji. Služby snižovaly zaměstnanost nejrychleji za téměř šest let, růst vstupních i prodejních cen zpomalil na tříměsíční minimum. S&P Global odhaduje z průzkumu růst HDP ve 4. čtvrtletí kolem 0,3 % q/q, nikoli oficiální výsledek.",
       "publishedAtUtc": "2026-12-03T09:05:00Z",
@@ -680,28 +718,9 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T16:11:00.000Z"
-    },
-    {
-      "title": "ENEL | Brazílie plánuje 8. 12. jednání o distribuční koncesi v Rio de Janeiru, která vyprší 9. 12. Obnovení smlouvy dosud nevyřešeno.",
-      "publishedAtPrague": "02. 12. 2026, 15:42",
-      "time": "02. 12. 2026, 15:42",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/brazil-sets-talks-enel-rio-concession-expiry-nears-2026-12-02/",
-      "eventKey": "enel-rio-concession-talks-20261202",
-      "euRelevant": true,
-      "importanceScore": 62,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/brazil-sets-talks-enel-rio-concession-expiry-nears-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T14:42:00.000Z"
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-03T11:16:57Z",
-  "lastAttemptAtUtc": "2026-12-03T14:18:45Z"
+  "lastAttemptAtUtc": "2026-12-03T15:02:35Z"
 }

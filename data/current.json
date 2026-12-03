@@ -1,23 +1,23 @@
 {
-  "updatedAtPrague": "03. 12. 2026 15:09 CET",
-  "marketStatus": "Cash NDX: uzavřeno; ověřený závěr 2. 12.",
+  "updatedAtPrague": "03. 12. 2026 16:02 CET",
+  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 3. 12. 16:01:49 CET.",
   "ndx": {
-    "value": 27367.56,
-    "changePercent": -0.57,
+    "value": 27431.16,
+    "changePercent": 0.23,
     "ath": 31361.37,
-    "asOf": "02. 12. 2026 22:00 CET (závěr)",
-    "quotedAtUtc": "2026-12-02T21:00:00Z",
-    "source": "Nasdaq / FRED",
-    "sourceUrl": "https://fred.stlouisfed.org/series/NASDAQ100",
-    "isDailyClose": true,
-    "state": "closed"
+    "asOf": "03. 12. 2026 16:01:49 CET (intradenní cash)",
+    "quotedAtUtc": "2026-12-03T15:01:49Z",
+    "source": "Investing.com",
+    "sourceUrl": "https://www.investing.com/indices/nq-100-components",
+    "isDailyClose": false,
+    "state": "open"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.); VXN 26,46 (2. 12., poslední hodnota updateru Yahoo, FRED zatím 27,26 z 1. 12.). NDX 5,08 % pod MA50."
+    "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.); VXN 26,46 (2. 12., potvrzeno Cboe/FRED). NDX při posledním závěru 5,08 % pod MA50."
   },
-  "driver": "Nové žádosti o podporu v USA za týden do 28. 11. klesly na 181 tis. (WSJ: konsenzus 196 tis.); pokračující žádosti vzrostly na 1,730 mil. Nízké propouštění podporuje restriktivní Fed. Před veřejným slyšením CEO NVIDIA zůstává regulatorní riziko.",
+  "driver": "Americké akcie otevřely níže, ale NDX se vrátil do mírného plusu. Trh sleduje veřejné slyšení CEO NVIDIA o exportních kontrolách; nízký počet nových žádostí o podporu v USA nadále podporuje argument pro restriktivní Fed.",
   "news": [
     {
       "eventKey": "us-initial-jobless-claims-week-20261128",
@@ -57,6 +57,30 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
+      "eventKey": "nvda-senate-public-export-hearing-20261203",
+      "title": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady.",
+      "publishedAtUtc": "2026-12-03T11:02:00Z",
+      "publishedAtPrague": "03. 12. 2026, 12:02",
+      "time": "03. 12. 2026, 12:02",
+      "importanceScore": 85,
+      "category": "regulation",
+      "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
+        },
+        {
+          "label": "Senát USA",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
         }
       ],
       "publicationTimeVerified": true,
@@ -145,7 +169,7 @@
     },
     {
       "eventKey": "us-premarket-nvda-senate-cyber-crypto-20261203",
-      "title": "USA | Před slyšením CEO NVIDIA Reuters zaznamenal v premarketu pokles NVDA o 1,3 %, růst PANW, CRWD a ZS o 6,7–8,2 % po výzvě k zavádění postkvantového šifrování a pokles HOOD, COIN a MSTR o 7,5 %, 10 % a 14 % při oslabení bitcoinu. Nasdaq-100 E-mini ve 12:31 CET −0,41 %. Jde o předobchodní údaje, nikoli cash NDX.",
+      "title": "USA | Americké akcie otevřely 3. 12. níže: Dow Jones −0,79 %, S&P 500 −0,60 % a Nasdaq Composite −0,49 %. Reuters poukazuje na regulatorní nejistotu před slyšením CEO NVIDIA a propad kryptoměn při obavách o šifrování. Nasdaq Composite není cash NDX.",
       "publishedAtUtc": "2026-12-03T11:18:00Z",
       "publishedAtPrague": "03. 12. 2026, 12:18",
       "time": "03. 12. 2026, 12:18",
@@ -208,26 +232,6 @@
       "kind": "continuing"
     },
     {
-      "eventKey": "rapidus-2nm-phased-production-delay-20261203",
-      "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
-      "publishedAtUtc": "2026-12-03T06:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 07:40",
-      "time": "03. 12. 2026, 07:40",
-      "importanceScore": 64,
-      "category": "semiconductors",
-      "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new"
-    },
-    {
       "title": "TSLA | Podle The Information Tesla ukončila vývoj čipu AI4.5 kvůli nedostatečné propustnosti paměti. Zvažuje adaptaci AI5/AI6 pro vozidla nebo jejich úspornější verze; Tesla zprávu Reuters bezprostředně nekomentovala.",
       "eventKey": "tsla-ai45-chip-development-reported-cancellation-20261203",
       "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
@@ -270,6 +274,26 @@
       ],
       "kind": "continuing",
       "publishedAtUtc": "2026-12-02T21:21:00.000Z"
+    },
+    {
+      "eventKey": "rapidus-2nm-phased-production-delay-20261203",
+      "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
+      "publishedAtUtc": "2026-12-03T06:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 07:40",
+      "time": "03. 12. 2026, 07:40",
+      "importanceScore": 64,
+      "category": "semiconductors",
+      "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
     },
     {
       "title": "MSFT, GOOGL, AMZN, AAPL a další technologické firmy včetně Anthropic a OpenAI podpořily vládní doporučení USA k urychlenému přechodu na postkvantové šifrovací standardy NIST. NSA uvedla, že nespecifikované objevy předních AI firem představují závažné riziko pro kryptografickou ochranu citlivých informací.",
@@ -427,15 +451,15 @@
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": -2.6,
-      "impact": "Premarket 3. 12., aktualizovaný článek Reuters (původní publikace 12:18 CET; čas jednotlivé kotace neuveden).",
-      "sourceUrl": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+      "changePercent": -1.7,
+      "impact": "Intradenní akcie 3. 12. 15:56:20 CET.",
+      "sourceUrl": "https://www.investing.com/indices/nq-100-components"
     },
     {
-      "ticker": "MU",
-      "changePercent": 2,
-      "impact": "Premarket 3. 12., Reuters; Goldman Sachs zvýšil doporučení na buy. Čas jednotlivé kotace neuveden.",
-      "sourceUrl": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+      "ticker": "AMD",
+      "changePercent": 4.93,
+      "impact": "Intradenní akcie 3. 12. 15:55:47 CET.",
+      "sourceUrl": "https://www.investing.com/indices/nq-100-components"
     }
   ],
   "macro": "US10Y | 1. 12.: 5,06 % | 30. 11.: 4,93 % | +13 bb",
@@ -446,7 +470,7 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Odhad beze změny: NDX -5,08 % pod MA50 (2026-12-02), VXN 26,46 (2026-12-02).",
+    "athReason": "Odhad beze změny: NDX při závěru 2. 12. 5,08 % pod MA50; VXN 26,46 (2. 12., Cboe/FRED).",
     "downside": "−5,3 až −9,3 %",
     "downsideReason": "Modelový 25. percentil koncové ceny; VXN 26,46 (2026-12-02). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
@@ -461,8 +485,8 @@
     }
   },
   "catalyst": {
-    "event": "NVDA | veřejné slyšení Senátu k exportním kontrolám AI čipů",
-    "timePrague": "03. 12. 2026 16:00 CET"
+    "event": "USA | Listopadová zaměstnanost (NFP), míra nezaměstnanosti a mzdy",
+    "timePrague": "04. 12. 2026 14:30 CET"
   },
   "sources": [
     {
@@ -1322,7 +1346,7 @@
       "url": "https://www.cboe.com/data/quotes/VXN/dashboard"
     },
     {
-      "name": "FRED VXNCLS",
+      "name": "FRED VXN",
       "url": "https://fred.stlouisfed.org/series/VXNCLS"
     },
     {
@@ -2276,7 +2300,15 @@
     {
       "name": "WSJ – žádosti o podporu",
       "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774"
+    },
+    {
+      "name": "Reuters NVDA",
+      "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
+    },
+    {
+      "name": "BLS NFP",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
     }
   ],
-  "reportAtUtc": "2026-12-03T14:09:49Z"
+  "reportAtUtc": "2026-12-03T15:02:35Z"
 }

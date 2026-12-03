@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 16:02 CET",
+      "summary": "NDX 27 431,16 b. (+0,23 %, 16:01:49 CET). Návrat do plusu po slabším otevření, slyšení NVIDIA plánováno na 16:00 CET, VXN 26,46 potvrzen FRED.",
+      "sourceLinks": [
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/indices/nq-100-components"
+        },
+        {
+          "label": "Senát USA",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "label": "FRED VXN",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 15:09 CET",
       "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. WSJ potvrdil 181 tis. nových žádostí o podporu, pod vlastním konsenzem 196 tis.; pokračující žádosti 1,730 mil. Veřejné slyšení NVIDIA v 16:00 CET.",
       "sourceLinks": [
