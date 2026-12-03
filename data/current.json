@@ -1,12 +1,12 @@
 {
-  "updatedAtPrague": "03. 12. 2026 18:00 CET",
-  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 03. 12. 2026 17:39:09 CET (intradenní cash).",
+  "updatedAtPrague": "03. 12. 2026 19:00 CET",
+  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 03. 12. 2026 18:39:55 CET (intradenní cash).",
   "ndx": {
-    "value": 27646.65,
-    "changePercent": 1.02,
+    "value": 27681.6,
+    "changePercent": 1.15,
     "ath": 31361.37,
-    "asOf": "03. 12. 2026 17:39:09 CET (intradenní cash)",
-    "quotedAtUtc": "2026-12-03T16:39:09Z",
+    "asOf": "03. 12. 2026 18:39:55 CET (intradenní cash)",
+    "quotedAtUtc": "2026-12-03T17:39:55Z",
     "source": "Investing.com",
     "sourceUrl": "https://www.investing.com/indices/nq-100-components",
     "isDailyClose": false,
@@ -17,8 +17,28 @@
     "trend": "→",
     "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.); VXN 26,46 (2. 12., potvrzeno Cboe/FRED). NDX při posledním závěru 5,08 % pod MA50."
   },
-  "driver": "NDX roste; silný růst Micronu a dalších výrobců polovodičů kontrastuje s poklesem NVIDIA. Slyšení o exportních kontrolách pokračuje; nové omezení nepotvrzeno.",
+  "driver": "Polovodiče podporují růst NDX; Micron +6,96 %, NVIDIA −0,43 %. Senát požaduje uchování relevantních dokumentů NVIDIA; regulatorní riziko přetrvává.",
   "news": [
+    {
+      "eventKey": "tsla-spcx-merger-annual-meeting-20261203",
+      "title": "TSLA | Akcionáři Tesly se dnes sejdou v 22:00 CET; podle Reuters se zvláštní výbory Tesly a SpaceX zabývají možnou fúzí formou výměny akcií. Spojená společnost by podle Reuters měla hodnotu přibližně 3,5 bil. USD. Fúze není na programu hlasování, dohoda zatím nebyla oznámena; nejistota směnného poměru a schválení akcionáři ovlivňuje valuaci obou firem.",
+      "publishedAtUtc": "2026-12-03T16:00:00Z",
+      "publishedAtPrague": "03. 12. 2026, 17:00",
+      "time": "03. 12. 2026, 17:00",
+      "importanceScore": 82,
+      "category": "corporate",
+      "url": "https://www.reuters.com/legal/transactional/tesla-shareholders-set-meet-spacex-merger-talks-loom-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/tesla-shareholders-set-meet-spacex-merger-talks-loom-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
     {
       "eventKey": "us-initial-jobless-claims-week-20261128",
       "title": "USA | Nové žádosti o podporu v nezaměstnanosti za týden do 28. 11. klesly o 10 000 na sezonně očištěných 181 000, nejníže od května 1969; konsenzus Reuters byl 195 000. Pokračující žádosti za týden do 21. 11. vzrostly o 44 000 na 1,730 mil. Sváteční týden může údaje zkreslovat. Nízký počet nových žádostí podporuje argument pro restriktivní Fed, což je riziko pro valuace NDX. WSJ nezávisle potvrdil 181 000 nových a 1,730 mil. pokračujících žádostí; jeho vlastní konsenzus byl 196 000.",
@@ -69,7 +89,7 @@
     },
     {
       "eventKey": "nvda-senate-public-export-hearing-20261203",
-      "title": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady. Při veřejném slyšení Huang uvedl, že se nedomnívá, že poskytl citlivé informace; senátoři zkoumají účinnost exportních kontrol a požadují podrobnosti o geografickém vykazování tržeb. Výsledek slyšení ani nová omezení zatím nejsou potvrzeny. Podle WSJ Huang při veřejném slyšení uvedl, že se podle něj do Číny pašují počítače obsahující čipy NVIDIA. Jde o výpověď, nikoli rozhodnutí o porušení zákona nebo nová exportní pravidla.",
+      "title": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady. Při veřejném slyšení Huang uvedl, že se nedomnívá, že poskytl citlivé informace; senátoři zkoumají účinnost exportních kontrol a požadují podrobnosti o geografickém vykazování tržeb. Výsledek slyšení ani nová omezení zatím nejsou potvrzeny. Podle WSJ Huang při veřejném slyšení uvedl, že se podle něj do Číny pašují počítače obsahující čipy NVIDIA. Jde o výpověď, nikoli rozhodnutí o porušení zákona nebo nová exportní pravidla. Reuters dále uvedl, že předseda bankovního výboru Senátu Tim Scott vyzval NVIDIA k uchování všech relevantních dokumentů; Huang popřel vědomý prodej omezených čipů zákazníkům, u nichž očekával jejich přesměrování do Číny. Nové exportní omezení nebylo potvrzeno.",
       "publishedAtUtc": "2026-12-03T11:02:00Z",
       "publishedAtPrague": "03. 12. 2026, 12:02",
       "time": "03. 12. 2026, 12:02",
@@ -240,6 +260,30 @@
       "kind": "continuing"
     },
     {
+      "title": "MSFT, SNOW | Snowflake rozšířil pětiletý závazek vůči Azure z původní 1 mld. USD na několik mld. USD; integrace Cortex AI s Foundry a Copilot. Q3 tržby 1,74 mld. USD vs. kons. 1,65 (beat 5,5 %), +43 % y/y; upr. EPS 0,57 USD vs. 0,60 (miss 5,0 %). FY27 produktové tržby výhled 6,23 vs. dříve 6,07 mld. USD; Q4 1,719–1,724 vs. kons. 1,65 mld. USD (střed beat 4,3 %).",
+      "time": "02. 12. 2026, 22:21",
+      "publishedAtPrague": "02. 12. 2026, 22:21",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
+      "eventKey": "snowflake-microsoft-azure-expansion-20261202",
+      "importanceScore": 78,
+      "category": "earnings",
+      "ndxRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/business/earnings/snowflake-raises-full-year-view-as-ai-demand-boosts-revenue-0c6474bc"
+        }
+      ],
+      "kind": "continuing",
+      "publishedAtUtc": "2026-12-02T21:21:00.000Z"
+    },
+    {
       "eventKey": "rapidus-2nm-phased-production-delay-20261203",
       "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
       "publishedAtUtc": "2026-12-03T06:40:00Z",
@@ -278,30 +322,6 @@
       ],
       "ndxRelevant": true,
       "kind": "continuing"
-    },
-    {
-      "title": "MSFT, SNOW | Snowflake rozšířil pětiletý závazek vůči Azure z původní 1 mld. USD na několik mld. USD; integrace Cortex AI s Foundry a Copilot. Q3 tržby 1,74 mld. USD vs. kons. 1,65 (beat 5,5 %), +43 % y/y; upr. EPS 0,57 USD vs. 0,60 (miss 5,0 %). FY27 produktové tržby výhled 6,23 vs. dříve 6,07 mld. USD; Q4 1,719–1,724 vs. kons. 1,65 mld. USD (střed beat 4,3 %).",
-      "time": "02. 12. 2026, 22:21",
-      "publishedAtPrague": "02. 12. 2026, 22:21",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
-      "eventKey": "snowflake-microsoft-azure-expansion-20261202",
-      "importanceScore": 78,
-      "category": "earnings",
-      "ndxRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/business/earnings/snowflake-raises-full-year-view-as-ai-demand-boosts-revenue-0c6474bc"
-        }
-      ],
-      "kind": "continuing",
-      "publishedAtUtc": "2026-12-02T21:21:00.000Z"
     },
     {
       "title": "MSFT, GOOGL, AMZN, AAPL a další technologické firmy včetně Anthropic a OpenAI podpořily vládní doporučení USA k urychlenému přechodu na postkvantové šifrovací standardy NIST. NSA uvedla, že nespecifikované objevy předních AI firem představují závažné riziko pro kryptografickou ochranu citlivých informací.",
@@ -439,14 +459,14 @@
   "leaders": [
     {
       "ticker": "MU",
-      "changePercent": 7.24,
-      "impact": "Intradenní akcie 3. 12. 17:34:38 CET.",
+      "changePercent": 6.96,
+      "impact": "Intradenní akcie 3. 12. 18:38:28 CET.",
       "sourceUrl": "https://www.investing.com/indices/nq-100-components"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -1.13,
-      "impact": "Intradenní akcie 3. 12. 17:34:31 CET.",
+      "changePercent": -0.43,
+      "impact": "Intradenní akcie 3. 12. 18:38:19 CET.",
       "sourceUrl": "https://www.investing.com/indices/nq-100-components"
     }
   ],
@@ -2290,7 +2310,7 @@
       "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774"
     },
     {
-      "name": "Reuters – průběh slyšení NVIDIA",
+      "name": "Reuters",
       "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
     },
     {
@@ -2304,7 +2324,11 @@
     {
       "name": "WSJ – Meta DSA",
       "url": "https://www.wsj.com/tech/eu-says-meta-might-be-breaching-digital-services-act-over-scam-ad-risks-9e0738d5"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/tesla-shareholders-set-meet-spacex-merger-talks-loom-2026-12-03/"
     }
   ],
-  "reportAtUtc": "2026-12-03T17:00:21Z"
+  "reportAtUtc": "2026-12-03T18:00:36Z"
 }
