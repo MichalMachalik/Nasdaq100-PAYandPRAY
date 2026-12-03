@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-03T02:26:54.650581Z",
+  "generatedAtUtc": "2026-12-03T02:52:00.791606Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T02:25:58.814843Z",
-      "lastAttemptAtUtc": "2026-12-03T02:25:58.617953Z",
+      "lastSuccessAtUtc": "2026-12-03T02:51:13.839422Z",
+      "lastAttemptAtUtc": "2026-12-03T02:51:13.637669Z",
       "details": []
     },
     "top10": {
@@ -41,7 +41,7 @@
     "risk-model": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-12-02T20:58:30Z",
-      "lastAttemptAtUtc": "2026-12-03T02:26:07.330865Z",
+      "lastAttemptAtUtc": "2026-12-03T02:51:13.994499Z",
       "details": [
         "Treasury source check stale",
         "One or more providers failed; last verified values retained"
