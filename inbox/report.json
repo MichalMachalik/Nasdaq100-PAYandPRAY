@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "03. 12. 2026 07:03 CET",
+  "updatedAtPrague": "03. 12. 2026 08:01 CET",
   "marketStatus": "Cash NDX: uzavřeno; ověřený závěr 2. 12.",
   "ndx": {
     "value": 27367.56,
@@ -7,7 +7,7 @@
     "ath": 31361.37,
     "asOf": "02. 12. 2026 22:00 CET (závěr)",
     "quotedAtUtc": "2026-12-02T21:00:00Z",
-    "source": "Nasdaq / FRED (denní změna z denních závěrů)",
+    "source": "Nasdaq / FRED",
     "sourceUrl": "https://indexes.nasdaq.com/index/Overview/NDX",
     "isDailyClose": true,
     "state": "closed"
@@ -17,8 +17,28 @@
     "trend": "→",
     "reason": "MA50 breadth 50,5 % (2026-12-02). RSI14 48,43 (2026-12-02). VXN 26,46 (2026-12-02)."
   },
-  "driver": "NVDA −3,00 % při závěru 2. 12. před veřejným slyšením CEO v Senátu. CME FedWatch: pravděpodobnost zvýšení sazeb 9. 12. o 25 bb 91,3 %, o 50 bb 8,7 % (3. 12., Reuters 06:33 CET).",
+  "driver": "NVDA −3,00 % při závěru 2. 12. Před slyšením CEO v Senátu zveřejněna informace o podmínkách čínského souhlasu s akvizicí Mellanox.",
   "news": [
+    {
+      "title": "NVDA | Podle předsedy sněmovního výboru Johna Moolenaara právní ředitel Tim Teter uvedl, že NVIDIA se zavázala nepřesunout klíčovou technologii do USA, aby získala souhlas Číny s akvizicí Mellanox za 7 mld. USD v roce 2020. Rozsah a současná platnost závazku nejsou upřesněny. Čínské antimonopolní šetření dosud nemá konečný závěr.",
+      "publishedAtUtc": "2026-12-03T06:08:00Z",
+      "publishedAtPrague": "03. 12. 2026, 07:08",
+      "time": "03. 12. 2026, 07:08",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/",
+      "eventKey": "nvda-mellanox-china-technology-commitment-disclosure-20261203",
+      "ndxRelevant": true,
+      "importanceScore": 84,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/"
+        }
+      ],
+      "kind": "new"
+    },
     {
       "title": "NVDA | Předseda zpravodajského výboru Sněmovny reprezentantů Rick Crawford požádal CEO Jensen Huang o výpověď na neveřejném jednání v režimu utajení 9. 12. Výbor oznámil žádost 2. 12.; účast zatím nepotvrzena.",
       "eventKey": "nvda-house-intelligence-classified-hearing-request-20261202",
@@ -105,7 +125,7 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "title": "CRM | Salesforce (mimo NDX) Q3: tržby 11,63 mld. USD vs. kons. 11,45 (beat 1,6 %), +13 % y/y; upr. EPS 4,14 USD vs. kons. 3,44 (beat 20,3 %). Q4 výhled tržeb 12,14–12,29 mld. USD vs. kons. 12,34 (střed miss 1,0 %). Akcie po závěru −11 % podle Reuters. Firma rozšířila integraci s OpenAI; Salesforce je partnerem MSFT pro Copilot a konkuruje v podnikovém AI softwaru.",
@@ -149,7 +169,7 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "title": "USA | V asijské seanci futures S&P 500 klesly o 0,5 % pod tlakem polovodičů. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu 9. 12. o 25 bb 91,3 %, o 50 bb 8,7 %. US10Y 5,068 % (−0,6 bb).",
@@ -414,26 +434,6 @@
       "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "continuing"
-    },
-    {
-      "title": "AAPL | Nejvyšší soud Spojeného království zrušil rozhodnutí o úhradě 502 mil. USD plus úroky společnosti Optis za licenci k patentům 4G; nižší soud musí nově stanovit licenční sazbu FRAND. Původní rozhodnutí vycházelo nesprávně z licenční smlouvy s Googlem.",
-      "publishedAtPrague": "02. 12. 2026, 11:09",
-      "time": "02. 12. 2026, 11:09",
-      "publishedAtUtc": "2026-12-02T10:09:00Z",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/",
-      "eventKey": "aapl-optis-uk-supreme-court-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 66,
-      "category": "regulation",
-      "kind": "continuing",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/apple-wins-appeal-against-502-million-lump-sum-uk-patent-dispute-with-optis-2026-12-02/"
-        }
-      ]
     }
   ],
   "leaders": [
@@ -472,20 +472,20 @@
   },
   "archive": [
     {
-      "time": "03. 12. 2026 07:03 CET",
-      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Americké technologické firmy podpořily urychlený přechod na postkvantové šifrování NIST. CME FedWatch 91,3 % pro zvýšení sazeb o 25 bb.",
+      "time": "03. 12. 2026 08:01 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. NVDA: podle zákonodárce dohoda o nepřesunutí klíčové technologie do USA podmínila čínský souhlas s akvizicí Mellanox za 7 mld. USD. US10Y 5,06 % (1. 12.).",
       "sourceLinks": [
         {
-          "label": "FRED NDX",
-          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/"
+          "url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/"
         },
         {
-          "label": "Reuters – ranní trhy",
-          "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/"
+          "label": "FRED US10Y",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
         }
       ]
     }
@@ -2760,7 +2760,11 @@
     {
       "name": "Reuters – GOOGL CAPEX",
       "url": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/"
+    },
+    {
+      "name": "Reuters – Mellanox",
+      "url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/"
     }
   ],
-  "reportAtUtc": "2026-12-03T06:03:44Z"
+  "reportAtUtc": "2026-12-03T07:01:31Z"
 }
