@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "03. 12. 2026 12:02 CET",
+  "updatedAtPrague": "03. 12. 2026 12:57 CET",
   "marketStatus": "Cash NDX: uzavřeno; ověřený závěr 2. 12.",
   "ndx": {
     "value": 27367.56,
@@ -17,8 +17,28 @@
     "trend": "→",
     "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.); VXN 26,46 (2. 12., poslední hodnota updateru Yahoo, FRED zatím 27,26 z 1. 12.). NDX 5,08 % pod MA50."
   },
-  "driver": "Před slyšením NVIDIA přetrvává regulatorní nejistota; Reuters 3. 12. (11:01 CET) upozorňuje na závislost očekávaného růstu zisků technologií na výdajích hyperscalerů a návratnosti AI investic.",
+  "driver": "Před slyšením CEO NVIDIA přetrvává exportní regulatorní riziko; předběžné zjištění EK vůči Meta přidává další tlak na velké technologické firmy. Reuters 3. 12. (12:18 CET, průběžně aktualizováno) uvádí slabší americké futures a smíšený vývoj AI titulů.",
   "news": [
+    {
+      "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
+      "title": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys.",
+      "publishedAtUtc": "2026-12-03T11:03:00Z",
+      "publishedAtPrague": "03. 12. 2026, 12:03",
+      "time": "03. 12. 2026, 12:03",
+      "importanceScore": 86,
+      "category": "regulation",
+      "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
     {
       "eventKey": "nvda-china-h200-export-guardrails-feedback-20261203",
       "title": "NVDA | Podle shrnutí výpovědi právního ředitele Tima Tetera, které zveřejnil zahraniční výbor Sněmovny reprezentantů USA, NVIDIA předala americkým úřadům připomínky Alibaba a ByteDance k navrhovaným podmínkám pro prodej čipů H200 do Číny; možná se zapojily i Tencent a Baidu. Není jasné, zda ministerstvo obchodu změny přijalo. Rizikem pro NVIDIA je další zpřísnění dohledu nad exportem a podmínkami prodeje.",
@@ -93,6 +113,26 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
+      "eventKey": "us-premarket-nvda-senate-cyber-crypto-20261203",
+      "title": "USA | Před slyšením CEO NVIDIA Reuters zaznamenal v premarketu pokles NVDA o 1,3 %, růst PANW, CRWD a ZS o 6,7–8,2 % po výzvě k zavádění postkvantového šifrování a pokles HOOD, COIN a MSTR o 7,5 %, 10 % a 14 % při oslabení bitcoinu. Nasdaq-100 E-mini ve 12:31 CET −0,41 %. Jde o předobchodní údaje, nikoli cash NDX.",
+      "publishedAtUtc": "2026-12-03T11:18:00Z",
+      "publishedAtPrague": "03. 12. 2026, 12:18",
+      "time": "03. 12. 2026, 12:18",
+      "importanceScore": 74,
+      "category": "market",
+      "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -292,26 +332,6 @@
       "publishedAtUtc": "2026-12-02T13:39:00.000Z"
     },
     {
-      "title": "NVDA | Po neveřejném výslechu právního ředitele Tima Tetera 2. 12. zákonodárci uvedli, že některé jeho odpovědi byly v rozporu s výpovědí CEO. Otázky dodržování exportních omezení AI čipů do Číny podle výborů zůstávají otevřené. Nvidia uvedla, že Teter popsal kontrolní program a nová bezpečnostní opatření; ministr spravedlnosti uvedl, že firma spolupracuje a není cílem vyšetřování.",
-      "time": "02. 12. 2026, 12:03",
-      "publishedAtPrague": "02. 12. 2026, 12:03",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
-      "eventKey": "nvda-teter-congress-export-controls-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T11:03:00.000Z"
-    },
-    {
       "title": "Makro | Asijské akcie mimo Japonsko podle Reuters přidaly v ranní seanci 3. 12. 1,1 %, v čele s Koreou a Tchaj-wanem. Podle CME FedWatch citovaného Reuters trh očekával zvýšení sazeb Fedu 9. 12. o 25 bb s pravděpodobností 91,3 %, zbývající pravděpodobnost připadala na 50 bb. Vyšší diskontní sazby a nejistota kolem exportu čipů zůstávají rizikem pro Nasdaq-100.",
       "eventKey": "us-asia-session-chip-pressure-fed-pricing-20261203",
       "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
@@ -418,34 +438,14 @@
       "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "continuing"
-    },
-    {
-      "eventKey": "google-heureka-antitrust-payment-20261203",
-      "title": "GOOGL / ČR | Heureka potvrdila přijetí platby od Googlu v celkové výši 423 mil. Kč včetně nákladů (10 mil. EUR plus úroky a náklady) po rozsudku v antimonopolním sporu za období 2013–2017. Plánuje další kroky na Slovensku, v Maďarsku, Rumunsku a ČR za jiné období; pro Alphabet jde o další právní riziko v EU.",
-      "publishedAtUtc": "2026-12-03T10:04:00Z",
-      "publishedAtPrague": "03. 12. 2026, 11:04",
-      "time": "03. 12. 2026, 11:04",
-      "importanceScore": 55,
-      "category": "regulation",
-      "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new"
     }
   ],
   "leaders": [
     {
       "ticker": "NVDA",
-      "changePercent": -3,
-      "impact": "Závěr 2. 12.",
-      "sourceUrl": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+      "changePercent": -1.3,
+      "impact": "Premarket 3. 12., Reuters (průběžná zpráva; přesný čas jednotlivé kotace neuveden). Závěr 2. 12. −3,00 %.",
+      "sourceUrl": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
     }
   ],
   "macro": "US10Y | 1. 12.: 5,06 % | 30. 11.: 4,93 % | +13 bb",
@@ -476,20 +476,20 @@
   },
   "archive": [
     {
-      "time": "03. 12. 2026 12:02 CET",
-      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Amazon objednal 120 dalších startů pro satelity Leo; Reuters upozorňuje na riziko návratnosti investic AI a revizí očekávaných zisků.",
+      "time": "03. 12. 2026 12:57 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. EK předběžně shledala porušení DSA u Meta; hrozí sankce až 6 % ročního světového obratu. Před slyšením NVIDIA přetrvává tlak na technologické akcie.",
       "sourceLinks": [
         {
           "label": "FRED NDX",
           "url": "https://fred.stlouisfed.org/series/NASDAQ100"
         },
         {
-          "label": "Reuters Amazon",
-          "url": "https://www.reuters.com/business/aerospace-defense/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-2026-12-03/"
+          "label": "Reuters Meta",
+          "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
         },
         {
-          "label": "Reuters AI CAPEX",
-          "url": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/"
+          "label": "Reuters trhy",
+          "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
         }
       ]
     }
@@ -2792,7 +2792,15 @@
     {
       "name": "Reuters Heureka",
       "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/"
+    },
+    {
+      "name": "Reuters Meta DSA",
+      "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
+    },
+    {
+      "name": "Reuters americký premarket",
+      "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
     }
   ],
-  "reportAtUtc": "2026-12-03T11:02:14Z"
+  "reportAtUtc": "2026-12-03T11:57:45Z"
 }
