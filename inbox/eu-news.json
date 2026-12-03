@@ -81,6 +81,25 @@
       "euRelevant": true
     },
     {
+      "eventKey": "safran-theon-majority-acquisition-agreement-20261203",
+      "title": "SAF / THEON | Safran se dohodl na koupi 70,1 % akcií řecké Theon International za základní cenu 47 EUR za akcii; ocenění vlastního kapitálu 3,65 mld. EUR, EV 3,92 mld. EUR a prémie 62 % k tříměsíčnímu VWAP. Transakci financuje vlastní hotovostí, dokončení nákupu podílu očekává ve druhé polovině 2027 a následně plánuje získat plnou kontrolu. Očekává roční přínos k provoznímu zisku 100 mil. EUR pět let po dokončení; akvizice rozšiřuje obrannou optoelektroniku a systémy využívající AI.",
+      "publishedAtUtc": "2026-12-03T07:02:00Z",
+      "publishedAtPrague": "03. 12. 2026, 08:02",
+      "time": "03. 12. 2026, 08:02",
+      "importanceScore": 79,
+      "category": "corporate",
+      "url": "https://www.reuters.com/legal/transactional/safran-buy-70-stake-theon-valuing-night-vision-firm-392-billion-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/safran-buy-70-stake-theon-valuing-night-vision-firm-392-billion-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "germany-services-pmi-november-20261203",
       "title": "Německo | Listopadový PMI služeb vzrostl na 55,1 z říjnových 52,5 proti předběžným 54,0, nejrychlejší expanze za více než tři roky. Domácí zakázky podpořily obnovu růstu nového obchodu, exportní zakázky klesaly nejrychleji od června. Zaměstnanost klesala druhý měsíc, vstupní cenové tlaky zpomalily na pětiměsíční minimum, růst účtovaných cen však mírně zrychlil.",
       "publishedAtUtc": "2026-12-03T09:00:00Z",
@@ -359,29 +378,6 @@
       "publishedAtUtc": "2026-12-02T17:09:00.000Z"
     },
     {
-      "title": "EU | Rada EU a Evropský parlament dosáhly dohody o revizi TEN-E. Provozovatelé sítí mají od roku 2028 směrovat 10 % příjmů z přetížení do přeshraničních projektů snižujících přetížení; podíl má růst o 5 p. b. ročně na 30 % v roce 2032. EK odhaduje náklady přetížení v EU na 5,2 mld. EUR v roce 2022 a až 26 mld. EUR v roce 2030. Společný scénář rozvoje sítí elektřiny, vodíku a plynu do roku 2050 se má aktualizovat každé čtyři roky. Dohoda vyžaduje formální schválení obou institucí.",
-      "publishedAtPrague": "02. 12. 2026, 13:09",
-      "time": "02. 12. 2026, 13:09",
-      "publishedAtUtc": "2026-12-02T12:09:09Z",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/eu-countries-european-parliament-strike-deal-revise-power-grid-rules-2026-12-02/",
-      "eventKey": "eu-ten-e-grid-congestion-reinvestment-agreement-20261202",
-      "euRelevant": true,
-      "importanceScore": 79,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/eu-countries-european-parliament-strike-deal-revise-power-grid-rules-2026-12-02/"
-        },
-        {
-          "label": "Rada EU",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/"
-        }
-      ]
-    },
-    {
       "title": "BYD | Automobilka oznámila zvýšení investic v Maďarsku a prohloubení spolupráce s místními dodavateli. S premiérem projednala rozšíření závodu na autobusy v Komáromu; objem investice nezveřejnila. Jednání předsedy BYD Wang Chuanfu s premiérem Péterem Magyarem proběhlo 2. 12. v Budapešti; harmonogram investice ani parametry rozšíření závodu nebyly zveřejněny.",
       "publishedAtPrague": "03. 12. 2026, 05:21",
       "time": "03. 12. 2026, 05:21",
@@ -635,5 +631,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-03T11:16:57Z",
-  "lastAttemptAtUtc": "2026-12-03T11:57:45Z"
+  "lastAttemptAtUtc": "2026-12-03T12:21:44Z"
 }
