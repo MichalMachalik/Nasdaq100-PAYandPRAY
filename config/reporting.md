@@ -26,6 +26,20 @@ Use approved domains in sources.json; if an official issuer is missing, cite app
 Include all material facts, complete sentences, explicit objects and mechanisms. Example: own shares repurchased **and cancelled**, not simply “for cancellation.” No character or sentence limit. For results include comparable consensus vs actual revenue, adjusted EPS and guidance when available; beat/miss = (actual/consensus−1)×100, one decimal, only comparable positive metrics; never invent consensus. Preserve signed numerical values in JSON. No filler, repeated basic definitions or unrelated news.
 NDX: AI, CAPEX/FCF, chips, export restrictions, orders, data centers, major weighted companies, Fed and relevant macro/market catalysts. EU: ECB and other EU central banks, HICP, PMI, GDP, employment, EU fiscal/regulatory/trade policy, energy, DAX/CAC/EURO STOXX/STOXX 600 and European issuers. Politics only with concrete economic relevance. AI regulation belongs in the relevant ranking, no standalone section.
 
+## Dashboard views
+
+The website has five presentation-only views. The default is Overview. Each hash route opens a view without reloading or unmounting its data-bearing nodes.
+
+| View | Existing content |
+| --- | --- |
+| #overview | NQ futures, overall sentiment, key driver, Nasdaq TOP 5, next catalyst |
+| #analysis | ATH estimate, oversold score, downside scenario, RSI, MA50 breadth, VXN |
+| #markets | Nasdaq Top 10 by company market cap, commodities, FX |
+| #macro | Macro narrative, official central-bank rates and GDP |
+| #eu | European TOP 10 news |
+
+All blocks must be refreshed regardless of the visible view. The views consume the same existing JSON contracts; do not create per-view reports, duplicate data files or change the ranking, timing, formulas or source policy. Keep the 11-line hourly chat report, backup behavior and full report archive unchanged. For web publication verification, inspect the latest deployment and per-block data health; visibility on the default page is not evidence that a different view is missing or stale. Use the existing hash routes for links. Routine reporting must never edit navigation, HTML, CSS, JavaScript or workflows.
+
 ## Report presentation
 
 Czech technical style. Sentiment.label exactly Medvědí/Neutrální/Býčí; use matching validated indicator observations in reasoning (VXN from risk model, RSI from oversold, MA50 breadth from breadth). Keep all observation dates and distinguish intraday vs completed session. No duplicated NQ quote in the narrative. Macro one line with indicator, dated observation, comparison and signed change; no delta glyph or basic definitions. Archive entries include a dated summary and direct sources. Preserve all history. Forecast.downside is percentage range only, not duplicate points; use the existing 25th percentile model, not a directional forecast or worst-case drawdown. Do not invent a new model/probability. Subjective ATH return probability/estimate over six months is labeled as an estimate; change only with evidence. Catalyst uses verified Prague time.

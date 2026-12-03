@@ -29,6 +29,10 @@ Nejde o obchodní platformu ani o generátor nákupních a prodejních signálů
 
 ## Funkční rozsah
 
+Dashboard je rozdělen do pěti tematických pohledů: **Přehled** (`#overview`), **Analýza** (`#analysis`), **Trhy** (`#markets`), **Makro** (`#macro`) a **Evropa** (`#eu`). Navigace pouze přepíná viditelnost stávajících sekcí. Datové uzly zůstávají v DOM a všechny reportovací bloky se nadále obnovují nezávisle na otevřeném pohledu.
+
+Přímé odkazy: [Přehled](https://michalmachalik.github.io/Pay-and-Pray/#overview) · [Analýza](https://michalmachalik.github.io/Pay-and-Pray/#analysis) · [Trhy](https://michalmachalik.github.io/Pay-and-Pray/#markets) · [Makro](https://michalmachalik.github.io/Pay-and-Pray/#macro) · [Evropa](https://michalmachalik.github.io/Pay-and-Pray/#eu). Úplný archiv reportů a historických hodnot zůstává zachován.
+
 | Oblast | Obsah |
 | :--- | :--- |
 | **Tržní přehled** | E-mini Nasdaq-100 futures (NQ=F), procentní změna, historické maximum kontinuální řady a čas kotace |
@@ -78,6 +82,7 @@ flowchart TD
 │   ├── css/                   # Base, layout, components
 │   └── js/                    # Native ES modules
 │       ├── app.js             # Životní cyklus UI, koordinace načítání
+│       ├── navigation.js     # Přepínání pohledů a fragmentová navigace
 │       ├── api.js             # HTTP / JSON transport
 │       ├── config.js          # Sdílená konfigurace
 │       ├── common.js          # Formátování a DOM utility
