@@ -135,11 +135,16 @@ function displayEuNews(){
   const empty=!euNewsAvailable?'Zprávy EU zatím nedostupné.':
     stale||euNewsRequestFailed?'Bez platných zpráv · novější zdrojová kontrola nedostupná.':
     'Bez relevantních zpráv EU za posledních 24 hodin.';
-  renderRankedNews('eu-news',rankNews(latestEuNews,RULES.news.eu.display,euNewsImportance,now),empty);
+  const top=rankNews(latestEuNews,RULES.news.eu.display,euNewsImportance,now);
+  renderRankedNews('eu-news',top,empty);
+  const newestDisplayed=Math.max(...top.map(x=>x.at));
+  const publication=Number.isFinite(newestDisplayed)
+    ?'Nejnovější zobrazená zpráva '+fmtShortPrague(new Date(newestDisplayed).toISOString())+' · ':'';
   const complete=Number.isFinite(checked)?'Úplná kontrola '+fmtShortPrague(euNewsCheckedAt):'Úplná kontrola nedoložena';
-  const attempt=Number.isFinite(Date.parse(euNewsAttemptAt))?' · Dílčí kontrola '+fmtShortPrague(euNewsAttemptAt):
+  const attemptLabel=euNewsCheckStatus==='unavailable'?'Poslední pokus o kontrolu':'Dílčí kontrola';
+  const attempt=Number.isFinite(Date.parse(euNewsAttemptAt))?' · '+attemptLabel+' '+fmtShortPrague(euNewsAttemptAt):
     Number.isFinite(Date.parse(euNewsCommittedAt))?' · Obsah zapsán '+fmtShortPrague(euNewsCommittedAt):'';
-  set('eu-news-time',complete+(euNewsCheckStatus==='partial'||euNewsCheckStatus==='unavailable'?attempt+' · neúplné ověření':inconsistent?' · nesoulad času kontroly':stale||euNewsRequestFailed?' · aktualizace opožděná':''));
+  set('eu-news-time',publication+complete+(euNewsCheckStatus==='partial'||euNewsCheckStatus==='unavailable'?attempt+' · neúplné ověření':inconsistent?' · nesoulad času kontroly':stale||euNewsRequestFailed?' · aktualizace opožděná':''));
 }
 let euNewsLoading=false;
 async function loadEuNews(){
