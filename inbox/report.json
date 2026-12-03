@@ -1,12 +1,12 @@
 {
-  "updatedAtPrague": "03. 12. 2026 17:02 CET",
-  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 03. 12. 2026 16:30:00 CET (intradenní cash).",
+  "updatedAtPrague": "03. 12. 2026 18:00 CET",
+  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 03. 12. 2026 17:39:09 CET (intradenní cash).",
   "ndx": {
-    "value": 27489.99,
-    "changePercent": 0.45,
+    "value": 27646.65,
+    "changePercent": 1.02,
     "ath": 31361.37,
-    "asOf": "03. 12. 2026 16:30:00 CET (intradenní cash)",
-    "quotedAtUtc": "2026-12-03T15:30:00Z",
+    "asOf": "03. 12. 2026 17:39:09 CET (intradenní cash)",
+    "quotedAtUtc": "2026-12-03T16:39:09Z",
     "source": "Investing.com",
     "sourceUrl": "https://www.investing.com/indices/nq-100-components",
     "isDailyClose": false,
@@ -17,52 +17,8 @@
     "trend": "→",
     "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.); VXN 26,46 (2. 12., potvrzeno Cboe/FRED). NDX při posledním závěru 5,08 % pod MA50."
   },
-  "driver": "NDX v kladném teritoriu, zatímco NVIDIA a Microsoft oslabují. Senát prověřuje vývoz AI čipů NVIDIA do Číny; konečný výsledek slyšení není potvrzen.",
+  "driver": "NDX roste; silný růst Micronu a dalších výrobců polovodičů kontrastuje s poklesem NVIDIA. Slyšení o exportních kontrolách pokračuje; nové omezení nepotvrzeno.",
   "news": [
-    {
-      "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
-      "title": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys.",
-      "publishedAtUtc": "2026-12-03T11:03:00Z",
-      "publishedAtPrague": "03. 12. 2026, 12:03",
-      "time": "03. 12. 2026, 12:03",
-      "importanceScore": 86,
-      "category": "regulation",
-      "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new"
-    },
-    {
-      "eventKey": "nvda-senate-public-export-hearing-20261203",
-      "title": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady. Při veřejném slyšení Huang uvedl, že se nedomnívá, že poskytl citlivé informace; senátoři zkoumají účinnost exportních kontrol a požadují podrobnosti o geografickém vykazování tržeb. Výsledek slyšení ani nová omezení zatím nejsou potvrzeny.",
-      "publishedAtUtc": "2026-12-03T11:02:00Z",
-      "publishedAtPrague": "03. 12. 2026, 12:02",
-      "time": "03. 12. 2026, 12:02",
-      "importanceScore": 85,
-      "category": "regulation",
-      "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
-        },
-        {
-          "label": "Senát USA",
-          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new"
-    },
     {
       "eventKey": "us-initial-jobless-claims-week-20261128",
       "title": "USA | Nové žádosti o podporu v nezaměstnanosti za týden do 28. 11. klesly o 10 000 na sezonně očištěných 181 000, nejníže od května 1969; konsenzus Reuters byl 195 000. Pokračující žádosti za týden do 21. 11. vzrostly o 44 000 na 1,730 mil. Sváteční týden může údaje zkreslovat. Nízký počet nových žádostí podporuje argument pro restriktivní Fed, což je riziko pro valuace NDX. WSJ nezávisle potvrdil 181 000 nových a 1,730 mil. pokračujících žádostí; jeho vlastní konsenzus byl 196 000.",
@@ -81,6 +37,58 @@
         {
           "label": "WSJ",
           "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
+      "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
+      "title": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys. Meta předběžné závěry odmítá a hodlá pokračovat v jednání s regulátorem.",
+      "publishedAtUtc": "2026-12-03T11:03:00Z",
+      "publishedAtPrague": "03. 12. 2026, 12:03",
+      "time": "03. 12. 2026, 12:03",
+      "importanceScore": 86,
+      "category": "regulation",
+      "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/tech/eu-says-meta-might-be-breaching-digital-services-act-over-scam-ad-risks-9e0738d5"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
+      "eventKey": "nvda-senate-public-export-hearing-20261203",
+      "title": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady. Při veřejném slyšení Huang uvedl, že se nedomnívá, že poskytl citlivé informace; senátoři zkoumají účinnost exportních kontrol a požadují podrobnosti o geografickém vykazování tržeb. Výsledek slyšení ani nová omezení zatím nejsou potvrzeny. Podle WSJ Huang při veřejném slyšení uvedl, že se podle něj do Číny pašují počítače obsahující čipy NVIDIA. Jde o výpověď, nikoli rozhodnutí o porušení zákona nebo nová exportní pravidla.",
+      "publishedAtUtc": "2026-12-03T11:02:00Z",
+      "publishedAtPrague": "03. 12. 2026, 12:02",
+      "time": "03. 12. 2026, 12:02",
+      "importanceScore": 85,
+      "category": "regulation",
+      "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
+        },
+        {
+          "label": "Senát USA",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/remote-access-vs-smuggling-two-ways-of-getting-chips-R3ttrOdlOhkZ8bYUrfcw"
         }
       ],
       "publicationTimeVerified": true,
@@ -128,6 +136,26 @@
       "kind": "new"
     },
     {
+      "eventKey": "us-ai-earnings-capex-valuation-risk-20261203",
+      "title": "USA | Podle LSEG očekávají analytici růst zisků S&P 500 v roce 2027 o 16,5 % po 37 % v roce 2026; technologický sektor o 42 %. Barclays odhaduje růst CAPEX šesti velkých hyperscalerů ze 767 mld. USD v roce 2026 na 1,3 bil. USD v roce 2027. Reuters upozorňuje na riziko revizí zisků při slabší návratnosti AI investic a dražším financování; jde o očekávání, nikoli realizované výsledky.",
+      "publishedAtUtc": "2026-12-03T10:01:00Z",
+      "publishedAtPrague": "03. 12. 2026, 11:01",
+      "time": "03. 12. 2026, 11:01",
+      "importanceScore": 78,
+      "category": "macro",
+      "url": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
       "title": "NVDA | Podle předsedy sněmovního výboru Johna Moolenaara právní ředitel Tim Teter uvedl, že NVIDIA se zavázala nepřesunout klíčovou technologii do USA, aby získala souhlas Číny s akvizicí Mellanox za 7 mld. USD v roce 2020. Rozsah a současná platnost závazku nejsou upřesněny. Čínské antimonopolní šetření dosud nemá konečný závěr.",
       "publishedAtUtc": "2026-12-03T06:08:00Z",
       "publishedAtPrague": "03. 12. 2026, 07:08",
@@ -148,19 +176,19 @@
       "kind": "continuing"
     },
     {
-      "eventKey": "us-ai-earnings-capex-valuation-risk-20261203",
-      "title": "USA | Podle LSEG očekávají analytici růst zisků S&P 500 v roce 2027 o 16,5 % po 37 % v roce 2026; technologický sektor o 42 %. Barclays odhaduje růst CAPEX šesti velkých hyperscalerů ze 767 mld. USD v roce 2026 na 1,3 bil. USD v roce 2027. Reuters upozorňuje na riziko revizí zisků při slabší návratnosti AI investic a dražším financování; jde o očekávání, nikoli realizované výsledky.",
-      "publishedAtUtc": "2026-12-03T10:01:00Z",
-      "publishedAtPrague": "03. 12. 2026, 11:01",
-      "time": "03. 12. 2026, 11:01",
-      "importanceScore": 78,
-      "category": "macro",
-      "url": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/",
+      "eventKey": "us-premarket-nvda-senate-cyber-crypto-20261203",
+      "title": "USA | Americké akcie otevřely 3. 12. níže: Dow Jones −0,79 %, S&P 500 −0,60 % a Nasdaq Composite −0,49 %. Reuters poukazuje na regulatorní nejistotu před slyšením CEO NVIDIA a propad kryptoměn při obavách o šifrování. Nasdaq Composite není cash NDX.",
+      "publishedAtUtc": "2026-12-03T11:18:00Z",
+      "publishedAtPrague": "03. 12. 2026, 12:18",
+      "time": "03. 12. 2026, 12:18",
+      "importanceScore": 74,
+      "category": "market",
+      "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/"
+          "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -192,26 +220,6 @@
       "kind": "new"
     },
     {
-      "eventKey": "us-premarket-nvda-senate-cyber-crypto-20261203",
-      "title": "USA | Americké akcie otevřely 3. 12. níže: Dow Jones −0,79 %, S&P 500 −0,60 % a Nasdaq Composite −0,49 %. Reuters poukazuje na regulatorní nejistotu před slyšením CEO NVIDIA a propad kryptoměn při obavách o šifrování. Nasdaq Composite není cash NDX.",
-      "publishedAtUtc": "2026-12-03T11:18:00Z",
-      "publishedAtPrague": "03. 12. 2026, 12:18",
-      "time": "03. 12. 2026, 12:18",
-      "importanceScore": 74,
-      "category": "market",
-      "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new"
-    },
-    {
       "title": "NVDA | Předseda zpravodajského výboru Sněmovny reprezentantů Rick Crawford požádal CEO Jensen Huang o výpověď na neveřejném jednání v režimu utajení 9. 12. Výbor oznámil žádost 2. 12.; účast zatím nepotvrzena.",
       "eventKey": "nvda-house-intelligence-classified-hearing-request-20261202",
       "url": "https://www.reuters.com/world/us/house-intelligence-panel-chair-seeks-classified-hearing-with-nvidias-huang-2026-12-02/",
@@ -232,22 +240,42 @@
       "kind": "continuing"
     },
     {
-      "title": "GOOGL | Google oznámil investici 17 mld. USD do nového datacentrového kampusu v Columbia County v Georgii. Očekává přibližně 450 dlouhodobých provozních pozic. Navýší podporu energetických úspor v Georgii na 15 mil. USD a přispěje na vzdělávání elektrikářů. Jde o samostatný projekt vedle listopadové investice 17 mld. USD ve Wyomingu.",
-      "eventKey": "google-georgia-data-center-capex-20261202",
-      "url": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/",
-      "publishedAtUtc": "2026-12-02T16:07:00Z",
-      "publishedAtPrague": "02. 12. 2026 17:07",
-      "time": "02. 12. 2026 17:07",
-      "importanceScore": 83,
-      "category": "ai_infrastructure",
+      "eventKey": "rapidus-2nm-phased-production-delay-20261203",
+      "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
+      "publishedAtUtc": "2026-12-03T06:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 07:40",
+      "time": "03. 12. 2026, 07:40",
+      "importanceScore": 64,
+      "category": "semiconductors",
+      "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/"
+          "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
+      "title": "TSLA | Podle The Information Tesla ukončila vývoj čipu AI4.5 kvůli nedostatečné propustnosti paměti. Zvažuje adaptaci AI5/AI6 pro vozidla nebo jejich úspornější verze; Tesla zprávu Reuters bezprostředně nekomentovala.",
+      "eventKey": "tsla-ai45-chip-development-reported-cancellation-20261203",
+      "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T00:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 01:40",
+      "time": "03. 12. 2026, 01:40",
+      "publicationTimeVerified": true,
+      "importanceScore": 73,
+      "category": "semiconductors",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/"
+        }
+      ],
       "ndxRelevant": true,
       "kind": "continuing"
     },
@@ -276,22 +304,26 @@
       "publishedAtUtc": "2026-12-02T21:21:00.000Z"
     },
     {
-      "title": "TSLA | Podle The Information Tesla ukončila vývoj čipu AI4.5 kvůli nedostatečné propustnosti paměti. Zvažuje adaptaci AI5/AI6 pro vozidla nebo jejich úspornější verze; Tesla zprávu Reuters bezprostředně nekomentovala.",
-      "eventKey": "tsla-ai45-chip-development-reported-cancellation-20261203",
-      "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T00:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 01:40",
-      "time": "03. 12. 2026, 01:40",
-      "publicationTimeVerified": true,
-      "importanceScore": 73,
-      "category": "semiconductors",
+      "title": "MSFT, GOOGL, AMZN, AAPL a další technologické firmy včetně Anthropic a OpenAI podpořily vládní doporučení USA k urychlenému přechodu na postkvantové šifrovací standardy NIST. NSA uvedla, že nespecifikované objevy předních AI firem představují závažné riziko pro kryptografickou ochranu citlivých informací.",
+      "eventKey": "us-tech-post-quantum-encryption-guidance-20261203",
+      "url": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T04:07:00Z",
+      "publishedAtPrague": "03. 12. 2026 05:07",
+      "time": "03. 12. 2026 05:07",
+      "importanceScore": 66,
+      "category": "technology",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/"
+          "url": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/"
+        },
+        {
+          "label": "Reuters – doplnění",
+          "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
         }
       ],
+      "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "continuing"
     },
@@ -318,50 +350,6 @@
           "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/"
         }
       ]
-    },
-    {
-      "title": "MSFT, GOOGL, AMZN, AAPL a další technologické firmy včetně Anthropic a OpenAI podpořily vládní doporučení USA k urychlenému přechodu na postkvantové šifrovací standardy NIST. NSA uvedla, že nespecifikované objevy předních AI firem představují závažné riziko pro kryptografickou ochranu citlivých informací.",
-      "eventKey": "us-tech-post-quantum-encryption-guidance-20261203",
-      "url": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T04:07:00Z",
-      "publishedAtPrague": "03. 12. 2026 05:07",
-      "time": "03. 12. 2026 05:07",
-      "importanceScore": 66,
-      "category": "technology",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/"
-        },
-        {
-          "label": "Reuters – doplnění",
-          "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
-      "eventKey": "rapidus-2nm-phased-production-delay-20261203",
-      "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
-      "publishedAtUtc": "2026-12-03T06:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 07:40",
-      "time": "03. 12. 2026, 07:40",
-      "importanceScore": 64,
-      "category": "semiconductors",
-      "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new"
     },
     {
       "title": "Makro | Asijské akcie mimo Japonsko podle Reuters přidaly v ranní seanci 3. 12. 1,1 %, v čele s Koreou a Tchaj-wanem. Podle CME FedWatch citovaného Reuters trh očekával zvýšení sazeb Fedu 9. 12. o 25 bb s pravděpodobností 91,3 %, zbývající pravděpodobnost připadala na 50 bb. Vyšší diskontní sazby a nejistota kolem exportu čipů zůstávají rizikem pro Nasdaq-100.",
@@ -408,26 +396,6 @@
       "kind": "continuing"
     },
     {
-      "title": "AMZN | Amazon Leo investuje téměř 2 mld. USD do výroby satelitů v Seattlu a výzkumného kampusu v Bellevue. Nový závod má více než ztrojnásobit výrobní kapacitu od roku 2028; projekt podpoří přes 1 400 pracovních míst, na orbitě již přes 400 satelitů.",
-      "time": "02. 12. 2026, 22:14",
-      "publishedAtPrague": "02. 12. 2026, 22:14",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/amazon-leo-invest-nearly-2-billion-washington-expand-satellite-production-2026-12-02/",
-      "eventKey": "amazon-leo-washington-capex-20261202",
-      "importanceScore": 66,
-      "category": "corporate",
-      "ndxRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/amazon-leo-invest-nearly-2-billion-washington-expand-satellite-production-2026-12-02/"
-        }
-      ],
-      "kind": "continuing",
-      "publishedAtUtc": "2026-12-02T21:14:00.000Z"
-    },
-    {
       "title": "CTAS | FTC, sedm států USA a District of Columbia podaly u federálního soudu v Bostonu žalobu proti plánované akvizici UniFirst za 5,5 mld. USD kvůli možnému omezení hospodářské soutěže v pronájmu a praní pracovních oděvů. Při soudním zablokování má Cintas zaplatit UniFirst 350 mil. USD za zrušení transakce.",
       "eventKey": "ctas-unifirst-ftc-antitrust-suit-20261202",
       "url": "https://www.reuters.com/world/us-ftc-states-file-antitrust-lawsuit-against-unifirst-cintas-2026-12-02/",
@@ -446,19 +414,39 @@
       "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "continuing"
+    },
+    {
+      "title": "AMZN | Amazon Leo investuje téměř 2 mld. USD do výroby satelitů v Seattlu a výzkumného kampusu v Bellevue. Nový závod má více než ztrojnásobit výrobní kapacitu od roku 2028; projekt podpoří přes 1 400 pracovních míst, na orbitě již přes 400 satelitů.",
+      "time": "02. 12. 2026, 22:14",
+      "publishedAtPrague": "02. 12. 2026, 22:14",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/amazon-leo-invest-nearly-2-billion-washington-expand-satellite-production-2026-12-02/",
+      "eventKey": "amazon-leo-washington-capex-20261202",
+      "importanceScore": 66,
+      "category": "corporate",
+      "ndxRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/amazon-leo-invest-nearly-2-billion-washington-expand-satellite-production-2026-12-02/"
+        }
+      ],
+      "kind": "continuing",
+      "publishedAtUtc": "2026-12-02T21:14:00.000Z"
     }
   ],
   "leaders": [
     {
-      "ticker": "NVDA",
-      "changePercent": -2.06,
-      "impact": "Intradenní akcie 3. 12. 16:29:08 CET.",
+      "ticker": "MU",
+      "changePercent": 7.24,
+      "impact": "Intradenní akcie 3. 12. 17:34:38 CET.",
       "sourceUrl": "https://www.investing.com/indices/nq-100-components"
     },
     {
-      "ticker": "MSFT",
-      "changePercent": -2.1,
-      "impact": "Intradenní akcie 3. 12. 16:28:44 CET.",
+      "ticker": "NVDA",
+      "changePercent": -1.13,
+      "impact": "Intradenní akcie 3. 12. 17:34:31 CET.",
       "sourceUrl": "https://www.investing.com/indices/nq-100-components"
     }
   ],
@@ -489,6 +477,24 @@
     "timePrague": "04. 12. 2026 14:30 CET"
   },
   "archive": [
+    {
+      "time": "03. 12. 2026 18:00 CET",
+      "summary": "NDX 27 646,65 b. (+1,02 %, 17:39:09 CET). MU +7,24 %, NVDA −1,13 %; Huang uvedl, že se podle něj pašují počítače obsahující čipy NVIDIA. VXN 26,46 (2. 12.).",
+      "sourceLinks": [
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/indices/nq-100-components"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/remote-access-vs-smuggling-two-ways-of-getting-chips-R3ttrOdlOhkZ8bYUrfcw"
+        },
+        {
+          "label": "FRED VXN",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ]
+    },
     {
       "time": "03. 12. 2026 17:02 CET",
       "summary": "NDX 27 489,99 b. (+0,45 %, 16:30 CET). Senátní slyšení NVIDIA pokračuje; NVDA a MSFT oslabují. VXN 26,46 (2. 12.).",
@@ -2838,7 +2844,15 @@
     {
       "name": "BLS NFP",
       "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    },
+    {
+      "name": "WSJ – slyšení NVIDIA",
+      "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/remote-access-vs-smuggling-two-ways-of-getting-chips-R3ttrOdlOhkZ8bYUrfcw"
+    },
+    {
+      "name": "WSJ – Meta DSA",
+      "url": "https://www.wsj.com/tech/eu-says-meta-might-be-breaching-digital-services-act-over-scam-ad-risks-9e0738d5"
     }
   ],
-  "reportAtUtc": "2026-12-03T16:02:09Z"
+  "reportAtUtc": "2026-12-03T17:00:21Z"
 }
