@@ -232,6 +232,26 @@
       "kind": "continuing"
     },
     {
+      "eventKey": "rapidus-2nm-phased-production-delay-20261203",
+      "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
+      "publishedAtUtc": "2026-12-03T06:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 07:40",
+      "time": "03. 12. 2026, 07:40",
+      "importanceScore": 64,
+      "category": "semiconductors",
+      "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
       "title": "TSLA | Podle The Information Tesla ukončila vývoj čipu AI4.5 kvůli nedostatečné propustnosti paměti. Zvažuje adaptaci AI5/AI6 pro vozidla nebo jejich úspornější verze; Tesla zprávu Reuters bezprostředně nekomentovala.",
       "eventKey": "tsla-ai45-chip-development-reported-cancellation-20261203",
       "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
@@ -274,26 +294,6 @@
       ],
       "kind": "continuing",
       "publishedAtUtc": "2026-12-02T21:21:00.000Z"
-    },
-    {
-      "eventKey": "rapidus-2nm-phased-production-delay-20261203",
-      "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
-      "publishedAtUtc": "2026-12-03T06:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 07:40",
-      "time": "03. 12. 2026, 07:40",
-      "importanceScore": 64,
-      "category": "semiconductors",
-      "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new"
     },
     {
       "title": "MSFT, GOOGL, AMZN, AAPL a další technologické firmy včetně Anthropic a OpenAI podpořily vládní doporučení USA k urychlenému přechodu na postkvantové šifrovací standardy NIST. NSA uvedla, že nespecifikované objevy předních AI firem představují závažné riziko pro kryptografickou ochranu citlivých informací.",
@@ -342,26 +342,6 @@
           "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/"
         }
       ]
-    },
-    {
-      "title": "GOOGL | Google oznámil investici 17 mld. USD do nového datacentrového kampusu v Columbia County v Georgii. Očekává přibližně 450 dlouhodobých provozních pozic. Navýší podporu energetických úspor v Georgii na 15 mil. USD a přispěje na vzdělávání elektrikářů. Jde o samostatný projekt vedle listopadové investice 17 mld. USD ve Wyomingu.",
-      "eventKey": "google-georgia-data-center-capex-20261202",
-      "url": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/",
-      "publishedAtUtc": "2026-12-02T16:07:00Z",
-      "publishedAtPrague": "02. 12. 2026 17:07",
-      "time": "02. 12. 2026 17:07",
-      "importanceScore": 83,
-      "category": "ai_infrastructure",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
     },
     {
       "title": "Makro | Asijské akcie mimo Japonsko podle Reuters přidaly v ranní seanci 3. 12. 1,1 %, v čele s Koreou a Tchaj-wanem. Podle CME FedWatch citovaného Reuters trh očekával zvýšení sazeb Fedu 9. 12. o 25 bb s pravděpodobností 91,3 %, zbývající pravděpodobnost připadala na 50 bb. Vyšší diskontní sazby a nejistota kolem exportu čipů zůstávají rizikem pro Nasdaq-100.",
