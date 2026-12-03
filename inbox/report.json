@@ -1,12 +1,12 @@
 {
-  "updatedAtPrague": "03. 12. 2026 21:02 CET",
-  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 03. 12. 2026 20:44:04 CET (intradenní cash).",
+  "updatedAtPrague": "03. 12. 2026 21:58 CET",
+  "marketStatus": "Cash NDX: otevřeno; 03. 12. 2026 21:44:21 CET (intradenní cash); závěr 3. 12. zatím nepotvrzen.",
   "ndx": {
-    "value": 27554.88,
-    "changePercent": 0.68,
+    "value": 27582.28,
+    "changePercent": 0.78,
     "ath": 31361.37,
-    "asOf": "03. 12. 2026 20:44:04 CET (intradenní cash)",
-    "quotedAtUtc": "2026-12-03T19:44:04Z",
+    "asOf": "03. 12. 2026 21:44:21 CET (intradenní cash)",
+    "quotedAtUtc": "2026-12-03T20:44:21Z",
     "source": "Google Finance",
     "sourceUrl": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ",
     "isDailyClose": false,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.); VXN 26,46 (2. 12., potvrzeno Cboe/FRED). NDX při posledním závěru 5,08 % pod MA50."
   },
-  "driver": "Polovodiče podporují NDX; Micron +5,21 % (20:01:54 CET, novější kotace nedostupná), NVIDIA −1,67 % (20:31:03 CET). NDX proti předchozí hodině téměř beze změny. Regulatorní riziko vývozu čipů zůstává.",
+  "driver": "Polovodiče podporují NDX; Micron +5,80 % (21:29:00 CET), NVIDIA −1,23 % (21:33:53 CET). NDX proti předchozí hodině mírně výše. Před NFP a rozhodnutím Fedu přetrvává měnová nejistota.",
   "news": [
     {
       "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
@@ -136,6 +136,26 @@
       "kind": "new"
     },
     {
+      "eventKey": "trump-fed-rates-20261203",
+      "title": "FED | Prezident Trump podle Reuters vyzval ke snížení amerických úrokových sazeb a uvedl, že mu ráno telefonoval předseda Fedu Kevin Warsh. Nejde o rozhodnutí FOMC ani potvrzení změny sazeb; relevantní pro očekávanou měnovou politiku a diskontní sazby technologických akcií.",
+      "publishedAtUtc": "2026-12-03T20:07:00Z",
+      "publishedAtPrague": "03. 12. 2026 21:07",
+      "time": "03. 12. 2026 21:07",
+      "importanceScore": 76,
+      "category": "macro",
+      "url": "https://www.reuters.com/world/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
       "eventKey": "us-section122-tariffs-refund-lawsuit-20261203",
       "title": "USA | Nová hromadná žaloba žádá možnost vrácení až 31 mld. USD dovozcům, kteří platili již neplatná cla podle § 122. V květnu soud označil cla za nezákonná, vláda se odvolala a vrácení širší skupině dovozců závisí na výsledku odvolání. Potenciální dopad na náklady a cash flow dovozců včetně technologického sektoru; nejde o přiznanou náhradu.",
       "publishedAtUtc": "2026-12-03T18:19:00Z",
@@ -209,6 +229,26 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
+      "eventKey": "cognition-funding-20261203",
+      "title": "AI | Cognition získala přes 3 mld. USD při ocenění 78 mld. USD oproti 48 mld. USD v září; anualizované tempo tržeb podle firmy vzrostlo z téměř 900 mil. USD na více než 1,4 mld. USD. Kapitál má financovat vývoj týmů softwarových AI agentů a hledání zranitelností. Relevantní pro konkurenci a poptávku po AI softwaru; mezi zákazníky patří NVIDIA.",
+      "publishedAtUtc": "2026-12-03T20:13:00Z",
+      "publishedAtPrague": "03. 12. 2026 21:13",
+      "time": "03. 12. 2026 21:13",
+      "importanceScore": 69,
+      "category": "corporate",
+      "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -414,59 +454,19 @@
       "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "continuing"
-    },
-    {
-      "title": "SPCX | OpenAI a SpaceX uzavřely dohodu o zachování modelů OpenAI v nástroji Grok Build (dříve Cursor) a rozšíření přístupu k modelům Astra. Dohoda ruší dřívější plán ukončení poskytování modelů a zavádí přísnější podmínky jejich využití; finanční parametry nebyly zveřejněny.",
-      "eventKey": "spcx-openai-grok-build-model-access-deal-20261203",
-      "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T00:04:00Z",
-      "publishedAtPrague": "03. 12. 2026, 01:04",
-      "time": "03. 12. 2026, 01:04",
-      "publicationTimeVerified": true,
-      "importanceScore": 66,
-      "category": "ai",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/"
-        }
-      ],
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
-      "title": "AMZN | Amazon Leo investuje téměř 2 mld. USD do výroby satelitů v Seattlu a výzkumného kampusu v Bellevue. Nový závod má více než ztrojnásobit výrobní kapacitu od roku 2028; projekt podpoří přes 1 400 pracovních míst, na orbitě již přes 400 satelitů.",
-      "time": "02. 12. 2026, 22:14",
-      "publishedAtPrague": "02. 12. 2026, 22:14",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/amazon-leo-invest-nearly-2-billion-washington-expand-satellite-production-2026-12-02/",
-      "eventKey": "amazon-leo-washington-capex-20261202",
-      "importanceScore": 66,
-      "category": "corporate",
-      "ndxRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/amazon-leo-invest-nearly-2-billion-washington-expand-satellite-production-2026-12-02/"
-        }
-      ],
-      "kind": "continuing",
-      "publishedAtUtc": "2026-12-02T21:14:00.000Z"
     }
   ],
   "leaders": [
     {
       "ticker": "MU",
-      "changePercent": 5.21,
-      "impact": "Intradenní akcie 3. 12. 20:01:54 CET.",
+      "changePercent": 5.8,
+      "impact": "Intradenní akcie 3. 12. 21:29:00 CET.",
       "sourceUrl": "https://www.google.com/finance/quote/MU:NASDAQ"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -1.67,
-      "impact": "Intradenní akcie 3. 12. 20:31:03 CET.",
+      "changePercent": -1.23,
+      "impact": "Intradenní akcie 3. 12. 21:33:53 CET.",
       "sourceUrl": "https://www.google.com/finance/quote/NVDA:NASDAQ"
     }
   ],
@@ -498,20 +498,20 @@
   },
   "archive": [
     {
-      "time": "03. 12. 2026 21:02 CET",
-      "summary": "NDX 27 554,88 b. (+0,68 %, 20:44:04 CET); NVIDIA −1,67 % (20:31:03 CET). Po slyšení zůstává riziko exportních omezení AI čipů.",
+      "time": "03. 12. 2026 21:58 CET",
+      "summary": "NDX 27 582,28 b. (+0,78 %, 21:44:21 CET); Micron +5,80 % (21:29 CET). Cognition získala přes 3 mld. USD při ocenění 78 mld. USD.",
       "sourceLinks": [
         {
           "label": "Google Finance NDX",
           "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
         },
         {
-          "label": "Google Finance NVDA",
-          "url": "https://www.google.com/finance/quote/NVDA:NASDAQ"
+          "label": "Google Finance MU",
+          "url": "https://www.google.com/finance/quote/MU:NASDAQ"
         },
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
+          "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"
         }
       ]
     }
@@ -2870,7 +2870,15 @@
     {
       "name": "Reuters – souhrn slyšení NVIDIA",
       "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
+    },
+    {
+      "name": "Reuters – Cognition",
+      "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"
+    },
+    {
+      "name": "Reuters – sazby Fedu",
+      "url": "https://www.reuters.com/world/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh-2026-12-03/"
     }
   ],
-  "reportAtUtc": "2026-12-03T20:02:39Z"
+  "reportAtUtc": "2026-12-03T20:58:38.861Z"
 }
