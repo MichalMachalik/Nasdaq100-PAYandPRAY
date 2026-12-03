@@ -5,6 +5,25 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "italy-services-pmi-november-20261203",
+      "title": "Itálie | Listopadový PMI služeb S&P Global klesl na 49,1 z říjnových 52,0 proti konsenzu Reuters 51,7; první pokles aktivity po pěti měsících růstu. Zaměstnanost 49,8 z 50,8, nové zakázky 49,9 z 53,5; kompozitní PMI 49,2 z 50,8. Cenové tlaky zmírnily, ale vstupní ceny zůstávají v expanzi (64,5).",
+      "publishedAtUtc": "2026-12-03T08:47:00Z",
+      "publishedAtPrague": "03. 12. 2026, 09:47",
+      "time": "03. 12. 2026, 09:47",
+      "importanceScore": 78,
+      "category": "macro",
+      "url": "https://www.reuters.com/markets/europe/italy-service-sector-contracts-first-time-six-months-pmi-shows-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italy-service-sector-contracts-first-time-six-months-pmi-shows-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "title": "EU | Německá baseload elektřina s dodáním 3. 12. zdražila o 135 % proti 2. 12. na 558,05 EUR/MWh, nejvýše od září 2022. Ceny výrazně stouply také v Dánsku, Maďarsku a Itálii kvůli očekávanému vysokému odběru a nízké výrobě z větru.",
       "eventKey": "eu-power-prices-cold-low-wind-20261203",
       "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828",
@@ -18,6 +37,44 @@
         {
           "label": "Financial Times",
           "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "stm-picadvanced-acquisition-20261203",
+      "title": "STMicroelectronics | Dohodla koupi portugalské PICadvanced, která navrhuje, prototypuje a testuje fotonické a související elektronické čipy. Rozšíření kompetencí má podpořit rychlé optické spoje v AI datacentrech; ST vyrábí křemíkovou fotoniku na 300mm waferech ve Francii. Cena nezveřejněna, uzavření transakce očekává do konce 2026 při splnění běžných podmínek.",
+      "publishedAtUtc": "2026-12-03T07:19:00Z",
+      "publishedAtPrague": "03. 12. 2026, 08:19",
+      "time": "03. 12. 2026, 08:19",
+      "importanceScore": 72,
+      "category": "semiconductors",
+      "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "eu-stoxx600-open-tech-industrials-20261203",
+      "title": "EU akcie | STOXX 600 v 09:13 CET vzrostl o 0,3 % na 658,02 bodu; technologický sektor přidal 0,9 %, AT&S 4 % a Soitec 2,7 %. Trh čeká na veřejné slyšení NVIDIA v americkém Senátu a nové signály o sazbách.",
+      "publishedAtUtc": "2026-12-03T08:28:00Z",
+      "publishedAtPrague": "03. 12. 2026, 09:28",
+      "time": "03. 12. 2026, 09:28",
+      "importanceScore": 65,
+      "category": "markets",
+      "url": "https://www.reuters.com/markets/europe/european-shares-gain-industrials-tech-boost-ahead-huang-testimony-economic-data-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/european-shares-gain-industrials-tech-boost-ahead-huang-testimony-economic-data-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -43,6 +100,25 @@
       "euRelevant": true
     },
     {
+      "title": "BYD | Automobilka oznámila zvýšení investic v Maďarsku a prohloubení spolupráce s místními dodavateli. S premiérem projednala rozšíření závodu na autobusy v Komáromu; objem investice nezveřejnila. Jednání předsedy BYD Wang Chuanfu s premiérem Péterem Magyarem proběhlo 2. 12. v Budapešti; harmonogram investice ani parametry rozšíření závodu nebyly zveřejněny.",
+      "publishedAtPrague": "03. 12. 2026, 05:21",
+      "time": "03. 12. 2026, 05:21",
+      "publishedAtUtc": "2026-12-03T04:21:00Z",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/chinas-byd-increase-investment-hungary-expand-bus-factory-2026-12-03/",
+      "eventKey": "byd-hungary-investment-bus-komarom-20261203",
+      "euRelevant": true,
+      "importanceScore": 66,
+      "category": "Corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/chinas-byd-increase-investment-hungary-expand-bus-factory-2026-12-03/"
+        }
+      ]
+    },
+    {
       "title": "EU | ASML, Airbus, BMW, Ericsson, Mistral, Nokia, SAP a Siemens podpořily v Paříži osm průmyslových AI projektů. Návrh evropské návrhářské firmy na čipy má spojit poptávku automobilek, letectví, obrany a robotiky; první návrhy čipů jsou cíleny na 2028. Deklarace zahrnuje rozsáhlou výpočetní infrastrukturu a odhaduje potenciální příspěvek k evropskému HDP až 150 mld. EUR ročně v letech 2030–2035; nejde o závaznou investici, objem financování nezveřejněn.",
       "publishedAtPrague": "02. 12. 2026, 21:42",
       "source": "Reuters",
@@ -62,21 +138,21 @@
       "publishedAtUtc": "2026-12-02T20:42:00.000Z"
     },
     {
-      "title": "BYD | Automobilka oznámila zvýšení investic v Maďarsku a prohloubení spolupráce s místními dodavateli. S premiérem projednala rozšíření závodu na autobusy v Komáromu; objem investice nezveřejnila. Jednání předsedy BYD Wang Chuanfu s premiérem Péterem Magyarem proběhlo 2. 12. v Budapešti; harmonogram investice ani parametry rozšíření závodu nebyly zveřejněny.",
-      "publishedAtPrague": "03. 12. 2026, 05:21",
-      "time": "03. 12. 2026, 05:21",
-      "publishedAtUtc": "2026-12-03T04:21:00Z",
+      "title": "NOVO-B | Britský NICE ve finálním návrhu doporučil Wegovy pro vybrané dospělé s necirhotickou MASH a středně pokročilou až pokročilou fibrózou po podmíněném povolení MHRA v červenci 2026. V probíhající studii fáze 3 ustoupil zánět jater po 72 týdnech u 62,9 % léčených semaglutidem vs. 34,3 % u placeba. Novo Nordisk odhaduje 3,3 mil. dospělých s MASH v Británii; nejde o počet pacientů splňujících podmínky úhrady. Doporučení by rozšířilo přístup k léčbě na britském trhu; finanční dopad nebyl zveřejněn.",
+      "publishedAtPrague": "03. 12. 2026, 01:02",
+      "time": "03. 12. 2026, 01:02",
+      "publishedAtUtc": "2026-12-03T00:02:00Z",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/chinas-byd-increase-investment-hungary-expand-bus-factory-2026-12-03/",
-      "eventKey": "byd-hungary-investment-bus-komarom-20261203",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/british-drug-cost-watchdog-recommends-use-novos-wegovy-liver-disease-2026-12-03/",
+      "eventKey": "novo-wegovy-nice-mash-draft-20261203",
       "euRelevant": true,
-      "importanceScore": 66,
-      "category": "Corporate",
+      "importanceScore": 69,
+      "category": "corporate",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/chinas-byd-increase-investment-hungary-expand-bus-factory-2026-12-03/"
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/british-drug-cost-watchdog-recommends-use-novos-wegovy-liver-disease-2026-12-03/"
         }
       ]
     },
@@ -104,23 +180,42 @@
       "publishedAtUtc": "2026-12-02T16:09:00.000Z"
     },
     {
-      "title": "NOVO-B | Britský NICE ve finálním návrhu doporučil Wegovy pro vybrané dospělé s necirhotickou MASH a středně pokročilou až pokročilou fibrózou po podmíněném povolení MHRA v červenci 2026. V probíhající studii fáze 3 ustoupil zánět jater po 72 týdnech u 62,9 % léčených semaglutidem vs. 34,3 % u placeba. Novo Nordisk odhaduje 3,3 mil. dospělých s MASH v Británii; nejde o počet pacientů splňujících podmínky úhrady. Doporučení by rozšířilo přístup k léčbě na britském trhu; finanční dopad nebyl zveřejněn.",
-      "publishedAtPrague": "03. 12. 2026, 01:02",
-      "time": "03. 12. 2026, 01:02",
-      "publishedAtUtc": "2026-12-03T00:02:00Z",
-      "publicationTimeVerified": true,
+      "title": "EUR/USD | Euro v asijské seanci oslabilo na 1,0832, nejnižší úroveň od dubna 2025. DXY dosáhl 104,9; trhy podle Reuters očekávají tři zvýšení sazeb Fedu do poloviny roku 2027. Podle následně aktualizované zprávy Reuters EUR/USD dosáhl 1,0825 a DXY 104,97; trh plně započítává zvýšení sazeb Fedu o 25 bb příští týden a přibližně 9% pravděpodobnost zvýšení o 50 bb.",
+      "eventKey": "eur-usd-21-month-low-20261203",
+      "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T00:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 01:40",
+      "time": "03. 12. 2026, 01:40",
+      "importanceScore": 64,
+      "category": "fx",
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/british-drug-cost-watchdog-recommends-use-novos-wegovy-liver-disease-2026-12-03/",
-      "eventKey": "novo-wegovy-nice-mash-draft-20261203",
-      "euRelevant": true,
-      "importanceScore": 69,
-      "category": "corporate",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/british-drug-cost-watchdog-recommends-use-novos-wegovy-liver-disease-2026-12-03/"
+          "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/"
         }
-      ]
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "title": "EU | V ranním přehledu Reuters 3. 12. panevropské akciové futures +0,1 %, DAX futures beze změny. Dnes budou zveřejněny finální listopadové PMI služeb eurozóny a říjnové PPI eurozóny. Podle citovaného CME FedWatch připisovaly futures 91,3 % zvýšení sazeb Fedu o 25 bb příští týden a zbývající pravděpodobnost zvýšení o 50 bb; dolarový index dosáhl 105,02 (+0,2 %), což je relevantní pro evropské exportéry a kurz eura.",
+      "eventKey": "eu-market-futures-morning-20261203",
+      "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T05:33:20Z",
+      "publishedAtPrague": "03. 12. 2026, 06:33",
+      "time": "03. 12. 2026, 06:33",
+      "importanceScore": 52,
+      "category": "markets",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
     },
     {
       "title": "GLE | Société Générale oznámila mimořádný zpětný odkup vlastních akcií za 1,25 mld. EUR s jejich následným zrušením. Program získal potřebná povolení včetně ECB. Zahájení nejdříve 4. 12.; očekávaný dopad na CET1 v Q4 je snížení přibližně o 30 bb (CET1 13,4 % ke konci Q3).",
@@ -144,63 +239,6 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T17:09:00.000Z"
-    },
-    {
-      "title": "ECB | Kocher připouští další zvýšení sazeb 17. 12. při nezměněném výhledu; HICP listopad 3,7 % vs. kons. 3,9 % a říjen 4,0 %. Očekává možnou revizi prognózy inflace 2027 vzhůru. Kocher jako rizika uvádí mzdy, nízké zásoby plynu, volatilní ropu a ceny potravin. Tržní očekávání mírně více než dvou dalších zvýšení nepovažuje za nepřiměřené; rozhodnou nová data, energetika a mzdová jednání. Kocher nevylučuje ani zvýšení povinných minimálních rezerv bank po další analýze; vyšší neúročené rezervy by snížily úrokové náklady ECB a zpřísnily podmínky financování.",
-      "publishedAtPrague": "02. 12. 2026, 12:02",
-      "time": "02. 12. 2026, 12:02",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/",
-      "eventKey": "ecb-kocher-december-rate-outlook-20261202",
-      "euRelevant": true,
-      "importanceScore": 85,
-      "category": "monetary_policy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T11:02:46Z"
-    },
-    {
-      "title": "ISP, BMPS | Italský antimonopolní úřad schválil nabídku Intesa Sanpaolo na převzetí MPS za 34,5 mld. EUR; podle aktuálního vyjádření Intesa mají čtyři z 635 poboček určených k prodeji Unipolu získat jiného kupujícího. ECB transakci schválila v říjnu, souhlas italské vlády se ještě očekává. Hotovostní a akciová nabídka běží od 24. 11. do 22. 1. Intesa prostřednictvím MPS získá 13% podíl v Generali a může nominovat až tři nezávislé členy její rady, nikoli CEO ani předsedu; dodržování omezení sdílení informací bude kontrolovat nezávislý správce.",
-      "publishedAtPrague": "02. 12. 2026, 10:19",
-      "time": "02. 12. 2026, 10:19",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/italys-intesa-secures-antitrust-approval-monte-dei-paschi-takeover-2026-12-02/",
-      "eventKey": "intesa-mps-antitrust-approval-20261202",
-      "euRelevant": true,
-      "importanceScore": 88,
-      "category": "mergers_acquisitions",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/italys-intesa-secures-antitrust-approval-monte-dei-paschi-takeover-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T09:19:00.000Z"
-    },
-    {
-      "title": "EUR/USD | Euro v asijské seanci oslabilo na 1,0832, nejnižší úroveň od dubna 2025. DXY dosáhl 104,9; trhy podle Reuters očekávají tři zvýšení sazeb Fedu do poloviny roku 2027. Podle následně aktualizované zprávy Reuters EUR/USD dosáhl 1,0825 a DXY 104,97; trh plně započítává zvýšení sazeb Fedu o 25 bb příští týden a přibližně 9% pravděpodobnost zvýšení o 50 bb.",
-      "eventKey": "eur-usd-21-month-low-20261203",
-      "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T00:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 01:40",
-      "time": "03. 12. 2026, 01:40",
-      "importanceScore": 64,
-      "category": "fx",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
     },
     {
       "eventKey": "eu-moulin-joint-treasury-proposal-20261202",
@@ -264,6 +302,44 @@
       "publishedAtUtc": "2026-12-02T13:31:00.000Z"
     },
     {
+      "title": "ECB | Kocher připouští další zvýšení sazeb 17. 12. při nezměněném výhledu; HICP listopad 3,7 % vs. kons. 3,9 % a říjen 4,0 %. Očekává možnou revizi prognózy inflace 2027 vzhůru. Kocher jako rizika uvádí mzdy, nízké zásoby plynu, volatilní ropu a ceny potravin. Tržní očekávání mírně více než dvou dalších zvýšení nepovažuje za nepřiměřené; rozhodnou nová data, energetika a mzdová jednání. Kocher nevylučuje ani zvýšení povinných minimálních rezerv bank po další analýze; vyšší neúročené rezervy by snížily úrokové náklady ECB a zpřísnily podmínky financování.",
+      "publishedAtPrague": "02. 12. 2026, 12:02",
+      "time": "02. 12. 2026, 12:02",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/",
+      "eventKey": "ecb-kocher-december-rate-outlook-20261202",
+      "euRelevant": true,
+      "importanceScore": 85,
+      "category": "monetary_policy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/november-inflation-drop-not-game-changer-ecb-kocher-says-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:02:46Z"
+    },
+    {
+      "title": "ISP, BMPS | Italský antimonopolní úřad schválil nabídku Intesa Sanpaolo na převzetí MPS za 34,5 mld. EUR; podle aktuálního vyjádření Intesa mají čtyři z 635 poboček určených k prodeji Unipolu získat jiného kupujícího. ECB transakci schválila v říjnu, souhlas italské vlády se ještě očekává. Hotovostní a akciová nabídka běží od 24. 11. do 22. 1. Intesa prostřednictvím MPS získá 13% podíl v Generali a může nominovat až tři nezávislé členy její rady, nikoli CEO ani předsedu; dodržování omezení sdílení informací bude kontrolovat nezávislý správce.",
+      "publishedAtPrague": "02. 12. 2026, 10:19",
+      "time": "02. 12. 2026, 10:19",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/italys-intesa-secures-antitrust-approval-monte-dei-paschi-takeover-2026-12-02/",
+      "eventKey": "intesa-mps-antitrust-approval-20261202",
+      "euRelevant": true,
+      "importanceScore": 88,
+      "category": "mergers_acquisitions",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/italys-intesa-secures-antitrust-approval-monte-dei-paschi-takeover-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T09:19:00.000Z"
+    },
+    {
       "title": "AIR | Podle předběžných dat Cirium dodáno v listopadu cca 83 letadel vs. odhad Jefferies 86. K ročnímu cíli 870 zbývá podle analytiků 166 dodávek v prosinci; historický měsíční rekord 138. Akcie +4,9 % (14:14 CET).",
       "publishedAtPrague": "02. 12. 2026, 14:43",
       "time": "02. 12. 2026, 14:43",
@@ -306,84 +382,23 @@
       ]
     },
     {
-      "title": "Eurozóna | Nezaměstnanost říjen 6,6 % vs. kons. WSJ 6,5 % a září 6,5 %. EU 6,2 % beze změny m/m; ČR 3,0 % vs. 2,9 %. V eurozóně bylo 11,632 mil. nezaměstnaných (+47 tis. m/m; +507 tis. y/y), v EU 13,870 mil. (+6 tis. m/m; +512 tis. y/y). Nezaměstnanost do 25 let v eurozóně 15,7 % vs. 15,6 % a v EU 15,9 % vs. 15,8 % v září.",
-      "publishedAtPrague": "02. 12. 2026, 11:00",
-      "time": "02. 12. 2026, 11:00",
-      "publicationTimeVerified": true,
-      "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-02122026-ap",
-      "eventKey": "eurostat-unemployment-oct-2026",
-      "euRelevant": true,
-      "importanceScore": 82,
-      "category": "macro",
-      "sourceLinks": [
-        {
-          "label": "Eurostat",
-          "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-02122026-ap"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/economy/jobs/eurozone-unemployment-rises-unexpectedly-aa28b5a6"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T10:00:00.000Z"
-    },
-    {
-      "title": "HU | Vláda plánuje od 2027 rozvojový fond v řádu bilionů HUF s využitím prostředků EU na infrastrukturu, energetiku a dostupné bydlení. Cíl deficitu 2027: 4,9 % HDP.",
-      "publishedAtPrague": "02. 12. 2026, 13:27",
-      "time": "02. 12. 2026, 13:27",
+      "title": "EDPR, ENGIE | Ocean Winds žádá Portugalsko o zahájení aukcí plovoucích větrných elektráren. Návrh první aukce 175 MW; portugalský cíl 2 GW do 2030. Datacentrum Start Campus má plánovaný příkon 1,2 GW.",
+      "publishedAtPrague": "02. 12. 2026, 20:20",
+      "time": "02. 12. 2026, 20:20",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/hungarys-pm-magyar-unveils-new-deal-fund-spur-growth-2027-2026-12-02/",
-      "eventKey": "hu-new-deal-fund-20261202",
+      "url": "https://www.reuters.com/business/energy/ocean-winds-urges-portugal-launch-floating-wind-auction-meet-data-centre-demand-2026-12-02/",
+      "eventKey": "portugal-ocean-winds-auction-20261202",
       "euRelevant": true,
-      "importanceScore": 76,
-      "category": "fiscal",
+      "importanceScore": 62,
+      "category": "energy",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/hungarys-pm-magyar-unveils-new-deal-fund-spur-growth-2027-2026-12-02/"
+          "url": "https://www.reuters.com/business/energy/ocean-winds-urges-portugal-launch-floating-wind-auction-meet-data-centre-demand-2026-12-02/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T12:27:00.000Z"
-    },
-    {
-      "title": "EU | V ranním přehledu Reuters 3. 12. panevropské akciové futures +0,1 %, DAX futures beze změny. Dnes budou zveřejněny finální listopadové PMI služeb eurozóny a říjnové PPI eurozóny. Podle citovaného CME FedWatch připisovaly futures 91,3 % zvýšení sazeb Fedu o 25 bb příští týden a zbývající pravděpodobnost zvýšení o 50 bb; dolarový index dosáhl 105,02 (+0,2 %), což je relevantní pro evropské exportéry a kurz eura.",
-      "eventKey": "eu-market-futures-morning-20261203",
-      "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T05:33:20Z",
-      "publishedAtPrague": "03. 12. 2026, 06:33",
-      "time": "03. 12. 2026, 06:33",
-      "importanceScore": 52,
-      "category": "markets",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "title": "SAF, THEON | Pokročilá jednání o převzetí 70,11 % Theon International za 47 EUR/akcii; omezená exkluzivita. Závazná dohoda dosud nepodepsána.",
-      "publishedAtPrague": "02. 12. 2026, 10:16",
-      "time": "02. 12. 2026, 10:16",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/safran-talks-buy-night-vision-firm-theon-international-bloomberg-news-reports-2026-12-02/",
-      "eventKey": "safran-theon-control-talks-20261202",
-      "euRelevant": true,
-      "importanceScore": 78,
-      "category": "M&A",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/safran-talks-buy-night-vision-firm-theon-international-bloomberg-news-reports-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T09:16:00.000Z"
+      "publishedAtUtc": "2026-12-02T19:20:00.000Z"
     },
     {
       "title": "THEON | Dokončena akvizice francouzské HGH Systèmes Infrarouges prostřednictvím SAS Stéropès po získání všech požadovaných schválení. Původně oznámená EV cca 300 mil. EUR; financováno plně nezajištěným syndikovaným úvěrem koordinovaným Alpha Bank. HGH rozšiřuje elektrooptiku, ISR a detekci dronů; při oznámení záměru měla tržby cca 40 mil. EUR, EBITDA marži přes 40 % a backlog cca 70 mil. EUR. Tehdejší výhled přínosu pro EPS v roce 2027 byl ve středních jednotkách procent.",
@@ -409,42 +424,23 @@
       "publishedAtUtc": "2026-12-02T16:02:00.000Z"
     },
     {
-      "title": "TTE | Akvizice německých solárních aktiv Enerparc: 2 GW v provozu, 5 GW ve vývoji, opce na další 3 GW. Součástí je agregace a obchodování s elektřinou; cena nezveřejněna.",
-      "publishedAtPrague": "02. 12. 2026, 09:39",
-      "time": "02. 12. 2026, 09:39",
+      "title": "HU | Vláda plánuje od 2027 rozvojový fond v řádu bilionů HUF s využitím prostředků EU na infrastrukturu, energetiku a dostupné bydlení. Cíl deficitu 2027: 4,9 % HDP.",
+      "publishedAtPrague": "02. 12. 2026, 13:27",
+      "time": "02. 12. 2026, 13:27",
       "publicationTimeVerified": true,
       "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/",
-      "eventKey": "totalenergies-enerparc-solar-assets-20261202",
+      "url": "https://www.reuters.com/business/finance/hungarys-pm-magyar-unveils-new-deal-fund-spur-growth-2027-2026-12-02/",
+      "eventKey": "hu-new-deal-fund-20261202",
       "euRelevant": true,
-      "importanceScore": 78,
-      "category": "energy",
+      "importanceScore": 76,
+      "category": "fiscal",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/totalenergies-buys-enerparcs-solar-assets-expand-german-power-business-2026-12-02/"
+          "url": "https://www.reuters.com/business/finance/hungarys-pm-magyar-unveils-new-deal-fund-spur-growth-2027-2026-12-02/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T08:39:00.000Z"
-    },
-    {
-      "title": "EDPR, ENGIE | Ocean Winds žádá Portugalsko o zahájení aukcí plovoucích větrných elektráren. Návrh první aukce 175 MW; portugalský cíl 2 GW do 2030. Datacentrum Start Campus má plánovaný příkon 1,2 GW.",
-      "publishedAtPrague": "02. 12. 2026, 20:20",
-      "time": "02. 12. 2026, 20:20",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/energy/ocean-winds-urges-portugal-launch-floating-wind-auction-meet-data-centre-demand-2026-12-02/",
-      "eventKey": "portugal-ocean-winds-auction-20261202",
-      "euRelevant": true,
-      "importanceScore": 62,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/ocean-winds-urges-portugal-launch-floating-wind-auction-meet-data-centre-demand-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T19:20:00.000Z"
+      "publishedAtUtc": "2026-12-02T12:27:00.000Z"
     },
     {
       "eventKey": "eu-dora-ai-supervision-outlook-20261202",
@@ -466,65 +462,46 @@
       "publishedAtUtc": "2026-12-02T17:11:00.000Z"
     },
     {
-      "title": "DE | Ministerstva financí a hospodářství se podle Reuters dohodla na parametrech dočasného cenového stropu paliv od začátku 2027. Maximální marže E5 15,3; E10 12,2; diesel 16,1 eurocentu/l.",
-      "publishedAtPrague": "02. 12. 2026, 10:55",
-      "time": "02. 12. 2026, 10:55",
+      "title": "Eurozóna | Nezaměstnanost říjen 6,6 % vs. kons. WSJ 6,5 % a září 6,5 %. EU 6,2 % beze změny m/m; ČR 3,0 % vs. 2,9 %. V eurozóně bylo 11,632 mil. nezaměstnaných (+47 tis. m/m; +507 tis. y/y), v EU 13,870 mil. (+6 tis. m/m; +512 tis. y/y). Nezaměstnanost do 25 let v eurozóně 15,7 % vs. 15,6 % a v EU 15,9 % vs. 15,8 % v září.",
+      "publishedAtPrague": "02. 12. 2026, 11:00",
+      "time": "02. 12. 2026, 11:00",
       "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/",
-      "eventKey": "de-fuel-price-cap-parameters-20261202",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-02122026-ap",
+      "eventKey": "eurostat-unemployment-oct-2026",
       "euRelevant": true,
-      "importanceScore": 73,
-      "category": "energy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T09:55:00.000Z"
-    },
-    {
-      "title": "ECB | Výroční zpráva již neuvádí cíl připravenosti digitálního eura v roce 2029; termín závisí na legislativě. Pilot plateb plánován na H2 2027. Piero Cipollone dříve podmiňoval připravenost na rok 2029 přijetím legislativy do konce roku 2026. Zákonodárci musí mimo jiné vyřešit možnost více účtů u různých poskytovatelů. Pilot má zahrnovat platby jednotlivcům i firmám; odděleně se budou testovat podmíněné platby a transakce mezi zařízeními.",
-      "publishedAtPrague": "02. 12. 2026, 12:14",
-      "time": "02. 12. 2026, 12:14",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/ecb-omits-2029-launch-date-digital-euro-talks-hit-snag-2026-12-02/",
-      "eventKey": "ecb-digital-euro-timeline-20261202",
-      "euRelevant": true,
-      "importanceScore": 69,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/ecb-omits-2029-launch-date-digital-euro-talks-hit-snag-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T11:14:00.000Z"
-    },
-    {
-      "title": "Eurozóna | Říjen: sazba nových firemních úvěrů 3,91 % (prakticky beze změny), hypoték 3,71 % (+9 bb m/m). Termínované vklady firem 2,53 % (+5 bb), domácností 2,53 % (+16 bb). Sazba firemních úvěrů nad 1 mil. EUR s fixací přes 10 let vzrostla o 17 bb na 3,98 %, u OSVČ s krátkou fixací o 18 bb na 4,54 %. Sazby jednodenních vkladů firem 0,70 % a domácností 0,32 % zůstaly prakticky beze změny.",
-      "publishedAtPrague": "02. 12. 2026, 10:00",
-      "time": "02. 12. 2026, 10:00",
-      "publicationTimeVerified": true,
-      "source": "ECB",
-      "url": "https://www.ecb.europa.eu/press/stats/mfi/html/ecb.mir2612~27f1addf40.en.html",
-      "eventKey": "ecb-mir-october-2026",
-      "euRelevant": true,
-      "importanceScore": 72,
+      "importanceScore": 82,
       "category": "macro",
       "sourceLinks": [
         {
-          "label": "ECB – statistika",
-          "url": "https://www.ecb.europa.eu/press/stats/mfi/html/ecb.mir2612~27f1addf40.en.html"
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/3-02122026-ap"
         },
         {
-          "label": "ECB – publikační kalendář",
-          "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.en.html"
+          "label": "WSJ",
+          "url": "https://www.wsj.com/economy/jobs/eurozone-unemployment-rises-unexpectedly-aa28b5a6"
         }
       ],
-      "publishedAtUtc": "2026-12-02T09:00:00.000Z"
+      "publishedAtUtc": "2026-12-02T10:00:00.000Z"
+    },
+    {
+      "title": "SAF, THEON | Pokročilá jednání o převzetí 70,11 % Theon International za 47 EUR/akcii; omezená exkluzivita. Závazná dohoda dosud nepodepsána.",
+      "publishedAtPrague": "02. 12. 2026, 10:16",
+      "time": "02. 12. 2026, 10:16",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/safran-talks-buy-night-vision-firm-theon-international-bloomberg-news-reports-2026-12-02/",
+      "eventKey": "safran-theon-control-talks-20261202",
+      "euRelevant": true,
+      "importanceScore": 78,
+      "category": "M&A",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/safran-talks-buy-night-vision-firm-theon-international-bloomberg-news-reports-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T09:16:00.000Z"
     },
     {
       "title": "DE | Ministr financí Klingbeil v návrzích Deutschland 2035 prosazuje investice do sítí, akumulace a OZE s cílem snížit ceny elektřiny a vznik státní bytové společnosti. Financování ani závazný harmonogram nezveřejněny.",
@@ -546,6 +523,25 @@
       "publishedAtUtc": "2026-12-02T16:11:00.000Z"
     },
     {
+      "title": "DE | Ministerstva financí a hospodářství se podle Reuters dohodla na parametrech dočasného cenového stropu paliv od začátku 2027. Maximální marže E5 15,3; E10 12,2; diesel 16,1 eurocentu/l.",
+      "publishedAtPrague": "02. 12. 2026, 10:55",
+      "time": "02. 12. 2026, 10:55",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/",
+      "eventKey": "de-fuel-price-cap-parameters-20261202",
+      "euRelevant": true,
+      "importanceScore": 73,
+      "category": "energy",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/commodities/germany-finalises-fuel-price-cap-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T09:55:00.000Z"
+    },
+    {
       "title": "ENEL | Brazílie plánuje 8. 12. jednání o distribuční koncesi v Rio de Janeiru, která vyprší 9. 12. Obnovení smlouvy dosud nevyřešeno.",
       "publishedAtPrague": "02. 12. 2026, 15:42",
       "time": "02. 12. 2026, 15:42",
@@ -563,6 +559,25 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T14:42:00.000Z"
+    },
+    {
+      "title": "ECB | Výroční zpráva již neuvádí cíl připravenosti digitálního eura v roce 2029; termín závisí na legislativě. Pilot plateb plánován na H2 2027. Piero Cipollone dříve podmiňoval připravenost na rok 2029 přijetím legislativy do konce roku 2026. Zákonodárci musí mimo jiné vyřešit možnost více účtů u různých poskytovatelů. Pilot má zahrnovat platby jednotlivcům i firmám; odděleně se budou testovat podmíněné platby a transakce mezi zařízeními.",
+      "publishedAtPrague": "02. 12. 2026, 12:14",
+      "time": "02. 12. 2026, 12:14",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/ecb-omits-2029-launch-date-digital-euro-talks-hit-snag-2026-12-02/",
+      "eventKey": "ecb-digital-euro-timeline-20261202",
+      "euRelevant": true,
+      "importanceScore": 69,
+      "category": "regulation",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/ecb-omits-2029-launch-date-digital-euro-talks-hit-snag-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:14:00.000Z"
     },
     {
       "title": "MMG | Pro souhlas EK s převzetím brazilských niklových aktiv Anglo American zvažuje prodej menšinového podílu a poskytnutí odběrových práv na dobu životnosti dolů. Souhlas dosud nezískán.",
@@ -603,25 +618,6 @@
       ]
     },
     {
-      "title": "IT | Nezaměstnanost říjen 6,5 % vs. kons. Reuters 6,3 % a září 6,4 %; nejvýše od května 2025. Zaměstnanost +14 tis. m/m, nezaměstnanost mladých 21,8 % vs. 21,0 %.",
-      "publishedAtPrague": "02. 12. 2026, 10:19",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/",
-      "eventKey": "italy-unemployment-october-2026",
-      "importanceScore": 67,
-      "category": "Makro",
-      "time": "02. 12. 2026, 10:19",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T09:19:00.000Z"
-    },
-    {
       "title": "DE | Odhad VDIK: podíl zahraničních výrobců na trhu aut 2026 dosáhne 44,5 % vs. 43 % v 2025; u malých BEV 68,6 % (+13,5 p. b.).",
       "publishedAtPrague": "02. 12. 2026, 12:10",
       "time": "02. 12. 2026, 12:10",
@@ -660,6 +656,25 @@
       "publishedAtUtc": "2026-12-02T10:23:00.000Z"
     },
     {
+      "title": "IT | Nezaměstnanost říjen 6,5 % vs. kons. Reuters 6,3 % a září 6,4 %; nejvýše od května 2025. Zaměstnanost +14 tis. m/m, nezaměstnanost mladých 21,8 % vs. 21,0 %.",
+      "publishedAtPrague": "02. 12. 2026, 10:19",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/",
+      "eventKey": "italy-unemployment-october-2026",
+      "importanceScore": 67,
+      "category": "Makro",
+      "time": "02. 12. 2026, 10:19",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T09:19:00.000Z"
+    },
+    {
       "title": "RI | Pernod Ricard napadl u indického soudu požadavek na záruky při dovozu skotských koncentrátů: 223,9 % sporného dodatečného cla. Firma uvádí riziko omezení úvěrových linek a výroby v Indii.",
       "publishedAtPrague": "02. 12. 2026, 10:08",
       "time": "02. 12. 2026, 10:08",
@@ -681,5 +696,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-02T21:22:04Z",
-  "lastAttemptAtUtc": "2026-12-03T08:17:36Z"
+  "lastAttemptAtUtc": "2026-12-03T09:00:48Z"
 }
