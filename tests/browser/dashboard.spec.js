@@ -97,6 +97,10 @@ test('five views preserve the report DOM and support deep links and browser hist
   await expect(page.locator('#eu')).toBeVisible();
   await page.reload();
   await expect(page.locator('#eu')).toBeVisible();
+  await page.goto('/#unknown-view');
+  await expect(page.locator('#overview')).toBeVisible();
+  await page.goto('/#%ZZ');
+  await expect(page.locator('#overview')).toBeVisible();
   await page.goto('/#analysis');
   await expect(page.locator('#analysis')).toBeVisible();
   await expect(page.locator('#updated')).toBeVisible();

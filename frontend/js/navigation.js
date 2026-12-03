@@ -9,8 +9,8 @@ function currentView() {
   catch { return 'overview'; }
   if (routes.has(target)) return target;
   // Preserve old fragment links, e.g. #eu-news-section or #top10-section.
-  const owner = target && document.getElementById(target)?.closest('[data-dashboard-view]');
-  return owner?.dataset.dashboardView || 'overview';
+  const owner = target ? document.getElementById(target)?.closest('[data-dashboard-view]') : null;
+  return owner?.dataset?.dashboardView || 'overview';
 }
 
 function renderView() {
