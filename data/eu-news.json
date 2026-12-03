@@ -214,25 +214,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "spain-services-pmi-november-20261203",
-      "title": "Španělsko | Listopadový PMI služeb klesl na 51,5 z říjnových 57,2, nejpomalejší expanze za šest měsíců. Generální stávka a nejistota před volbami 29. 11. oslabily poptávku; nové zakázky rostly nejpomaleji od května, exportní zakázky klesly třetí měsíc a zaměstnanost rostla nejpomaleji od ledna 2023. Inflace vstupních nákladů klesla na tříměsíční minimum a růst prodejních cen zpomalil na nejnižší tempo od srpna.",
-      "publishedAtUtc": "2026-12-03T08:17:00Z",
-      "publishedAtPrague": "03. 12. 2026, 09:17",
-      "time": "03. 12. 2026, 09:17",
-      "importanceScore": 70,
-      "category": "macro",
-      "url": "https://www.reuters.com/markets/europe/spanish-services-growth-slowed-sharply-ahead-election-pmi-shows-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/spanish-services-growth-slowed-sharply-ahead-election-pmi-shows-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "stm-picadvanced-acquisition-20261203",
       "title": "STMicroelectronics | Dohodla koupi portugalské PICadvanced, která navrhuje, prototypuje a testuje fotonické a související elektronické čipy. Rozšíření kompetencí má podpořit rychlé optické spoje v AI datacentrech; ST vyrábí křemíkovou fotoniku na 300mm waferech ve Francii. Cena nezveřejněna, uzavření transakce očekává do konce 2026 při splnění běžných podmínek.",
       "publishedAtUtc": "2026-12-03T07:19:00Z",
@@ -284,6 +265,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "spain-services-pmi-november-20261203",
+      "title": "Španělsko | Listopadový PMI služeb klesl na 51,5 z říjnových 57,2, nejpomalejší expanze za šest měsíců. Generální stávka a nejistota před volbami 29. 11. oslabily poptávku; nové zakázky rostly nejpomaleji od května, exportní zakázky klesly třetí měsíc a zaměstnanost rostla nejpomaleji od ledna 2023. Inflace vstupních nákladů klesla na tříměsíční minimum a růst prodejních cen zpomalil na nejnižší tempo od srpna.",
+      "publishedAtUtc": "2026-12-03T08:17:00Z",
+      "publishedAtPrague": "03. 12. 2026, 09:17",
+      "time": "03. 12. 2026, 09:17",
+      "importanceScore": 70,
+      "category": "macro",
+      "url": "https://www.reuters.com/markets/europe/spanish-services-growth-slowed-sharply-ahead-election-pmi-shows-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/spanish-services-growth-slowed-sharply-ahead-election-pmi-shows-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
