@@ -271,29 +271,6 @@
       "euRelevant": true
     },
     {
-      "title": "ECB | Lane podporuje možnost zvýšení sazeb 17. 12.; růst dlouhých výnosů přičítá především vyšší termínové prémii, nikoli odkotvení inflačních očekávání. Vyšší prémie může omezit potřebu dalšího zpřísňování. Lane považuje zvýšení DFR z 2,50 % na 2,75 % za přiměřené a větší krok odmítá. HICP v listopadu 3,7 % y/y; vrchol inflačních tlaků očekává počátkem 2027, za rok inflaci přibližně uprostřed pásma 2–3 % a návrat k cíli v roce 2028. Vyšší termínovou prémii spojuje s emisemi vlád a AI firem, nižší poptávkou pojišťoven a penzijních fondů a ukončením nákupů ECB.",
-      "publishedAtPrague": "02. 12. 2026, 17:09",
-      "time": "02. 12. 2026, 17:09",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/ecb-chief-economist-tells-die-zeit-he-backs-december-rate-hike-2026-12-02/",
-      "eventKey": "ecb-lane-december-policy-term-premium-20261202",
-      "euRelevant": true,
-      "importanceScore": 86,
-      "category": "monetary_policy",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/ecb-chief-economist-tells-die-zeit-he-backs-december-rate-hike-2026-12-02/"
-        },
-        {
-          "label": "Reuters – výnosy",
-          "url": "https://www.reuters.com/business/finance/ecbs-lane-sees-no-sign-unmoored-inflation-expectations-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T16:09:00.000Z"
-    },
-    {
       "eventKey": "international-paper-ds-smith-spinoff-ratios-20261203",
       "title": "DS Smith | International Paper potvrdila distribuční poměry při oddělení obalového podnikání EMEA, zahrnujícího DS Smith získanou v roce 2025 za 7,2 mld. USD. Za jednu běžnou akcii IP připadne 0,359357 ADS DS Smith, za jeden depozitní podíl IP přibližně 1,796784 běžné akcie DS Smith. Obchodování pod symbolem SMDS na LSE a NYSE se očekává 7. 12.; IP dříve uvedla, že si ponechá přibližně 19,9% podíl. Relevantní pro ocenění samostatného evropského obalového podniku.",
       "publishedAtUtc": "2026-12-03T13:53:00Z",
@@ -447,7 +424,7 @@
     },
     {
       "eventKey": "eu-stoxx600-open-tech-industrials-20261203",
-      "title": "EU akcie | STOXX 600 v 09:13 CET vzrostl o 0,3 % na 658,02 bodu; technologický sektor přidal 0,9 %, AT&S 4 % a Soitec 2,7 %. Trh čeká na veřejné slyšení NVIDIA v americkém Senátu a nové signály o sazbách. V 10:42 CET STOXX 600 přidával 0,2 % na 657,37 bodu. Průmyslové akcie rostly o 1,2 %, Daimler Truck o 4 % po zprávě o listopadovém růstu objednávek těžkých nákladních vozů v Severní Americe; Alstom o 2,6 % po získání britských zakázek za 1,7 mld. GBP. Zdravotnictví +0,6 % na rekord, Novo Nordisk +3,9 %; banky a finanční služby ztrácely přes 1 %. Volvo přidávalo 2,3 % a GSK 3,3 % po zvýšení doporučení J.P. Morgan z underweight na neutral.",
+      "title": "EU akcie | STOXX 600 v 09:13 CET vzrostl o 0,3 % na 658,02 bodu; technologický sektor přidal 0,9 %, AT&S 4 % a Soitec 2,7 %. Trh čeká na veřejné slyšení NVIDIA v americkém Senátu a nové signály o sazbách. V 10:42 CET STOXX 600 přidával 0,2 % na 657,37 bodu. Průmyslové akcie rostly o 1,2 %, Daimler Truck o 4 % po zprávě o listopadovém růstu objednávek těžkých nákladních vozů v Severní Americe; Alstom o 2,6 % po získání britských zakázek za 1,7 mld. GBP. Zdravotnictví +0,6 % na rekord, Novo Nordisk +3,9 %; banky a finanční služby ztrácely přes 1 %. Volvo přidávalo 2,3 % a GSK 3,3 % po zvýšení doporučení J.P. Morgan z underweight na neutral. Samostatný ranní přehled Dow Jones v 09:23 CET uváděl také DAX +0,4 %, CAC 40 +0,15 % a ASML +2,4 %.",
       "publishedAtUtc": "2026-12-03T08:28:00Z",
       "publishedAtPrague": "03. 12. 2026, 09:28",
       "time": "03. 12. 2026, 09:28",
@@ -459,6 +436,10 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/european-shares-gain-industrials-tech-boost-ahead-huang-testimony-economic-data-2026-12-03/"
+        },
+        {
+          "label": "Dow Jones / WSJ",
+          "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-3-led-by-ai-related-stocks-7dfcf8fc"
         }
       ],
       "publicationTimeVerified": true,
@@ -676,28 +657,9 @@
       ],
       "publicationTimeVerified": true,
       "euRelevant": true
-    },
-    {
-      "title": "DE | Ministr financí Klingbeil v návrzích Deutschland 2035 prosazuje investice do sítí, akumulace a OZE s cílem snížit ceny elektřiny a vznik státní bytové společnosti. Financování ani závazný harmonogram nezveřejněny.",
-      "publishedAtPrague": "02. 12. 2026, 17:11",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/germanys-klingbeil-urges-europe-chart-own-course-ai-2026-12-02/",
-      "eventKey": "de-klingbeil-deutschland2035-investment-proposals-20261202",
-      "importanceScore": 60,
-      "category": "fiscal",
-      "time": "02. 12. 2026, 17:11",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/germanys-klingbeil-urges-europe-chart-own-course-ai-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T16:11:00.000Z"
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-03T11:16:57Z",
-  "lastAttemptAtUtc": "2026-12-03T16:02:09Z"
+  "lastAttemptAtUtc": "2026-12-03T16:17:11Z"
 }
