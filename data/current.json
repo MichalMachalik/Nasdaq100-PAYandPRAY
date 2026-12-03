@@ -1,12 +1,12 @@
 {
-  "updatedAtPrague": "03. 12. 2026 22:59 CET",
-  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 potvrzen Nasdaq a Google Finance (zdrojový čas 22:46:39 CET).",
+  "updatedAtPrague": "04. 12. 2026 00:02 CET",
+  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 potvrzen Nasdaq a Google Finance; čas zveřejněné kotace 23:15:59 CET.",
   "ndx": {
     "value": 27610.99,
     "changePercent": 0.89,
     "ath": 31361.37,
-    "asOf": "03. 12. 2026 22:46:39 CET (potvrzený denní závěr; čas zveřejněné kotace)",
-    "quotedAtUtc": "2026-12-03T21:46:39Z",
+    "asOf": "03. 12. 2026 23:15:59 CET (čas zveřejněné závěrečné kotace)",
+    "quotedAtUtc": "2026-12-03T22:15:59Z",
     "source": "Google Finance / Nasdaq",
     "sourceUrl": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ",
     "isDailyClose": true,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.; nový závěr ještě nepromítnut); VXN 26,46 (2. 12., Cboe/FRED). NDX při závěru 2. 12. 5,08 % pod MA50."
+    "reason": "MA50 breadth 51,5 % (52/101, 3. 12.; StockCurry 51,49 %); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., poslední výpočet publisheru; Yahoo historie nyní nedostupná). VXN 26,46 (2. 12., Cboe/FRED)."
   },
-  "driver": "NDX uzavřel +0,89 %; polovodiče podpořily index (SOX +3,90 %), Micron +5,78 % a NVIDIA −0,76 % při závěru. Před listopadovým NFP přetrvává měnová nejistota.",
+  "driver": "NDX uzavřel +0,89 %; SOX +3,90 %, MU +5,78 % a NVDA −0,76 % při závěru 3. 12. Kyberbezpečnostní a kvantové akcie podpořila výzva k modernizaci šifrování. Dnes NFP; žádná další zásadní zpráva s ověřeným původním časem.",
   "news": [
     {
       "eventKey": "trump-fed-rates-20261203",
@@ -37,7 +37,7 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "eventKey": "tsla-spcx-merger-annual-meeting-20261203",
@@ -53,11 +53,15 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/transactional/tesla-shareholders-set-meet-spacex-merger-talks-loom-2026-12-03/"
+        },
+        {
+          "label": "WSJ – výsledek jednání",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/tesla-chair-says-no-deal-yet-with-spacex-HoVi4LdiRQGsV6k3q7Cb"
         }
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "eventKey": "us-section122-tariffs-refund-lawsuit-20261203",
@@ -77,7 +81,7 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "eventKey": "us-initial-jobless-claims-week-20261128",
@@ -101,7 +105,7 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
@@ -125,7 +129,7 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "eventKey": "cognition-funding-20261203",
@@ -145,7 +149,7 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "eventKey": "nvda-senate-public-export-hearing-20261203",
@@ -173,7 +177,7 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "eventKey": "nvda-china-h200-export-guardrails-feedback-20261203",
@@ -193,7 +197,7 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "eventKey": "amzn-leo-blue-origin-120-launches-20261203",
@@ -213,7 +217,7 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "eventKey": "us-ai-earnings-capex-valuation-risk-20261203",
@@ -233,7 +237,7 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "title": "NVDA | Podle předsedy sněmovního výboru Johna Moolenaara právní ředitel Tim Teter uvedl, že NVIDIA se zavázala nepřesunout klíčovou technologii do USA, aby získala souhlas Číny s akvizicí Mellanox za 7 mld. USD v roce 2020. Rozsah a současná platnost závazku nejsou upřesněny. Čínské antimonopolní šetření dosud nemá konečný závěr.",
@@ -273,7 +277,7 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "eventKey": "crypto-market-selloff-quantum-encryption-20261203",
@@ -297,25 +301,25 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
-      "title": "NVDA | Předseda zpravodajského výboru Sněmovny reprezentantů Rick Crawford požádal CEO Jensen Huang o výpověď na neveřejném jednání v režimu utajení 9. 12. Výbor oznámil žádost 2. 12.; účast zatím nepotvrzena.",
-      "eventKey": "nvda-house-intelligence-classified-hearing-request-20261202",
-      "url": "https://www.reuters.com/world/us/house-intelligence-panel-chair-seeks-classified-hearing-with-nvidias-huang-2026-12-02/",
-      "publishedAtUtc": "2026-12-02T22:44:34Z",
-      "importanceScore": 79,
-      "category": "regulation",
+      "title": "TSLA | Podle The Information Tesla ukončila vývoj čipu AI4.5 kvůli nedostatečné propustnosti paměti. Zvažuje adaptaci AI5/AI6 pro vozidla nebo jejich úspornější verze; Tesla zprávu Reuters bezprostředně nekomentovala.",
+      "eventKey": "tsla-ai45-chip-development-reported-cancellation-20261203",
+      "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T00:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 01:40",
+      "time": "03. 12. 2026, 01:40",
+      "publicationTimeVerified": true,
+      "importanceScore": 73,
+      "category": "semiconductors",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/house-intelligence-panel-chair-seeks-classified-hearing-with-nvidias-huang-2026-12-02/"
+          "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/"
         }
       ],
-      "time": "02. 12. 2026 23:44",
-      "publishedAtPrague": "02. 12. 2026 23:44",
-      "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "continuing"
     },
@@ -336,26 +340,6 @@
         }
       ],
       "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new"
-    },
-    {
-      "title": "TSLA | Podle The Information Tesla ukončila vývoj čipu AI4.5 kvůli nedostatečné propustnosti paměti. Zvažuje adaptaci AI5/AI6 pro vozidla nebo jejich úspornější verze; Tesla zprávu Reuters bezprostředně nekomentovala.",
-      "eventKey": "tsla-ai45-chip-development-reported-cancellation-20261203",
-      "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T00:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 01:40",
-      "time": "03. 12. 2026, 01:40",
-      "publicationTimeVerified": true,
-      "importanceScore": 73,
-      "category": "semiconductors",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/"
-        }
-      ],
       "ndxRelevant": true,
       "kind": "continuing"
     },
@@ -382,30 +366,6 @@
       "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "continuing"
-    },
-    {
-      "title": "CRM | Salesforce (mimo NDX) Q3: tržby 11,63 mld. USD vs. kons. 11,45 (beat 1,6 %), +13 % y/y; upr. EPS 4,14 USD vs. kons. 3,44 (beat 20,3 %). Q4 výhled tržeb 12,14–12,29 mld. USD vs. kons. 12,34 (střed miss 1,0 %). Akcie po závěru −11 % podle Reuters. Firma rozšířila integraci s OpenAI; Salesforce je partnerem MSFT pro Copilot a konkuruje v podnikovém AI softwaru.",
-      "time": "02. 12. 2026, 23:59",
-      "publishedAtPrague": "02. 12. 2026, 23:59",
-      "publishedAtUtc": "2026-12-02T22:59:00Z",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "earnings",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/salesforce-shares-slide-weaker-than-expected-revenue-forecast-2026-12-02/",
-      "eventKey": "salesforce-q3-fy27-guidance-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 73,
-      "sourceLinks": [
-        {
-          "label": "Reuters / LSEG",
-          "url": "https://www.reuters.com/business/salesforce-shares-slide-weaker-than-expected-revenue-forecast-2026-12-02/"
-        },
-        {
-          "label": "Microsoft – partnerství",
-          "url": "https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/"
-        }
-      ]
     },
     {
       "title": "Makro | Asijské akcie mimo Japonsko podle Reuters přidaly v ranní seanci 3. 12. 1,1 %, v čele s Koreou a Tchaj-wanem. Podle CME FedWatch citovaného Reuters trh očekával zvýšení sazeb Fedu 9. 12. o 25 bb s pravděpodobností 91,3 %, zbývající pravděpodobnost připadala na 50 bb. Vyšší diskontní sazby a nejistota kolem exportu čipů zůstávají rizikem pro Nasdaq-100.",
@@ -454,7 +414,7 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Odhad beze změny: NDX při závěru 2. 12. 5,08 % pod MA50; VXN 26,46 (2. 12., Cboe/FRED).",
+    "athReason": "Odhad beze změny: NDX 4,04 % pod MA50 (závěr 3. 12., poslední výpočet publisheru); VXN 26,46 (2. 12.).",
     "downside": "−5,3 až −9,3 %",
     "downsideReason": "Modelový 25. percentil koncové ceny; VXN 26,46 (2026-12-02). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
@@ -2324,7 +2284,15 @@
     {
       "name": "Reuters – sazby Fedu",
       "url": "https://www.reuters.com/world/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh-2026-12-03/"
+    },
+    {
+      "name": "wsj",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/tesla-chair-says-no-deal-yet-with-spacex-HoVi4LdiRQGsV6k3q7Cb"
+    },
+    {
+      "name": "mw",
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing"
     }
   ],
-  "reportAtUtc": "2026-12-03T21:59:40Z"
+  "reportAtUtc": "2026-12-03T23:02:31Z"
 }
