@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 13:59 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Před slyšením NVIDIA přetrvává regulatorní riziko; po varování před riziky šifrování klesly kryptoměny a akcie s kryptoměnovou expozicí. Kyberbezpečnostní akcie naopak posílily.",
+      "sourceLinks": [
+        {
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 12:57 CET",
       "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. EK předběžně shledala porušení DSA u Meta; hrozí sankce až 6 % ročního světového obratu. Před slyšením NVIDIA přetrvává tlak na technologické akcie.",
       "sourceLinks": [

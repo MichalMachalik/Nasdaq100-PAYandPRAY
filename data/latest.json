@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "03. 12. 2026 12:57 CET",
+  "updatedAtPrague": "03. 12. 2026 13:59 CET",
   "marketStatus": "Cash NDX: uzavřeno; ověřený závěr 2. 12.",
   "ndx": {
     "value": 27367.56,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.); VXN 26,46 (2. 12., poslední hodnota updateru Yahoo, FRED zatím 27,26 z 1. 12.). NDX 5,08 % pod MA50."
   },
-  "driver": "Před slyšením CEO NVIDIA přetrvává exportní regulatorní riziko; předběžné zjištění EK vůči Meta přidává další tlak na velké technologické firmy. Reuters 3. 12. (12:18 CET, průběžně aktualizováno) uvádí slabší americké futures a smíšený vývoj AI titulů.",
+  "driver": "Před slyšením CEO NVIDIA a při očekávání dalšího zpřísnění Fedu je nálada opatrná. Propad kryptoměn po varování před riziky šifrování kontrastuje s růstem kyberbezpečnostních titulů; Reuters 3. 12. (původní publikace 08:36 a 12:18 CET, průběžně aktualizováno).",
   "news": [
     {
       "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
@@ -140,6 +140,30 @@
       "kind": "new"
     },
     {
+      "eventKey": "crypto-market-selloff-quantum-encryption-20261203",
+      "title": "MSTR, COIN | Po výzvě technologických firem k postkvantovému šifrování se podle aktualizované zprávy Reuters bitcoin propadl téměř o 12 % k 52 200 USD a ether téměř o 9 % k 1 508 USD. Celková kapitalizace kryptotrhu podle citovaných dat klesla za 24 hodin o 200 mld. USD pod 2 bil. USD; veřejně nebyl prokázán praktický útok na šifrování bitcoinu. V samostatném přehledu Reuters byly MSTR −14 % a COIN −10 % v premarketu. Riziko pro kryptoměnové expozice v Nasdaq-100.",
+      "publishedAtUtc": "2026-12-03T07:36:00Z",
+      "publishedAtPrague": "03. 12. 2026, 08:36",
+      "time": "03. 12. 2026, 08:36",
+      "importanceScore": 78,
+      "category": "markets",
+      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
       "title": "NVDA | Předseda zpravodajského výboru Sněmovny reprezentantů Rick Crawford požádal CEO Jensen Huang o výpověď na neveřejném jednání v režimu utajení 9. 12. Výbor oznámil žádost 2. 12.; účast zatím nepotvrzena.",
       "eventKey": "nvda-house-intelligence-classified-hearing-request-20261202",
       "url": "https://www.reuters.com/world/us/house-intelligence-panel-chair-seeks-classified-hearing-with-nvidias-huang-2026-12-02/",
@@ -156,26 +180,6 @@
       "time": "02. 12. 2026 23:44",
       "publishedAtPrague": "02. 12. 2026 23:44",
       "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
-      "title": "TSLA | Podle The Information Tesla ukončila vývoj čipu AI4.5 kvůli nedostatečné propustnosti paměti. Zvažuje adaptaci AI5/AI6 pro vozidla nebo jejich úspornější verze; Tesla zprávu Reuters bezprostředně nekomentovala.",
-      "eventKey": "tsla-ai45-chip-development-reported-cancellation-20261203",
-      "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T00:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 01:40",
-      "time": "03. 12. 2026, 01:40",
-      "publicationTimeVerified": true,
-      "importanceScore": 73,
-      "category": "semiconductors",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/"
-        }
-      ],
       "ndxRelevant": true,
       "kind": "continuing"
     },
@@ -198,6 +202,26 @@
       "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "new"
+    },
+    {
+      "title": "TSLA | Podle The Information Tesla ukončila vývoj čipu AI4.5 kvůli nedostatečné propustnosti paměti. Zvažuje adaptaci AI5/AI6 pro vozidla nebo jejich úspornější verze; Tesla zprávu Reuters bezprostředně nekomentovala.",
+      "eventKey": "tsla-ai45-chip-development-reported-cancellation-20261203",
+      "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T00:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 01:40",
+      "time": "03. 12. 2026, 01:40",
+      "publicationTimeVerified": true,
+      "importanceScore": 73,
+      "category": "semiconductors",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/"
+        }
+      ],
+      "ndxRelevant": true,
+      "kind": "continuing"
     },
     {
       "title": "MSFT, SNOW | Snowflake rozšířil pětiletý závazek vůči Azure z původní 1 mld. USD na několik mld. USD; integrace Cortex AI s Foundry a Copilot. Q3 tržby 1,74 mld. USD vs. kons. 1,65 (beat 5,5 %), +43 % y/y; upr. EPS 0,57 USD vs. 0,60 (miss 5,0 %). FY27 produktové tržby výhled 6,23 vs. dříve 6,07 mld. USD; Q4 1,719–1,724 vs. kons. 1,65 mld. USD (střed beat 4,3 %).",
@@ -424,7 +448,13 @@
     {
       "ticker": "NVDA",
       "changePercent": -1.3,
-      "impact": "Premarket 3. 12., Reuters (průběžná zpráva; přesný čas jednotlivé kotace neuveden). Závěr 2. 12. −3,00 %.",
+      "impact": "Premarket 3. 12., Reuters (publikace 12:18 CET; čas jednotlivé kotace neuveden). Závěr 2. 12. −3,00 %.",
+      "sourceUrl": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+    },
+    {
+      "ticker": "MSTR",
+      "changePercent": -14,
+      "impact": "Premarket 3. 12., Reuters (publikace 12:18 CET; čas jednotlivé kotace neuveden). Tlak na kryptoměnové expozice.",
       "sourceUrl": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
     }
   ],
@@ -455,6 +485,24 @@
     "timePrague": "03. 12. 2026 16:00 CET"
   },
   "archive": [
+    {
+      "time": "03. 12. 2026 13:59 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Před slyšením NVIDIA přetrvává regulatorní riziko; po varování před riziky šifrování klesly kryptoměny a akcie s kryptoměnovou expozicí. Kyberbezpečnostní akcie naopak posílily.",
+      "sourceLinks": [
+        {
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+        }
+      ]
+    },
     {
       "time": "03. 12. 2026 12:57 CET",
       "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. EK předběžně shledala porušení DSA u Meta; hrozí sankce až 6 % ročního světového obratu. Před slyšením NVIDIA přetrvává tlak na technologické akcie.",
@@ -704,24 +752,6 @@
         {
           "label": "FRED US10Y",
           "url": "https://fred.stlouisfed.org/series/DGS10"
-        }
-      ]
-    },
-    {
-      "time": "03. 12. 2026 00:20 CET",
-      "summary": "NDX 27 367,56 b. (závěr 2. 12., potvrzeno Nasdaq). Předseda zpravodajského výboru Sněmovny požádal CEO NVDA o neveřejnou výpověď 9. 12. FTC podala žalobu proti akvizici UniFirst společností Cintas za 5,5 mld. USD.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "Reuters – NVDA",
-          "url": "https://www.reuters.com/world/us/house-intelligence-panel-chair-seeks-classified-hearing-with-nvidias-huang-2026-12-02/"
-        },
-        {
-          "label": "Reuters – CTAS",
-          "url": "https://www.reuters.com/world/us-ftc-states-file-antitrust-lawsuit-against-unifirst-cintas-2026-12-02/"
         }
       ]
     }
@@ -2582,7 +2612,7 @@
       "url": "https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/"
     },
     {
-      "name": "Senát USA – slyšení",
+      "name": "Senát USA",
       "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
     },
     {
@@ -3032,7 +3062,15 @@
     {
       "name": "Reuters americký premarket",
       "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+    },
+    {
+      "name": "Reuters kryptotrh",
+      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
+    },
+    {
+      "name": "Reuters šifrování",
+      "url": "https://www.reuters.com/technology/dont-panic-cryptography-experts-urge-action-not-alarm-over-ai-warnings-2026-12-03/"
     }
   ],
-  "reportAtUtc": "2026-12-03T11:57:45Z"
+  "reportAtUtc": "2026-12-03T12:59:11Z"
 }
