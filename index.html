@@ -7,7 +7,8 @@
 <link rel="license" href="./LICENSE.txt">
 <link rel="stylesheet" href="./frontend/css/base.css">
 <link rel="stylesheet" href="./frontend/css/layout.css">
-<link rel="stylesheet" href="./frontend/css/components.css"></head>
+<link rel="stylesheet" href="./frontend/css/components.css">
+<link rel="stylesheet" href="./frontend/css/navigation.css"></head>
 <body><div class="wrap">
 <header class="header"><div class="brand"><svg class="aardvark-mark" viewBox="0 0 100 73" role="img" aria-label="Logo Aardvarkland" xmlns="http://www.w3.org/2000/svg">
 <g fill="currentColor">
@@ -15,7 +16,15 @@
 <path d="M18.1 35.5L15.5 39.2 13.3 43.9 11.6 53 11.8 57.4 13.1 63.8 17 71.5 29.6 71.9 30.2 66 32.2 61.3 35.8 58.1 40.2 56.6 45.8 57.2 50.6 60.4 53.7 65.8 54.2 71.9 64.6 71.9 65.9 70.9 67.5 64.3 67 56.7 64.4 51 59.1 46.1 56.6 42.3 55 36 55.7 30.8 50.4 27.8 46.2 26.3 41.2 25.4 35.9 25.6 31.2 26.6 25.7 29 21.5 32Z"/>
 <path fill-rule="evenodd" d="M51.8 .2L50.1 3.5 50.3 11.1 53.5 20.7 58.8 29.1 57.2 33 57.1 37 58.1 40.9 60.6 44.9 62.9 47 66.4 49 82.3 53 92 58.1 95.7 58.4 98.6 57.1 99.8 55.1 99.1 52 92.7 48.7 89.3 45.3 80.9 34.3 77 30.6 74.3 29 78.2 21.9 80.4 15 81.1 6.7 79.7 2.4 78.2 2 76.7 2.9 74.8 4.9 72.2 9.4 70 16.8 69.2 27.3 66.6 26.8 65.6 25.6 63.5 15.7 61.2 9.4 58.9 5.6 54.9 1 53 0Z M74.3 37.9L76.3 38.2 77.2 39.4 77 40.9 75.5 42.1 73.8 41.8 72.7 40.2 72.9 39.1Z M97.3 53L98 53.7 97.8 55.1 96.4 56.2 95.4 56.2 94.7 55.2 95.1 54.2Z"/>
 </g></svg><div class="brand-copy"><h1 class="pixel">Pay &amp; Pray</h1><p class="brand-tagline">Automatický 24/7 reporting</p></div></div><div class="topright"><span id="updated" class="pill">Čeká na data</span><div class="header-actions"><details class="history-menu"><summary class="icon-control" title="Historie" aria-label="Otevřít historii reportů"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5c-2.6-1.6-5.4-1.9-8.5-1.3v12.5c3.1-.6 5.9-.3 8.5 1.3 2.6-1.6 5.4-1.9 8.5-1.3V5.2c-3.1-.6-5.9-.3-8.5 1.3Z"/><path d="M12 6.5V19"/></svg></summary><div class="history-panel"><div class="mini-title">Historie</div><div id="archive" class="empty">Zatím bez záznamů.</div></div></details><button id="refresh" class="btn icon-control" type="button" title="Obnovit stránku a data" aria-label="Obnovit stránku a data"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.4 6"/><path d="M20 4v7h-7"/></svg></button></div></div></header>
+<nav class="dashboard-nav" aria-label="Sekce dashboardu">
+  <a href="#overview" data-dashboard-tab="overview" aria-current="page">Přehled</a>
+  <a href="#analysis" data-dashboard-tab="analysis">Analýza</a>
+  <a href="#markets" data-dashboard-tab="markets">Trhy</a>
+  <a href="#macro" data-dashboard-tab="macro">Makro</a>
+  <a href="#eu" data-dashboard-tab="eu">Evropa</a>
+</nav>
 <main class="grid">
+<div class="dashboard-view" id="overview" data-dashboard-view="overview" role="region" aria-label="Přehled">
 <div class="metrics futures-hero" aria-label="Nasdaq-100 futures">
   <div class="hero-label">Nasdaq-100 futures · E-mini NQ</div>
   <div class="headline">
@@ -29,10 +38,14 @@
 
   <a class="futures-provider" href="https://finance.yahoo.com/quote/NQ=F/" target="_blank" rel="noopener noreferrer">Zdroj futures dat</a>
 </div>
-<section class="section"><h2 class="sectiontitle">Celkový obraz</h2><div class="flowline"><div><div id="sentiment" class="status neutral">Čeká na vyhodnocení</div><p id="sentiment-reason" class="notice">Průběžné hodnocení trhu.</p></div><div><div class="mini-title">Nejvýznamnější hybatel</div><div id="driver" class="text-body empty">Zatím nezveřejněno</div></div></div></section>
-<section class="section"><h2 class="sectiontitle">TOP 5 zpráv</h2><div id="news" class="empty">Čeká na první report.</div></section>
-<section class="section"><h2 class="sectiontitle">Makroekonomika</h2><div id="macro" class="empty">Nejsou zveřejněna data</div></section>
 
+<section class="section"><h2 class="sectiontitle">Celkový obraz</h2><div class="flowline"><div><div id="sentiment" class="status neutral">Čeká na vyhodnocení</div><p id="sentiment-reason" class="notice">Průběžné hodnocení trhu.</p></div><div><div class="mini-title">Nejvýznamnější hybatel</div><div id="driver" class="text-body empty">Zatím nezveřejněno</div></div></div></section>
+
+<section class="section"><h2 class="sectiontitle">TOP 5 zpráv</h2><div id="news" class="empty">Čeká na první report.</div></section>
+
+<section class="section"><h2 class="sectiontitle">Nejbližší katalyzátor</h2><div id="catalyst" class="empty">Zatím nezveřejněno</div></section>
+</div>
+<div class="dashboard-view" id="analysis" data-dashboard-view="analysis" role="region" aria-label="Analýza">
 <section class="section">
   <h2 class="sectiontitle">Výhled</h2>
   <div class="forecastgrid">
@@ -108,7 +121,9 @@
 
       </div>
   </div>
-  <div style="margin-top:22px"><div class="mini-title">Nejbližší katalyzátor</div><div id="catalyst" class="empty">Zatím nezveřejněno</div></div></section>
+  </section>
+</div>
+<div class="dashboard-view" id="markets" data-dashboard-view="markets" role="region" aria-label="Trhy">
 <section class="section" id="top10-section"><h2 class="sectiontitle">Top 10 Nasdaq-100 <small>podle tržní kapitalizace</small></h2>
 <div class="top10-scroll"><table class="top10-table" aria-label="Deset největších společností Nasdaq-100 podle tržní kapitalizace">
 <thead><tr><th scope="col">#</th><th scope="col">Společnost</th><th scope="col">Market cap</th><th scope="col">Cena</th><th scope="col">Dnes</th></tr></thead>
@@ -124,6 +139,7 @@
   </table></div>
   <div class="market-meta"><span id="commodities-updated">Čeká na data</span><a href="https://tradingeconomics.com/commodities" target="_blank" rel="noopener noreferrer">Trading Economics</a></div>
 </section>
+
 <section class="section" id="fx-section">
   <h2 class="sectiontitle">FX</h2>
   <div class="market-scroll"><table class="market-table" aria-label="Měnové páry EUR/USD, EUR/CZK a USD/CZK">
@@ -132,6 +148,9 @@
   </table></div>
   <div class="market-meta"><span id="fx-updated">Čeká na data</span><a href="https://tradingeconomics.com/currencies" target="_blank" rel="noopener noreferrer">Trading Economics</a></div>
 </section>
+</div>
+<div class="dashboard-view" id="macro-view" data-dashboard-view="macro" role="region" aria-label="Makro">
+<section class="section"><h2 class="sectiontitle">Makroekonomika</h2><div id="macro" class="empty">Nejsou zveřejněna data</div></section>
 
 <section class="section" id="rates-section">
   <h2 class="sectiontitle">Sazby centrálních bank</h2>
@@ -140,6 +159,7 @@
     <tbody id="policy-rates"><tr><td colspan="3">Načítání…</td></tr></tbody>
   </table></div>
 </section>
+
 <section class="section" id="gdp-section">
   <h2 class="sectiontitle">HDP</h2>
   <div class="economy-scroll"><table class="economy-table" aria-label="Meziroční reálné HDP posledního dostupného kvartálu">
@@ -147,14 +167,18 @@
     <tbody id="quarterly-gdp"><tr><td colspan="4">Načítání…</td></tr></tbody>
   </table></div>
 </section>
+</div>
+<div class="dashboard-view" id="eu" data-dashboard-view="eu" role="region" aria-label="Evropa">
 <section class="section" id="eu-news-section" aria-labelledby="eu-news-heading">
   <h2 class="sectiontitle" id="eu-news-heading">TOP 10 zpráv EU</h2>
   <div id="eu-news" class="empty">Načítání ověřených zpráv…</div>
   <div class="market-meta"><span id="eu-news-time">Čeká na první kontrolu</span></div>
 </section>
+</div>
 </main>
 <footer class="footer"><span id="data-health" aria-live="polite"></span><span>© 2026 Michal Machalik</span><a href="./LICENSE.txt" rel="license">Licence dashboardu</a></footer>
 </div>
+<script type="module" src="./frontend/js/navigation.js"></script>
 <script type="module" src="./frontend/js/app.js"></script>
 </body></html>
 

@@ -29,6 +29,8 @@ Nejde o obchodní platformu ani o generátor nákupních a prodejních signálů
 
 ## Funkční rozsah
 
+Dashboard je rozdělen do pěti tematických pohledů: **Přehled** (`#overview`), **Analýza** (`#analysis`), **Trhy** (`#markets`), **Makro** (`#macro`) a **Evropa** (`#eu`). Navigace pouze přepíná viditelnost stávajících sekcí. Datové uzly zůstávají v DOM a všechny reportovací bloky se nadále obnovují nezávisle na otevřeném pohledu.
+
 | Oblast | Obsah |
 | :--- | :--- |
 | **Tržní přehled** | E-mini Nasdaq-100 futures (NQ=F), procentní změna, historické maximum kontinuální řady a čas kotace |

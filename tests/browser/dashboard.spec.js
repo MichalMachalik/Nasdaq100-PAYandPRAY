@@ -13,7 +13,7 @@ test('EU news separates publication, full check and partial check times',async({
   const snapshot={schemaVersion:1,id:'eu-market-news',checkedAtUtc:'2026-11-30T02:20:45Z',
     lastAttemptAtUtc:'2026-12-03T01:18:15Z',checkStatus:'partial',news:[older,rejected,item]};
   await page.route('**/data/eu-news.json*',r=>r.fulfill({json:snapshot}));
-  await page.goto('/');
+  await page.goto('/#eu');
   await expect(page.locator('#eu-news-time')).toHaveText(
     'Nejnovější zobrazená zpráva 03. 12. 01:02 · Úplná kontrola 30. 11. 03:20 · Dílčí kontrola 03. 12. 02:18 · neúplné ověření');
   await expect(page.locator('#eu-news .news')).toHaveCount(2);
@@ -41,13 +41,66 @@ test('full summaries, archive ordering and no clipping on real browsers',async({
   const errors=[];
   page.on('pageerror',err=>errors.push(err.message));
   await page.goto('/');
+  // Both rankings load even though the EU view is initially hidden.
+  await expect(page.locator('#eu-news .sentence-lines').first()).toContainText('KONEC CELÉ ZPRÁVY.');
+  await expect(page.locator('#eu-news')).toBeHidden();
   for(const id of ['news','eu-news']){
+    if(id==='eu-news')await page.getByRole('link',{name:'Evropa',exact:true}).click();
     const text=page.locator('#'+id+' .sentence-lines').first();
+    await expect(text).toBeVisible();
     await expect(text).toContainText('KONEC CELÉ ZPRÁVY.');
     const unclipped=await text.evaluate(el=>el.scrollHeight<=el.clientHeight+1&&el.scrollWidth<=el.clientWidth+1);
     expect(unclipped).toBe(true);
   }
   await page.locator('.history-menu summary').click();
   await expect(page.locator('#archive .history-entry').first()).toContainText('Nejnovější report');
+  expect(errors).toEqual([]);
+});
+
+test('five views preserve the report DOM and support deep links and browser history',async({page})=>{
+  const errors=[];
+  page.on('pageerror',err=>errors.push(err.message));
+  await page.goto('/');
+  const nav=page.getByRole('navigation',{name:'Sekce dashboardu'});
+  const views=page.locator('[data-dashboard-view]');
+  await expect(nav.getByRole('link')).toHaveCount(5);
+  await expect(views).toHaveCount(5);
+  await expect(page.locator('#overview')).toBeVisible();
+  await expect(page.locator('#analysis')).toBeHidden();
+  // Track the original DOM node to detect destructive rendering or full reload.
+  await page.locator('#news').evaluate(el=>{el.dataset.navigationProbe='unchanged';});
+  const groups=[
+    ['Analýza','analysis',['forecast-ath','oversold-rsi','forecast-down','oversold-raw-rsi','breadth-above','vxn-value']],
+    ['Trhy','markets',['top10-body','commodity-rows','fx-rows']],
+    ['Makro','macro',['macro','policy-rates','quarterly-gdp']],
+    ['Evropa','eu',['eu-news','eu-news-time']],
+    ['Přehled','overview',['futures-price','sentiment','news','catalyst']]
+  ];
+  for(const [label,id,targets] of groups){
+    const link=nav.getByRole('link',{name:label,exact:true});
+    await link.click();
+    await expect(link).toHaveAttribute('aria-current','page');
+    await expect(page).toHaveURL(new RegExp('#'+id+'$'));
+    await expect(page.locator('[data-dashboard-view]:visible')).toHaveCount(1);
+    const view=page.locator('[data-dashboard-view="'+id+'"]');
+    await expect(view).toBeVisible();
+    for(const target of targets)await expect(view.locator('#'+target)).toHaveCount(1);
+    await expect(page.locator('#news')).toHaveAttribute('data-navigation-probe','unchanged');
+  }
+  const dimensions=await nav.evaluate(el=>({width:el.clientWidth,scroll:el.scrollWidth}));
+  expect(dimensions.scroll).toBeLessThanOrEqual(dimensions.width+1);
+  await page.goBack();
+  await expect(page.locator('#eu')).toBeVisible();
+  await page.goForward();
+  await expect(page.locator('#overview')).toBeVisible();
+  await page.goto('/#eu-news-section');
+  await expect(page.locator('#eu')).toBeVisible();
+  await page.reload();
+  await expect(page.locator('#eu')).toBeVisible();
+  await page.goto('/#analysis');
+  await expect(page.locator('#analysis')).toBeVisible();
+  await expect(page.locator('#updated')).toBeVisible();
+  await expect(page.locator('#refresh')).toBeVisible();
+  expect(await page.locator('[id]').evaluateAll(nodes=>new Set(nodes.map(el=>el.id)).size===nodes.length)).toBe(true);
   expect(errors).toEqual([]);
 });
