@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 05:03 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 % proti závěru FRED. Reuters NEXT: Google neupřesnil odpovědnost za škody při zneužití AI; AI může urychlit opravy zranitelností.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/ai-cyberattacks-stir-business-leaders-who-should-shoulder-costs-2026-12-03/"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 04:02 CET",
       "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 % proti závěru FRED. Futures S&P 500 v asijské seanci −0,5 %; FedWatch 91,3 % pro zvýšení sazeb o 25 bb dne 9. 12.",
       "sourceLinks": [
