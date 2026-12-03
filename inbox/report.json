@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "03. 12. 2026 08:01 CET",
+  "updatedAtPrague": "03. 12. 2026 09:03 CET",
   "marketStatus": "Cash NDX: uzavřeno; ověřený závěr 2. 12.",
   "ndx": {
     "value": 27367.56,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 50,5 % (2026-12-02). RSI14 48,43 (2026-12-02). VXN 26,46 (2026-12-02)."
   },
-  "driver": "NVDA −3,00 % při závěru 2. 12. Před slyšením CEO v Senátu zveřejněna informace o podmínkách čínského souhlasu s akvizicí Mellanox.",
+  "driver": "Asijské akcie mimo Japonsko rostou o 1,1 % (Reuters, ranní seance 3. 12.); trh očekává zvýšení sazeb Fedu, rizikem zůstává exportní kontrola AI čipů před dnešním slyšením NVDA.",
   "news": [
     {
       "title": "NVDA | Podle předsedy sněmovního výboru Johna Moolenaara právní ředitel Tim Teter uvedl, že NVIDIA se zavázala nepřesunout klíčovou technologii do USA, aby získala souhlas Číny s akvizicí Mellanox za 7 mld. USD v roce 2020. Rozsah a současná platnost závazku nejsou upřesněny. Čínské antimonopolní šetření dosud nemá konečný závěr.",
@@ -40,21 +40,25 @@
       "kind": "new"
     },
     {
-      "title": "NVDA | Předseda zpravodajského výboru Sněmovny reprezentantů Rick Crawford požádal CEO Jensen Huang o výpověď na neveřejném jednání v režimu utajení 9. 12. Výbor oznámil žádost 2. 12.; účast zatím nepotvrzena.",
-      "eventKey": "nvda-house-intelligence-classified-hearing-request-20261202",
-      "url": "https://www.reuters.com/world/us/house-intelligence-panel-chair-seeks-classified-hearing-with-nvidias-huang-2026-12-02/",
-      "publishedAtUtc": "2026-12-02T22:44:34Z",
-      "importanceScore": 79,
-      "category": "regulation",
+      "title": "MSFT, GOOGL, AMZN, AAPL a další technologické firmy včetně Anthropic a OpenAI podpořily vládní doporučení USA k urychlenému přechodu na postkvantové šifrovací standardy NIST. NSA uvedla, že nespecifikované objevy předních AI firem představují závažné riziko pro kryptografickou ochranu citlivých informací.",
+      "eventKey": "us-tech-post-quantum-encryption-guidance-20261203",
+      "url": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T04:07:00Z",
+      "publishedAtPrague": "03. 12. 2026 05:07",
+      "time": "03. 12. 2026 05:07",
+      "importanceScore": 66,
+      "category": "technology",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/house-intelligence-panel-chair-seeks-classified-hearing-with-nvidias-huang-2026-12-02/"
+          "url": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/"
+        },
+        {
+          "label": "Reuters – doplnění",
+          "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
         }
       ],
-      "time": "02. 12. 2026 23:44",
-      "publishedAtPrague": "02. 12. 2026 23:44",
       "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "continuing"
@@ -80,47 +84,43 @@
       "kind": "continuing"
     },
     {
-      "title": "MSFT, SNOW | Snowflake rozšířil pětiletý závazek vůči Azure z původní 1 mld. USD na několik mld. USD; integrace Cortex AI s Foundry a Copilot. Q3 tržby 1,74 mld. USD vs. kons. 1,65 (beat 5,5 %), +43 % y/y; upr. EPS 0,57 USD vs. 0,60 (miss 5,0 %). FY27 produktové tržby výhled 6,23 vs. dříve 6,07 mld. USD; Q4 1,719–1,724 vs. kons. 1,65 mld. USD (střed beat 4,3 %).",
-      "time": "02. 12. 2026, 22:21",
-      "publishedAtPrague": "02. 12. 2026, 22:21",
-      "publicationTimeVerified": true,
+      "title": "NVDA | Předseda zpravodajského výboru Sněmovny reprezentantů Rick Crawford požádal CEO Jensen Huang o výpověď na neveřejném jednání v režimu utajení 9. 12. Výbor oznámil žádost 2. 12.; účast zatím nepotvrzena.",
+      "eventKey": "nvda-house-intelligence-classified-hearing-request-20261202",
+      "url": "https://www.reuters.com/world/us/house-intelligence-panel-chair-seeks-classified-hearing-with-nvidias-huang-2026-12-02/",
+      "publishedAtUtc": "2026-12-02T22:44:34Z",
+      "importanceScore": 79,
+      "category": "regulation",
       "source": "Reuters",
-      "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
-      "eventKey": "snowflake-microsoft-azure-expansion-20261202",
-      "importanceScore": 78,
-      "category": "earnings",
-      "ndxRelevant": true,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/business/earnings/snowflake-raises-full-year-view-as-ai-demand-boosts-revenue-0c6474bc"
+          "url": "https://www.reuters.com/world/us/house-intelligence-panel-chair-seeks-classified-hearing-with-nvidias-huang-2026-12-02/"
         }
       ],
-      "kind": "continuing",
-      "publishedAtUtc": "2026-12-02T21:21:00.000Z"
+      "time": "02. 12. 2026 23:44",
+      "publishedAtPrague": "02. 12. 2026 23:44",
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "continuing"
     },
     {
-      "title": "MSFT, GOOGL, AMZN, AAPL a další technologické firmy včetně Anthropic a OpenAI podpořily vládní doporučení USA k urychlenému přechodu na postkvantové šifrovací standardy NIST. NSA uvedla, že nespecifikované objevy předních AI firem představují závažné riziko pro kryptografickou ochranu citlivých informací.",
-      "eventKey": "us-tech-post-quantum-encryption-guidance-20261203",
-      "url": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T04:07:00Z",
-      "publishedAtPrague": "03. 12. 2026 05:07",
-      "time": "03. 12. 2026 05:07",
-      "importanceScore": 66,
-      "category": "technology",
+      "title": "Makro | Asijské akcie mimo Japonsko podle Reuters přidaly v ranní seanci 3. 12. 1,1 %, v čele s Koreou a Tchaj-wanem. Podle CME FedWatch citovaného Reuters trh očekával zvýšení sazeb Fedu 9. 12. o 25 bb s pravděpodobností 91,3 %, zbývající pravděpodobnost připadala na 50 bb. Vyšší diskontní sazby a nejistota kolem exportu čipů zůstávají rizikem pro Nasdaq-100.",
+      "eventKey": "us-asia-session-chip-pressure-fed-pricing-20261203",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T01:44:00Z",
+      "publishedAtPrague": "03. 12. 2026, 02:44",
+      "time": "03. 12. 2026, 02:44",
+      "importanceScore": 65,
+      "category": "market",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/anthropic-others-support-us-post-quantum-encryption-guidance-2026-12-03/"
+          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
         },
         {
-          "label": "Reuters – doplnění",
-          "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+          "label": "Reuters Morning Bid",
+          "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -152,64 +152,28 @@
       ]
     },
     {
-      "title": "GOOGL | Google oznámil investici 17 mld. USD do nového datacentrového kampusu v Columbia County v Georgii. Očekává přibližně 450 dlouhodobých provozních pozic. Navýší podporu energetických úspor v Georgii na 15 mil. USD a přispěje na vzdělávání elektrikářů. Jde o samostatný projekt vedle listopadové investice 17 mld. USD ve Wyomingu.",
-      "eventKey": "google-georgia-data-center-capex-20261202",
-      "url": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/",
-      "publishedAtUtc": "2026-12-02T16:07:00Z",
-      "publishedAtPrague": "02. 12. 2026 17:07",
-      "time": "02. 12. 2026 17:07",
-      "importanceScore": 83,
-      "category": "ai_infrastructure",
+      "title": "MSFT, SNOW | Snowflake rozšířil pětiletý závazek vůči Azure z původní 1 mld. USD na několik mld. USD; integrace Cortex AI s Foundry a Copilot. Q3 tržby 1,74 mld. USD vs. kons. 1,65 (beat 5,5 %), +43 % y/y; upr. EPS 0,57 USD vs. 0,60 (miss 5,0 %). FY27 produktové tržby výhled 6,23 vs. dříve 6,07 mld. USD; Q4 1,719–1,724 vs. kons. 1,65 mld. USD (střed beat 4,3 %).",
+      "time": "02. 12. 2026, 22:21",
+      "publishedAtPrague": "02. 12. 2026, 22:21",
+      "publicationTimeVerified": true,
       "source": "Reuters",
+      "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
+      "eventKey": "snowflake-microsoft-azure-expansion-20261202",
+      "importanceScore": 78,
+      "category": "earnings",
+      "ndxRelevant": true,
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
-      "title": "USA | V asijské seanci futures S&P 500 klesly o 0,5 % pod tlakem polovodičů. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu 9. 12. o 25 bb 91,3 %, o 50 bb 8,7 %. US10Y 5,068 % (−0,6 bb).",
-      "eventKey": "us-asia-session-chip-pressure-fed-pricing-20261203",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T01:44:00Z",
-      "publishedAtPrague": "03. 12. 2026, 02:44",
-      "time": "03. 12. 2026, 02:44",
-      "importanceScore": 65,
-      "category": "market",
-      "source": "Reuters",
-      "sourceLinks": [
+          "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/"
+        },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
+          "label": "WSJ",
+          "url": "https://www.wsj.com/business/earnings/snowflake-raises-full-year-view-as-ai-demand-boosts-revenue-0c6474bc"
         }
       ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
-      "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
-      "time": "02. 12. 2026, 13:23",
-      "publishedAtPrague": "02. 12. 2026, 13:23",
-      "publicationTimeVerified": true,
       "kind": "continuing",
-      "category": "macro",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
-      "eventKey": "fed-reuters-economist-poll-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 86,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T12:23:00.000Z"
+      "publishedAtUtc": "2026-12-02T21:21:00.000Z"
     },
     {
       "title": "SPCX | OpenAI a SpaceX uzavřely dohodu o zachování modelů OpenAI v nástroji Grok Build (dříve Cursor) a rozšíření přístupu k modelům Astra. Dohoda ruší dřívější plán ukončení poskytování modelů a zavádí přísnější podmínky jejich využití; finanční parametry nebyly zveřejněny.",
@@ -272,6 +236,86 @@
       "publishedAtUtc": "2026-12-02T21:14:00.000Z"
     },
     {
+      "title": "GOOGL | Google oznámil investici 17 mld. USD do nového datacentrového kampusu v Columbia County v Georgii. Očekává přibližně 450 dlouhodobých provozních pozic. Navýší podporu energetických úspor v Georgii na 15 mil. USD a přispěje na vzdělávání elektrikářů. Jde o samostatný projekt vedle listopadové investice 17 mld. USD ve Wyomingu.",
+      "eventKey": "google-georgia-data-center-capex-20261202",
+      "url": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/",
+      "publishedAtUtc": "2026-12-02T16:07:00Z",
+      "publishedAtPrague": "02. 12. 2026 17:07",
+      "time": "02. 12. 2026 17:07",
+      "importanceScore": 83,
+      "category": "ai_infrastructure",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/google-invest-17-billion-new-data-center-campus-georgia-2026-12-02/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "continuing"
+    },
+    {
+      "title": "GOOGL | Šéf AI infrastruktury Googlu Amin Vahdat na Reuters NEXT neupřesnil, kdo má nést náklady škod způsobených zneužitím AI. Uvedl, že AI může urychlit hledání a opravy softwarových zranitelností. Reuters uvádí podzimní útok s využitím AI na více než 100 firemních webů.",
+      "eventKey": "ai-cyber-liability-google-reuters-next-20261203",
+      "url": "https://www.reuters.com/legal/government/ai-cyberattacks-stir-business-leaders-who-should-shoulder-costs-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T00:29:00Z",
+      "publishedAtPrague": "03. 12. 2026, 01:29",
+      "time": "03. 12. 2026, 01:29",
+      "importanceScore": 52,
+      "category": "cybersecurity",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/ai-cyberattacks-stir-business-leaders-who-should-shoulder-costs-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "continuing"
+    },
+    {
+      "title": "NVDA | Senátní bankovní výbor potvrdil výslech ministra obchodu Lutnicka k exportním kontrolám AI čipů na 17. 12.",
+      "time": "02. 12. 2026, 17:33",
+      "publishedAtPrague": "02. 12. 2026, 17:33",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/",
+      "eventKey": "nvda-lutnick-senate-hearing-date-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 66,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T16:33:00.000Z"
+    },
+    {
+      "title": "Fed | Všech 93 ekonomů v průzkumu Reuters očekává 9. 12. zvýšení sazeb o 25 bb na 4,00–4,25 %. Další zvýšení čeká 52 z 93, většinou do konce března 2027; před měsícem většina očekávala poslední zvýšení v prosinci.",
+      "time": "02. 12. 2026, 13:23",
+      "publishedAtPrague": "02. 12. 2026, 13:23",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
+      "eventKey": "fed-reuters-economist-poll-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 86,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T12:23:00.000Z"
+    },
+    {
       "title": "Fed | Citi nově očekává zvýšení o 25 bb také v lednu 2027, dříve poslední zvýšení v prosinci. Podle Citi vyšší náklady kapitálu omezí tempo financování AI infrastruktury. CME FedWatch: 25 bb v prosinci 91,2 %, 50 bb 8,8 %.",
       "publishedAtPrague": "02. 12. 2026, 14:39",
       "source": "Reuters",
@@ -290,26 +334,6 @@
       "kind": "continuing",
       "ndxRelevant": true,
       "publishedAtUtc": "2026-12-02T13:39:00.000Z"
-    },
-    {
-      "title": "NVDA | Po neveřejném výslechu právního ředitele Tima Tetera 2. 12. zákonodárci uvedli, že některé jeho odpovědi byly v rozporu s výpovědí CEO. Otázky dodržování exportních omezení AI čipů do Číny podle výborů zůstávají otevřené. Nvidia uvedla, že Teter popsal kontrolní program a nová bezpečnostní opatření; ministr spravedlnosti uvedl, že firma spolupracuje a není cílem vyšetřování.",
-      "time": "02. 12. 2026, 12:03",
-      "publishedAtPrague": "02. 12. 2026, 12:03",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
-      "eventKey": "nvda-teter-congress-export-controls-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 77,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T11:03:00.000Z"
     },
     {
       "title": "ADP listopad | +76 tis. vs. kons. Reuters +80 tis.; říjen revidován z +86 na +67 tis. Základní mzdy +3,3 % y/y, hrubé mzdy +4,8 % y/y.",
@@ -334,26 +358,6 @@
       "kind": "continuing",
       "ndxRelevant": true,
       "publishedAtUtc": "2026-12-02T13:15:00.000Z"
-    },
-    {
-      "title": "NVDA | Senátní bankovní výbor potvrdil výslech ministra obchodu Lutnicka k exportním kontrolám AI čipů na 17. 12.",
-      "time": "02. 12. 2026, 17:33",
-      "publishedAtPrague": "02. 12. 2026, 17:33",
-      "publicationTimeVerified": true,
-      "kind": "continuing",
-      "category": "ai_regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/",
-      "eventKey": "nvda-lutnick-senate-hearing-date-20261202",
-      "ndxRelevant": true,
-      "importanceScore": 66,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/lutnick-testify-before-senate-banking-committee-december-17-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T16:33:00.000Z"
     },
     {
       "title": "ASML | Nizozemský premiér odmítl návrh amerického MATCH Act o exportu zařízení pro výrobu čipů do Číny; téma chce projednat na G20. Návrh dosud nepřijat.",
@@ -396,6 +400,26 @@
       "publishedAtUtc": "2026-12-02T12:34:00.000Z"
     },
     {
+      "title": "NVDA | Po neveřejném výslechu právního ředitele Tima Tetera 2. 12. zákonodárci uvedli, že některé jeho odpovědi byly v rozporu s výpovědí CEO. Otázky dodržování exportních omezení AI čipů do Číny podle výborů zůstávají otevřené. Nvidia uvedla, že Teter popsal kontrolní program a nová bezpečnostní opatření; ministr spravedlnosti uvedl, že firma spolupracuje a není cílem vyšetřování.",
+      "time": "02. 12. 2026, 12:03",
+      "publishedAtPrague": "02. 12. 2026, 12:03",
+      "publicationTimeVerified": true,
+      "kind": "continuing",
+      "category": "ai_regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/",
+      "eventKey": "nvda-teter-congress-export-controls-20261202",
+      "ndxRelevant": true,
+      "importanceScore": 77,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/lawmakers-set-grill-nvidia-general-counsel-chip-smuggling-china-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:03:00.000Z"
+    },
+    {
       "title": "NDX | Premarket podle Reuters: NVDA −2,4 %, AVGO −2,2 %, AMD −4,0 %, MRVL −8,4 %. CME FedWatch: pravděpodobnost zvýšení sazeb Fedu o 50 bb v prosinci cca 10 % vs. cca 5 % předchozí seance.",
       "time": "02. 12. 2026, 11:54",
       "publishedAtPrague": "02. 12. 2026, 11:54",
@@ -414,26 +438,6 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T10:54:00.000Z"
-    },
-    {
-      "title": "GOOGL | Šéf AI infrastruktury Googlu Amin Vahdat na Reuters NEXT neupřesnil, kdo má nést náklady škod způsobených zneužitím AI. Uvedl, že AI může urychlit hledání a opravy softwarových zranitelností. Reuters uvádí podzimní útok s využitím AI na více než 100 firemních webů.",
-      "eventKey": "ai-cyber-liability-google-reuters-next-20261203",
-      "url": "https://www.reuters.com/legal/government/ai-cyberattacks-stir-business-leaders-who-should-shoulder-costs-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T00:29:00Z",
-      "publishedAtPrague": "03. 12. 2026, 01:29",
-      "time": "03. 12. 2026, 01:29",
-      "importanceScore": 52,
-      "category": "cybersecurity",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/ai-cyberattacks-stir-business-leaders-who-should-shoulder-costs-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
     }
   ],
   "leaders": [
@@ -472,16 +476,16 @@
   },
   "archive": [
     {
-      "time": "03. 12. 2026 08:01 CET",
-      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. NVDA: podle zákonodárce dohoda o nepřesunutí klíčové technologie do USA podmínila čínský souhlas s akvizicí Mellanox za 7 mld. USD. US10Y 5,06 % (1. 12.).",
+      "time": "03. 12. 2026 09:03 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Asijské akcie mimo Japonsko +1,1 %; CME FedWatch podle Reuters: 91,3 % pro zvýšení sazeb o 25 bb. US10Y 5,06 % (1. 12.).",
       "sourceLinks": [
         {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
         },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/"
+          "label": "Reuters Morning Bid",
+          "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/"
         },
         {
           "label": "FRED US10Y",
@@ -2766,5 +2770,5 @@
       "url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/"
     }
   ],
-  "reportAtUtc": "2026-12-03T07:01:31Z"
+  "reportAtUtc": "2026-12-03T08:03:26Z"
 }
