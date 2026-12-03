@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 12:57 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. EK předběžně shledala porušení DSA u Meta; hrozí sankce až 6 % ročního světového obratu. Před slyšením NVIDIA přetrvává tlak na technologické akcie.",
+      "sourceLinks": [
+        {
+          "label": "FRED NDX",
+          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
+        },
+        {
+          "label": "Reuters Meta",
+          "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
+        },
+        {
+          "label": "Reuters trhy",
+          "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 12:02 CET",
       "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. Amazon objednal 120 dalších startů pro satelity Leo; Reuters upozorňuje na riziko návratnosti investic AI a revizí očekávaných zisků.",
       "sourceLinks": [
