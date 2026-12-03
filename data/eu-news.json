@@ -123,6 +123,25 @@
       ]
     },
     {
+      "title": "EUR/USD | Euro v asijské seanci oslabilo na 1,0832, nejnižší úroveň od dubna 2025. DXY dosáhl 104,9; trhy podle Reuters očekávají tři zvýšení sazeb Fedu do poloviny roku 2027. Podle následně aktualizované zprávy Reuters EUR/USD dosáhl 1,0825 a DXY 104,97; trh plně započítává zvýšení sazeb Fedu o 25 bb příští týden a přibližně 9% pravděpodobnost zvýšení o 50 bb.",
+      "eventKey": "eur-usd-21-month-low-20261203",
+      "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
+      "publishedAtUtc": "2026-12-03T00:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 01:40",
+      "time": "03. 12. 2026, 01:40",
+      "importanceScore": 64,
+      "category": "fx",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "title": "GLE | Société Générale oznámila mimořádný zpětný odkup vlastních akcií za 1,25 mld. EUR s jejich následným zrušením. Program získal potřebná povolení včetně ECB. Zahájení nejdříve 4. 12.; očekávaný dopad na CET1 v Q4 je snížení přibližně o 30 bb (CET1 13,4 % ke konci Q3).",
       "publishedAtPrague": "02. 12. 2026, 18:09",
       "time": "02. 12. 2026, 18:09",
@@ -182,25 +201,6 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T09:19:00.000Z"
-    },
-    {
-      "title": "EUR/USD | Euro v asijské seanci oslabilo na 1,0832, nejnižší úroveň od dubna 2025. DXY dosáhl 104,9; trhy podle Reuters očekávají tři zvýšení sazeb Fedu do poloviny roku 2027. Podle následně aktualizované zprávy Reuters EUR/USD dosáhl 1,0825 a DXY 104,97; trh plně započítává zvýšení sazeb Fedu o 25 bb příští týden a přibližně 9% pravděpodobnost zvýšení o 50 bb.",
-      "eventKey": "eur-usd-21-month-low-20261203",
-      "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T00:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 01:40",
-      "time": "03. 12. 2026, 01:40",
-      "importanceScore": 64,
-      "category": "fx",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
     },
     {
       "eventKey": "eu-moulin-joint-treasury-proposal-20261202",
@@ -264,6 +264,25 @@
       "publishedAtUtc": "2026-12-02T13:31:00.000Z"
     },
     {
+      "title": "AIR | Podle předběžných dat Cirium dodáno v listopadu cca 83 letadel vs. odhad Jefferies 86. K ročnímu cíli 870 zbývá podle analytiků 166 dodávek v prosinci; historický měsíční rekord 138. Akcie +4,9 % (14:14 CET).",
+      "publishedAtPrague": "02. 12. 2026, 14:43",
+      "time": "02. 12. 2026, 14:43",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/",
+      "eventKey": "airbus-november-deliveries-cirium-20261202",
+      "euRelevant": true,
+      "importanceScore": 76,
+      "category": "corporate",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T13:43:00.000Z"
+    },
+    {
       "title": "EU | Rada EU a Evropský parlament dosáhly dohody o revizi TEN-E. Provozovatelé sítí mají od roku 2028 směrovat 10 % příjmů z přetížení do přeshraničních projektů snižujících přetížení; podíl má růst o 5 p. b. ročně na 30 % v roce 2032. EK odhaduje náklady přetížení v EU na 5,2 mld. EUR v roce 2022 a až 26 mld. EUR v roce 2030. Společný scénář rozvoje sítí elektřiny, vodíku a plynu do roku 2050 se má aktualizovat každé čtyři roky. Dohoda vyžaduje formální schválení obou institucí.",
       "publishedAtPrague": "02. 12. 2026, 13:09",
       "time": "02. 12. 2026, 13:09",
@@ -310,25 +329,6 @@
       "publishedAtUtc": "2026-12-02T10:00:00.000Z"
     },
     {
-      "title": "AIR | Podle předběžných dat Cirium dodáno v listopadu cca 83 letadel vs. odhad Jefferies 86. K ročnímu cíli 870 zbývá podle analytiků 166 dodávek v prosinci; historický měsíční rekord 138. Akcie +4,9 % (14:14 CET).",
-      "publishedAtPrague": "02. 12. 2026, 14:43",
-      "time": "02. 12. 2026, 14:43",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/",
-      "eventKey": "airbus-november-deliveries-cirium-20261202",
-      "euRelevant": true,
-      "importanceScore": 76,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/airbus-delivered-83-planes-november-provisional-data-shows-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T13:43:00.000Z"
-    },
-    {
       "title": "HU | Vláda plánuje od 2027 rozvojový fond v řádu bilionů HUF s využitím prostředků EU na infrastrukturu, energetiku a dostupné bydlení. Cíl deficitu 2027: 4,9 % HDP.",
       "publishedAtPrague": "02. 12. 2026, 13:27",
       "time": "02. 12. 2026, 13:27",
@@ -367,6 +367,25 @@
       "euRelevant": true
     },
     {
+      "title": "SAF, THEON | Pokročilá jednání o převzetí 70,11 % Theon International za 47 EUR/akcii; omezená exkluzivita. Závazná dohoda dosud nepodepsána.",
+      "publishedAtPrague": "02. 12. 2026, 10:16",
+      "time": "02. 12. 2026, 10:16",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/safran-talks-buy-night-vision-firm-theon-international-bloomberg-news-reports-2026-12-02/",
+      "eventKey": "safran-theon-control-talks-20261202",
+      "euRelevant": true,
+      "importanceScore": 78,
+      "category": "M&A",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/safran-talks-buy-night-vision-firm-theon-international-bloomberg-news-reports-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T09:16:00.000Z"
+    },
+    {
       "title": "THEON | Dokončena akvizice francouzské HGH Systèmes Infrarouges prostřednictvím SAS Stéropès po získání všech požadovaných schválení. Původně oznámená EV cca 300 mil. EUR; financováno plně nezajištěným syndikovaným úvěrem koordinovaným Alpha Bank. HGH rozšiřuje elektrooptiku, ISR a detekci dronů; při oznámení záměru měla tržby cca 40 mil. EUR, EBITDA marži přes 40 % a backlog cca 70 mil. EUR. Tehdejší výhled přínosu pro EPS v roce 2027 byl ve středních jednotkách procent.",
       "publishedAtPrague": "02. 12. 2026, 17:02",
       "source": "THEON IR",
@@ -388,25 +407,6 @@
       "publicationTimeVerified": true,
       "euRelevant": true,
       "publishedAtUtc": "2026-12-02T16:02:00.000Z"
-    },
-    {
-      "title": "SAF, THEON | Pokročilá jednání o převzetí 70,11 % Theon International za 47 EUR/akcii; omezená exkluzivita. Závazná dohoda dosud nepodepsána.",
-      "publishedAtPrague": "02. 12. 2026, 10:16",
-      "time": "02. 12. 2026, 10:16",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/safran-talks-buy-night-vision-firm-theon-international-bloomberg-news-reports-2026-12-02/",
-      "eventKey": "safran-theon-control-talks-20261202",
-      "euRelevant": true,
-      "importanceScore": 78,
-      "category": "M&A",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/safran-talks-buy-night-vision-firm-theon-international-bloomberg-news-reports-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T09:16:00.000Z"
     },
     {
       "title": "TTE | Akvizice německých solárních aktiv Enerparc: 2 GW v provozu, 5 GW ve vývoji, opce na další 3 GW. Součástí je agregace a obchodování s elektřinou; cena nezveřejněna.",
@@ -466,25 +466,6 @@
       "publishedAtUtc": "2026-12-02T17:11:00.000Z"
     },
     {
-      "title": "AEQUITA | Dokončena akvizice evropské petrochemie SABIC; převzatý byznys má roční tržby přes 5 mld. EUR a cca 1 900 zaměstnanců. Sloučená Velogy: cca 8 mld. EUR tržeb, osm závodů v šesti evropských zemích. Převzaté závody jsou v Nizozemsku, Německu, Belgii a Británii. Velogy s více než 3 200 zaměstnanci se podle samostatné dohody stane výhradním evropským distributorem polymerů a chemikálií SABIC.",
-      "publishedAtPrague": "02. 12. 2026, 08:01",
-      "source": "AEQUITA / EQS / RNS",
-      "url": "https://www.tradingview.com/news/reuters.com,2026-12-02:newsml_RSB5773Fa:0-rcs-aequita-se-co-kgaa-aequita-acquires-sabic-s-european-petchem-business/",
-      "eventKey": "aequita-sabic-europe-petrochemical-closing-20261202",
-      "importanceScore": 79,
-      "category": "M&A",
-      "time": "02. 12. 2026, 08:01",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "AEQUITA / EQS / RNS",
-          "url": "https://www.tradingview.com/news/reuters.com,2026-12-02:newsml_RSB5773Fa:0-rcs-aequita-se-co-kgaa-aequita-acquires-sabic-s-european-petchem-business/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T07:01:00.000Z"
-    },
-    {
       "title": "DE | Ministerstva financí a hospodářství se podle Reuters dohodla na parametrech dočasného cenového stropu paliv od začátku 2027. Maximální marže E5 15,3; E10 12,2; diesel 16,1 eurocentu/l.",
       "publishedAtPrague": "02. 12. 2026, 10:55",
       "time": "02. 12. 2026, 10:55",
@@ -502,25 +483,6 @@
         }
       ],
       "publishedAtUtc": "2026-12-02T09:55:00.000Z"
-    },
-    {
-      "title": "ITX Q3 | Tržby 10,8 mld. EUR (+9,4 % y/y při konstantních kurzech). Hrubý zisk 6,7 mld. EUR (+9,6 % y/y), marže 62,2 %. Listopadové tržby +8 % y/y při konstantních kurzech. Zásoby +13 %, provozní náklady +10,7 %; CFO očekává při nezměněných podmínkách pokračující tlak přepravních nákladů na marži Q4.",
-      "publishedAtPrague": "02. 12. 2026, 07:33",
-      "url": "https://www.reuters.com/business/zara-owner-inditex-reports-strong-start-peak-season-trading-2026-12-02/",
-      "eventKey": "inditex-q3-2026-results-20261202",
-      "importanceScore": 79,
-      "category": "earnings",
-      "time": "02. 12. 2026, 07:33",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/zara-owner-inditex-reports-strong-start-peak-season-trading-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T06:33:00.000Z"
     },
     {
       "title": "VOLCAR | Prodeje za září–listopad 150 919 vozů (−17 % y/y); BEV +28 %, PHEV −36 %. Slabá poptávka v Číně a USA, pomalejší náběh EX60 v Evropě.",
@@ -584,25 +546,6 @@
       "publishedAtUtc": "2026-12-02T09:00:00.000Z"
     },
     {
-      "title": "MMG | Pro souhlas EK s převzetím brazilských niklových aktiv Anglo American zvažuje prodej menšinového podílu a poskytnutí odběrových práv na dobu životnosti dolů. Souhlas dosud nezískán.",
-      "publishedAtPrague": "02. 12. 2026, 12:54",
-      "time": "02. 12. 2026, 12:54",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/",
-      "eventKey": "mmg-nickel-eu-structural-remedy-20261202",
-      "euRelevant": true,
-      "importanceScore": 66,
-      "category": "Regulace",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T11:54:00.000Z"
-    },
-    {
       "title": "STOXX 600 | Závěr 2. 12.: 656,02 b. (+1,1 %), dvoutýdenní maximum. Evropský obranný sektor téměř +3 % po oznámení jednání Safran o převzetí Theon (+44 %); Thales +3,3 %, Leonardo +1,8 % po oznámení projektu orbitálního zpracování dat. Exosens +16 % při spekulacích analytiků o možném převzetí; nejde o oznámenou transakci. Argenx +16,7 % po výsledcích studie fáze 3, Airbus +6,4 % a Inditex +1,8 %.",
       "publishedAtPrague": "02. 12. 2026, 09:15",
       "time": "02. 12. 2026, 09:15",
@@ -660,6 +603,25 @@
       "publishedAtUtc": "2026-12-02T14:42:00.000Z"
     },
     {
+      "title": "MMG | Pro souhlas EK s převzetím brazilských niklových aktiv Anglo American zvažuje prodej menšinového podílu a poskytnutí odběrových práv na dobu životnosti dolů. Souhlas dosud nezískán.",
+      "publishedAtPrague": "02. 12. 2026, 12:54",
+      "time": "02. 12. 2026, 12:54",
+      "publicationTimeVerified": true,
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/",
+      "eventKey": "mmg-nickel-eu-structural-remedy-20261202",
+      "euRelevant": true,
+      "importanceScore": 66,
+      "category": "Regulace",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/mmg-eyes-sale-equity-stake-brazilian-nickel-mine-get-eu-approval-anglo-american-2026-12-02/"
+        }
+      ],
+      "publishedAtUtc": "2026-12-02T11:54:00.000Z"
+    },
+    {
       "title": "Německo | Vláda schválila novelu umožňující jednorázově vrátit nepředzkoumané lokality pro mořské větrné elektrárny z aukcí 2023–2024. Smluvní pokuty zůstávají splatné v plné výši, provozovatelé získají paušální kompenzaci. Vrácené lokality mají být znovu soutěženy do limitu 4 GW ročně bez účasti předchozích držitelů a jejich spřízněných firem. Návrh rozkládá část plateb z aukcí do delšího období, ruší spoluúčast při opožděném připojení k síti a u vybraných projektů prodlužuje provozní dobu z 25 na 35 let. Vyžaduje souhlas parlamentu.",
       "publishedAtPrague": "02. 12. 2026, 11:53",
       "time": "02. 12. 2026, 11:53",
@@ -679,27 +641,23 @@
       ]
     },
     {
-      "title": "ERA | Eramet oznámil úspěšné dokončení navýšení kapitálu o cca 500 mil. EUR. Hrubý výnos 499,99 mil. EUR, emise 34 506 054 akcií za 14,49 EUR; poptávka 525,07 mil. EUR (105 % emise). Francouzská státní agentura APE upsala 321,73 mil. EUR (64,35 % emise). Čistý výnos sníží zadlužení a má zajistit plnění bankovních kovenantů. Vypořádání a zahájení obchodování nových akcií na Euronext Paris očekáváno 4. 12. Přeměna akcií Sorame-CEIR na akcie na doručitele a zánik dvojích hlasovacích práv čekají na regulatorní souhlas.",
-      "publishedAtPrague": "02. 12. 2026, 08:00",
-      "time": "02. 12. 2026, 08:00",
+      "title": "IT | Nezaměstnanost říjen 6,5 % vs. kons. Reuters 6,3 % a září 6,4 %; nejvýše od května 2025. Zaměstnanost +14 tis. m/m, nezaměstnanost mladých 21,8 % vs. 21,0 %.",
+      "publishedAtPrague": "02. 12. 2026, 10:19",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/",
+      "eventKey": "italy-unemployment-october-2026",
+      "importanceScore": 67,
+      "category": "Makro",
+      "time": "02. 12. 2026, 10:19",
       "publicationTimeVerified": true,
-      "source": "Euronext – oznámení Eramet",
-      "url": "https://live.euronext.com/en/markets/paris/company-news",
-      "eventKey": "eramet-capital-increase-completion-20261202",
       "euRelevant": true,
-      "importanceScore": 72,
-      "category": "Kapitálové trhy",
       "sourceLinks": [
         {
-          "label": "Euronext – oznámení Eramet",
-          "url": "https://live.euronext.com/en/markets/paris/company-news"
-        },
-        {
-          "label": "Eramet IR",
-          "url": "https://rss.globenewswire.com/news-release/2026/12/02/3413662/0/en/eramet-successfully-completes-its-c-500-million-share-capital-increase.html"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/"
         }
       ],
-      "publishedAtUtc": "2026-12-02T07:00:00.000Z"
+      "publishedAtUtc": "2026-12-02T09:19:00.000Z"
     },
     {
       "title": "DE | Odhad VDIK: podíl zahraničních výrobců na trhu aut 2026 dosáhne 44,5 % vs. 43 % v 2025; u malých BEV 68,6 % (+13,5 p. b.).",
@@ -740,48 +698,6 @@
       "publishedAtUtc": "2026-12-02T10:23:00.000Z"
     },
     {
-      "title": "IT | Nezaměstnanost říjen 6,5 % vs. kons. Reuters 6,3 % a září 6,4 %; nejvýše od května 2025. Zaměstnanost +14 tis. m/m, nezaměstnanost mladých 21,8 % vs. 21,0 %.",
-      "publishedAtPrague": "02. 12. 2026, 10:19",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/",
-      "eventKey": "italy-unemployment-october-2026",
-      "importanceScore": 67,
-      "category": "Makro",
-      "time": "02. 12. 2026, 10:19",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/italy-october-jobless-rises-third-month-65-14000-jobs-created-2026-12-02/"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T09:19:00.000Z"
-    },
-    {
-      "title": "HO, LDO, CSCO | Thales Alenia Space a Cisco zahájily spolupráci na evropské orbitální výpočetní infrastruktuře. První kapacity plánovány do 2030, plný provoz začátkem 30. let; finanční parametry nezveřejněny.",
-      "publishedAtPrague": "02. 12. 2026, 07:33",
-      "time": "02. 12. 2026, 07:33",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/media-telecom/thales-alenia-space-cisco-announce-orbit-ai-partnership-2026-12-02/",
-      "eventKey": "thales-leonardo-cisco-orbital-computing-20261202",
-      "euRelevant": true,
-      "importanceScore": 71,
-      "category": "corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/thales-alenia-space-cisco-announce-orbit-ai-partnership-2026-12-02/"
-        },
-        {
-          "label": "Thales Alenia Space",
-          "url": "https://www.thalesaleniaspace.com/en/press-releases/cisco-and-thales-alenia-space-announce-strategic-cooperation-design-europes-first"
-        }
-      ],
-      "publishedAtUtc": "2026-12-02T06:33:00.000Z"
-    },
-    {
       "title": "RI | Pernod Ricard napadl u indického soudu požadavek na záruky při dovozu skotských koncentrátů: 223,9 % sporného dodatečného cla. Firma uvádí riziko omezení úvěrových linek a výroby v Indii.",
       "publishedAtPrague": "02. 12. 2026, 10:08",
       "time": "02. 12. 2026, 10:08",
@@ -803,5 +719,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-02T21:22:04Z",
-  "lastAttemptAtUtc": "2026-12-03T06:17:46Z"
+  "lastAttemptAtUtc": "2026-12-03T07:01:31Z"
 }
