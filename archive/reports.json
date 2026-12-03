@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 02:58 CET",
+      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 % proti závěru FRED z 1. 12. TSLA podle The Information ukončila vývoj AI4.5; OpenAI a SpaceX dohodly zachování modelů v Grok Build.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters TSLA",
+          "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/"
+        },
+        {
+          "label": "Reuters SPCX",
+          "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 02:04 CET",
       "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 % proti závěru FRED z 1. 12. NVDA −3,00 %. US10Y 5,06 % (1. 12.), +13 bb. Bez dalších zásadních novinek.",
       "sourceLinks": [
