@@ -1,12 +1,12 @@
 {
-  "updatedAtPrague": "03. 12. 2026 20:02 CET",
-  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 03. 12. 2026 19:42:18 CET.",
+  "updatedAtPrague": "03. 12. 2026 21:02 CET",
+  "marketStatus": "Cash NDX: otevřeno; intradenní kotace 03. 12. 2026 20:44:04 CET (intradenní cash).",
   "ndx": {
-    "value": 27550.13,
-    "changePercent": 0.67,
+    "value": 27554.88,
+    "changePercent": 0.68,
     "ath": 31361.37,
-    "asOf": "03. 12. 2026 19:42:18 CET (intradenní cash)",
-    "quotedAtUtc": "2026-12-03T18:42:18Z",
+    "asOf": "03. 12. 2026 20:44:04 CET (intradenní cash)",
+    "quotedAtUtc": "2026-12-03T19:44:04Z",
     "source": "Google Finance",
     "sourceUrl": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ",
     "isDailyClose": false,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 50,5 % a RSI14 48,43 (2. 12.); VXN 26,46 (2. 12., potvrzeno Cboe/FRED). NDX při posledním závěru 5,08 % pod MA50."
   },
-  "driver": "Polovodiče podporují NDX, ale index ustoupil z předchozího hodinového snímku. Micron +5,21 % (20:01:54 CET), NVIDIA −1,36 % (19:31:42 CET); regulatorní riziko vývozu AI čipů přetrvává.",
+  "driver": "Polovodiče podporují NDX; Micron +5,21 % (20:01:54 CET, novější kotace nedostupná), NVIDIA −1,67 % (20:31:03 CET). NDX proti předchozí hodině téměř beze změny. Regulatorní riziko vývozu čipů zůstává.",
   "news": [
     {
       "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
@@ -65,7 +65,7 @@
     },
     {
       "eventKey": "nvda-senate-public-export-hearing-20261203",
-      "title": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady. Při veřejném slyšení Huang uvedl, že se nedomnívá, že poskytl citlivé informace; senátoři zkoumají účinnost exportních kontrol a požadují podrobnosti o geografickém vykazování tržeb. Výsledek slyšení ani nová omezení zatím nejsou potvrzeny. Podle WSJ Huang při veřejném slyšení uvedl, že se podle něj do Číny pašují počítače obsahující čipy NVIDIA. Jde o výpověď, nikoli rozhodnutí o porušení zákona nebo nová exportní pravidla. Reuters dále uvedl, že předseda bankovního výboru Senátu Tim Scott vyzval NVIDIA k uchování všech relevantních dokumentů; Huang popřel vědomý prodej omezených čipů zákazníkům, u nichž očekával jejich přesměrování do Číny. Nové exportní omezení nebylo potvrzeno.",
+      "title": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady. Při veřejném slyšení Huang uvedl, že se nedomnívá, že poskytl citlivé informace; senátoři zkoumají účinnost exportních kontrol a požadují podrobnosti o geografickém vykazování tržeb. Výsledek slyšení ani nová omezení zatím nejsou potvrzeny. Podle WSJ Huang při veřejném slyšení uvedl, že se podle něj do Číny pašují počítače obsahující čipy NVIDIA. Jde o výpověď, nikoli rozhodnutí o porušení zákona nebo nová exportní pravidla. Reuters dále uvedl, že předseda bankovního výboru Senátu Tim Scott vyzval NVIDIA k uchování všech relevantních dokumentů; Huang popřel vědomý prodej omezených čipů zákazníkům, u nichž očekával jejich přesměrování do Číny. Nové exportní omezení nebylo potvrzeno. Reuters v souhrnu slyšení uvedl, že Huang připustil pašování počítačů s čipy NVIDIA do Číny; současně popřel prodej omezených čipů zákazníkům, u nichž firma očekávala jejich odklon do Číny. Kritika zazněla od obou stran Senátu; nové restrikce nebyly oznámeny.",
       "publishedAtUtc": "2026-12-03T11:02:00Z",
       "publishedAtPrague": "03. 12. 2026, 12:02",
       "time": "03. 12. 2026, 12:02",
@@ -83,8 +83,8 @@
           "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
         },
         {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/livecoverage/jensen-huang-senate-hearing-12-03-2026/card/remote-access-vs-smuggling-two-ways-of-getting-chips-R3ttrOdlOhkZ8bYUrfcw"
+          "label": "Reuters – souhrn slyšení",
+          "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -129,6 +129,26 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
+      "eventKey": "us-section122-tariffs-refund-lawsuit-20261203",
+      "title": "USA | Nová hromadná žaloba žádá možnost vrácení až 31 mld. USD dovozcům, kteří platili již neplatná cla podle § 122. V květnu soud označil cla za nezákonná, vláda se odvolala a vrácení širší skupině dovozců závisí na výsledku odvolání. Potenciální dopad na náklady a cash flow dovozců včetně technologického sektoru; nejde o přiznanou náhradu.",
+      "publishedAtUtc": "2026-12-03T18:19:00Z",
+      "publishedAtPrague": "03. 12. 2026 19:19",
+      "time": "03. 12. 2026 19:19",
+      "importanceScore": 76,
+      "category": "trade",
+      "url": "https://www.reuters.com/world/us/lawsuit-seeks-31-billion-refunds-us-expired-global-tariffs-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/lawsuit-seeks-31-billion-refunds-us-expired-global-tariffs-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -434,26 +454,6 @@
       ],
       "kind": "continuing",
       "publishedAtUtc": "2026-12-02T21:14:00.000Z"
-    },
-    {
-      "title": "CTAS | FTC, sedm států USA a District of Columbia podaly u federálního soudu v Bostonu žalobu proti plánované akvizici UniFirst za 5,5 mld. USD kvůli možnému omezení hospodářské soutěže v pronájmu a praní pracovních oděvů. Při soudním zablokování má Cintas zaplatit UniFirst 350 mil. USD za zrušení transakce.",
-      "eventKey": "ctas-unifirst-ftc-antitrust-suit-20261202",
-      "url": "https://www.reuters.com/world/us-ftc-states-file-antitrust-lawsuit-against-unifirst-cintas-2026-12-02/",
-      "publishedAtUtc": "2026-12-02T22:00:00Z",
-      "importanceScore": 65,
-      "category": "regulation",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us-ftc-states-file-antitrust-lawsuit-against-unifirst-cintas-2026-12-02/"
-        }
-      ],
-      "time": "02. 12. 2026 23:00",
-      "publishedAtPrague": "02. 12. 2026 23:00",
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
     }
   ],
   "leaders": [
@@ -465,8 +465,8 @@
     },
     {
       "ticker": "NVDA",
-      "changePercent": -1.36,
-      "impact": "Intradenní akcie 3. 12. 19:31:42 CET.",
+      "changePercent": -1.67,
+      "impact": "Intradenní akcie 3. 12. 20:31:03 CET.",
       "sourceUrl": "https://www.google.com/finance/quote/NVDA:NASDAQ"
     }
   ],
@@ -498,20 +498,20 @@
   },
   "archive": [
     {
-      "time": "03. 12. 2026 20:02 CET",
-      "summary": "NDX 27 550,13 b. (+0,67 %, 19:42:18 CET); MU +5,21 % (20:01:54), NVDA −1,36 % (19:31:42). Polovodiče zůstávají v plusu, růst indexu zpomalil oproti poslednímu reportu.",
+      "time": "03. 12. 2026 21:02 CET",
+      "summary": "NDX 27 554,88 b. (+0,68 %, 20:44:04 CET); NVIDIA −1,67 % (20:31:03 CET). Po slyšení zůstává riziko exportních omezení AI čipů.",
       "sourceLinks": [
         {
           "label": "Google Finance NDX",
           "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
         },
         {
-          "label": "Google Finance MU",
-          "url": "https://www.google.com/finance/quote/MU:NASDAQ"
-        },
-        {
           "label": "Google Finance NVDA",
           "url": "https://www.google.com/finance/quote/NVDA:NASDAQ"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
         }
       ]
     }
@@ -2862,7 +2862,15 @@
     {
       "name": "Google Finance MU",
       "url": "https://www.google.com/finance/quote/MU:NASDAQ"
+    },
+    {
+      "name": "Reuters – cla",
+      "url": "https://www.reuters.com/world/us/lawsuit-seeks-31-billion-refunds-us-expired-global-tariffs-2026-12-03/"
+    },
+    {
+      "name": "Reuters – souhrn slyšení NVIDIA",
+      "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
     }
   ],
-  "reportAtUtc": "2026-12-03T19:02:11Z"
+  "reportAtUtc": "2026-12-03T20:02:39Z"
 }
