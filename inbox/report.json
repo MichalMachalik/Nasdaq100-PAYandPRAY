@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "04. 12. 2026 00:02 CET",
+  "updatedAtPrague": "04. 12. 2026 00:57 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 potvrzen Nasdaq a Google Finance; čas zveřejněné kotace 23:15:59 CET.",
   "ndx": {
     "value": 27610.99,
@@ -15,98 +15,10 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 51,5 % (52/101, 3. 12.; StockCurry 51,49 %); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., poslední výpočet publisheru; Yahoo historie nyní nedostupná). VXN 26,46 (2. 12., Cboe/FRED)."
+    "reason": "MA50 breadth 51,5 % (52/101, 3. 12.; StockCurry 51,49 %); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., poslední výpočet publisheru; Yahoo historie při této kontrole nedostupná). VXN 26,46 (2. 12., Cboe/FRED)."
   },
-  "driver": "NDX uzavřel +0,89 %; SOX +3,90 %, MU +5,78 % a NVDA −0,76 % při závěru 3. 12. Kyberbezpečnostní a kvantové akcie podpořila výzva k modernizaci šifrování. Dnes NFP; žádná další zásadní zpráva s ověřeným původním časem.",
+  "driver": "Cash NDX uzavřel +0,89 % (3. 12.), polovodiče SOX +3,90 % (Reuters); MU +5,78 % a NVDA −0,76 % při závěru. DoorDash oznámila únik kontaktních údajů v souvislosti s využitím AI; hlavní makro katalyzátor jsou dnešní NFP.",
   "news": [
-    {
-      "eventKey": "trump-fed-rates-20261203",
-      "title": "FED | Prezident Trump podle Reuters vyzval ke snížení amerických úrokových sazeb a uvedl, že mu ráno telefonoval předseda Fedu Kevin Warsh. Nejde o rozhodnutí FOMC ani potvrzení změny sazeb; relevantní pro očekávanou měnovou politiku a diskontní sazby technologických akcií.",
-      "publishedAtUtc": "2026-12-03T20:07:00Z",
-      "publishedAtPrague": "03. 12. 2026 21:07",
-      "time": "03. 12. 2026 21:07",
-      "importanceScore": 76,
-      "category": "macro",
-      "url": "https://www.reuters.com/world/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
-      "eventKey": "tsla-spcx-merger-annual-meeting-20261203",
-      "title": "TSLA | Na valné hromadě předsedkyně Robyn Denholm uvedla, že zvláštní výbor Tesly stále nedospěl k dohodě se SpaceX o možné fúzi formou výměny akcií. Výbory a poradci řeší složité otázky; dohodu nelze zaručit. Podle Reuters by kombinovaná společnost měla hodnotu přibližně 3,5 bil. USD. Fúze nebyla na programu hlasování; případná transakce vyžaduje souhlas většiny všech akcií Tesly. Nejistota směnného poměru ovlivňuje valuaci obou firem.",
-      "publishedAtUtc": "2026-12-03T16:00:00Z",
-      "publishedAtPrague": "03. 12. 2026, 17:00",
-      "time": "03. 12. 2026, 17:00",
-      "importanceScore": 82,
-      "category": "corporate",
-      "url": "https://www.reuters.com/legal/transactional/tesla-shareholders-set-meet-spacex-merger-talks-loom-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/tesla-shareholders-set-meet-spacex-merger-talks-loom-2026-12-03/"
-        },
-        {
-          "label": "WSJ – výsledek jednání",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/tesla-chair-says-no-deal-yet-with-spacex-HoVi4LdiRQGsV6k3q7Cb"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
-      "eventKey": "us-section122-tariffs-refund-lawsuit-20261203",
-      "title": "USA | Nová hromadná žaloba žádá možnost vrácení až 31 mld. USD dovozcům, kteří platili již neplatná cla podle § 122. V květnu soud označil cla za nezákonná, vláda se odvolala a vrácení širší skupině dovozců závisí na výsledku odvolání. Potenciální dopad na náklady a cash flow dovozců včetně technologického sektoru; nejde o přiznanou náhradu.",
-      "publishedAtUtc": "2026-12-03T18:19:00Z",
-      "publishedAtPrague": "03. 12. 2026 19:19",
-      "time": "03. 12. 2026 19:19",
-      "importanceScore": 76,
-      "category": "trade",
-      "url": "https://www.reuters.com/world/us/lawsuit-seeks-31-billion-refunds-us-expired-global-tariffs-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/lawsuit-seeks-31-billion-refunds-us-expired-global-tariffs-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
-      "eventKey": "us-initial-jobless-claims-week-20261128",
-      "title": "USA | Nové žádosti o podporu v nezaměstnanosti za týden do 28. 11. klesly o 10 000 na sezonně očištěných 181 000, nejníže od května 1969; konsenzus Reuters byl 195 000. Pokračující žádosti za týden do 21. 11. vzrostly o 44 000 na 1,730 mil. Sváteční týden může údaje zkreslovat. Nízký počet nových žádostí podporuje argument pro restriktivní Fed, což je riziko pro valuace NDX. WSJ nezávisle potvrdil 181 000 nových a 1,730 mil. pokračujících žádostí; jeho vlastní konsenzus byl 196 000.",
-      "publishedAtUtc": "2026-12-03T13:44:00Z",
-      "publishedAtPrague": "03. 12. 2026, 14:44",
-      "time": "03. 12. 2026, 14:44",
-      "importanceScore": 82,
-      "category": "macro",
-      "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
     {
       "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
       "title": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys. Meta předběžné závěry odmítá a hodlá pokračovat v jednání s regulátorem.",
@@ -132,19 +44,23 @@
       "kind": "continuing"
     },
     {
-      "eventKey": "cognition-funding-20261203",
-      "title": "AI | Cognition získala přes 3 mld. USD při ocenění 78 mld. USD oproti 48 mld. USD v září; anualizované tempo tržeb podle firmy vzrostlo z téměř 900 mil. USD na více než 1,4 mld. USD. Kapitál má financovat vývoj týmů softwarových AI agentů a hledání zranitelností. Relevantní pro konkurenci a poptávku po AI softwaru; mezi zákazníky patří NVIDIA.",
-      "publishedAtUtc": "2026-12-03T20:13:00Z",
-      "publishedAtPrague": "03. 12. 2026 21:13",
-      "time": "03. 12. 2026 21:13",
-      "importanceScore": 69,
+      "eventKey": "tsla-spcx-merger-annual-meeting-20261203",
+      "title": "TSLA | Na valné hromadě předsedkyně Robyn Denholm uvedla, že zvláštní výbor Tesly stále nedospěl k dohodě se SpaceX o možné fúzi formou výměny akcií. Výbory a poradci řeší složité otázky; dohodu nelze zaručit. Podle Reuters by kombinovaná společnost měla hodnotu přibližně 3,5 bil. USD. Fúze nebyla na programu hlasování; případná transakce vyžaduje souhlas většiny všech akcií Tesly. Nejistota směnného poměru ovlivňuje valuaci obou firem.",
+      "publishedAtUtc": "2026-12-03T16:00:00Z",
+      "publishedAtPrague": "03. 12. 2026, 17:00",
+      "time": "03. 12. 2026, 17:00",
+      "importanceScore": 82,
       "category": "corporate",
-      "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/",
+      "url": "https://www.reuters.com/legal/transactional/tesla-shareholders-set-meet-spacex-merger-talks-loom-2026-12-03/",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"
+          "url": "https://www.reuters.com/legal/transactional/tesla-shareholders-set-meet-spacex-merger-talks-loom-2026-12-03/"
+        },
+        {
+          "label": "WSJ – výsledek jednání",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/tesla-chair-says-no-deal-yet-with-spacex-HoVi4LdiRQGsV6k3q7Cb"
         }
       ],
       "publicationTimeVerified": true,
@@ -180,6 +96,30 @@
       "kind": "continuing"
     },
     {
+      "eventKey": "us-initial-jobless-claims-week-20261128",
+      "title": "USA | Nové žádosti o podporu v nezaměstnanosti za týden do 28. 11. klesly o 10 000 na sezonně očištěných 181 000, nejníže od května 1969; konsenzus Reuters byl 195 000. Pokračující žádosti za týden do 21. 11. vzrostly o 44 000 na 1,730 mil. Sváteční týden může údaje zkreslovat. Nízký počet nových žádostí podporuje argument pro restriktivní Fed, což je riziko pro valuace NDX. WSJ nezávisle potvrdil 181 000 nových a 1,730 mil. pokračujících žádostí; jeho vlastní konsenzus byl 196 000.",
+      "publishedAtUtc": "2026-12-03T13:44:00Z",
+      "publishedAtPrague": "03. 12. 2026, 14:44",
+      "time": "03. 12. 2026, 14:44",
+      "importanceScore": 82,
+      "category": "macro",
+      "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "continuing"
+    },
+    {
       "eventKey": "nvda-china-h200-export-guardrails-feedback-20261203",
       "title": "NVDA | Podle shrnutí výpovědi právního ředitele Tima Tetera, které zveřejnil zahraniční výbor Sněmovny reprezentantů USA, NVIDIA předala americkým úřadům připomínky Alibaba a ByteDance k navrhovaným podmínkám pro prodej čipů H200 do Číny; možná se zapojily i Tencent a Baidu. Není jasné, zda ministerstvo obchodu změny přijalo. Rizikem pro NVIDIA je další zpřísnění dohledu nad exportem a podmínkami prodeje.",
       "publishedAtUtc": "2026-12-03T09:40:00Z",
@@ -193,6 +133,46 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "continuing"
+    },
+    {
+      "eventKey": "trump-fed-rates-20261203",
+      "title": "FED | Prezident Trump podle Reuters vyzval ke snížení amerických úrokových sazeb a uvedl, že mu ráno telefonoval předseda Fedu Kevin Warsh. Nejde o rozhodnutí FOMC ani potvrzení změny sazeb; relevantní pro očekávanou měnovou politiku a diskontní sazby technologických akcií.",
+      "publishedAtUtc": "2026-12-03T20:07:00Z",
+      "publishedAtPrague": "03. 12. 2026 21:07",
+      "time": "03. 12. 2026 21:07",
+      "importanceScore": 76,
+      "category": "macro",
+      "url": "https://www.reuters.com/world/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "continuing"
+    },
+    {
+      "eventKey": "us-section122-tariffs-refund-lawsuit-20261203",
+      "title": "USA | Nová hromadná žaloba žádá možnost vrácení až 31 mld. USD dovozcům, kteří platili již neplatná cla podle § 122. V květnu soud označil cla za nezákonná, vláda se odvolala a vrácení širší skupině dovozců závisí na výsledku odvolání. Potenciální dopad na náklady a cash flow dovozců včetně technologického sektoru; nejde o přiznanou náhradu.",
+      "publishedAtUtc": "2026-12-03T18:19:00Z",
+      "publishedAtPrague": "03. 12. 2026 19:19",
+      "time": "03. 12. 2026 19:19",
+      "importanceScore": 76,
+      "category": "trade",
+      "url": "https://www.reuters.com/world/us/lawsuit-seeks-31-billion-refunds-us-expired-global-tariffs-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/lawsuit-seeks-31-billion-refunds-us-expired-global-tariffs-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -220,26 +200,6 @@
       "kind": "continuing"
     },
     {
-      "eventKey": "us-ai-earnings-capex-valuation-risk-20261203",
-      "title": "USA | Podle LSEG očekávají analytici růst zisků S&P 500 v roce 2027 o 16,5 % po 37 % v roce 2026; technologický sektor o 42 %. Barclays odhaduje růst CAPEX šesti velkých hyperscalerů ze 767 mld. USD v roce 2026 na 1,3 bil. USD v roce 2027. Reuters upozorňuje na riziko revizí zisků při slabší návratnosti AI investic a dražším financování; jde o očekávání, nikoli realizované výsledky.",
-      "publishedAtUtc": "2026-12-03T10:01:00Z",
-      "publishedAtPrague": "03. 12. 2026, 11:01",
-      "time": "03. 12. 2026, 11:01",
-      "importanceScore": 78,
-      "category": "macro",
-      "url": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
       "title": "NVDA | Podle předsedy sněmovního výboru Johna Moolenaara právní ředitel Tim Teter uvedl, že NVIDIA se zavázala nepřesunout klíčovou technologii do USA, aby získala souhlas Číny s akvizicí Mellanox za 7 mld. USD v roce 2020. Rozsah a současná platnost závazku nejsou upřesněny. Čínské antimonopolní šetření dosud nemá konečný závěr.",
       "publishedAtUtc": "2026-12-03T06:08:00Z",
       "publishedAtPrague": "03. 12. 2026, 07:08",
@@ -260,19 +220,39 @@
       "kind": "continuing"
     },
     {
-      "eventKey": "us-premarket-nvda-senate-cyber-crypto-20261203",
-      "title": "USA | Americké akcie otevřely 3. 12. níže: Dow Jones −0,79 %, S&P 500 −0,60 % a Nasdaq Composite −0,49 %. Reuters poukazuje na regulatorní nejistotu před slyšením CEO NVIDIA a propad kryptoměn při obavách o šifrování. Nasdaq Composite není cash NDX. V průběhu seance Reuters v 11:47 ET zaznamenal růst Nasdaq Composite o 0,54 %; polovodičový SOX byl v poslední uvedené kotaci o 4,4 % výše. Růst polovodičů tlumí slabost velkých technologických titulů.",
-      "publishedAtUtc": "2026-12-03T11:18:00Z",
-      "publishedAtPrague": "03. 12. 2026, 12:18",
-      "time": "03. 12. 2026, 12:18",
-      "importanceScore": 74,
-      "category": "market",
-      "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+      "eventKey": "us-ai-earnings-capex-valuation-risk-20261203",
+      "title": "USA | Podle LSEG očekávají analytici růst zisků S&P 500 v roce 2027 o 16,5 % po 37 % v roce 2026; technologický sektor o 42 %. Barclays odhaduje růst CAPEX šesti velkých hyperscalerů ze 767 mld. USD v roce 2026 na 1,3 bil. USD v roce 2027. Reuters upozorňuje na riziko revizí zisků při slabší návratnosti AI investic a dražším financování; jde o očekávání, nikoli realizované výsledky.",
+      "publishedAtUtc": "2026-12-03T10:01:00Z",
+      "publishedAtPrague": "03. 12. 2026, 11:01",
+      "time": "03. 12. 2026, 11:01",
+      "importanceScore": 78,
+      "category": "macro",
+      "url": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+          "url": "https://www.reuters.com/business/us-stock-slide-suggests-rising-investor-wariness-earnings-strength-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "continuing"
+    },
+    {
+      "eventKey": "cognition-funding-20261203",
+      "title": "AI | Cognition získala přes 3 mld. USD při ocenění 78 mld. USD oproti 48 mld. USD v září; anualizované tempo tržeb podle firmy vzrostlo z téměř 900 mil. USD na více než 1,4 mld. USD. Kapitál má financovat vývoj týmů softwarových AI agentů a hledání zranitelností. Relevantní pro konkurenci a poptávku po AI softwaru; mezi zákazníky patří NVIDIA.",
+      "publishedAtUtc": "2026-12-03T20:13:00Z",
+      "publishedAtPrague": "03. 12. 2026 21:13",
+      "time": "03. 12. 2026 21:13",
+      "importanceScore": 69,
+      "category": "corporate",
+      "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -304,19 +284,39 @@
       "kind": "continuing"
     },
     {
-      "eventKey": "rapidus-2nm-phased-production-delay-20261203",
-      "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
-      "publishedAtUtc": "2026-12-03T06:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 07:40",
-      "time": "03. 12. 2026, 07:40",
-      "importanceScore": 64,
-      "category": "semiconductors",
-      "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/",
+      "eventKey": "dash-ai-cyberattack-disclosure-20261203",
+      "title": "DASH | DoorDash podle Reuters oznámila, že v listopadu neoprávněné osoby využily nástroje AI k získání kontaktních údajů uživatelů (jména, e-maily, telefony a doručovací adresy). Úplné bankovní údaje, údaje platebních karet ani hesla podle firmy kompromitovány nebyly. Firma přístup zastavila, zahájila vyšetřování a informovala dotčené uživatele. Riziko pro náklady na zabezpečení a důvěru zákazníků; finanční dopad nevyčíslen.",
+      "publishedAtUtc": "2026-12-03T23:11:00Z",
+      "publishedAtPrague": "04. 12. 2026 00:11",
+      "time": "04. 12. 2026 00:11",
+      "importanceScore": 65,
+      "category": "corporate",
+      "url": "https://www.reuters.com/business/doordash-says-ai-powered-attack-exposed-user-contact-information-2026-12-03/",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
+          "url": "https://www.reuters.com/business/doordash-says-ai-powered-attack-exposed-user-contact-information-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
+    {
+      "eventKey": "us-premarket-nvda-senate-cyber-crypto-20261203",
+      "title": "USA | Americké akcie otevřely 3. 12. níže: Dow Jones −0,79 %, S&P 500 −0,60 % a Nasdaq Composite −0,49 %. Reuters poukazuje na regulatorní nejistotu před slyšením CEO NVIDIA a propad kryptoměn při obavách o šifrování. Nasdaq Composite není cash NDX. V průběhu seance Reuters v 11:47 ET zaznamenal růst Nasdaq Composite o 0,54 %; polovodičový SOX byl v poslední uvedené kotaci o 4,4 % výše. Růst polovodičů tlumí slabost velkých technologických titulů.",
+      "publishedAtUtc": "2026-12-03T11:18:00Z",
+      "publishedAtPrague": "03. 12. 2026, 12:18",
+      "time": "03. 12. 2026, 12:18",
+      "importanceScore": 74,
+      "category": "market",
+      "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -361,6 +361,26 @@
         {
           "label": "Reuters – doplnění",
           "url": "https://www.reuters.com/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "continuing"
+    },
+    {
+      "eventKey": "rapidus-2nm-phased-production-delay-20261203",
+      "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
+      "publishedAtUtc": "2026-12-03T06:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 07:40",
+      "time": "03. 12. 2026, 07:40",
+      "importanceScore": 64,
+      "category": "semiconductors",
+      "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -434,20 +454,20 @@
   },
   "archive": [
     {
-      "time": "04. 12. 2026 00:02 CET",
-      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12.); SOX +3,90 %. MA50 breadth 51,5 % (3. 12.). WSJ potvrzuje, že Tesla a SpaceX dosud neuzavřely dohodu. US10Y 5,07 % (2. 12.).",
+      "time": "04. 12. 2026 00:57 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12.), SOX +3,90 %. DoorDash oznámila incident s kontaktními údaji; finanční dopad nevyčíslen. US10Y 5,07 % (2. 12.).",
       "sourceLinks": [
         {
           "label": "Nasdaq NDX",
           "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
-          "label": "StockCurry breadth",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+          "label": "Reuters DoorDash",
+          "url": "https://www.reuters.com/business/doordash-says-ai-powered-attack-exposed-user-contact-information-2026-12-03/"
         },
         {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/tesla-chair-says-no-deal-yet-with-spacex-HoVi4LdiRQGsV6k3q7Cb"
+          "label": "FRED US10Y",
+          "url": "https://fred.stlouisfed.org/series/DGS10"
         }
       ]
     }
@@ -2824,5 +2844,5 @@
       "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing"
     }
   ],
-  "reportAtUtc": "2026-12-03T23:02:31Z"
+  "reportAtUtc": "2026-12-03T23:57:06Z"
 }
