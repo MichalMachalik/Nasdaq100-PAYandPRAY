@@ -1,47 +1,49 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-03T18:22:04.517741Z",
+  "generatedAtUtc": "2026-12-03T19:05:11.910431Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T18:20:36.263430Z",
-      "lastAttemptAtUtc": "2026-12-03T18:20:36.063756Z",
+      "lastSuccessAtUtc": "2026-12-03T19:04:14.730805Z",
+      "lastAttemptAtUtc": "2026-12-03T19:04:14.589117Z",
       "details": []
     },
     "top10": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T18:02:55.968485Z",
-      "lastAttemptAtUtc": "2026-12-03T18:02:53.945030Z",
+      "lastSuccessAtUtc": "2026-12-03T19:04:18.756974Z",
+      "lastAttemptAtUtc": "2026-12-03T19:04:14.745347Z",
       "details": []
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T18:02:56.137779Z",
-      "lastAttemptAtUtc": "2026-12-03T18:02:55.991492Z",
+      "lastSuccessAtUtc": "2026-12-03T19:04:18.933086Z",
+      "lastAttemptAtUtc": "2026-12-03T19:04:18.780634Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T18:02:57.671012Z",
-      "lastAttemptAtUtc": "2026-12-03T18:02:57.539475Z",
+      "lastSuccessAtUtc": "2026-12-03T19:04:21.288117Z",
+      "lastAttemptAtUtc": "2026-12-03T19:04:21.173746Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T18:02:58.280822Z",
-      "lastAttemptAtUtc": "2026-12-03T18:02:57.861678Z",
+      "lastSuccessAtUtc": "2026-12-03T19:04:21.990211Z",
+      "lastAttemptAtUtc": "2026-12-03T19:04:21.494909Z",
       "details": []
     },
     "breadth": {
-      "status": "ok",
+      "status": "failed",
+      "lastAttemptAtUtc": "2026-12-03T19:04:22.398646Z",
       "lastSuccessAtUtc": "2026-12-03T18:02:59.173123Z",
-      "lastAttemptAtUtc": "2026-12-03T18:02:58.743320Z",
-      "details": []
+      "details": [
+        "source updater exit 1:  \"/home/runner/work/Pay-and-Pray/Pay-and-Pray/scripts/update_breadth.py\", line 178, in main"
+      ]
     },
     "risk-model": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-12-02T20:58:30Z",
-      "lastAttemptAtUtc": "2026-12-03T18:20:36.388396Z",
+      "lastAttemptAtUtc": "2026-12-03T19:04:24.649175Z",
       "details": [
         "Treasury source check stale",
         "One or more providers failed; last verified values retained"
@@ -49,18 +51,18 @@
     },
     "report": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T18:00:36Z",
+      "lastSuccessAtUtc": "2026-12-03T19:02:11Z",
       "details": []
     },
     "eu-news": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-03T18:20:04Z"
+      "lastAttemptAtUtc": "2026-12-03T19:02:11Z"
     },
     "economy": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-03T18:00:36Z",
+      "lastSuccessAtUtc": "2026-12-03T19:02:11Z",
       "details": []
     }
   }

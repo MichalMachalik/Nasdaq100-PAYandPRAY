@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "03. 12. 2026 20:02 CET",
+      "summary": "NDX 27 550,13 b. (+0,67 %, 19:42:18 CET); MU +5,21 % (20:01:54), NVDA −1,36 % (19:31:42). Polovodiče zůstávají v plusu, růst indexu zpomalil oproti poslednímu reportu.",
+      "sourceLinks": [
+        {
+          "label": "Google Finance NDX",
+          "url": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ"
+        },
+        {
+          "label": "Google Finance MU",
+          "url": "https://www.google.com/finance/quote/MU:NASDAQ"
+        },
+        {
+          "label": "Google Finance NVDA",
+          "url": "https://www.google.com/finance/quote/NVDA:NASDAQ"
+        }
+      ]
+    },
+    {
       "time": "03. 12. 2026 19:00 CET",
       "summary": "NDX 27 681,60 b. (+1,15 %, 18:39:55 CET); MU +6,96 %, NVDA −0,43 %. Senát požaduje uchování relevantních dokumentů NVIDIA; akcionáři Tesly se sejdou ve 22:00 CET, fúze se SpaceX není na programu hlasování.",
       "sourceLinks": [
