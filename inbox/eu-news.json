@@ -5,35 +5,6 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "eventKey": "eurostat-retail-trade-october-2026-20261204",
-      "title": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
-      "publishedAtUtc": "2026-12-04T10:00:00Z",
-      "publishedAtPrague": "04. 12. 2026, 11:00",
-      "importanceScore": 73,
-      "category": "macro",
-      "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap",
-      "time": "04. 12. 2026, 11:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Eurostat",
-          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap"
-        },
-        {
-          "label": "Investing.com – release time",
-          "url": "https://www.investing.com/economic-calendar/retail-sales-255."
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
-          "en": "Eurostat | Retail sales volumes in October 2026 rose by 0.4% month on month in the euro area and 0.3% in the EU, following September declines of 0.7% and 0.5%, respectively. Year on year, volumes increased by 0.1% in the euro area and 0.7% in the EU. In the euro area, monthly sales of non-food products excluding automotive fuel rose 0.7%, while automotive fuel sales fell 1.2%. These preliminary figures are relevant to consumer demand, retail and ECB monetary policy."
-        }
-      }
-    },
-    {
       "eventKey": "swiss-re-2027-outlook-buyback-20261204",
       "title": "Swiss Re | Švýcarská zajišťovna cílí v roce 2027 na EPS 15 USD a čistý zisk přes 4,2 mld. USD, pod konsenzem 4,54 mld. USD citovaným Reuters a pod cílem 4,5 mld. USD pro rok 2026. Kvůli cenové konkurenci zvyšuje cílový combined ratio P&C z méně než 85 % na méně než 87 %; v Corporate Solutions zůstává cíl pod 91 % a v L&H Re čistý zisk 1,7 mld. USD. Do konce roku 2028 chce snížit provozní náklady o 500 mil. USD. Dokončila odkup za 1,5 mld. USD a od 9. 12. plánuje do konce 2027 mimořádný odkup vlastních akcií až za 1 mld. USD, které následně zruší. Další pravidelný odkup až za 500 mil. USD závisí na dosažení cíle zisku za 2026. Podle Reuters v ranní seanci akcie Swiss Re ztrácely 5,3 % a Hannover Re a SCOR více než 1 %, což dokládá relevanci pro pojišťovny v EU.",
       "publishedAtUtc": "2026-12-04T06:00:00Z",
@@ -67,6 +38,60 @@
       }
     },
     {
+      "eventKey": "eurostat-retail-trade-october-2026-20261204",
+      "title": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
+      "publishedAtUtc": "2026-12-04T10:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:00",
+      "importanceScore": 73,
+      "category": "macro",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap",
+      "time": "04. 12. 2026, 11:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap"
+        },
+        {
+          "label": "Investing.com – release time",
+          "url": "https://www.investing.com/economic-calendar/retail-sales-255."
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
+          "en": "Eurostat | Retail sales volumes in October 2026 rose by 0.4% month on month in the euro area and 0.3% in the EU, following September declines of 0.7% and 0.5%, respectively. Year on year, volumes increased by 0.1% in the euro area and 0.7% in the EU. In the euro area, monthly sales of non-food products excluding automotive fuel rose 0.7%, while automotive fuel sales fell 1.2%. These preliminary figures are relevant to consumer demand, retail and ECB monetary policy."
+        }
+      }
+    },
+    {
+      "eventKey": "europe-stoxx600-ai-pressure-20261204",
+      "title": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI.",
+      "publishedAtUtc": "2026-12-04T08:10:00Z",
+      "publishedAtPrague": "04. 12. 2026, 09:10",
+      "time": "04. 12. 2026, 09:10",
+      "importanceScore": 72,
+      "category": "market",
+      "source": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI.",
+          "en": "EU | At 09:00 CET, the STOXX 600 was down 0.25% to 654.91 points and the technology sector was down 1.24% after a WSJ report that OpenAI's annualized revenue at the end of November reached $50 billion, nearly 20% below its internal outlook for the quarter. The decline in European technology stocks highlights the risk of a reassessment of expected returns on AI investments."
+        }
+      }
+    },
+    {
       "eventKey": "alzchem-2030-growth-strategy-20261204",
       "title": "Alzchem | Dozorčí rada německé chemické skupiny potvrdila strategii organického růstu na přibližně 1 mld. EUR tržeb a EBITDA marži 21–23 % do roku 2030 (tržby 2025 činily 562,1 mil. EUR a EBITDA 116,5 mil. EUR). Tři projekty s investicemi přes 430 mil. EUR zahrnují dokončené rozšíření výroby v Německu za téměř 150 mil. EUR, rozšíření výroby kreatinu za přibližně 130 mil. EUR a plánovaný závod v USA za více než 150 mil. EUR financovaný americkou vládou, jehož spuštění se plánuje na 2029. Růst má zrychlovat od druhého pololetí 2027; výhled nezahrnuje akvizice. Relevantní pro evropský chemický průmysl a investice do výrobních kapacit.",
       "publishedAtUtc": "2026-12-04T08:34:00Z",
@@ -88,31 +113,6 @@
         "title": {
           "cs": "Alzchem | Dozorčí rada německé chemické skupiny potvrdila strategii organického růstu na přibližně 1 mld. EUR tržeb a EBITDA marži 21–23 % do roku 2030 (tržby 2025 činily 562,1 mil. EUR a EBITDA 116,5 mil. EUR). Tři projekty s investicemi přes 430 mil. EUR zahrnují dokončené rozšíření výroby v Německu za téměř 150 mil. EUR, rozšíření výroby kreatinu za přibližně 130 mil. EUR a plánovaný závod v USA za více než 150 mil. EUR financovaný americkou vládou, jehož spuštění se plánuje na 2029. Růst má zrychlovat od druhého pololetí 2027; výhled nezahrnuje akvizice. Relevantní pro evropský chemický průmysl a investice do výrobních kapacit.",
           "en": "Alzchem | The German chemical group's supervisory board confirmed an organic growth strategy targeting approximately €1 billion in revenue and a 21–23% EBITDA margin by 2030 (2025 revenue was €562.1 million and EBITDA €116.5 million). Three projects involving more than €430 million in investment include a completed German production expansion costing nearly €150 million, a creatine production expansion of approximately €130 million, and a planned US plant costing more than €150 million financed by the US government, scheduled to start in 2029. Growth is expected to accelerate from the second half of 2027; the outlook excludes acquisitions. Relevant to the European chemical industry and investment in production capacity."
-        }
-      }
-    },
-    {
-      "eventKey": "befesa-mdax-return-20261204",
-      "title": "Befesa | Lucemburská společnost zaměřená na recyklaci odpadu z ocelářství a výroby hliníku se 21. 12. vrátí do MDAX. Očekává rekordní upravenou EBITDA za rok 2026 ve výši 286–296 mil. EUR, čtvrtý meziroční růst v řadě, a čistou finanční páku kolem 1,7násobku na konci roku, nejnižší od IPO. Představenstvo posoudí případné dodatečné výnosy pro akcionáře; nejde o schválenou výplatu. Relevantní pro složení německého indexu a finanční kondici evropského průmyslu.",
-      "publishedAtUtc": "2026-12-04T08:30:00Z",
-      "publishedAtPrague": "04. 12. 2026, 09:30",
-      "time": "04. 12. 2026, 09:30",
-      "importanceScore": 60,
-      "category": "corporate",
-      "source": "Befesa / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/befesa-to-rejoin-the-mdax-amid-strong-business-momentum-and-a-strengthened-financial-position/9d066aa5-c054-4470-8a7f-a3d29cc3597a_en",
-      "sourceLinks": [
-        {
-          "label": "Befesa / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/befesa-to-rejoin-the-mdax-amid-strong-business-momentum-and-a-strengthened-financial-position/9d066aa5-c054-4470-8a7f-a3d29cc3597a_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Befesa | Lucemburská společnost zaměřená na recyklaci odpadu z ocelářství a výroby hliníku se 21. 12. vrátí do MDAX. Očekává rekordní upravenou EBITDA za rok 2026 ve výši 286–296 mil. EUR, čtvrtý meziroční růst v řadě, a čistou finanční páku kolem 1,7násobku na konci roku, nejnižší od IPO. Představenstvo posoudí případné dodatečné výnosy pro akcionáře; nejde o schválenou výplatu. Relevantní pro složení německého indexu a finanční kondici evropského průmyslu.",
-          "en": "Befesa | The Luxembourg-based steel and aluminium waste recycling company will rejoin the MDAX on 21 December. It expects record adjusted EBITDA of €286–296 million for 2026, its fourth consecutive annual increase, and year-end net leverage of around 1.7x, the lowest since its IPO. The board will evaluate potential additional shareholder returns; no payout has been approved. Relevant to the composition of the German index and the financial health of European industry."
         }
       }
     },
@@ -142,6 +142,56 @@
       }
     },
     {
+      "eventKey": "commerzbank-unicredit-confidence-vote-20261203",
+      "title": "Commerzbank | Na 4. 2. 2027 svolá hlasování akcionářů o důvěře každému ze sedmi členů představenstva zvlášť, jak požaduje UniCredit po získání téměř 50% podílu. UniCredit zatím nerozhodla, zda bude hlasovat proti všem sedmi. Spor zvyšuje nejistotu ohledně řízení banky a další konsolidace evropského bankovního sektoru.",
+      "publishedAtUtc": "2026-12-03T14:43:00Z",
+      "publishedAtPrague": "03. 12. 2026, 15:43",
+      "time": "03. 12. 2026, 15:43",
+      "importanceScore": 74,
+      "category": "corporate",
+      "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Commerzbank | Na 4. 2. 2027 svolá hlasování akcionářů o důvěře každému ze sedmi členů představenstva zvlášť, jak požaduje UniCredit po získání téměř 50% podílu. UniCredit zatím nerozhodla, zda bude hlasovat proti všem sedmi. Spor zvyšuje nejistotu ohledně řízení banky a další konsolidace evropského bankovního sektoru.",
+          "en": "Commerzbank | A shareholder confidence vote on each of the seven management board members individually is being convened for 4 February 2027, as requested by UniCredit after acquiring a nearly 50% stake. UniCredit has not yet decided whether to vote against all seven. The dispute increases uncertainty over the bank's management and further consolidation of the European banking sector."
+        }
+      }
+    },
+    {
+      "eventKey": "befesa-mdax-return-20261204",
+      "title": "Befesa | Lucemburská společnost zaměřená na recyklaci odpadu z ocelářství a výroby hliníku se 21. 12. vrátí do MDAX. Očekává rekordní upravenou EBITDA za rok 2026 ve výši 286–296 mil. EUR, čtvrtý meziroční růst v řadě, a čistou finanční páku kolem 1,7násobku na konci roku, nejnižší od IPO. Představenstvo posoudí případné dodatečné výnosy pro akcionáře; nejde o schválenou výplatu. Relevantní pro složení německého indexu a finanční kondici evropského průmyslu.",
+      "publishedAtUtc": "2026-12-04T08:30:00Z",
+      "publishedAtPrague": "04. 12. 2026, 09:30",
+      "time": "04. 12. 2026, 09:30",
+      "importanceScore": 60,
+      "category": "corporate",
+      "source": "Befesa / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/befesa-to-rejoin-the-mdax-amid-strong-business-momentum-and-a-strengthened-financial-position/9d066aa5-c054-4470-8a7f-a3d29cc3597a_en",
+      "sourceLinks": [
+        {
+          "label": "Befesa / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/befesa-to-rejoin-the-mdax-amid-strong-business-momentum-and-a-strengthened-financial-position/9d066aa5-c054-4470-8a7f-a3d29cc3597a_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Befesa | Lucemburská společnost zaměřená na recyklaci odpadu z ocelářství a výroby hliníku se 21. 12. vrátí do MDAX. Očekává rekordní upravenou EBITDA za rok 2026 ve výši 286–296 mil. EUR, čtvrtý meziroční růst v řadě, a čistou finanční páku kolem 1,7násobku na konci roku, nejnižší od IPO. Představenstvo posoudí případné dodatečné výnosy pro akcionáře; nejde o schválenou výplatu. Relevantní pro složení německého indexu a finanční kondici evropského průmyslu.",
+          "en": "Befesa | The Luxembourg-based steel and aluminium waste recycling company will rejoin the MDAX on 21 December. It expects record adjusted EBITDA of €286–296 million for 2026, its fourth consecutive annual increase, and year-end net leverage of around 1.7x, the lowest since its IPO. The board will evaluate potential additional shareholder returns; no payout has been approved. Relevant to the composition of the German index and the financial health of European industry."
+        }
+      }
+    },
+    {
       "eventKey": "spie-share-for-you-2026-capital-increase-20261204",
       "title": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
       "publishedAtUtc": "2026-12-04T07:00:00Z",
@@ -163,85 +213,6 @@
         "title": {
           "cs": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
           "en": "SPIE | More than 27,000 employees in 18 countries joined the employee share plan (nearly 25,000 last year), including more than 6,000 first-time participants. Employees invested €67 million; the company issued 2,427,355 new shares on 3 December. The subscription price after a 20% discount was €35.36, and participants could receive up to 20 additional shares. Employees now hold approximately 9% of the capital through these plans. SPIE plans a share buyback in early 2027 to partly offset dilution from this plan and the long-term incentive plan; the size has not yet been disclosed. Relevant to the European technical services group's capital structure."
-        }
-      }
-    },
-    {
-      "eventKey": "porsche-sales-marketing-board-transition-20261204",
-      "title": "PAG911 | Porsche AG oznámila, že člen představenstva pro prodej a marketing Matthias Becker odejde 30. 9. 2027; nástupce oznámí později. Becker od února 2025 vedl reorganizaci prodeje včetně posílení odpovědnosti regionálních týmů. Změnou Porsche dokončuje restrukturalizaci představenstva; finanční dopad nevyčíslilo. Relevantní pro prodejní strategii evropské automobilky.",
-      "publishedAtUtc": "2026-12-04T11:12:00Z",
-      "publishedAtPrague": "04. 12. 2026, 12:12",
-      "time": "04. 12. 2026, 12:12",
-      "importanceScore": 53,
-      "category": "corporate",
-      "source": "Porsche AG / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/porsche-sets-the-course-for-the-next-phase-of-development-in-sales-and-marketing/431c3df8-3cf5-48e5-a92c-a9c1a456854f_en",
-      "sourceLinks": [
-        {
-          "label": "Porsche AG / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/porsche-sets-the-course-for-the-next-phase-of-development-in-sales-and-marketing/431c3df8-3cf5-48e5-a92c-a9c1a456854f_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "PAG911 | Porsche AG oznámila, že člen představenstva pro prodej a marketing Matthias Becker odejde 30. 9. 2027; nástupce oznámí později. Becker od února 2025 vedl reorganizaci prodeje včetně posílení odpovědnosti regionálních týmů. Změnou Porsche dokončuje restrukturalizaci představenstva; finanční dopad nevyčíslilo. Relevantní pro prodejní strategii evropské automobilky.",
-          "en": "PAG911 | Porsche AG announced that sales and marketing executive board member Matthias Becker will leave on 30 September 2027; his successor will be announced later. Since February 2025, Becker has led a sales reorganization including increased responsibility for regional teams. The change completes Porsche's executive board restructuring; no financial impact was quantified. Relevant to the European automaker's sales strategy."
-        }
-      }
-    },
-    {
-      "eventKey": "ls-telcom-fy2026-preliminary-guidance-20261204",
-      "title": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
-      "publishedAtUtc": "2026-12-04T11:41:00Z",
-      "publishedAtPrague": "04. 12. 2026, 12:41",
-      "time": "04. 12. 2026, 12:41",
-      "importanceScore": 51,
-      "category": "corporate",
-      "source": "LS telcom / EQS",
-      "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "LS telcom / EQS",
-          "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
-          "en": "LS telcom | Preliminary FY2025/2026 revenue rose 6.2% to EUR 38.8 million from EUR 36.6 million, and EBIT increased to EUR 813,000 from EUR 722,000, within guidance. Defence and sporting-event projects supported growth; defence's share of revenue rose from 16.4% to 26.2%, with exports accounting for 89%. Secured orders as of 30 September rose to EUR 40.5 million from EUR 36.4 million. For FY2026/2027, the company expects revenue of EUR 38–44 million and EBIT of EUR 0.5–1.4 million. Relevant to German radio-spectrum management technology and defence orders."
-        }
-      }
-    },
-    {
-      "eventKey": "stellantis-2027-positive-fcf-target-20261203",
-      "title": "STELLANTIS | Generální ředitel Antonio Filosa 3. 12. potvrdil cíl kladného volného peněžního toku v roce 2027 navzdory zdražování surovin a elektroniky. Firma měsíčně přehodnocuje předpoklady plánu, hodlá přejít u většiny vozů z dražších NMC na levnější LFP baterie a do roku 2028 cílí na úsporu variabilních nákladů 6 mld. EUR. Podle Reuters milánské akcie v 15:40 UTC klesaly o 6,3 % na 3,19 EUR; analytici zpochybňují dosažitelnost cíle. Významné riziko pro cash flow a valuaci evropské automobilky.",
-      "publishedAtUtc": "2026-12-03T14:18:00Z",
-      "publishedAtPrague": "03. 12. 2026 15:18",
-      "time": "03. 12. 2026 15:18",
-      "importanceScore": 77,
-      "category": "corporate",
-      "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year",
-      "source": "Reuters / Euronext",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Euronext – původní zpráva",
-          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year"
-        },
-        {
-          "label": "Reuters / Euronext – doplnění",
-          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-sticks-cash-flow-generation-target-2027-despite-challenges"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "STELLANTIS | Generální ředitel Antonio Filosa 3. 12. potvrdil cíl kladného volného peněžního toku v roce 2027 navzdory zdražování surovin a elektroniky. Firma měsíčně přehodnocuje předpoklady plánu, hodlá přejít u většiny vozů z dražších NMC na levnější LFP baterie a do roku 2028 cílí na úsporu variabilních nákladů 6 mld. EUR. Podle Reuters milánské akcie v 15:40 UTC klesaly o 6,3 % na 3,19 EUR; analytici zpochybňují dosažitelnost cíle. Významné riziko pro cash flow a valuaci evropské automobilky.",
-          "en": "STELLANTIS | On 3 December, CEO Antonio Filosa reaffirmed the target of positive free cash flow in 2027 despite rising raw material and electronics costs. The company reviews its plan assumptions monthly, intends to switch most vehicles from more expensive NMC to cheaper LFP batteries, and targets €6 billion in variable cost savings by 2028. According to Reuters, Milan-listed shares were down 6.3% to €3.19 at 15:40 UTC; analysts question whether the target is achievable. Significant risk to the European automaker's cash flow and valuation."
         }
       }
     },
@@ -271,52 +242,27 @@
       }
     },
     {
-      "eventKey": "italy-bank-tax-review-ecb-20261203",
-      "title": "Itálie | Vláda je připravena přehodnotit plánované zvýšení daní bank a pojišťoven v rozpočtu na rok 2027 po varování ECB před omezením úvěrů a výdajů na IT a kyberbezpečnost. Soubor opatření má finančnímu sektoru přinést dodatečnou daňovou zátěž 5,9 mld. EUR v roce 2027 a celkem 12 mld. EUR do roku 2029; případné úpravy zatím nejsou schválené.",
-      "publishedAtUtc": "2026-12-03T14:19:00Z",
-      "publishedAtPrague": "03. 12. 2026, 15:19",
-      "time": "03. 12. 2026, 15:19",
-      "importanceScore": 76,
-      "category": "fiscal",
-      "url": "https://www.reuters.com/business/finance/italy-ready-review-tax-hikes-banks-following-ecb-criticism-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/italy-ready-review-tax-hikes-banks-following-ecb-criticism-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Itálie | Vláda je připravena přehodnotit plánované zvýšení daní bank a pojišťoven v rozpočtu na rok 2027 po varování ECB před omezením úvěrů a výdajů na IT a kyberbezpečnost. Soubor opatření má finančnímu sektoru přinést dodatečnou daňovou zátěž 5,9 mld. EUR v roce 2027 a celkem 12 mld. EUR do roku 2029; případné úpravy zatím nejsou schválené.",
-          "en": "Italy | The government is prepared to reconsider planned tax increases on banks and insurers in the 2027 budget after the ECB warned of constraints on lending and IT and cybersecurity spending. The package is expected to impose an additional €5.9 billion tax burden on the financial sector in 2027 and €12 billion in total through 2029; any adjustments have not yet been approved."
-        }
-      }
-    },
-    {
-      "eventKey": "commerzbank-unicredit-confidence-vote-20261203",
-      "title": "Commerzbank | Na 4. 2. 2027 svolá hlasování akcionářů o důvěře každému ze sedmi členů představenstva zvlášť, jak požaduje UniCredit po získání téměř 50% podílu. UniCredit zatím nerozhodla, zda bude hlasovat proti všem sedmi. Spor zvyšuje nejistotu ohledně řízení banky a další konsolidace evropského bankovního sektoru.",
-      "publishedAtUtc": "2026-12-03T14:43:00Z",
-      "publishedAtPrague": "03. 12. 2026, 15:43",
-      "time": "03. 12. 2026, 15:43",
-      "importanceScore": 74,
+      "eventKey": "porsche-sales-marketing-board-transition-20261204",
+      "title": "PAG911 | Porsche AG oznámila, že člen představenstva pro prodej a marketing Matthias Becker odejde 30. 9. 2027; nástupce oznámí později. Becker od února 2025 vedl reorganizaci prodeje včetně posílení odpovědnosti regionálních týmů. Změnou Porsche dokončuje restrukturalizaci představenstva; finanční dopad nevyčíslilo. Relevantní pro prodejní strategii evropské automobilky.",
+      "publishedAtUtc": "2026-12-04T11:12:00Z",
+      "publishedAtPrague": "04. 12. 2026, 12:12",
+      "time": "04. 12. 2026, 12:12",
+      "importanceScore": 53,
       "category": "corporate",
-      "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/",
-      "source": "Reuters",
+      "source": "Porsche AG / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/porsche-sets-the-course-for-the-next-phase-of-development-in-sales-and-marketing/431c3df8-3cf5-48e5-a92c-a9c1a456854f_en",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/"
+          "label": "Porsche AG / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/porsche-sets-the-course-for-the-next-phase-of-development-in-sales-and-marketing/431c3df8-3cf5-48e5-a92c-a9c1a456854f_en"
         }
       ],
       "publicationTimeVerified": true,
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "Commerzbank | Na 4. 2. 2027 svolá hlasování akcionářů o důvěře každému ze sedmi členů představenstva zvlášť, jak požaduje UniCredit po získání téměř 50% podílu. UniCredit zatím nerozhodla, zda bude hlasovat proti všem sedmi. Spor zvyšuje nejistotu ohledně řízení banky a další konsolidace evropského bankovního sektoru.",
-          "en": "Commerzbank | A shareholder confidence vote on each of the seven management board members individually is being convened for 4 February 2027, as requested by UniCredit after acquiring a nearly 50% stake. UniCredit has not yet decided whether to vote against all seven. The dispute increases uncertainty over the bank's management and further consolidation of the European banking sector."
+          "cs": "PAG911 | Porsche AG oznámila, že člen představenstva pro prodej a marketing Matthias Becker odejde 30. 9. 2027; nástupce oznámí později. Becker od února 2025 vedl reorganizaci prodeje včetně posílení odpovědnosti regionálních týmů. Změnou Porsche dokončuje restrukturalizaci představenstva; finanční dopad nevyčíslilo. Relevantní pro prodejní strategii evropské automobilky.",
+          "en": "PAG911 | Porsche AG announced that sales and marketing executive board member Matthias Becker will leave on 30 September 2027; his successor will be announced later. Since February 2025, Becker has led a sales reorganization including increased responsibility for regional teams. The change completes Porsche's executive board restructuring; no financial impact was quantified. Relevant to the European automaker's sales strategy."
         }
       }
     },
@@ -371,31 +317,6 @@
       }
     },
     {
-      "eventKey": "q-beyond-cfo-departure-20261204",
-      "title": "q.beyond | Finanční ředitelka Nora Wolters po téměř čtyřech letech po dohodě s dozorčí radou končí k závěru 4. 12. Její odpovědnosti včetně financí, personalistiky, nákupu a vztahů s investory přebírá generální ředitel Thies Rixen, který bude jediným členem představenstva. Wolters se podílela na reorganizaci kapitálové struktury a převzetí většinového podílu v GITG AG. Relevantní pro kontinuitu řízení a finanční dohled německého poskytovatele cloudových a IT služeb; finanční dopad změny nebyl zveřejněn.",
-      "publishedAtUtc": "2026-12-04T08:12:00Z",
-      "publishedAtPrague": "04. 12. 2026, 09:12",
-      "time": "04. 12. 2026, 09:12",
-      "importanceScore": 48,
-      "category": "corporate",
-      "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en",
-      "source": "q.beyond AG (EQS News)",
-      "sourceLinks": [
-        {
-          "label": "q.beyond AG (EQS News)",
-          "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "q.beyond | Finanční ředitelka Nora Wolters po téměř čtyřech letech po dohodě s dozorčí radou končí k závěru 4. 12. Její odpovědnosti včetně financí, personalistiky, nákupu a vztahů s investory přebírá generální ředitel Thies Rixen, který bude jediným členem představenstva. Wolters se podílela na reorganizaci kapitálové struktury a převzetí většinového podílu v GITG AG. Relevantní pro kontinuitu řízení a finanční dohled německého poskytovatele cloudových a IT služeb; finanční dopad změny nebyl zveřejněn.",
-          "en": "q.beyond | After almost four years, CFO Nora Wolters is leaving at the close of 4 December by agreement with the supervisory board. Her responsibilities, including finance, human resources, procurement and investor relations, are being taken over by CEO Thies Rixen, who will be the sole member of the management board. Wolters participated in the capital structure reorganization and acquisition of a majority stake in GITG AG. Relevant to management continuity and financial oversight at the German cloud and IT services provider; the financial impact of the change has not been disclosed."
-        }
-      }
-    },
-    {
       "eventKey": "asml-dutch-tech-job-cuts-revision-20261203",
       "title": "ASML | Výrobce litografických zařízení podle Reuters nově zvažuje zrušení 441 pracovních míst v nizozemské technologické divizi místo dříve oznámených 1 300; přibližně 110 zaměstnanců z dotčených pozic zvolilo dobrovolný odchod. Revize mění rozsah reorganizace klíčového evropského dodavatele polovodičového průmyslu; finanční dopad nebyl zveřejněn.",
       "publishedAtUtc": "2026-12-03T18:13:00Z",
@@ -421,27 +342,27 @@
       }
     },
     {
-      "eventKey": "nakiki-convertible-bonds-20261204",
-      "title": "Nakiki SE | Německá společnost schválila emisi dvou sérií konvertibilních dluhopisů každou až za 550 tis. EUR, celkem až 1,1 mil. EUR, za 100 % nominálu, s úrokem 2,75 % ročně a počáteční konverzní cenou 2 EUR za akcii. Splatnost je 31. 12. 2029, přednostní úpis akcionářů 8.–22. 12. 2026. Relevantní pro financování emitenta a možné ředění akcií.",
-      "publishedAtUtc": "2026-12-04T10:32:00Z",
-      "publishedAtPrague": "04. 12. 2026, 11:32",
-      "time": "04. 12. 2026, 11:32",
-      "importanceScore": 42,
+      "eventKey": "ls-telcom-fy2026-preliminary-guidance-20261204",
+      "title": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
+      "publishedAtUtc": "2026-12-04T11:41:00Z",
+      "publishedAtPrague": "04. 12. 2026, 12:41",
+      "time": "04. 12. 2026, 12:41",
+      "importanceScore": 51,
       "category": "corporate",
-      "source": "Nakiki / EQS",
-      "url": "https://www.eqs-news.com/de/news/ad-hoc/nakiki-se-beschliesst-begebung-von-zwei-wandelanleiheserien-ueber-bis-zu-11-mio-eur/f4441463-e70a-49b2-a1f5-d65607e3d1ed_de",
+      "source": "LS telcom / EQS",
+      "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de",
       "publicationTimeVerified": true,
       "euRelevant": true,
       "sourceLinks": [
         {
-          "label": "Nakiki / EQS",
-          "url": "https://www.eqs-news.com/de/news/ad-hoc/nakiki-se-beschliesst-begebung-von-zwei-wandelanleiheserien-ueber-bis-zu-11-mio-eur/f4441463-e70a-49b2-a1f5-d65607e3d1ed_de"
+          "label": "LS telcom / EQS",
+          "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de"
         }
       ],
       "translations": {
         "title": {
-          "cs": "Nakiki SE | Německá společnost schválila emisi dvou sérií konvertibilních dluhopisů každou až za 550 tis. EUR, celkem až 1,1 mil. EUR, za 100 % nominálu, s úrokem 2,75 % ročně a počáteční konverzní cenou 2 EUR za akcii. Splatnost je 31. 12. 2029, přednostní úpis akcionářů 8.–22. 12. 2026. Relevantní pro financování emitenta a možné ředění akcií.",
-          "en": "Nakiki SE | The German company approved the issuance of two series of convertible bonds of up to EUR 550,000 each, totalling up to EUR 1.1 million, at 100% of face value, with annual interest of 2.75% and an initial conversion price of EUR 2 per share. Maturity is 31 December 2029, and shareholders' pre-emptive subscription period runs from 8 to 22 December 2026. Relevant to issuer financing and potential share dilution."
+          "cs": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
+          "en": "LS telcom | Preliminary FY2025/2026 revenue rose 6.2% to EUR 38.8 million from EUR 36.6 million, and EBIT increased to EUR 813,000 from EUR 722,000, within guidance. Defence and sporting-event projects supported growth; defence's share of revenue rose from 16.4% to 26.2%, with exports accounting for 89%. Secured orders as of 30 September rose to EUR 40.5 million from EUR 36.4 million. For FY2026/2027, the company expects revenue of EUR 38–44 million and EBIT of EUR 0.5–1.4 million. Relevant to German radio-spectrum management technology and defence orders."
         }
       }
     },
@@ -475,52 +396,27 @@
       }
     },
     {
-      "eventKey": "dierig-holding-scale-segment-transfer-20261204",
-      "title": "Dierig Holding | Představenstvo a dozorčí rada německé společnosti schválily přechod akcií z regulovaného trhu do segmentu Scale frankfurtské burzy, podmíněný splněním všech požadavků k 23. 12. 2026. Společnost očekává nižší regulatorní a administrativní zátěž a uvolnění zdrojů pro provozní činnost; organizované obchodování ve Frankfurtu má pokračovat. Finanční úspory nebyly vyčísleny. Relevantní pro náklady emitenta a režim obchodování jeho akcií.",
-      "publishedAtUtc": "2026-12-04T09:30:00Z",
-      "publishedAtPrague": "04. 12. 2026, 10:30",
-      "importanceScore": 42,
+      "eventKey": "q-beyond-cfo-departure-20261204",
+      "title": "q.beyond | Finanční ředitelka Nora Wolters po téměř čtyřech letech po dohodě s dozorčí radou končí k závěru 4. 12. Její odpovědnosti včetně financí, personalistiky, nákupu a vztahů s investory přebírá generální ředitel Thies Rixen, který bude jediným členem představenstva. Wolters se podílela na reorganizaci kapitálové struktury a převzetí většinového podílu v GITG AG. Relevantní pro kontinuitu řízení a finanční dohled německého poskytovatele cloudových a IT služeb; finanční dopad změny nebyl zveřejněn.",
+      "publishedAtUtc": "2026-12-04T08:12:00Z",
+      "publishedAtPrague": "04. 12. 2026, 09:12",
+      "time": "04. 12. 2026, 09:12",
+      "importanceScore": 48,
       "category": "corporate",
-      "source": "Dierig Holding / EQS",
-      "url": "https://www.eqs-news.com/de/news/ad-hoc/dierig-holding-aktiengesellschaft-beabsichtigt-wechsel-vom-regulierten-markt-in-das-scale-segment-im-freiverkehr-der-frankfurter-wertpapierborse/853daf0c-60b9-4ee4-adf9-34267655cbbb",
-      "time": "04. 12. 2026, 10:30",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
+      "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en",
+      "source": "q.beyond AG (EQS News)",
       "sourceLinks": [
         {
-          "label": "Dierig Holding / EQS",
-          "url": "https://www.eqs-news.com/de/news/ad-hoc/dierig-holding-aktiengesellschaft-beabsichtigt-wechsel-vom-regulierten-markt-in-das-scale-segment-im-freiverkehr-der-frankfurter-wertpapierborse/853daf0c-60b9-4ee4-adf9-34267655cbbb"
+          "label": "q.beyond AG (EQS News)",
+          "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en"
         }
       ],
-      "translations": {
-        "title": {
-          "cs": "Dierig Holding | Představenstvo a dozorčí rada německé společnosti schválily přechod akcií z regulovaného trhu do segmentu Scale frankfurtské burzy, podmíněný splněním všech požadavků k 23. 12. 2026. Společnost očekává nižší regulatorní a administrativní zátěž a uvolnění zdrojů pro provozní činnost; organizované obchodování ve Frankfurtu má pokračovat. Finanční úspory nebyly vyčísleny. Relevantní pro náklady emitenta a režim obchodování jeho akcií.",
-          "en": "Dierig Holding | The German company's management and supervisory boards approved moving its shares from the regulated market to the Frankfurt Stock Exchange's Scale segment, subject to all requirements being met by 23 December 2026. The company expects a lower regulatory and administrative burden and more resources for operating activities; organized trading in Frankfurt is to continue. Financial savings have not been quantified. Relevant to the issuer's costs and the trading framework for its shares."
-        }
-      }
-    },
-    {
-      "eventKey": "allane-fleet-leasing-leadership-20261204",
-      "title": "Allane | Christian Gelhard převzal vedení divize leasingu firemních flotil, která spravuje přes 30 000 smluv. Má více než 25 let zkušeností v automobilovém a leasingovém sektoru a dříve řídil prodej v KINTO Deutschland (Toyota). Změna je relevantní pro řízení leasingového portfolia německé společnosti; finanční dopad nebyl zveřejněn.",
-      "publishedAtUtc": "2026-12-04T08:28:00Z",
-      "publishedAtPrague": "04. 12. 2026, 09:28",
-      "importanceScore": 43,
-      "category": "corporate",
-      "source": "Allane / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/allane-mobility-group-christian-gelhard-takes-over-leadership-of-the-fleet-leasing-division/3cee3368-13cd-499b-8bb8-2f810bf44379_en",
-      "time": "04. 12. 2026, 09:28",
       "publicationTimeVerified": true,
       "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Allane / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/allane-mobility-group-christian-gelhard-takes-over-leadership-of-the-fleet-leasing-division/3cee3368-13cd-499b-8bb8-2f810bf44379_en"
-        }
-      ],
       "translations": {
         "title": {
-          "cs": "Allane | Christian Gelhard převzal vedení divize leasingu firemních flotil, která spravuje přes 30 000 smluv. Má více než 25 let zkušeností v automobilovém a leasingovém sektoru a dříve řídil prodej v KINTO Deutschland (Toyota). Změna je relevantní pro řízení leasingového portfolia německé společnosti; finanční dopad nebyl zveřejněn.",
-          "en": "Allane | Christian Gelhard took over leadership of the corporate fleet leasing division, which manages more than 30,000 contracts. He has more than 25 years of experience in the automotive and leasing sectors and previously led sales at KINTO Deutschland (Toyota). The change is relevant to management of the German company's leasing portfolio; the financial impact has not been disclosed."
+          "cs": "q.beyond | Finanční ředitelka Nora Wolters po téměř čtyřech letech po dohodě s dozorčí radou končí k závěru 4. 12. Její odpovědnosti včetně financí, personalistiky, nákupu a vztahů s investory přebírá generální ředitel Thies Rixen, který bude jediným členem představenstva. Wolters se podílela na reorganizaci kapitálové struktury a převzetí většinového podílu v GITG AG. Relevantní pro kontinuitu řízení a finanční dohled německého poskytovatele cloudových a IT služeb; finanční dopad změny nebyl zveřejněn.",
+          "en": "q.beyond | After almost four years, CFO Nora Wolters is leaving at the close of 4 December by agreement with the supervisory board. Her responsibilities, including finance, human resources, procurement and investor relations, are being taken over by CEO Thies Rixen, who will be the sole member of the management board. Wolters participated in the capital structure reorganization and acquisition of a majority stake in GITG AG. Relevant to management continuity and financial oversight at the German cloud and IT services provider; the financial impact of the change has not been disclosed."
         }
       }
     },
@@ -550,32 +446,107 @@
       }
     },
     {
-      "eventKey": "europe-stoxx600-ai-pressure-20261204",
-      "title": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI.",
-      "publishedAtUtc": "2026-12-04T08:10:00Z",
-      "publishedAtPrague": "04. 12. 2026, 09:10",
-      "time": "04. 12. 2026, 09:10",
-      "importanceScore": 72,
-      "category": "market",
-      "source": "Reuters / Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405",
+      "eventKey": "nakiki-convertible-bonds-20261204",
+      "title": "Nakiki SE | Německá společnost schválila emisi dvou sérií konvertibilních dluhopisů každou až za 550 tis. EUR, celkem až 1,1 mil. EUR, za 100 % nominálu, s úrokem 2,75 % ročně a počáteční konverzní cenou 2 EUR za akcii. Splatnost je 31. 12. 2029, přednostní úpis akcionářů 8.–22. 12. 2026. Relevantní pro financování emitenta a možné ředění akcií.",
+      "publishedAtUtc": "2026-12-04T10:32:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:32",
+      "time": "04. 12. 2026, 11:32",
+      "importanceScore": 42,
+      "category": "corporate",
+      "source": "Nakiki / EQS",
+      "url": "https://www.eqs-news.com/de/news/ad-hoc/nakiki-se-beschliesst-begebung-von-zwei-wandelanleiheserien-ueber-bis-zu-11-mio-eur/f4441463-e70a-49b2-a1f5-d65607e3d1ed_de",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
       "sourceLinks": [
         {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405"
+          "label": "Nakiki / EQS",
+          "url": "https://www.eqs-news.com/de/news/ad-hoc/nakiki-se-beschliesst-begebung-von-zwei-wandelanleiheserien-ueber-bis-zu-11-mio-eur/f4441463-e70a-49b2-a1f5-d65607e3d1ed_de"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "Nakiki SE | Německá společnost schválila emisi dvou sérií konvertibilních dluhopisů každou až za 550 tis. EUR, celkem až 1,1 mil. EUR, za 100 % nominálu, s úrokem 2,75 % ročně a počáteční konverzní cenou 2 EUR za akcii. Splatnost je 31. 12. 2029, přednostní úpis akcionářů 8.–22. 12. 2026. Relevantní pro financování emitenta a možné ředění akcií.",
+          "en": "Nakiki SE | The German company approved the issuance of two series of convertible bonds of up to EUR 550,000 each, totalling up to EUR 1.1 million, at 100% of face value, with annual interest of 2.75% and an initial conversion price of EUR 2 per share. Maturity is 31 December 2029, and shareholders' pre-emptive subscription period runs from 8 to 22 December 2026. Relevant to issuer financing and potential share dilution."
+        }
+      }
+    },
+    {
+      "eventKey": "allane-fleet-leasing-leadership-20261204",
+      "title": "Allane | Christian Gelhard převzal vedení divize leasingu firemních flotil, která spravuje přes 30 000 smluv. Má více než 25 let zkušeností v automobilovém a leasingovém sektoru a dříve řídil prodej v KINTO Deutschland (Toyota). Změna je relevantní pro řízení leasingového portfolia německé společnosti; finanční dopad nebyl zveřejněn.",
+      "publishedAtUtc": "2026-12-04T08:28:00Z",
+      "publishedAtPrague": "04. 12. 2026, 09:28",
+      "importanceScore": 43,
+      "category": "corporate",
+      "source": "Allane / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/allane-mobility-group-christian-gelhard-takes-over-leadership-of-the-fleet-leasing-division/3cee3368-13cd-499b-8bb8-2f810bf44379_en",
+      "time": "04. 12. 2026, 09:28",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Allane / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/allane-mobility-group-christian-gelhard-takes-over-leadership-of-the-fleet-leasing-division/3cee3368-13cd-499b-8bb8-2f810bf44379_en"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "Allane | Christian Gelhard převzal vedení divize leasingu firemních flotil, která spravuje přes 30 000 smluv. Má více než 25 let zkušeností v automobilovém a leasingovém sektoru a dříve řídil prodej v KINTO Deutschland (Toyota). Změna je relevantní pro řízení leasingového portfolia německé společnosti; finanční dopad nebyl zveřejněn.",
+          "en": "Allane | Christian Gelhard took over leadership of the corporate fleet leasing division, which manages more than 30,000 contracts. He has more than 25 years of experience in the automotive and leasing sectors and previously led sales at KINTO Deutschland (Toyota). The change is relevant to management of the German company's leasing portfolio; the financial impact has not been disclosed."
+        }
+      }
+    },
+    {
+      "eventKey": "dierig-holding-scale-segment-transfer-20261204",
+      "title": "Dierig Holding | Představenstvo a dozorčí rada německé společnosti schválily přechod akcií z regulovaného trhu do segmentu Scale frankfurtské burzy, podmíněný splněním všech požadavků k 23. 12. 2026. Společnost očekává nižší regulatorní a administrativní zátěž a uvolnění zdrojů pro provozní činnost; organizované obchodování ve Frankfurtu má pokračovat. Finanční úspory nebyly vyčísleny. Relevantní pro náklady emitenta a režim obchodování jeho akcií.",
+      "publishedAtUtc": "2026-12-04T09:30:00Z",
+      "publishedAtPrague": "04. 12. 2026, 10:30",
+      "importanceScore": 42,
+      "category": "corporate",
+      "source": "Dierig Holding / EQS",
+      "url": "https://www.eqs-news.com/de/news/ad-hoc/dierig-holding-aktiengesellschaft-beabsichtigt-wechsel-vom-regulierten-markt-in-das-scale-segment-im-freiverkehr-der-frankfurter-wertpapierborse/853daf0c-60b9-4ee4-adf9-34267655cbbb",
+      "time": "04. 12. 2026, 10:30",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Dierig Holding / EQS",
+          "url": "https://www.eqs-news.com/de/news/ad-hoc/dierig-holding-aktiengesellschaft-beabsichtigt-wechsel-vom-regulierten-markt-in-das-scale-segment-im-freiverkehr-der-frankfurter-wertpapierborse/853daf0c-60b9-4ee4-adf9-34267655cbbb"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "Dierig Holding | Představenstvo a dozorčí rada německé společnosti schválily přechod akcií z regulovaného trhu do segmentu Scale frankfurtské burzy, podmíněný splněním všech požadavků k 23. 12. 2026. Společnost očekává nižší regulatorní a administrativní zátěž a uvolnění zdrojů pro provozní činnost; organizované obchodování ve Frankfurtu má pokračovat. Finanční úspory nebyly vyčísleny. Relevantní pro náklady emitenta a režim obchodování jeho akcií.",
+          "en": "Dierig Holding | The German company's management and supervisory boards approved moving its shares from the regulated market to the Frankfurt Stock Exchange's Scale segment, subject to all requirements being met by 23 December 2026. The company expects a lower regulatory and administrative burden and more resources for operating activities; organized trading in Frankfurt is to continue. Financial savings have not been quantified. Relevant to the issuer's costs and the trading framework for its shares."
+        }
+      }
+    },
+    {
+      "eventKey": "cairn-homes-buyback-20261203",
+      "title": "Cairn Homes | Irský developer 3. 12. odkoupil 100 000 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,8623 EUR a 30 000 v Londýně za 2,3861 GBP. Akcie následně zruší; po vypořádání a zrušení zůstane 621 756 464 akcií v oběhu. Relevantní pro kapitálovou politiku evropského rezidenčního developmentu.",
+      "publishedAtUtc": "2026-12-04T07:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 08:00",
+      "time": "04. 12. 2026, 08:00",
+      "importanceScore": 42,
+      "category": "corporate",
+      "source": "Cairn Homes / EQS",
+      "url": "https://www.tradingview.com/news/eqs:a6afc0d6d094b:0-cairn-homes-plc-transaction-in-own-shares/",
+      "sourceLinks": [
+        {
+          "label": "Cairn Homes / EQS (TradingView)",
+          "url": "https://www.tradingview.com/news/eqs:a6afc0d6d094b:0-cairn-homes-plc-transaction-in-own-shares/"
         }
       ],
       "publicationTimeVerified": true,
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI.",
-          "en": "EU | At 09:00 CET, the STOXX 600 was down 0.25% to 654.91 points and the technology sector was down 1.24% after a WSJ report that OpenAI's annualized revenue at the end of November reached $50 billion, nearly 20% below its internal outlook for the quarter. The decline in European technology stocks highlights the risk of a reassessment of expected returns on AI investments."
+          "cs": "Cairn Homes | Irský developer 3. 12. odkoupil 100 000 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,8623 EUR a 30 000 v Londýně za 2,3861 GBP. Akcie následně zruší; po vypořádání a zrušení zůstane 621 756 464 akcií v oběhu. Relevantní pro kapitálovou politiku evropského rezidenčního developmentu.",
+          "en": "Cairn Homes | The Irish homebuilder repurchased 100,000 of its own shares on 3 December, including 70,000 in Dublin at a volume-weighted average price of €2.8623 and 30,000 in London at £2.3861. It will subsequently cancel the shares; following settlement and cancellation, 621,756,464 shares will remain outstanding. Relevant to capital allocation in European residential development."
         }
       }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-04T06:00:33.282Z",
-  "lastAttemptAtUtc": "2026-12-04T14:03:52Z"
+  "lastAttemptAtUtc": "2026-12-04T14:21:51Z"
 }
