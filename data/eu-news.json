@@ -32,6 +32,29 @@
       "euRelevant": true
     },
     {
+      "eventKey": "stellantis-2027-positive-fcf-target-20261203",
+      "title": "STELLANTIS | Generální ředitel Antonio Filosa 3. 12. potvrdil cíl kladného volného peněžního toku v roce 2027 navzdory zdražování surovin a elektroniky. Firma měsíčně přehodnocuje předpoklady plánu, hodlá přejít u většiny vozů z dražších NMC na levnější LFP baterie a do roku 2028 cílí na úsporu variabilních nákladů 6 mld. EUR. Podle Reuters milánské akcie v 15:40 UTC klesaly o 6,3 % na 3,19 EUR; analytici zpochybňují dosažitelnost cíle. Významné riziko pro cash flow a valuaci evropské automobilky.",
+      "publishedAtUtc": "2026-12-03T14:18:00Z",
+      "publishedAtPrague": "03. 12. 2026 15:18",
+      "time": "03. 12. 2026 15:18",
+      "importanceScore": 77,
+      "category": "corporate",
+      "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year",
+      "source": "Reuters / Euronext",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Euronext – původní zpráva",
+          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year"
+        },
+        {
+          "label": "Reuters / Euronext – doplnění",
+          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-sticks-cash-flow-generation-target-2027-despite-challenges"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "eu-made-in-europe-morocco-20261203",
       "title": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
       "publishedAtUtc": "2026-12-03T19:08:00Z",
@@ -64,29 +87,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/finance/italy-ready-review-tax-hikes-banks-following-ecb-criticism-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "stellantis-2027-positive-fcf-target-20261203",
-      "title": "STELLANTIS | Generální ředitel Antonio Filosa 3. 12. potvrdil cíl kladného volného peněžního toku v roce 2027 navzdory zdražování surovin a elektroniky. Firma měsíčně přehodnocuje předpoklady plánu, hodlá přejít u většiny vozů z dražších NMC na levnější LFP baterie a do roku 2028 cílí na úsporu variabilních nákladů 6 mld. EUR. Podle Reuters milánské akcie v 15:40 UTC klesaly o 6,3 % na 3,19 EUR; analytici zpochybňují dosažitelnost cíle. Významné riziko pro cash flow a valuaci evropské automobilky.",
-      "publishedAtUtc": "2026-12-03T14:18:00Z",
-      "publishedAtPrague": "03. 12. 2026 15:18",
-      "time": "03. 12. 2026 15:18",
-      "importanceScore": 77,
-      "category": "corporate",
-      "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year",
-      "source": "Reuters / Euronext",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Euronext – původní zpráva",
-          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year"
-        },
-        {
-          "label": "Reuters / Euronext – doplnění",
-          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-sticks-cash-flow-generation-target-2027-despite-challenges"
         }
       ],
       "publicationTimeVerified": true,
@@ -131,25 +131,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "eu-industrial-accelerator-act-local-content-debate-20261203",
-      "title": "EU | Členské státy se neshodly na okruhu partnerských zemí v pravidlech Industrial Accelerator Act pro veřejné nákupy a dotace v odvětvích hliníku, cementu, oceli a čistých technologií včetně elektromobilů. Irsko usiluje o dohodu do 9. 12.; poslední návrh připouští evropské země včetně Británie u elektromobilů a Japonsko a Jižní Koreu u komponent. Francie širší zahrnutí komponent odmítá, Španělsko podporuje užší okruh. Výsledná pravidla ovlivní přístup dodavatelů k veřejné podpoře a konkurenceschopnost evropského průmyslu; nejde o schválenou dohodu.",
-      "publishedAtUtc": "2026-12-03T13:47:00Z",
-      "publishedAtPrague": "03. 12. 2026, 14:47",
-      "time": "03. 12. 2026, 14:47",
-      "importanceScore": 73,
-      "category": "regulation",
-      "url": "https://www.reuters.com/sustainability/climate-energy/made-or-with-europe-eu-members-are-split-over-trusted-partners-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/climate-energy/made-or-with-europe-eu-members-are-split-over-trusted-partners-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "eurostat-eu-eurozone-industrial-producer-prices-october-20261203",
       "title": "Eurozóna / EU | Podle prvního odhadu Eurostatu vzrostly průmyslové výrobní ceny v říjnu v eurozóně i EU o 1,7 % m/m po zářijových +2,6 %. Meziročně vzrostly o 13,1 % v eurozóně a 12,7 % v EU (v září +11,2 % a +10,9 %). Energie v eurozóně zdražila o 4,6 % m/m a 36,7 % y/y, bez energií ceny stouply o 0,2 % m/m a 3,9 % y/y. Přetrvávající výrobní cenové tlaky jsou relevantní pro výhled inflace, sazby ECB a marže evropského průmyslu.",
       "publishedAtUtc": "2026-12-03T10:00:00Z",
@@ -173,19 +154,19 @@
       "euRelevant": true
     },
     {
-      "eventKey": "airbus-a330neo-trent7000-repair-20261203",
-      "title": "AIR | Rolls-Royce mění vadné díly hydromechanických jednotek některých motorů Trent 7000 po aktualizaci softwaru. Airbus uvedl, že čtyři potenciálně dotčená letadla A330neo byla opravena na montážní lince a malý počet provozovaných letadel se opravuje. Bloomberg uvádí přibližně dvě desítky strojů; finanční dopad nebyl zveřejněn. Riziko pro tempo dodávek Airbusu.",
-      "publishedAtUtc": "2026-12-03T17:47:00Z",
-      "publishedAtPrague": "03. 12. 2026, 18:47",
-      "time": "03. 12. 2026, 18:47",
-      "importanceScore": 66,
-      "category": "corporate",
-      "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/",
+      "eventKey": "eu-industrial-accelerator-act-local-content-debate-20261203",
+      "title": "EU | Členské státy se neshodly na okruhu partnerských zemí v pravidlech Industrial Accelerator Act pro veřejné nákupy a dotace v odvětvích hliníku, cementu, oceli a čistých technologií včetně elektromobilů. Irsko usiluje o dohodu do 9. 12.; poslední návrh připouští evropské země včetně Británie u elektromobilů a Japonsko a Jižní Koreu u komponent. Francie širší zahrnutí komponent odmítá, Španělsko podporuje užší okruh. Výsledná pravidla ovlivní přístup dodavatelů k veřejné podpoře a konkurenceschopnost evropského průmyslu; nejde o schválenou dohodu.",
+      "publishedAtUtc": "2026-12-03T13:47:00Z",
+      "publishedAtPrague": "03. 12. 2026, 14:47",
+      "time": "03. 12. 2026, 14:47",
+      "importanceScore": 73,
+      "category": "regulation",
+      "url": "https://www.reuters.com/sustainability/climate-energy/made-or-with-europe-eu-members-are-split-over-trusted-partners-2026-12-03/",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/"
+          "url": "https://www.reuters.com/sustainability/climate-energy/made-or-with-europe-eu-members-are-split-over-trusted-partners-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -249,6 +230,25 @@
       "euRelevant": true
     },
     {
+      "eventKey": "airbus-a330neo-trent7000-repair-20261203",
+      "title": "AIR | Rolls-Royce mění vadné díly hydromechanických jednotek některých motorů Trent 7000 po aktualizaci softwaru. Airbus uvedl, že čtyři potenciálně dotčená letadla A330neo byla opravena na montážní lince a malý počet provozovaných letadel se opravuje. Bloomberg uvádí přibližně dvě desítky strojů; finanční dopad nebyl zveřejněn. Riziko pro tempo dodávek Airbusu.",
+      "publishedAtUtc": "2026-12-03T17:47:00Z",
+      "publishedAtPrague": "03. 12. 2026, 18:47",
+      "time": "03. 12. 2026, 18:47",
+      "importanceScore": 66,
+      "category": "corporate",
+      "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "italy-services-pmi-november-20261203",
       "title": "Itálie | Listopadový PMI služeb S&P Global klesl na 49,1 z říjnových 52,0 proti konsenzu Reuters 51,7; první pokles aktivity po pěti měsících růstu. Zaměstnanost 49,8 z 50,8, nové zakázky 49,9 z 53,5; kompozitní PMI 49,2 z 50,8. Cenové tlaky zmírnily, ale vstupní ceny zůstávají v expanzi (64,5).",
       "publishedAtUtc": "2026-12-03T08:47:00Z",
@@ -306,25 +306,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "france-services-pmi-november-20261203",
-      "title": "Francie | Listopadový PMI služeb vzrostl na 47,7 z říjnových 46,2, ale signalizuje desátý pokles za jedenáct měsíců. Nové zakázky klesly čtvrtý měsíc a zaměstnanost sedmý měsíc v řadě, zatímco exportní tržby rostly nejrychleji od dubna 2022. Kompozitní PMI vzrostl na 47,1 z 46,6; slabá domácí poptávka a nejistota před prezidentskou volbou přetrvávají. Růst účtovaných cen byl nejpomalejší za osm měsíců.",
-      "publishedAtUtc": "2026-12-03T08:53:00Z",
-      "publishedAtPrague": "03. 12. 2026, 09:53",
-      "time": "03. 12. 2026, 09:53",
-      "importanceScore": 76,
-      "category": "macro",
-      "url": "https://www.reuters.com/markets/europe/french-services-activity-contracts-10th-time-11-months-pmi-shows-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/french-services-activity-contracts-10th-time-11-months-pmi-shows-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "title": "EU | Německá baseload elektřina s dodáním 3. 12. zdražila o 135 % proti 2. 12. na 558,05 EUR/MWh, nejvýše od září 2022. Ceny výrazně stouply také v Dánsku, Maďarsku a Itálii kvůli očekávanému vysokému odběru a nízké výrobě z větru.",
       "eventKey": "eu-power-prices-cold-low-wind-20261203",
       "url": "https://www.ft.com/content/9aadff08-162f-42f7-a332-a98bb2f56828",
@@ -357,6 +338,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/audi-volkswagen-hold-board-meetings-us-plant-next-week-source-says-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "france-services-pmi-november-20261203",
+      "title": "Francie | Listopadový PMI služeb vzrostl na 47,7 z říjnových 46,2, ale signalizuje desátý pokles za jedenáct měsíců. Nové zakázky klesly čtvrtý měsíc a zaměstnanost sedmý měsíc v řadě, zatímco exportní tržby rostly nejrychleji od dubna 2022. Kompozitní PMI vzrostl na 47,1 z 46,6; slabá domácí poptávka a nejistota před prezidentskou volbou přetrvávají. Růst účtovaných cen byl nejpomalejší za osm měsíců.",
+      "publishedAtUtc": "2026-12-03T08:53:00Z",
+      "publishedAtPrague": "03. 12. 2026, 09:53",
+      "time": "03. 12. 2026, 09:53",
+      "importanceScore": 76,
+      "category": "macro",
+      "url": "https://www.reuters.com/markets/europe/french-services-activity-contracts-10th-time-11-months-pmi-shows-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/french-services-activity-contracts-10th-time-11-months-pmi-shows-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -422,25 +422,6 @@
         {
           "label": "Reuters / Investing.com",
           "url": "https://www.investing.com/news/economy-news/amundi-is-bullish-on-chinas-economy-but-wary-of-its-stocks-5065150"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "stm-picadvanced-acquisition-20261203",
-      "title": "STMicroelectronics | Dohodla koupi portugalské PICadvanced, která navrhuje, prototypuje a testuje fotonické a související elektronické čipy. Rozšíření kompetencí má podpořit rychlé optické spoje v AI datacentrech; ST vyrábí křemíkovou fotoniku na 300mm waferech ve Francii. Cena nezveřejněna, uzavření transakce očekává do konce 2026 při splnění běžných podmínek.",
-      "publishedAtUtc": "2026-12-03T07:19:00Z",
-      "publishedAtPrague": "03. 12. 2026, 08:19",
-      "time": "03. 12. 2026, 08:19",
-      "importanceScore": 72,
-      "category": "semiconductors",
-      "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -517,6 +498,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/markets/europe/spanish-services-growth-slowed-sharply-ahead-election-pmi-shows-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "stm-picadvanced-acquisition-20261203",
+      "title": "STMicroelectronics | Dohodla koupi portugalské PICadvanced, která navrhuje, prototypuje a testuje fotonické a související elektronické čipy. Rozšíření kompetencí má podpořit rychlé optické spoje v AI datacentrech; ST vyrábí křemíkovou fotoniku na 300mm waferech ve Francii. Cena nezveřejněna, uzavření transakce očekává do konce 2026 při splnění běžných podmínek.",
+      "publishedAtUtc": "2026-12-03T07:19:00Z",
+      "publishedAtPrague": "03. 12. 2026, 08:19",
+      "time": "03. 12. 2026, 08:19",
+      "importanceScore": 72,
+      "category": "semiconductors",
+      "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -603,25 +603,6 @@
       "euRelevant": true
     },
     {
-      "title": "BYD | Automobilka oznámila zvýšení investic v Maďarsku a prohloubení spolupráce s místními dodavateli. S premiérem projednala rozšíření závodu na autobusy v Komáromu; objem investice nezveřejnila. Jednání předsedy BYD Wang Chuanfu s premiérem Péterem Magyarem proběhlo 2. 12. v Budapešti; harmonogram investice ani parametry rozšíření závodu nebyly zveřejněny.",
-      "publishedAtPrague": "03. 12. 2026, 05:21",
-      "time": "03. 12. 2026, 05:21",
-      "publishedAtUtc": "2026-12-03T04:21:00Z",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/chinas-byd-increase-investment-hungary-expand-bus-factory-2026-12-03/",
-      "eventKey": "byd-hungary-investment-bus-komarom-20261203",
-      "euRelevant": true,
-      "importanceScore": 66,
-      "category": "Corporate",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/chinas-byd-increase-investment-hungary-expand-bus-factory-2026-12-03/"
-        }
-      ]
-    },
-    {
       "eventKey": "redeia-chair-transition-20261203",
       "title": "RED / Španělsko | Předsedkyně společnosti Redeia Beatriz Corredor odejde, dosud však nepodala rezignaci a povede představenstvo v přechodném období očekávaném do začátku roku 2027. Společnost vlastní provozovatele přenosové soustavy Red Eléctrica; španělský stát drží přes SEPI přibližně 20 % akcií. Změna vedení přichází po kritice řízení soustavy v souvislosti s výpadkem elektřiny ve Španělsku a Portugalsku v dubnu 2025, jehož spouštěčem bylo podle vyšetřování přepětí. Jde o změnu správy strategické energetické infrastruktury.",
       "publishedAtUtc": "2026-12-03T12:55:00Z",
@@ -662,5 +643,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-03T11:16:57Z",
-  "lastAttemptAtUtc": "2026-12-04T04:01:21Z"
+  "lastAttemptAtUtc": "2026-12-04T04:21:26Z"
 }
