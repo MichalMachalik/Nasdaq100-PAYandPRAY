@@ -166,32 +166,6 @@
       }
     },
     {
-      "eventKey": "trump-fed-rates-20261203",
-      "title": "FED | Prezident Trump podle Reuters vyzval ke snížení amerických úrokových sazeb a uvedl, že mu ráno telefonoval předseda Fedu Kevin Warsh. Nejde o rozhodnutí FOMC ani potvrzení změny sazeb; relevantní pro očekávanou měnovou politiku a diskontní sazby technologických akcií.",
-      "publishedAtUtc": "2026-12-03T20:07:00Z",
-      "publishedAtPrague": "03. 12. 2026 21:07",
-      "time": "03. 12. 2026 21:07",
-      "importanceScore": 76,
-      "category": "macro",
-      "url": "https://www.reuters.com/world/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/trump-says-us-should-lower-interest-rates-spoke-with-fed-chair-warsh-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "translations": {
-        "title": {
-          "cs": "FED | Prezident Trump podle Reuters vyzval ke snížení amerických úrokových sazeb a uvedl, že mu ráno telefonoval předseda Fedu Kevin Warsh. Nejde o rozhodnutí FOMC ani potvrzení změny sazeb; relevantní pro očekávanou měnovou politiku a diskontní sazby technologických akcií.",
-          "en": "FED | According to Reuters, President Trump called for lower US interest rates and said Fed chair Kevin Warsh had called him that morning. This is neither an FOMC decision nor confirmation of a rate change; it is relevant to monetary-policy expectations and discount rates for technology equities."
-        }
-      }
-    },
-    {
       "eventKey": "dash-ai-cyberattack-disclosure-20261203",
       "title": "DASH | DoorDash podle Reuters oznámila, že v listopadu neoprávněné osoby využily nástroje AI k získání kontaktních údajů uživatelů (jména, e-maily, telefony a doručovací adresy). Úplné bankovní údaje, údaje platebních karet ani hesla podle firmy kompromitovány nebyly. Firma přístup zastavila, zahájila vyšetřování a informovala dotčené uživatele. Riziko pro náklady na zabezpečení a důvěru zákazníků; finanční dopad nevyčíslen.",
       "publishedAtUtc": "2026-12-03T23:11:00Z",
@@ -214,32 +188,6 @@
         "title": {
           "cs": "DASH | DoorDash podle Reuters oznámila, že v listopadu neoprávněné osoby využily nástroje AI k získání kontaktních údajů uživatelů (jména, e-maily, telefony a doručovací adresy). Úplné bankovní údaje, údaje platebních karet ani hesla podle firmy kompromitovány nebyly. Firma přístup zastavila, zahájila vyšetřování a informovala dotčené uživatele. Riziko pro náklady na zabezpečení a důvěru zákazníků; finanční dopad nevyčíslen.",
           "en": "DASH | According to Reuters, DoorDash announced that unauthorized parties had used AI tools in November to obtain users' contact details (names, emails, phone numbers and delivery addresses). The company said full bank details, payment card information and passwords had not been compromised. It stopped the access, launched an investigation and notified affected users. Risk to security costs and customer trust; the financial impact has not been quantified."
-        }
-      }
-    },
-    {
-      "eventKey": "cognition-funding-20261203",
-      "title": "AI | Cognition získala přes 3 mld. USD při ocenění 78 mld. USD oproti 48 mld. USD v září; anualizované tempo tržeb podle firmy vzrostlo z téměř 900 mil. USD na více než 1,4 mld. USD. Kapitál má financovat vývoj týmů softwarových AI agentů a hledání zranitelností. Relevantní pro konkurenci a poptávku po AI softwaru; mezi zákazníky patří NVIDIA.",
-      "publishedAtUtc": "2026-12-03T20:13:00Z",
-      "publishedAtPrague": "03. 12. 2026 21:13",
-      "time": "03. 12. 2026 21:13",
-      "importanceScore": 69,
-      "category": "corporate",
-      "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "translations": {
-        "title": {
-          "cs": "AI | Cognition získala přes 3 mld. USD při ocenění 78 mld. USD oproti 48 mld. USD v září; anualizované tempo tržeb podle firmy vzrostlo z téměř 900 mil. USD na více než 1,4 mld. USD. Kapitál má financovat vývoj týmů softwarových AI agentů a hledání zranitelností. Relevantní pro konkurenci a poptávku po AI softwaru; mezi zákazníky patří NVIDIA.",
-          "en": "AI | Cognition raised more than $3 billion at a $78 billion valuation, compared with $48 billion in September; according to the company, its annualized revenue run rate increased from nearly $900 million to more than $1.4 billion. The capital is intended to fund development of teams of software AI agents and vulnerability discovery. Relevant to competition and demand for AI software; NVIDIA is among its customers."
         }
       }
     }
