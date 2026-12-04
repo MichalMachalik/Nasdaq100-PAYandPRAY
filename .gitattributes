@@ -10,10 +10,6 @@
 *.sql linguist-language=SQL linguist-detectable -linguist-documentation
 /.github/**/*.yml linguist-language=YAML linguist-detectable -linguist-documentation
 /.github/**/*.yaml linguist-language=YAML linguist-detectable -linguist-documentation
-/config/*.json linguist-language=JSON linguist-detectable -linguist-documentation
-/schemas/*.json linguist-language=JSON linguist-detectable -linguist-documentation
-/package.json linguist-language=JSON linguist-detectable -linguist-documentation
-/tsconfig.json linguist-language=JSON linguist-detectable -linguist-documentation
 /pyproject.toml linguist-language=TOML linguist-detectable -linguist-documentation
 
 # Generated output, dependency code and non-source data.
@@ -24,3 +20,6 @@
 /inbox/** -linguist-detectable
 package-lock.json linguist-generated
 /docs/assets/** linguist-documentation
+
+# JSON data is omitted from language statistics.
+*.json -linguist-detectable
