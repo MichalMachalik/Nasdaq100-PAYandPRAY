@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "04. 12. 2026 20:57 CET",
+      "summary": "Cash NDX 27 008,14 b. (−2,18 %, 20:34 CET, WSJ) částečně umazal pokles. Tlak na AI a polovodiče přetrvává; VXN 26,46 k 3. 12. Kontrola zpráv částečná, breadth vykazuje rozpor.",
+      "sourceLinks": [
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+        },
+        {
+          "label": "FRED",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 27 008,14 b. (−2,18 %, 20:34 CET, WSJ) částečně umazal pokles. Tlak na AI a polovodiče přetrvává; VXN 26,46 k 3. 12. Kontrola zpráv částečná, breadth vykazuje rozpor.",
+          "en": "Cash NDX at 27,008.14 points (−2.18%, 20:34 CET, WSJ) pared part of its decline. Pressure on AI and semiconductors persists; VXN 26.46 as of 3 December. News checks partial, breadth data inconsistent."
+        }
+      }
+    },
+    {
       "time": "04. 12. 2026 20:02 CET",
       "summary": "Cash NDX 26 947,25 b. (−2,40 %, 20:00 CET, WSJ) mírně zmírnil pokles. Tlak na AI a riziko odkladu výkazu NVIDIA přetrvávají; VXN 26,46 k 3. 12. Kontrola zpráv částečná.",
       "sourceLinks": [

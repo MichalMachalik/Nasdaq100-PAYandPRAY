@@ -1,12 +1,12 @@
 {
-  "updatedAtPrague": "04. 12. 2026 20:02 CET",
-  "marketStatus": "Cash NDX: otevřeno; intradenní kotace WSJ ve 20:00 CET, nikoli závěr.",
+  "updatedAtPrague": "04. 12. 2026 20:57 CET",
+  "marketStatus": "Cash NDX: otevřeno; intradenní kotace WSJ ve 20:34 CET, nikoli závěr.",
   "ndx": {
-    "value": 26947.25,
-    "changePercent": -2.4,
+    "value": 27008.14,
+    "changePercent": -2.18,
     "ath": 31361.37,
-    "asOf": "04. 12. 2026 20:00 CET (intradenní, přesnost na minuty)",
-    "quotedAtUtc": "2026-12-04T19:00:00Z",
+    "asOf": "04. 12. 2026 20:34 CET (intradenní, přesnost na minuty)",
+    "quotedAtUtc": "2026-12-04T19:34:00Z",
     "source": "Wall Street Journal",
     "sourceUrl": "https://www.wsj.com/market-data/index/ndx",
     "isDailyClose": false,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry znovu ověřeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., poslední údaj publisheru; Yahoo historie samostatně nedostupná). VXN 26,46 (3. 12., FRED ověřeno)."
+    "reason": "MA50 breadth: publisher 51,5 % (52/101, 3. 12.); StockCurry nyní za stejný den uvádí 48,51 % (49/101), dnešní vzorek je neúplný (80). Rozpor a selhání updateru, nikoli nový potvrzený údaj. RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., poslední údaj publisheru; Yahoo historie samostatně nedostupná). VXN 26,46 (3. 12., FRED ověřeno)."
   },
-  "driver": "Cash NDX ve 20:00 CET ztrácel 2,40 %, mírně méně než v 18:59. Reuters popisuje pokračující tlak na AI akcie kvůli riziku odkladu výkazu NVIDIA a obavám o monetizaci AI po zprávě WSJ o tržbách OpenAI. Slabší americká zaměstnanost současně zmírnila sázky na další zpřísňování Fedu. Kontrola zpráv je částečná; původní časy nových kandidátů nebyly spolehlivě ověřeny.",
+  "driver": "Cash NDX ve 20:34 CET ztrácel 2,18 %, méně než ve 20:00. Reuters uvádí pokračující výprodej AI a polovodičů: SOX ztrácel přes 5 %, CoreWeave, Nebius a IREN přes 10 %. Riziko odkladu výkazu NVIDIA zůstává nepotvrzené a zpráva WSJ o slabších tržbách OpenAI zatěžuje očekávání návratnosti AI investic. Slabší zaměstnanost zmírnila sázky na další zvyšování sazeb v roce 2027. Kontrola zpráv je částečná; původní časy nových kandidátů nebyly spolehlivě ověřeny.",
   "news": [
     {
       "eventKey": "us-nfp-november-2026",
@@ -192,32 +192,6 @@
       }
     },
     {
-      "eventKey": "cognition-funding-20261203",
-      "title": "AI | Cognition získala přes 3 mld. USD při ocenění 78 mld. USD oproti 48 mld. USD v září; anualizované tempo tržeb podle firmy vzrostlo z téměř 900 mil. USD na více než 1,4 mld. USD. Kapitál má financovat vývoj týmů softwarových AI agentů a hledání zranitelností. Relevantní pro konkurenci a poptávku po AI softwaru; mezi zákazníky patří NVIDIA.",
-      "publishedAtUtc": "2026-12-03T20:13:00Z",
-      "publishedAtPrague": "03. 12. 2026 21:13",
-      "time": "03. 12. 2026 21:13",
-      "importanceScore": 69,
-      "category": "corporate",
-      "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "translations": {
-        "title": {
-          "cs": "AI | Cognition získala přes 3 mld. USD při ocenění 78 mld. USD oproti 48 mld. USD v září; anualizované tempo tržeb podle firmy vzrostlo z téměř 900 mil. USD na více než 1,4 mld. USD. Kapitál má financovat vývoj týmů softwarových AI agentů a hledání zranitelností. Relevantní pro konkurenci a poptávku po AI softwaru; mezi zákazníky patří NVIDIA.",
-          "en": "AI | Cognition raised more than $3 billion at a $78 billion valuation, compared with $48 billion in September; according to the company, its annualized revenue run rate increased from nearly $900 million to more than $1.4 billion. The capital is intended to fund development of teams of software AI agents and vulnerability discovery. Relevant to competition and demand for AI software; NVIDIA is among its customers."
-        }
-      }
-    },
-    {
       "eventKey": "dash-ai-cyberattack-disclosure-20261203",
       "title": "DASH | DoorDash podle Reuters oznámila, že v listopadu neoprávněné osoby využily nástroje AI k získání kontaktních údajů uživatelů (jména, e-maily, telefony a doručovací adresy). Úplné bankovní údaje, údaje platebních karet ani hesla podle firmy kompromitovány nebyly. Firma přístup zastavila, zahájila vyšetřování a informovala dotčené uživatele. Riziko pro náklady na zabezpečení a důvěru zákazníků; finanční dopad nevyčíslen.",
       "publishedAtUtc": "2026-12-03T23:11:00Z",
@@ -242,19 +216,45 @@
           "en": "DASH | According to Reuters, DoorDash announced that unauthorized parties had used AI tools in November to obtain users' contact details (names, emails, phone numbers and delivery addresses). The company said full bank details, payment card information and passwords had not been compromised. It stopped the access, launched an investigation and notified affected users. Risk to security costs and customer trust; the financial impact has not been quantified."
         }
       }
+    },
+    {
+      "eventKey": "cognition-funding-20261203",
+      "title": "AI | Cognition získala přes 3 mld. USD při ocenění 78 mld. USD oproti 48 mld. USD v září; anualizované tempo tržeb podle firmy vzrostlo z téměř 900 mil. USD na více než 1,4 mld. USD. Kapitál má financovat vývoj týmů softwarových AI agentů a hledání zranitelností. Relevantní pro konkurenci a poptávku po AI softwaru; mezi zákazníky patří NVIDIA.",
+      "publishedAtUtc": "2026-12-03T20:13:00Z",
+      "publishedAtPrague": "03. 12. 2026 21:13",
+      "time": "03. 12. 2026 21:13",
+      "importanceScore": 69,
+      "category": "corporate",
+      "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "continuing",
+      "translations": {
+        "title": {
+          "cs": "AI | Cognition získala přes 3 mld. USD při ocenění 78 mld. USD oproti 48 mld. USD v září; anualizované tempo tržeb podle firmy vzrostlo z téměř 900 mil. USD na více než 1,4 mld. USD. Kapitál má financovat vývoj týmů softwarových AI agentů a hledání zranitelností. Relevantní pro konkurenci a poptávku po AI softwaru; mezi zákazníky patří NVIDIA.",
+          "en": "AI | Cognition raised more than $3 billion at a $78 billion valuation, compared with $48 billion in September; according to the company, its annualized revenue run rate increased from nearly $900 million to more than $1.4 billion. The capital is intended to fund development of teams of software AI agents and vulnerability discovery. Relevant to competition and demand for AI software; NVIDIA is among its customers."
+        }
+      }
     }
   ],
   "leaders": [
     {
       "ticker": "MU",
-      "changePercent": -3.71,
-      "impact": "Řádná seance 4. 12. 19:49 CET (WSJ, čas na minuty).",
+      "changePercent": -2.74,
+      "impact": "Řádná seance 4. 12. 20:36 CET (WSJ, čas na minuty).",
       "sourceUrl": "https://www.wsj.com/market-data/stock/mu"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -7.61,
-      "impact": "Řádná seance 4. 12. 19:53 CET (WSJ, čas na minuty).",
+      "changePercent": -7.65,
+      "impact": "Řádná seance 4. 12. 20:27 CET (WSJ, čas na minuty).",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -291,6 +291,30 @@
     }
   },
   "archive": [
+    {
+      "time": "04. 12. 2026 20:57 CET",
+      "summary": "Cash NDX 27 008,14 b. (−2,18 %, 20:34 CET, WSJ) částečně umazal pokles. Tlak na AI a polovodiče přetrvává; VXN 26,46 k 3. 12. Kontrola zpráv částečná, breadth vykazuje rozpor.",
+      "sourceLinks": [
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+        },
+        {
+          "label": "FRED",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 27 008,14 b. (−2,18 %, 20:34 CET, WSJ) částečně umazal pokles. Tlak na AI a polovodiče přetrvává; VXN 26,46 k 3. 12. Kontrola zpráv částečná, breadth vykazuje rozpor.",
+          "en": "Cash NDX at 27,008.14 points (−2.18%, 20:34 CET, WSJ) pared part of its decline. Pressure on AI and semiconductors persists; VXN 26.46 as of 3 December. News checks partial, breadth data inconsistent."
+        }
+      }
+    },
     {
       "time": "04. 12. 2026 20:02 CET",
       "summary": "Cash NDX 26 947,25 b. (−2,40 %, 20:00 CET, WSJ) mírně zmírnil pokles. Tlak na AI a riziko odkladu výkazu NVIDIA přetrvávají; VXN 26,46 k 3. 12. Kontrola zpráv částečná.",
@@ -600,24 +624,6 @@
         {
           "label": "BLS – kalendář",
           "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
-        }
-      ]
-    },
-    {
-      "time": "04. 12. 2026 06:04 CET",
-      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. znovu potvrzen); Nasdaq oficiálně oznámil zařazení Anthropic do NDX od 21. 12.; asijské trhy pod tlakem obav o AI. Kontrola zpráv částečná.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "Nasdaq – Anthropic",
-          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
-        },
-        {
-          "label": "Reuters – asijské trhy",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
         }
       ]
     }
@@ -3046,7 +3052,7 @@
       "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/"
     },
     {
-      "name": "Reuters – AI a NFP 4. 12.",
+      "name": "Reuters",
       "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
     },
     {
@@ -3090,11 +3096,11 @@
       "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184"
     }
   ],
-  "reportAtUtc": "2026-12-04T19:02:49Z",
+  "reportAtUtc": "2026-12-04T19:57:11Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX ve 20:00 CET ztrácel 2,40 %, mírně méně než v 18:59. Reuters popisuje pokračující tlak na AI akcie kvůli riziku odkladu výkazu NVIDIA a obavám o monetizaci AI po zprávě WSJ o tržbách OpenAI. Slabší americká zaměstnanost současně zmírnila sázky na další zpřísňování Fedu. Kontrola zpráv je částečná; původní časy nových kandidátů nebyly spolehlivě ověřeny.",
-      "en": "Cash NDX was down 2.40% at 20:00 CET, slightly less than at 18:59. Reuters describes continued pressure on AI stocks amid the risk of a delayed NVIDIA filing and concerns about AI monetization following WSJ's report on OpenAI revenue. Weaker US employment also tempered bets on further Fed tightening. News checks are partial; original publication times of new candidates could not be reliably verified."
+      "cs": "Cash NDX ve 20:34 CET ztrácel 2,18 %, méně než ve 20:00. Reuters uvádí pokračující výprodej AI a polovodičů: SOX ztrácel přes 5 %, CoreWeave, Nebius a IREN přes 10 %. Riziko odkladu výkazu NVIDIA zůstává nepotvrzené a zpráva WSJ o slabších tržbách OpenAI zatěžuje očekávání návratnosti AI investic. Slabší zaměstnanost zmírnila sázky na další zvyšování sazeb v roce 2027. Kontrola zpráv je částečná; původní časy nových kandidátů nebyly spolehlivě ověřeny.",
+      "en": "Cash NDX was down 2.18% at 20:34 CET, less than at 20:00. Reuters reports continued selling in AI and semiconductor stocks: SOX was down more than 5%, while CoreWeave, Nebius and IREN were down more than 10%. A possible delay in NVIDIA's filing remains unconfirmed, and WSJ's report of weaker OpenAI revenue is weighing on expectations for returns on AI investment. Weaker employment tempered bets on further rate hikes in 2027. News checks are partial; the original publication times of new candidates could not be reliably verified."
     },
     "macro": {
       "cs": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen). Michigan | 4. 12.: předběžná prosincová důvěra 55,7 vs. 51,5 v listopadu; roční inflační očekávání 3,5 % vs. 3,7 %, dlouhodobá 3,2 % vs. 3,3 %.",
