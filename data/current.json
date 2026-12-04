@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "04. 12. 2026 09:56 CET",
+  "updatedAtPrague": "04. 12. 2026 10:56 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 znovu potvrzen Nasdaq. Původní čas kotace zachován.",
   "ndx": {
     "value": 27610.99,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle potvrzeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie samostatně nedostupná). VXN 26,46 (2. 12., Cboe/FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen)."
   },
-  "driver": "Reuters 4. 12.: tlak na AI se přenesl do Evropy, STOXX 600 v 08:00 UTC klesl o 0,25 % na 654,91 bodu, technologický sektor o 1,24 %. Před NFP se obnovují obavy o návratnost AI investic po zprávách o nenaplnění tržeb OpenAI. Reuters uvádí pokles Nasdaq futures přibližně o 2,3 %; nejde o cash NDX ani aktuální samostatně ověřenou kotaci NQ. Původní čas nových článků v UTC nezávisle nepotvrzen; kontrola rankingů částečná.",
+  "driver": "FT a Reuters 4. 12.: tlak na AI přetrvává před NFP; podle ranního přehledu FT oslabují Nasdaq futures o 2,1 % (čas konkrétní kotace nezveřejněn; nejde o cash NDX). Reuters v 08:00 UTC zaznamenal pokles evropských technologií o 1,24 % a ASML o 4,4 %. ECB 4. 12. zveřejnila projev viceprezidenta Vujčiće o potenciálu AI zvýšit roční růst produktivity eurozóny o 0,3–0,4 p. b. v příštím desetiletí; odhad, nikoli realizovaný výsledek. Původní časy nových článků nezávisle nepotvrzeny, rankingy částečně ověřeny.",
   "news": [
     {
       "eventKey": "anthropic-nasdaq100-fast-entry-confirmed-20261204",
@@ -221,26 +221,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
-      "eventKey": "nvda-china-h200-export-guardrails-feedback-20261203",
-      "title": "NVDA | Podle shrnutí výpovědi právního ředitele Tima Tetera, které zveřejnil zahraniční výbor Sněmovny reprezentantů USA, NVIDIA předala americkým úřadům připomínky Alibaba a ByteDance k navrhovaným podmínkám pro prodej čipů H200 do Číny; možná se zapojily i Tencent a Baidu. Není jasné, zda ministerstvo obchodu změny přijalo. Rizikem pro NVIDIA je další zpřísnění dohledu nad exportem a podmínkami prodeje.",
-      "publishedAtUtc": "2026-12-03T09:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 10:40",
-      "time": "03. 12. 2026, 10:40",
-      "importanceScore": 85,
-      "category": "regulation",
-      "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -2240,7 +2220,19 @@
     {
       "name": "Reuters",
       "url": "https://www.reuters.com/markets/europe/european-shares-slip-tech-weakness-set-weekly-gain-2026-12-04/"
+    },
+    {
+      "name": "Financial Times – AI",
+      "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f"
+    },
+    {
+      "name": "Reuters / Investing.com – evropské trhy",
+      "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405"
+    },
+    {
+      "name": "ECB – AI produktivita",
+      "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
     }
   ],
-  "reportAtUtc": "2026-12-04T08:56:00Z"
+  "reportAtUtc": "2026-12-04T09:56:40Z"
 }

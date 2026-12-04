@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "04. 12. 2026 10:56 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). FT: obnovené obavy o AI před NFP; futures pod tlakem. Breadth 51,5 % potvrzeno; rankingy částečně ověřeny.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f"
+        },
+        {
+          "label": "BLS",
+          "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+        }
+      ]
+    },
+    {
       "time": "04. 12. 2026 09:56 CET",
       "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: evropský technologický sektor v 08:00 UTC −1,24 %, před NFP pokračují obavy o AI. Breadth 51,5 % potvrzeno; rankingy částečně ověřeny.",
       "sourceLinks": [
