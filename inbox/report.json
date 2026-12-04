@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "04. 12. 2026 22:58 CET",
-  "marketStatus": "Cash NDX: uzavřeno, závěr 4. 12. potvrzen Nasdaq a WSJ (publikace WSJ aktualizována 22:36 CET).",
+  "updatedAtPrague": "04. 12. 2026 23:58 CET",
+  "marketStatus": "Cash NDX: uzavřeno, závěr 4. 12. potvrzen Nasdaq a WSJ (WSJ aktualizována 23:15 CET).",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -8,17 +8,43 @@
     "asOf": "04. 12. 2026 22:00 CET (závěr seance, Nasdaq / WSJ)",
     "quotedAtUtc": "2026-12-04T21:00:00Z",
     "source": "Nasdaq / Wall Street Journal",
-    "sourceUrl": "https://indexes.nasdaq.com/index/Overview/NDX",
+    "sourceUrl": "https://www.wsj.com/market-data/index/ndx",
     "isDailyClose": true,
     "state": "closed"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth: publisher 51,5 % (52/101, 3. 12.); StockCurry 48,51 % za 3. 12. a 47,52 % za 4. 12., bez potvrzeného času finálního snapshotu. Rozpor a selhání updateru. RSI14 50,26, NDX 4,04 % pod MA50 (3. 12., poslední údaj publisheru; nový závěr indikátorů nepotvrzen). VXN 26,46 (3. 12., FRED)."
+    "reason": "MA50 breadth 47,5 % (48/101, 4. 12.; StockCurry 47,52 %, 3. 12. 48,51 %). Publisher obnovil breadth a RSI14 45,19, NDX 6,30 % pod MA50 k závěru 4. 12.; historii Yahoo nelze nezávisle načíst. VXN 26,46 (3. 12., FRED)."
   },
-  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %). Výprodej AI a polovodičů pokračoval; podle Reuters přetrvávají obavy z možného odkladu výkazu NVIDIA a z návratnosti AI investic. Reuters nově upozornil na tlak na vedení NVIDIA a otázky ohledně nástupnictví a nezávislosti správní rady. Nový termín výkazu ani změna vedení nejsou potvrzeny. Kontrola zpráv je částečná.",
+  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %). NVIDIA potvrdila odklad 10-Q a závažné nedostatky v interních kontrolách finančního výkaznictví; podle firmy dosavadní výkazy nebyly zkresleny. Přezkum exportní compliance pokračuje. Reuters ve 23:41 CET informoval o utajovaném slyšení CEO NVIDIA v Kongresu 10. 12. NVDA po závěru řádné seance dále klesala. Kontrola zpráv je částečná.",
   "news": [
+    {
+      "eventKey": "nvda-house-intelligence-hearing-20261210",
+      "title": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
+      "publishedAtUtc": "2026-12-04T22:41:00Z",
+      "publishedAtPrague": "04. 12. 2026, 23:41",
+      "time": "04. 12. 2026, 23:41",
+      "importanceScore": 79,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
+          "en": "NVDA | Reuters reported that the US House Intelligence Committee announced NVIDIA CEO Jensen Huang will appear at a classified hearing on 10 December. This will be his third congressional testimony since reports about his relationship with a former Megaspeed executive. Continuing regulatory and reputational risk for NVIDIA; no new export restriction has been announced."
+        }
+      }
+    },
     {
       "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
       "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
@@ -42,6 +68,40 @@
         "title": {
           "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
           "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
+        }
+      }
+    },
+    {
+      "eventKey": "nvda-10q-filing-deadline-risk-20261204",
+      "title": "NVDA | NVIDIA 4. 12. potvrdila, že nestihne termín podání formuláře 10-Q za kvartál končící 25. 10. kvůli probíhajícímu šetření správní rady týkajícímu se CEO a možného porušení exportních pravidel. Firma odhalila závažné nedostatky v interních kontrolách finančního výkaznictví, včetně selhání vedení při oznamování možných střetů zájmů; dosavadní účetní výkazy podle firmy nebyly v důsledku těchto nedostatků zkresleny, dřívější závěry o účinnosti kontrol však již nelze považovat za spolehlivé. Přezkoumává také dodávky regulovaných produktů na Tchaj-wanu a související účetní dopady. Výsledky zveřejnila 17. 11.; 10-Q chce podat v rámci prodloužené lhůty, nikoli garantovaného termínu. Akcie v řádné seanci 4. 12. uzavřely o 7,81 % níže. Zvýšené riziko pro důvěru investorů, účetní transparentnost a ocenění polovodičů.",
+      "publishedAtUtc": "2026-12-04T14:59:00Z",
+      "publishedAtPrague": "04. 12. 2026, 15:59",
+      "time": "04. 12. 2026, 15:59",
+      "importanceScore": 90,
+      "category": "corporate",
+      "source": "MarketWatch / Reuters",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+        },
+        {
+          "label": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
+        },
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "NVDA | NVIDIA 4. 12. potvrdila, že nestihne termín podání formuláře 10-Q za kvartál končící 25. 10. kvůli probíhajícímu šetření správní rady týkajícímu se CEO a možného porušení exportních pravidel. Firma odhalila závažné nedostatky v interních kontrolách finančního výkaznictví, včetně selhání vedení při oznamování možných střetů zájmů; dosavadní účetní výkazy podle firmy nebyly v důsledku těchto nedostatků zkresleny, dřívější závěry o účinnosti kontrol však již nelze považovat za spolehlivé. Přezkoumává také dodávky regulovaných produktů na Tchaj-wanu a související účetní dopady. Výsledky zveřejnila 17. 11.; 10-Q chce podat v rámci prodloužené lhůty, nikoli garantovaného termínu. Akcie v řádné seanci 4. 12. uzavřely o 7,81 % níže. Zvýšené riziko pro důvěru investorů, účetní transparentnost a ocenění polovodičů.",
+          "en": "NVDA | On 4 December NVIDIA confirmed it would miss the deadline for filing its Form 10-Q for the quarter ended 25 October because of the board's ongoing investigation involving its CEO and potential export-control violations. It identified material weaknesses in internal control over financial reporting, including management's failure to disclose potential conflicts of interest; according to the company these weaknesses had not misstated prior financial statements, but earlier conclusions on control effectiveness can no longer be relied upon. It is also reviewing shipments of controlled products in Taiwan and related accounting implications. It released results on 17 November and intends to file the 10-Q within the extension period, not a guaranteed date. Shares closed down 7.81% in the regular session on 4 December. Heightened risks to investor confidence, accounting transparency and semiconductor valuations."
         }
       }
     },
@@ -74,40 +134,6 @@
         }
       },
       "kind": "new"
-    },
-    {
-      "eventKey": "nvda-10q-filing-deadline-risk-20261204",
-      "title": "NVDA | MarketWatch a Reuters informují, že NVIDIA může zmeškat termín 4. 12. pro podání čtvrtletního formuláře 10-Q u SEC. Výsledky za kvartál končící 25. 10. zveřejnila 17. 11.; podání odložila kvůli dodatečnému přezkumu rizikových informací. Důvod případného dalšího odkladu není potvrzen, firma na žádost Reuters o komentář bezprostředně nereagovala. Riziko pro důvěru investorů, účetní transparentnost a ocenění polovodičového sektoru; nejde o potvrzené zmeškání termínu. Akcie NVDA nakonec uzavřely o 7,81 % níže (WSJ, 4. 12. 22:00 CET).",
-      "publishedAtUtc": "2026-12-04T14:59:00Z",
-      "publishedAtPrague": "04. 12. 2026, 15:59",
-      "time": "04. 12. 2026, 15:59",
-      "importanceScore": 90,
-      "category": "corporate",
-      "source": "MarketWatch / Reuters",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f",
-      "sourceLinks": [
-        {
-          "label": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
-        },
-        {
-          "label": "WSJ – NVDA",
-          "url": "https://www.wsj.com/market-data/stock/nvda"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "NVDA | MarketWatch a Reuters informují, že NVIDIA může zmeškat termín 4. 12. pro podání čtvrtletního formuláře 10-Q u SEC. Výsledky za kvartál končící 25. 10. zveřejnila 17. 11.; podání odložila kvůli dodatečnému přezkumu rizikových informací. Důvod případného dalšího odkladu není potvrzen, firma na žádost Reuters o komentář bezprostředně nereagovala. Riziko pro důvěru investorů, účetní transparentnost a ocenění polovodičového sektoru; nejde o potvrzené zmeškání termínu. Akcie NVDA nakonec uzavřely o 7,81 % níže (WSJ, 4. 12. 22:00 CET).",
-          "en": "NVDA | MarketWatch and Reuters report that NVIDIA may miss its December 4 deadline for filing its quarterly Form 10-Q with the SEC. It reported results for the quarter ended October 25 on November 17; the filing was delayed for additional review of risk disclosures. The reason for any further delay has not been confirmed, and the company did not immediately respond to Reuters' request for comment. This poses risks to investor confidence, accounting transparency and semiconductor valuations; a missed deadline has not been confirmed. NVDA shares ultimately closed down 7.81% (WSJ, 4 December at 22:00 CET)."
-        }
-      }
     },
     {
       "eventKey": "eu-ribera-digital-tax-20261204",
@@ -244,7 +270,7 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Subjektivní odhad beze změny: NDX 4,04 % pod MA50 k závěru 3. 12. a VXN 26,46 (3. 12.).",
+    "athReason": "Subjektivní odhad beze změny: NDX 6,30 % pod MA50 k závěru 4. 12. (publisher) a VXN 26,46 (3. 12.). Nové regulatorní a účetní riziko NVIDIA; bez kalibrovaného přepočtu pravděpodobnosti.",
     "downside": "−5,3 až −9,3 %",
     "downsideReason": "Modelový 25. percentil koncové ceny; VXN 26,46 (2026-12-03). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
@@ -270,26 +296,26 @@
   },
   "archive": [
     {
-      "time": "04. 12. 2026 22:58 CET",
-      "summary": "Cash NDX uzavřel na 26 895,39 b. (−2,59 %); NVDA −7,81 %, tlak na AI přetrvává. Treasury za 3. 12. nezávisle potvrzeny. Kontrola zpráv částečná, breadth vykazuje rozpor a RSI čeká na nový závěr.",
+      "time": "04. 12. 2026 23:58 CET",
+      "summary": "NDX závěr 4. 12. 26 895,39 b. (−2,59 %). NVIDIA potvrdila odklad 10-Q a závažné nedostatky finančních kontrol; další slyšení CEO 10. 12. Breadth obnovena na 47,5 %, RSI14 na 45,19 dle publisheru. Kontrola zpráv částečná.",
       "sourceLinks": [
         {
           "label": "Nasdaq",
           "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+          "label": "Reuters – odklad 10-Q",
+          "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
         },
         {
-          "label": "FRED",
-          "url": "https://fred.stlouisfed.org/series/DGS10"
+          "label": "Reuters – slyšení",
+          "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
         }
       ],
       "translations": {
         "summary": {
-          "cs": "Cash NDX uzavřel na 26 895,39 b. (−2,59 %); NVDA −7,81 %, tlak na AI přetrvává. Treasury za 3. 12. nezávisle potvrzeny. Kontrola zpráv částečná, breadth vykazuje rozpor a RSI čeká na nový závěr.",
-          "en": "Cash NDX closed at 26,895.39 points (−2.59%); NVDA −7.81%, pressure on AI persists. Treasury yields for 3 December independently confirmed. News checks partial, breadth inconsistent and RSI awaiting a new completed-session reading."
+          "cs": "NDX závěr 4. 12. 26 895,39 b. (−2,59 %). NVIDIA potvrdila odklad 10-Q a závažné nedostatky finančních kontrol; další slyšení CEO 10. 12. Breadth obnovena na 47,5 %, RSI14 na 45,19 dle publisheru. Kontrola zpráv částečná.",
+          "en": "NDX closed on 4 December at 26,895.39 points (−2.59%). NVIDIA confirmed a 10-Q delay and material weaknesses in financial controls; another CEO hearing is scheduled for 10 December. Breadth refreshed to 47.5% and RSI14 to 45.19 according to the publisher. News checks partial."
         }
       }
     }
@@ -1658,7 +1684,7 @@
       "url": "https://www.reuters.com/markets/asia/singapore-third-quarter-gdp-grows-61-2026-11-24/"
     },
     {
-      "name": "StockCurry – MA50 breadth",
+      "name": "StockCurry",
       "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
     },
     {
@@ -2738,7 +2764,7 @@
       "url": "https://finance.yahoo.com/quote/MU/history/"
     },
     {
-      "name": "wsj",
+      "name": "WSJ NDX",
       "url": "https://www.wsj.com/market-data/index/ndx"
     },
     {
@@ -2754,7 +2780,7 @@
       "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
     },
     {
-      "name": "Reuters – NVDA 10-Q",
+      "name": "Reuters – odklad 10-Q",
       "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
     },
     {
@@ -2776,13 +2802,17 @@
     {
       "name": "eu",
       "url": "https://www.nasdaq.com/articles/european-markets-finished-mixed-friday"
+    },
+    {
+      "name": "Reuters – slyšení 10. 12.",
+      "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
     }
   ],
-  "reportAtUtc": "2026-12-04T21:58:28Z",
+  "reportAtUtc": "2026-12-04T22:58:50Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %). Výprodej AI a polovodičů pokračoval; podle Reuters přetrvávají obavy z možného odkladu výkazu NVIDIA a z návratnosti AI investic. Reuters nově upozornil na tlak na vedení NVIDIA a otázky ohledně nástupnictví a nezávislosti správní rady. Nový termín výkazu ani změna vedení nejsou potvrzeny. Kontrola zpráv je částečná.",
-      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59%). Selling in AI and semiconductor stocks continued; Reuters reported lingering concerns about a possible delay in NVIDIA's filing and returns on AI investment. Reuters also highlighted pressure on NVIDIA leadership and questions about succession and board independence. No new filing date or management change has been confirmed. News checks are partial."
+      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %). NVIDIA potvrdila odklad 10-Q a závažné nedostatky v interních kontrolách finančního výkaznictví; podle firmy dosavadní výkazy nebyly zkresleny. Přezkum exportní compliance pokračuje. Reuters ve 23:41 CET informoval o utajovaném slyšení CEO NVIDIA v Kongresu 10. 12. NVDA po závěru řádné seance dále klesala. Kontrola zpráv je částečná.",
+      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59%). NVIDIA confirmed a delay to its 10-Q and material weaknesses in internal control over financial reporting; the company said prior statements were not misstated. The export-compliance review continues. At 23:41 CET Reuters reported a classified congressional hearing for NVIDIA's CEO on 10 December. NVDA fell further after the regular session closed. News checks are partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). Michigan | 4. 12.: předběžná prosincová důvěra 55,7 vs. 51,5 v listopadu; roční inflační očekávání 3,5 % vs. 3,7 %, dlouhodobá 3,2 % vs. 3,3 %.",
