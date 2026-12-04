@@ -36,8 +36,9 @@ body :is(h1,h2,h3,p,div,span,small,strong,button,a,table,th,td,time,summary,labe
 .futures-hero #futures-change{font-weight:700;letter-spacing:-.035em}
 .forecast strong{font-weight:700;letter-spacing:-.035em}
 .forecast-points{font-weight:600;letter-spacing:-.015em}
-#macro{display:block;max-width:100%;overflow-x:auto;white-space:nowrap;
-  font:500 14px/1.6 var(--site-font);font-variant-numeric:tabular-nums;scrollbar-width:thin}
+#macro{display:block;min-width:0;max-width:100%;overflow:visible;white-space:pre-line;
+  overflow-wrap:anywhere;word-break:normal;font:500 14px/1.6 var(--site-font);font-variant-numeric:tabular-nums}
+#macro :is(.signed-up,.signed-down){white-space:normal;overflow-wrap:anywhere}
 .market-symbol{display:inline-flex;align-items:center;gap:9px;vertical-align:middle}
 .market-icon{width:17px;height:17px;display:inline-flex;align-items:center;justify-content:center;
   color:var(--tone-5d6268,#5d6268);flex:0 0 17px}
