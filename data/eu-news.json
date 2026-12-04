@@ -92,31 +92,6 @@
       }
     },
     {
-      "eventKey": "eur-usd-dollar-sixth-week-fed-repricing-20261204",
-      "title": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
-      "publishedAtUtc": "2026-12-04T02:15:00Z",
-      "publishedAtPrague": "04. 12. 2026, 03:15",
-      "time": "04. 12. 2026, 03:15",
-      "importanceScore": 69,
-      "category": "markets",
-      "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973",
-      "source": "Reuters (Investing.com)",
-      "sourceLinks": [
-        {
-          "label": "Reuters (Investing.com)",
-          "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
-          "en": "FX / EU | According to Reuters, the dollar index reached 105.16 on Friday, its highest since March 2025, and gained 1.1% over the week, heading for a sixth consecutive weekly gain. The euro traded at $1.0817 in the morning overview, close to its weakest level since April 2025. According to CME FedWatch, the market was pricing in at least a 25-basis-point Fed rate increase next week, with an 8.7% probability of a 50-basis-point increase. This is a time-specific market estimate, not a Fed decision. A weaker euro raises energy import costs and the cost of other dollar-denominated inputs for European companies."
-        }
-      }
-    },
-    {
       "eventKey": "befesa-mdax-return-20261204",
       "title": "Befesa | Lucemburská společnost zaměřená na recyklaci odpadu z ocelářství a výroby hliníku se 21. 12. vrátí do MDAX. Očekává rekordní upravenou EBITDA za rok 2026 ve výši 286–296 mil. EUR, čtvrtý meziroční růst v řadě, a čistou finanční páku kolem 1,7násobku na konci roku, nejnižší od IPO. Představenstvo posoudí případné dodatečné výnosy pro akcionáře; nejde o schválenou výplatu. Relevantní pro složení německého indexu a finanční kondici evropského průmyslu.",
       "publishedAtUtc": "2026-12-04T08:30:00Z",
@@ -138,6 +113,31 @@
         "title": {
           "cs": "Befesa | Lucemburská společnost zaměřená na recyklaci odpadu z ocelářství a výroby hliníku se 21. 12. vrátí do MDAX. Očekává rekordní upravenou EBITDA za rok 2026 ve výši 286–296 mil. EUR, čtvrtý meziroční růst v řadě, a čistou finanční páku kolem 1,7násobku na konci roku, nejnižší od IPO. Představenstvo posoudí případné dodatečné výnosy pro akcionáře; nejde o schválenou výplatu. Relevantní pro složení německého indexu a finanční kondici evropského průmyslu.",
           "en": "Befesa | The Luxembourg-based steel and aluminium waste recycling company will rejoin the MDAX on 21 December. It expects record adjusted EBITDA of €286–296 million for 2026, its fourth consecutive annual increase, and year-end net leverage of around 1.7x, the lowest since its IPO. The board will evaluate potential additional shareholder returns; no payout has been approved. Relevant to the composition of the German index and the financial health of European industry."
+        }
+      }
+    },
+    {
+      "eventKey": "eur-usd-dollar-sixth-week-fed-repricing-20261204",
+      "title": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
+      "publishedAtUtc": "2026-12-04T02:15:00Z",
+      "publishedAtPrague": "04. 12. 2026, 03:15",
+      "time": "04. 12. 2026, 03:15",
+      "importanceScore": 69,
+      "category": "markets",
+      "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973",
+      "source": "Reuters (Investing.com)",
+      "sourceLinks": [
+        {
+          "label": "Reuters (Investing.com)",
+          "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
+          "en": "FX / EU | According to Reuters, the dollar index reached 105.16 on Friday, its highest since March 2025, and gained 1.1% over the week, heading for a sixth consecutive weekly gain. The euro traded at $1.0817 in the morning overview, close to its weakest level since April 2025. According to CME FedWatch, the market was pricing in at least a 25-basis-point Fed rate increase next week, with an 8.7% probability of a 50-basis-point increase. This is a time-specific market estimate, not a Fed decision. A weaker euro raises energy import costs and the cost of other dollar-denominated inputs for European companies."
         }
       }
     },
@@ -188,6 +188,31 @@
         "title": {
           "cs": "PAG911 | Porsche AG oznámila, že člen představenstva pro prodej a marketing Matthias Becker odejde 30. 9. 2027; nástupce oznámí později. Becker od února 2025 vedl reorganizaci prodeje včetně posílení odpovědnosti regionálních týmů. Změnou Porsche dokončuje restrukturalizaci představenstva; finanční dopad nevyčíslilo. Relevantní pro prodejní strategii evropské automobilky.",
           "en": "PAG911 | Porsche AG announced that sales and marketing executive board member Matthias Becker will leave on 30 September 2027; his successor will be announced later. Since February 2025, Becker has led a sales reorganization including increased responsibility for regional teams. The change completes Porsche's executive board restructuring; no financial impact was quantified. Relevant to the European automaker's sales strategy."
+        }
+      }
+    },
+    {
+      "eventKey": "ls-telcom-fy2026-preliminary-guidance-20261204",
+      "title": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
+      "publishedAtUtc": "2026-12-04T11:41:00Z",
+      "publishedAtPrague": "04. 12. 2026, 12:41",
+      "time": "04. 12. 2026, 12:41",
+      "importanceScore": 51,
+      "category": "corporate",
+      "source": "LS telcom / EQS",
+      "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "LS telcom / EQS",
+          "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
+          "en": "LS telcom | Preliminary FY2025/2026 revenue rose 6.2% to EUR 38.8 million from EUR 36.6 million, and EBIT increased to EUR 813,000 from EUR 722,000, within guidance. Defence and sporting-event projects supported growth; defence's share of revenue rose from 16.4% to 26.2%, with exports accounting for 89%. Secured orders as of 30 September rose to EUR 40.5 million from EUR 36.4 million. For FY2026/2027, the company expects revenue of EUR 38–44 million and EBIT of EUR 0.5–1.4 million. Relevant to German radio-spectrum management technology and defence orders."
         }
       }
     },
@@ -246,31 +271,6 @@
       }
     },
     {
-      "eventKey": "commerzbank-unicredit-confidence-vote-20261203",
-      "title": "Commerzbank | Na 4. 2. 2027 svolá hlasování akcionářů o důvěře každému ze sedmi členů představenstva zvlášť, jak požaduje UniCredit po získání téměř 50% podílu. UniCredit zatím nerozhodla, zda bude hlasovat proti všem sedmi. Spor zvyšuje nejistotu ohledně řízení banky a další konsolidace evropského bankovního sektoru.",
-      "publishedAtUtc": "2026-12-03T14:43:00Z",
-      "publishedAtPrague": "03. 12. 2026, 15:43",
-      "time": "03. 12. 2026, 15:43",
-      "importanceScore": 74,
-      "category": "corporate",
-      "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Commerzbank | Na 4. 2. 2027 svolá hlasování akcionářů o důvěře každému ze sedmi členů představenstva zvlášť, jak požaduje UniCredit po získání téměř 50% podílu. UniCredit zatím nerozhodla, zda bude hlasovat proti všem sedmi. Spor zvyšuje nejistotu ohledně řízení banky a další konsolidace evropského bankovního sektoru.",
-          "en": "Commerzbank | A shareholder confidence vote on each of the seven management board members individually is being convened for 4 February 2027, as requested by UniCredit after acquiring a nearly 50% stake. UniCredit has not yet decided whether to vote against all seven. The dispute increases uncertainty over the bank's management and further consolidation of the European banking sector."
-        }
-      }
-    },
-    {
       "eventKey": "italy-bank-tax-review-ecb-20261203",
       "title": "Itálie | Vláda je připravena přehodnotit plánované zvýšení daní bank a pojišťoven v rozpočtu na rok 2027 po varování ECB před omezením úvěrů a výdajů na IT a kyberbezpečnost. Soubor opatření má finančnímu sektoru přinést dodatečnou daňovou zátěž 5,9 mld. EUR v roce 2027 a celkem 12 mld. EUR do roku 2029; případné úpravy zatím nejsou schválené.",
       "publishedAtUtc": "2026-12-03T14:19:00Z",
@@ -296,27 +296,27 @@
       }
     },
     {
-      "eventKey": "shelly-schneider-fsc-tender-publication-20261203",
-      "title": "SU / SLYG | Bulharská komise pro finanční dohled povolila zveřejnění nabídky na převzetí akcií Shelly Group ze strany nepřímé plně vlastněné dceřiné společnosti Schneider Electric. Nabízející má tři pracovní dny na zveřejnění nabídky včetně stanoviska vedení Shelly. Jde o regulatorní krok, nikoli dokončení převzetí; relevantní pro evropský trh automatizace budov a IoT.",
-      "publishedAtUtc": "2026-12-03T18:30:00Z",
-      "publishedAtPrague": "03. 12. 2026, 19:30",
-      "time": "03. 12. 2026, 19:30",
-      "importanceScore": 66,
+      "eventKey": "commerzbank-unicredit-confidence-vote-20261203",
+      "title": "Commerzbank | Na 4. 2. 2027 svolá hlasování akcionářů o důvěře každému ze sedmi členů představenstva zvlášť, jak požaduje UniCredit po získání téměř 50% podílu. UniCredit zatím nerozhodla, zda bude hlasovat proti všem sedmi. Spor zvyšuje nejistotu ohledně řízení banky a další konsolidace evropského bankovního sektoru.",
+      "publishedAtUtc": "2026-12-03T14:43:00Z",
+      "publishedAtPrague": "03. 12. 2026, 15:43",
+      "time": "03. 12. 2026, 15:43",
+      "importanceScore": 74,
       "category": "corporate",
-      "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-bulgarian-fsc-approved-schneider-electrics-tender-offer/83377c9a-69c5-4a1b-a8ac-b110d0206a11_en",
-      "source": "Shelly Group / EQS",
+      "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/",
+      "source": "Reuters",
       "sourceLinks": [
         {
-          "label": "Shelly Group / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-bulgarian-fsc-approved-schneider-electrics-tender-offer/83377c9a-69c5-4a1b-a8ac-b110d0206a11_en"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "SU / SLYG | Bulharská komise pro finanční dohled povolila zveřejnění nabídky na převzetí akcií Shelly Group ze strany nepřímé plně vlastněné dceřiné společnosti Schneider Electric. Nabízející má tři pracovní dny na zveřejnění nabídky včetně stanoviska vedení Shelly. Jde o regulatorní krok, nikoli dokončení převzetí; relevantní pro evropský trh automatizace budov a IoT.",
-          "en": "SU / SLYG | Bulgaria's Financial Supervision Commission authorized publication of a tender offer for Shelly Group shares by an indirect wholly owned subsidiary of Schneider Electric. The bidder has three working days to publish the offer, including Shelly management's opinion. This is a regulatory step, not completion of the takeover; relevant to the European building automation and IoT market."
+          "cs": "Commerzbank | Na 4. 2. 2027 svolá hlasování akcionářů o důvěře každému ze sedmi členů představenstva zvlášť, jak požaduje UniCredit po získání téměř 50% podílu. UniCredit zatím nerozhodla, zda bude hlasovat proti všem sedmi. Spor zvyšuje nejistotu ohledně řízení banky a další konsolidace evropského bankovního sektoru.",
+          "en": "Commerzbank | A shareholder confidence vote on each of the seven management board members individually is being convened for 4 February 2027, as requested by UniCredit after acquiring a nearly 50% stake. UniCredit has not yet decided whether to vote against all seven. The dispute increases uncertainty over the bank's management and further consolidation of the European banking sector."
         }
       }
     },
@@ -346,52 +346,27 @@
       }
     },
     {
-      "eventKey": "ecb-nominees-written-monetary-policy-answers-20261203",
-      "title": "ECB | Kandidáti na vedení ECB Pablo Hernández de Cos, Markus Brunnermeier a Laurence Boone před slyšením v Evropském parlamentu 7. 12. zdůraznili riziko přetrvávající inflace po energetickém šoku. De Cos preferuje přiměřenou reakci, pokud jsou inflační očekávání ukotvena; Brunnermeier zdůraznil riziko sekundárních dopadů a vysokého veřejného dluhu. Boone připouští přiměřené zpřísnění, pokud se cenové tlaky rozšíří. Jde o postoje nominovaných, nikoli nové rozhodnutí o sazbách.",
-      "publishedAtUtc": "2026-12-03T13:24:00Z",
-      "publishedAtPrague": "03. 12. 2026, 14:24",
-      "time": "03. 12. 2026, 14:24",
-      "importanceScore": 73,
-      "category": "macro",
-      "url": "https://www.reuters.com/business/finance/key-quotes-ecb-nominees-ahead-confirmation-hearings-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/key-quotes-ecb-nominees-ahead-confirmation-hearings-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "ECB | Kandidáti na vedení ECB Pablo Hernández de Cos, Markus Brunnermeier a Laurence Boone před slyšením v Evropském parlamentu 7. 12. zdůraznili riziko přetrvávající inflace po energetickém šoku. De Cos preferuje přiměřenou reakci, pokud jsou inflační očekávání ukotvena; Brunnermeier zdůraznil riziko sekundárních dopadů a vysokého veřejného dluhu. Boone připouští přiměřené zpřísnění, pokud se cenové tlaky rozšíří. Jde o postoje nominovaných, nikoli nové rozhodnutí o sazbách.",
-          "en": "ECB | ECB leadership candidates Pablo Hernández de Cos, Markus Brunnermeier and Laurence Boone emphasized the risk of persistent inflation following the energy shock ahead of their European Parliament hearing on 7 December. De Cos favors a proportionate response if inflation expectations are anchored; Brunnermeier emphasized the risk of second-round effects and high public debt. Boone allows for proportionate tightening if price pressures broaden. These are the nominees' views, not a new interest-rate decision."
-        }
-      }
-    },
-    {
-      "eventKey": "asml-dutch-tech-job-cuts-revision-20261203",
-      "title": "ASML | Výrobce litografických zařízení podle Reuters nově zvažuje zrušení 441 pracovních míst v nizozemské technologické divizi místo dříve oznámených 1 300; přibližně 110 zaměstnanců z dotčených pozic zvolilo dobrovolný odchod. Revize mění rozsah reorganizace klíčového evropského dodavatele polovodičového průmyslu; finanční dopad nebyl zveřejněn.",
-      "publishedAtUtc": "2026-12-03T18:13:00Z",
-      "publishedAtPrague": "03. 12. 2026, 19:13",
-      "time": "03. 12. 2026, 19:13",
-      "importanceScore": 65,
+      "eventKey": "shelly-schneider-fsc-tender-publication-20261203",
+      "title": "SU / SLYG | Bulharská komise pro finanční dohled povolila zveřejnění nabídky na převzetí akcií Shelly Group ze strany nepřímé plně vlastněné dceřiné společnosti Schneider Electric. Nabízející má tři pracovní dny na zveřejnění nabídky včetně stanoviska vedení Shelly. Jde o regulatorní krok, nikoli dokončení převzetí; relevantní pro evropský trh automatizace budov a IoT.",
+      "publishedAtUtc": "2026-12-03T18:30:00Z",
+      "publishedAtPrague": "03. 12. 2026, 19:30",
+      "time": "03. 12. 2026, 19:30",
+      "importanceScore": 66,
       "category": "corporate",
-      "url": "https://www.reuters.com/business/world-at-work/asml-cut-441-jobs-dutch-tech-unit-not-1300-was-earlier-announced-2026-12-03/",
-      "source": "Reuters",
+      "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-bulgarian-fsc-approved-schneider-electrics-tender-offer/83377c9a-69c5-4a1b-a8ac-b110d0206a11_en",
+      "source": "Shelly Group / EQS",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/world-at-work/asml-cut-441-jobs-dutch-tech-unit-not-1300-was-earlier-announced-2026-12-03/"
+          "label": "Shelly Group / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-bulgarian-fsc-approved-schneider-electrics-tender-offer/83377c9a-69c5-4a1b-a8ac-b110d0206a11_en"
         }
       ],
       "publicationTimeVerified": true,
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "ASML | Výrobce litografických zařízení podle Reuters nově zvažuje zrušení 441 pracovních míst v nizozemské technologické divizi místo dříve oznámených 1 300; přibližně 110 zaměstnanců z dotčených pozic zvolilo dobrovolný odchod. Revize mění rozsah reorganizace klíčového evropského dodavatele polovodičového průmyslu; finanční dopad nebyl zveřejněn.",
-          "en": "ASML | According to Reuters, the lithography equipment maker is now considering eliminating 441 jobs in its Dutch technology division instead of the previously announced 1,300; approximately 110 employees in the affected positions opted for voluntary departure. The revision changes the scope of restructuring at a key European semiconductor industry supplier; the financial impact has not been disclosed."
+          "cs": "SU / SLYG | Bulharská komise pro finanční dohled povolila zveřejnění nabídky na převzetí akcií Shelly Group ze strany nepřímé plně vlastněné dceřiné společnosti Schneider Electric. Nabízející má tři pracovní dny na zveřejnění nabídky včetně stanoviska vedení Shelly. Jde o regulatorní krok, nikoli dokončení převzetí; relevantní pro evropský trh automatizace budov a IoT.",
+          "en": "SU / SLYG | Bulgaria's Financial Supervision Commission authorized publication of a tender offer for Shelly Group shares by an indirect wholly owned subsidiary of Schneider Electric. The bidder has three working days to publish the offer, including Shelly management's opinion. This is a regulatory step, not completion of the takeover; relevant to the European building automation and IoT market."
         }
       }
     },
@@ -446,6 +421,31 @@
       }
     },
     {
+      "eventKey": "asml-dutch-tech-job-cuts-revision-20261203",
+      "title": "ASML | Výrobce litografických zařízení podle Reuters nově zvažuje zrušení 441 pracovních míst v nizozemské technologické divizi místo dříve oznámených 1 300; přibližně 110 zaměstnanců z dotčených pozic zvolilo dobrovolný odchod. Revize mění rozsah reorganizace klíčového evropského dodavatele polovodičového průmyslu; finanční dopad nebyl zveřejněn.",
+      "publishedAtUtc": "2026-12-03T18:13:00Z",
+      "publishedAtPrague": "03. 12. 2026, 19:13",
+      "time": "03. 12. 2026, 19:13",
+      "importanceScore": 65,
+      "category": "corporate",
+      "url": "https://www.reuters.com/business/world-at-work/asml-cut-441-jobs-dutch-tech-unit-not-1300-was-earlier-announced-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/world-at-work/asml-cut-441-jobs-dutch-tech-unit-not-1300-was-earlier-announced-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "ASML | Výrobce litografických zařízení podle Reuters nově zvažuje zrušení 441 pracovních míst v nizozemské technologické divizi místo dříve oznámených 1 300; přibližně 110 zaměstnanců z dotčených pozic zvolilo dobrovolný odchod. Revize mění rozsah reorganizace klíčového evropského dodavatele polovodičového průmyslu; finanční dopad nebyl zveřejněn.",
+          "en": "ASML | According to Reuters, the lithography equipment maker is now considering eliminating 441 jobs in its Dutch technology division instead of the previously announced 1,300; approximately 110 employees in the affected positions opted for voluntary departure. The revision changes the scope of restructuring at a key European semiconductor industry supplier; the financial impact has not been disclosed."
+        }
+      }
+    },
+    {
       "eventKey": "international-paper-ds-smith-spinoff-ratios-20261203",
       "title": "DS Smith | International Paper potvrdila distribuční poměry při oddělení obalového podnikání EMEA, zahrnujícího DS Smith získanou v roce 2025 za 7,2 mld. USD. Za jednu běžnou akcii IP připadne 0,359357 ADS DS Smith, za jeden depozitní podíl IP přibližně 1,796784 běžné akcie DS Smith. Obchodování pod symbolem SMDS na LSE a NYSE se očekává 7. 12.; IP dříve uvedla, že si ponechá přibližně 19,9% podíl. Relevantní pro ocenění samostatného evropského obalového podniku.",
       "publishedAtUtc": "2026-12-03T13:53:00Z",
@@ -467,6 +467,31 @@
         "title": {
           "cs": "DS Smith | International Paper potvrdila distribuční poměry při oddělení obalového podnikání EMEA, zahrnujícího DS Smith získanou v roce 2025 za 7,2 mld. USD. Za jednu běžnou akcii IP připadne 0,359357 ADS DS Smith, za jeden depozitní podíl IP přibližně 1,796784 běžné akcie DS Smith. Obchodování pod symbolem SMDS na LSE a NYSE se očekává 7. 12.; IP dříve uvedla, že si ponechá přibližně 19,9% podíl. Relevantní pro ocenění samostatného evropského obalového podniku.",
           "en": "DS Smith | International Paper confirmed the distribution ratios for the spin-off of its EMEA packaging business, including DS Smith acquired in 2025 for $7.2 billion. Each IP common share will receive 0.359357 DS Smith ADSs, and each IP depositary interest approximately 1.796784 DS Smith ordinary shares. Trading under the ticker SMDS on the LSE and NYSE is expected on 7 December; IP previously said it would retain approximately a 19.9% stake. Relevant to the valuation of the standalone European packaging business."
+        }
+      }
+    },
+    {
+      "eventKey": "nakiki-convertible-bonds-20261204",
+      "title": "Nakiki SE | Německá společnost schválila emisi dvou sérií konvertibilních dluhopisů každou až za 550 tis. EUR, celkem až 1,1 mil. EUR, za 100 % nominálu, s úrokem 2,75 % ročně a počáteční konverzní cenou 2 EUR za akcii. Splatnost je 31. 12. 2029, přednostní úpis akcionářů 8.–22. 12. 2026. Relevantní pro financování emitenta a možné ředění akcií.",
+      "publishedAtUtc": "2026-12-04T10:32:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:32",
+      "time": "04. 12. 2026, 11:32",
+      "importanceScore": 42,
+      "category": "corporate",
+      "source": "Nakiki / EQS",
+      "url": "https://www.eqs-news.com/de/news/ad-hoc/nakiki-se-beschliesst-begebung-von-zwei-wandelanleiheserien-ueber-bis-zu-11-mio-eur/f4441463-e70a-49b2-a1f5-d65607e3d1ed_de",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Nakiki / EQS",
+          "url": "https://www.eqs-news.com/de/news/ad-hoc/nakiki-se-beschliesst-begebung-von-zwei-wandelanleiheserien-ueber-bis-zu-11-mio-eur/f4441463-e70a-49b2-a1f5-d65607e3d1ed_de"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "Nakiki SE | Německá společnost schválila emisi dvou sérií konvertibilních dluhopisů každou až za 550 tis. EUR, celkem až 1,1 mil. EUR, za 100 % nominálu, s úrokem 2,75 % ročně a počáteční konverzní cenou 2 EUR za akcii. Splatnost je 31. 12. 2029, přednostní úpis akcionářů 8.–22. 12. 2026. Relevantní pro financování emitenta a možné ředění akcií.",
+          "en": "Nakiki SE | The German company approved the issuance of two series of convertible bonds of up to EUR 550,000 each, totalling up to EUR 1.1 million, at 100% of face value, with annual interest of 2.75% and an initial conversion price of EUR 2 per share. Maturity is 31 December 2029, and shareholders' pre-emptive subscription period runs from 8 to 22 December 2026. Relevant to issuer financing and potential share dilution."
         }
       }
     },
@@ -573,34 +598,9 @@
           "en": "Air France-KLM | The group announced a transition to the umbrella brand Aravel Group; it will submit the legal name change to shareholders on 14 April 2027, while the ticker and ISIN remain unchanged. SAS integration from 2027 is subject to competition regulator approval. The group, with €33 billion in 2025 revenue, invests more than €2 billion annually in fleet renewal and targets 80% latest-generation aircraft by 2030. Relevant to consolidation and investment in European air transport."
         }
       }
-    },
-    {
-      "eventKey": "ukraine-euro-reference-currency-transition-20261203",
-      "title": "EU / Ukrajina | Ukrajinská centrální banka zahájila přípravy na nahrazení dolaru eurem jako referenční měnou pro oficiální kurz hřivny. Změna nastane nejdříve ve druhé polovině roku 2027 po dokončení provozních a technických příprav; datum oznámí banka předem. Cílem je posílit hospodářské vazby s EU a přizpůsobit kurzovou politiku struktuře ukrajinské ekonomiky.",
-      "publishedAtUtc": "2026-12-03T13:10:00Z",
-      "publishedAtPrague": "03. 12. 2026, 14:10",
-      "importanceScore": 61,
-      "category": "macro",
-      "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/",
-      "time": "03. 12. 2026, 14:10",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU / Ukrajina | Ukrajinská centrální banka zahájila přípravy na nahrazení dolaru eurem jako referenční měnou pro oficiální kurz hřivny. Změna nastane nejdříve ve druhé polovině roku 2027 po dokončení provozních a technických příprav; datum oznámí banka předem. Cílem je posílit hospodářské vazby s EU a přizpůsobit kurzovou politiku struktuře ukrajinské ekonomiky.",
-          "en": "EU / Ukraine | Ukraine's central bank began preparations to replace the dollar with the euro as the reference currency for the official hryvnia exchange rate. The change will take place no earlier than the second half of 2027 after operational and technical preparations are complete; the bank will announce the date in advance. The aim is to strengthen economic links with the EU and adapt exchange-rate policy to the structure of Ukraine's economy."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-04T06:00:33.282Z",
-  "lastAttemptAtUtc": "2026-12-04T12:56:10Z"
+  "lastAttemptAtUtc": "2026-12-04T13:24:57Z"
 }
