@@ -162,74 +162,6 @@
       }
     },
     {
-      "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
-      "title": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys. Meta předběžné závěry odmítá a hodlá pokračovat v jednání s regulátorem.",
-      "publishedAtUtc": "2026-12-03T11:03:00Z",
-      "publishedAtPrague": "03. 12. 2026, 12:03",
-      "time": "03. 12. 2026, 12:03",
-      "importanceScore": 86,
-      "category": "regulation",
-      "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/tech/eu-says-meta-might-be-breaching-digital-services-act-over-scam-ad-risks-9e0738d5"
-        },
-        {
-          "label": "Evropská komise",
-          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "translations": {
-        "title": {
-          "cs": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys. Meta předběžné závěry odmítá a hodlá pokračovat v jednání s regulátorem.",
-          "en": "META | According to Reuters, the European Commission preliminarily found DSA infringements in the handling of fraudulent advertising on Facebook and Instagram, including AI-generated content, fake accounts and inadequate reporting tools. It is requesting advertiser verification and cooperation with banks. A fine of up to 6% of global annual turnover is possible; no final decision has been made and Meta may defend itself. Risk to compliance costs and the advertising business. Meta rejects the preliminary findings and intends to continue discussions with the regulator."
-        }
-      }
-    },
-    {
-      "eventKey": "nvda-senate-public-export-hearing-20261203",
-      "title": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady. Při veřejném slyšení Huang uvedl, že se nedomnívá, že poskytl citlivé informace; senátoři zkoumají účinnost exportních kontrol a požadují podrobnosti o geografickém vykazování tržeb. Výsledek slyšení ani nová omezení zatím nejsou potvrzeny. Podle WSJ Huang při veřejném slyšení uvedl, že se podle něj do Číny pašují počítače obsahující čipy NVIDIA. Jde o výpověď, nikoli rozhodnutí o porušení zákona nebo nová exportní pravidla. Reuters dále uvedl, že předseda bankovního výboru Senátu Tim Scott vyzval NVIDIA k uchování všech relevantních dokumentů; Huang popřel vědomý prodej omezených čipů zákazníkům, u nichž očekával jejich přesměrování do Číny. Nové exportní omezení nebylo potvrzeno. Reuters v souhrnu slyšení uvedl, že Huang připustil pašování počítačů s čipy NVIDIA do Číny; současně popřel prodej omezených čipů zákazníkům, u nichž firma očekávala jejich odklon do Číny. Kritika zazněla od obou stran Senátu; nové restrikce nebyly oznámeny.",
-      "publishedAtUtc": "2026-12-03T11:02:00Z",
-      "publishedAtPrague": "03. 12. 2026, 12:02",
-      "time": "03. 12. 2026, 12:02",
-      "importanceScore": 85,
-      "category": "regulation",
-      "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
-        },
-        {
-          "label": "Senát USA",
-          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
-        },
-        {
-          "label": "Reuters – souhrn slyšení",
-          "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "translations": {
-        "title": {
-          "cs": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady. Při veřejném slyšení Huang uvedl, že se nedomnívá, že poskytl citlivé informace; senátoři zkoumají účinnost exportních kontrol a požadují podrobnosti o geografickém vykazování tržeb. Výsledek slyšení ani nová omezení zatím nejsou potvrzeny. Podle WSJ Huang při veřejném slyšení uvedl, že se podle něj do Číny pašují počítače obsahující čipy NVIDIA. Jde o výpověď, nikoli rozhodnutí o porušení zákona nebo nová exportní pravidla. Reuters dále uvedl, že předseda bankovního výboru Senátu Tim Scott vyzval NVIDIA k uchování všech relevantních dokumentů; Huang popřel vědomý prodej omezených čipů zákazníkům, u nichž očekával jejich přesměrování do Číny. Nové exportní omezení nebylo potvrzeno. Reuters v souhrnu slyšení uvedl, že Huang připustil pašování počítačů s čipy NVIDIA do Číny; současně popřel prodej omezených čipů zákazníkům, u nichž firma očekávala jejich odklon do Číny. Kritika zazněla od obou stran Senátu; nové restrikce nebyly oznámeny.",
-          "en": "NVDA | Before the public Senate hearing, Reuters reported that NVIDIA had established an export compliance committee and three senior oversight positions in November and voluntarily suspended H200 shipments to China. The CEO's prepared testimony denied knowingly disclosing sensitive information. The hearing's outcome and any new restrictions were not yet confirmed; Chinese revenue and regulatory costs are at risk. At the public hearing, Huang said he did not believe he had provided sensitive information; senators are examining the effectiveness of export controls and requesting details of geographical revenue reporting. The hearing's outcome and new restrictions were not yet confirmed. According to WSJ, Huang said during the public hearing that he believed computers containing NVIDIA chips were being smuggled into China. This was testimony, not a finding of a legal violation or a new export rule. Reuters also reported that Senate Banking Committee chair Tim Scott called on NVIDIA to preserve all relevant documents; Huang denied knowingly selling restricted chips to customers he expected to divert them to China. No new export restriction was confirmed. In its hearing summary, Reuters reported that Huang acknowledged the smuggling of computers containing NVIDIA chips into China while denying sales of restricted chips to customers the company expected to divert them to China. Criticism came from both sides of the Senate; no new restrictions were announced."
-        }
-      }
-    },
-    {
       "eventKey": "dash-ai-cyberattack-disclosure-20261203",
       "title": "DASH | DoorDash podle Reuters oznámila, že v listopadu neoprávněné osoby využily nástroje AI k získání kontaktních údajů uživatelů (jména, e-maily, telefony a doručovací adresy). Úplné bankovní údaje, údaje platebních karet ani hesla podle firmy kompromitovány nebyly. Firma přístup zastavila, zahájila vyšetřování a informovala dotčené uživatele. Riziko pro náklady na zabezpečení a důvěru zákazníků; finanční dopad nevyčíslen.",
       "publishedAtUtc": "2026-12-03T23:11:00Z",
@@ -278,32 +210,6 @@
         "title": {
           "cs": "AI | Cognition získala přes 3 mld. USD při ocenění 78 mld. USD oproti 48 mld. USD v září; anualizované tempo tržeb podle firmy vzrostlo z téměř 900 mil. USD na více než 1,4 mld. USD. Kapitál má financovat vývoj týmů softwarových AI agentů a hledání zranitelností. Relevantní pro konkurenci a poptávku po AI softwaru; mezi zákazníky patří NVIDIA.",
           "en": "AI | Cognition raised more than $3 billion at a $78 billion valuation, compared with $48 billion in September; according to the company, its annualized revenue run rate increased from nearly $900 million to more than $1.4 billion. The capital is intended to fund development of teams of software AI agents and vulnerability discovery. Relevant to competition and demand for AI software; NVIDIA is among its customers."
-        }
-      }
-    },
-    {
-      "eventKey": "us-premarket-nvda-senate-cyber-crypto-20261203",
-      "title": "USA | Americké akcie otevřely 3. 12. níže: Dow Jones −0,79 %, S&P 500 −0,60 % a Nasdaq Composite −0,49 %. Reuters poukazuje na regulatorní nejistotu před slyšením CEO NVIDIA a propad kryptoměn při obavách o šifrování. Nasdaq Composite není cash NDX. V průběhu seance Reuters v 11:47 ET zaznamenal růst Nasdaq Composite o 0,54 %; polovodičový SOX byl v poslední uvedené kotaci o 4,4 % výše. Růst polovodičů tlumí slabost velkých technologických titulů.",
-      "publishedAtUtc": "2026-12-03T11:18:00Z",
-      "publishedAtPrague": "03. 12. 2026, 12:18",
-      "time": "03. 12. 2026, 12:18",
-      "importanceScore": 74,
-      "category": "market",
-      "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "translations": {
-        "title": {
-          "cs": "USA | Americké akcie otevřely 3. 12. níže: Dow Jones −0,79 %, S&P 500 −0,60 % a Nasdaq Composite −0,49 %. Reuters poukazuje na regulatorní nejistotu před slyšením CEO NVIDIA a propad kryptoměn při obavách o šifrování. Nasdaq Composite není cash NDX. V průběhu seance Reuters v 11:47 ET zaznamenal růst Nasdaq Composite o 0,54 %; polovodičový SOX byl v poslední uvedené kotaci o 4,4 % výše. Růst polovodičů tlumí slabost velkých technologických titulů.",
-          "en": "USA | US stocks opened lower on 3 December: Dow Jones −0.79%, S&P 500 −0.60% and Nasdaq Composite −0.49%. Reuters points to regulatory uncertainty ahead of the NVIDIA CEO's hearing and a cryptocurrency sell-off amid encryption concerns. The Nasdaq Composite is not cash NDX. During the session, Reuters reported at 11:47 ET that the Nasdaq Composite had risen 0.54%; the semiconductor SOX index was up 4.4% at the last quoted observation. Semiconductor gains offset weakness in major technology stocks."
         }
       }
     }
