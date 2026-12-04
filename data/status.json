@@ -1,35 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-04T07:07:07.018108Z",
+  "generatedAtUtc": "2026-12-04T07:27:35.616674Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T07:06:31.759274Z",
-      "lastAttemptAtUtc": "2026-12-04T07:06:31.572206Z",
+      "lastSuccessAtUtc": "2026-12-04T07:27:06.816611Z",
+      "lastAttemptAtUtc": "2026-12-04T07:27:06.698558Z",
       "details": []
     },
     "top10": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T06:24:04.360406Z",
-      "lastAttemptAtUtc": "2026-12-04T06:24:01.409228Z",
+      "lastSuccessAtUtc": "2026-12-04T07:27:09.602535Z",
+      "lastAttemptAtUtc": "2026-12-04T07:27:06.830099Z",
       "details": []
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T06:24:04.475269Z",
-      "lastAttemptAtUtc": "2026-12-04T06:24:04.379338Z",
+      "lastSuccessAtUtc": "2026-12-04T07:27:09.778657Z",
+      "lastAttemptAtUtc": "2026-12-04T07:27:09.626623Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T06:24:05.869444Z",
-      "lastAttemptAtUtc": "2026-12-04T06:24:05.771534Z",
+      "lastSuccessAtUtc": "2026-12-04T07:27:11.117080Z",
+      "lastAttemptAtUtc": "2026-12-04T07:27:11.004425Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T06:24:06.254717Z",
-      "lastAttemptAtUtc": "2026-12-04T06:24:05.972751Z",
+      "lastSuccessAtUtc": "2026-12-04T07:27:11.730431Z",
+      "lastAttemptAtUtc": "2026-12-04T07:27:11.306151Z",
       "details": []
     },
     "breadth": {
@@ -40,8 +40,8 @@
     },
     "risk-model": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T06:24:06.610775Z",
-      "lastAttemptAtUtc": "2026-12-04T06:24:06.509622Z",
+      "lastSuccessAtUtc": "2026-12-04T07:27:12.267743Z",
+      "lastAttemptAtUtc": "2026-12-04T07:27:12.113069Z",
       "details": []
     },
     "report": {
@@ -53,7 +53,7 @@
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-04T07:03:50Z"
+      "lastAttemptAtUtc": "2026-12-04T07:24:18Z"
     },
     "economy": {
       "status": "ok",
