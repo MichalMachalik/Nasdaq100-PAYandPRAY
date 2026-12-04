@@ -44,3 +44,12 @@ def test_partial_eu_never_advances_complete_timestamp(tmp_path):
     assert result["checkedAtUtc"] == old["checkedAtUtc"]
     assert status["eu-news"]["status"] == "partial"
     assert result["news"] == old["news"]
+
+
+def test_translation_does_not_duplicate_or_remove_archived_reports():
+    original = {"time": "02. 12. 2026 22:00 CET", "summary": "Původní report"}
+    translated = {**original, "translations": {"summary": {"cs": "Původní report", "en": "Original report"}}}
+    stale = {**original, "translations": {"summary": {"cs": "Jiný text", "en": "Different text"}}}
+    assert merge_archive([original], [translated], [original], [stale]) == [translated]
+    another = {"time": "01. 12. 2026 22:00 CET", "summary": "Starší report"}
+    assert merge_archive([another, original], [translated]) == [translated, another]

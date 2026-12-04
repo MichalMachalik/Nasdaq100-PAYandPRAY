@@ -1,7 +1,13 @@
 import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
 
+// Retain existing Czech regression expectations independently of the English default.
+async function useCzech(page){
+  await page.addInitScript(()=>{try{window.localStorage.setItem('pay-pray-language-v1','cs');}catch{/* storage unavailable */}});
+}
+
 test('EU news separates publication, full check and partial check times',async({page})=>{
+  await useCzech(page);
   await page.clock.setFixedTime(new Date('2026-12-03T02:00:00Z'));
   const item={title:'Novější ověřená zpráva',eventKey:'latest-eu',source:'Reuters',url:'https://www.reuters.com/latest-eu',
     publishedAtUtc:'2026-12-03T00:02:00Z',publishedAtPrague:'03. 12. 2026, 01:02',
@@ -25,6 +31,7 @@ test('EU news separates publication, full check and partial check times',async({
 });
 
 test('full summaries, archive ordering and no clipping on real browsers',async({page})=>{
+  await useCzech(page);
   const latest=JSON.parse(readFileSync('data/latest.json','utf8'));
   const now=new Date(),time=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Prague',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
   const parts=Object.fromEntries(time.formatToParts(now).filter(x=>x.type!=='literal').map(x=>[x.type,x.value]));
@@ -58,6 +65,7 @@ test('full summaries, archive ordering and no clipping on real browsers',async({
 });
 
 test('five views preserve the report DOM and support deep links and browser history',async({page})=>{
+  await useCzech(page);
   const errors=[];
   page.on('pageerror',err=>errors.push(err.message));
   await page.goto('/');
@@ -106,5 +114,60 @@ test('five views preserve the report DOM and support deep links and browser hist
   await expect(page.locator('#updated')).toBeVisible();
   await expect(page.locator('#refresh')).toBeVisible();
   expect(await page.locator('[id]').evaluateAll(nodes=>new Set(nodes.map(el=>el.id)).size===nodes.length)).toBe(true);
+  expect(errors).toEqual([]);
+});
+
+
+test('English is the default, preferences persist and translations do not change source data',async({page})=>{
+  await page.clock.setFixedTime(new Date('2026-12-04T10:00:00Z'));
+  const latest=JSON.parse(readFileSync('data/latest.json','utf8'));
+  const stamp='04. 12. 2026, 11:00';
+  const title='Ověřená zpráva o trhu.';
+  const item={title,eventKey:'locale-test',source:'Reuters',url:'https://www.reuters.com/locale-test',publishedAtPrague:stamp,publishedAtUtc:'2026-12-04T10:00:00Z',publicationTimeVerified:true,ndxRelevant:true,euRelevant:true,importanceScore:90,translations:{title:{cs:title,en:'Verified market story.'}}};
+  const stale={...item,eventKey:'locale-stale',url:'https://www.reuters.com/locale-stale',title:'Aktualizovaná česká zpráva.',importanceScore:80};
+  const archive=[{time:'04. 12. 2026 11:00 CET',summary:'Archivní report',translations:{summary:{cs:'Archivní report',en:'Archived report'}}}];
+  const driver='Významný hybatel.',macro='Makroekonomická zpráva.';
+  const fixture={...latest,updatedAtPrague:stamp,driver,macro,news:[item,stale],archive,translations:{driver:{cs:driver,en:'Key financial driver.'},macro:{cs:macro,en:'Macroeconomic release.'}}};
+  let requests=0;
+  await page.route('**/data/current.json*',r=>{requests++;return r.fulfill({json:fixture});});
+  await page.route('**/data/latest.json*',r=>{requests++;return r.fulfill({json:fixture});});
+  await page.route('**/data/eu-news.json*',r=>r.fulfill({json:{schemaVersion:1,id:'eu-market-news',checkedAtUtc:'2026-12-04T10:00:00Z',lastAttemptAtUtc:'2026-12-04T10:00:00Z',checkStatus:'complete',news:[item]}}));
+  await page.route('**/archive/reports.json*',r=>r.fulfill({json:{archive}}));
+  const errors=[];page.on('pageerror',err=>errors.push(err.message));
+  await page.goto('/');
+  await expect(page.locator('html')).toHaveAttribute('lang','en');
+  await expect(page.locator('html')).toHaveAttribute('data-theme','light');
+  await expect(page.getByRole('link',{name:'Overview',exact:true})).toHaveAttribute('aria-current','page');
+  await expect(page.locator('#driver')).toHaveText('Key financial driver.');
+  await expect(page.locator('#news')).toContainText('Verified market story.');
+  await expect(page.locator('#news')).toContainText('Czech original — translation unavailable');
+  await expect(page.locator('#news a').first()).toHaveAttribute('href',item.url);
+  await expect(page.locator('#eu-news')).toContainText('Verified market story.');
+  await page.locator('#language').click();
+  await expect(page.locator('html')).toHaveAttribute('lang','cs');
+  await expect(page.locator('#driver')).toHaveText(driver);
+  await expect(page.locator('#news')).toContainText(title);
+  await page.locator('#language').click();
+  await expect(page.locator('#driver')).toHaveText('Key financial driver.');
+  expect(requests).toBe(1);
+  await page.getByRole('link',{name:'Europe',exact:true}).click();
+  await expect(page.locator('#eu-news')).toContainText('Verified market story.');
+  await expect(page.locator('#eu-news-time')).toContainText('Complete check');
+  await page.locator('#theme').click();
+  await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
+  await expect(page.locator('#theme')).toHaveAttribute('aria-pressed','true');
+  const bg=await page.locator('body').evaluate(el=>getComputedStyle(el).backgroundColor);
+  expect(bg).toBe('rgb(21, 23, 28)');
+  await page.reload();
+  await expect(page.locator('html')).toHaveAttribute('lang','en');
+  await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
+  await expect(page.locator('#eu')).toBeVisible();
+  await page.locator('#language').click();
+  await expect(page.locator('#eu-news')).toContainText(title);
+  await page.reload();
+  await expect(page.locator('html')).toHaveAttribute('lang','cs');
+  await page.locator('#theme').click();
+  await expect(page.locator('html')).toHaveAttribute('data-theme','light');
+  await expect(page.locator('.footer')).toHaveText('© 2026 Michal Machalik');
   expect(errors).toEqual([]);
 });

@@ -22,8 +22,17 @@ def merge_archive(*lists):
         for row in items or []:
             if not isinstance(row, dict):
                 continue
-            key = json.dumps(row, sort_keys=True, ensure_ascii=False)
-            unique[key] = row
+            original = {k: v for k, v in row.items() if k != "translations"}
+            key = json.dumps(original, sort_keys=True, ensure_ascii=False)
+            previous = unique.get(key)
+            translations = row.get("translations")
+            pair = translations.get("summary") if isinstance(translations, dict) else None
+            if (isinstance(pair, dict) and isinstance(row.get("summary"), str)
+                    and pair.get("cs") == row["summary"] and isinstance(pair.get("en"), str)
+                    and pair["en"].strip()):
+                unique[key] = row
+            elif previous is None:
+                unique[key] = row
     dated, unknown = [], []
     for row in unique.values():
         at = archive_time(row)

@@ -33,3 +33,13 @@ test('risk formula parity with reference fixture',()=>{
   assert.ok(Math.abs(downsideTerminalPct(45.25,1)-9.2114554973)<1e-8);
   assert.ok(Math.abs(downsideTerminalPct(45.25,3)-16.3223138506)<1e-8);
 });
+
+
+test('translation is usable only for the exact original text', async()=>{
+  const {validTranslation}=await import('../frontend/js/preferences.js');
+  const row={title:'Původní zpráva',translations:{title:{cs:'Původní zpráva',en:'Original story'}}};
+  assert.equal(validTranslation(row,'title'),'Original story');
+  assert.equal(validTranslation({...row,title:'Změněná zpráva'},'title'),null);
+  assert.equal(validTranslation({title:'Starší zpráva'},'title'),null);
+  assert.equal(validTranslation({...row,translations:{title:{cs:row.title,en:'  '}}},'title'),null);
+});
