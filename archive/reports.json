@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "04. 12. 2026 20:02 CET",
+      "summary": "Cash NDX 26 947,25 b. (−2,40 %, 20:00 CET, WSJ) mírně zmírnil pokles. Tlak na AI a riziko odkladu výkazu NVIDIA přetrvávají; VXN 26,46 k 3. 12. Kontrola zpráv částečná.",
+      "sourceLinks": [
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+        },
+        {
+          "label": "FRED",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 947,25 b. (−2,40 %, 20:00 CET, WSJ) mírně zmírnil pokles. Tlak na AI a riziko odkladu výkazu NVIDIA přetrvávají; VXN 26,46 k 3. 12. Kontrola zpráv částečná.",
+          "en": "Cash NDX at 26,947.25 points (−2.40%, 20:00 CET, WSJ) slightly pared its decline. Pressure on AI and the risk of a delayed NVIDIA filing persist; VXN 26.46 as of 3 December. News checks partial."
+        }
+      }
+    },
+    {
       "time": "04. 12. 2026 19:03 CET",
       "summary": "Cash NDX 26 928,53 b. (−2,47 %, 18:59 CET, WSJ) opět prohloubil pokles. Reuters s odkazem na WSJ uvádí anualizované tempo tržeb OpenAI kolem 50 mld. USD, téměř 20 % pod interním výhledem; nezávisle nepotvrzeno. VXN 26,46 k 3. 12.; kontrola zpráv částečná.",
       "sourceLinks": [
