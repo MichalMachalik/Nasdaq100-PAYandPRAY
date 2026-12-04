@@ -253,6 +253,36 @@
       }
     },
     {
+      "eventKey": "citi-stoxx600-2027-outlook-20261204",
+      "title": "Citi | Podle Reuters očekává Citigroup pro konec roku 2027 index STOXX 600 na 730 bodech, přibližně 11 % nad úrovní při zveřejnění zprávy. Odhaduje růst zisku na akcii evropského indexu kolem 10 % v roce 2027 díky odolné ekonomice, očekávanému poklesu ceny ropy k 65 USD za barel a širšímu přínosu AI pro zisky. Doporučenou váhu evropských technologií zvýšila na nadvážení. Upozorňuje však na zpřísňování politiky, geopolitiku a pozdní fázi ziskového cyklu; jde o výhled banky, nikoli potvrzený budoucí vývoj. Relevantní pro ocenění evropských akcií a technologického sektoru.",
+      "publishedAtUtc": "2026-12-04T05:58:00Z",
+      "publishedAtPrague": "04. 12. 2026, 06:58",
+      "importanceScore": 65,
+      "category": "markets",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/citigroup-sees-further-gains-european-equities-despite-uncertain-outlook-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/citigroup-sees-further-gains-european-equities-despite-uncertain-outlook-2026-12-04/"
+        },
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/citigroup-sees-further-gains-for-european-equities-despite-uncertain-outlook-5066205"
+        }
+      ],
+      "time": "04. 12. 2026, 06:58",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Citi | Podle Reuters očekává Citigroup pro konec roku 2027 index STOXX 600 na 730 bodech, přibližně 11 % nad úrovní při zveřejnění zprávy. Odhaduje růst zisku na akcii evropského indexu kolem 10 % v roce 2027 díky odolné ekonomice, očekávanému poklesu ceny ropy k 65 USD za barel a širšímu přínosu AI pro zisky. Doporučenou váhu evropských technologií zvýšila na nadvážení. Upozorňuje však na zpřísňování politiky, geopolitiku a pozdní fázi ziskového cyklu; jde o výhled banky, nikoli potvrzený budoucí vývoj. Relevantní pro ocenění evropských akcií a technologického sektoru.",
+          "en": "Citi | According to Reuters, Citigroup expects the STOXX 600 to reach 730 points by the end of 2027, about 11% above its level at publication. It estimates European index earnings per share growth of around 10% in 2027, supported by resilient economic activity, an expected decline in oil prices toward USD 65 per barrel and broader AI-related earnings gains. It raised its recommended allocation to European technology to overweight. However, it warns about policy tightening, geopolitical risks and late-cycle earnings dynamics; this is the bank's outlook, not a confirmed future outcome. Relevant to European equity and technology sector valuations."
+        }
+      }
+    },
+    {
       "eventKey": "pne-chery-wind-sale-20261204",
       "title": "PNE | Německý developer dokončil prodej francouzského projektu větrné elektrárny Chéry společnosti JP Energie Environnement. Dvě turbíny mají celkový výkon 10 MW; upravené povolení zvyšuje očekávanou výrobu o 22 %. Projekt získal podporu ve francouzské aukci PPE2 v listopadu 2025. Cena transakce nezveřejněna. K 30. 9. měla skupina projekty o celkovém výkonu přibližně 21 GW. Relevantní pro evropské investice do obnovitelné energie.",
       "publishedAtUtc": "2026-12-04T13:19:00Z",
@@ -691,5 +721,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-04T06:00:33.282Z",
-  "lastAttemptAtUtc": "2026-12-04T16:59:02Z"
+  "lastAttemptAtUtc": "2026-12-04T17:24:06Z"
 }
