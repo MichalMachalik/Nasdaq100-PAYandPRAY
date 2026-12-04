@@ -496,6 +496,29 @@
       "euRelevant": true
     },
     {
+      "eventKey": "amundi-global-outlook-ai-inflation-china-20261203",
+      "title": "Amundi | Investiční ředitel největšího evropského správce aktiv, který spravuje téměř 2,6 bil. EUR, v rozhovoru pro Reuters očekává zmírnění inflace v roce 2027 díky stabilizaci energií, bazickému efektu a ochlazování trhu bydlení. Ve druhém čtvrtletí 2027 očekává přecenění AI akcií kvůli méně příznivému výhledu dalších let a riziku nedostatečného financování datacenter. Amundi v listopadu zmírnila podvážení čínských akcií, nadále však zůstává opatrná; jde o názor správce aktiv, nikoli potvrzený budoucí vývoj. Relevantní pro alokaci evropských fondů a ocenění technologického sektoru.",
+      "publishedAtUtc": "2026-12-03T17:26:00Z",
+      "publishedAtPrague": "03. 12. 2026, 18:26",
+      "time": "03. 12. 2026, 18:26",
+      "importanceScore": 60,
+      "category": "markets",
+      "url": "https://www.reuters.com/business/finance/amundi-is-bullish-chinas-economy-wary-its-stocks-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/amundi-is-bullish-chinas-economy-wary-its-stocks-2026-12-03/"
+        },
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economy-news/amundi-is-bullish-on-chinas-economy-but-wary-of-its-stocks-5065150"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "husqvarna-cost-cutting-jobs-20261203",
       "title": "HUSQ | Švédská Husqvarna plánuje zrušit přibližně 1 000 pracovních míst celosvětově v roce 2027, většinu v prvním pololetí, v rámci programu s cílem ročních úspor 4 mld. SEK do konce 2030. Reaguje na slabší poptávku; konečný rozsah závisí na místních konzultacích a jednáních. Relevantní pro nákladovou základnu a ziskovost evropského výrobce.",
       "publishedAtUtc": "2026-12-03T11:47:00Z",
@@ -635,5 +658,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-03T11:16:57Z",
-  "lastAttemptAtUtc": "2026-12-04T00:59:47Z"
+  "lastAttemptAtUtc": "2026-12-04T01:18:31Z"
 }
