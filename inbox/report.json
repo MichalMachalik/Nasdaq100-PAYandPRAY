@@ -1,12 +1,12 @@
 {
-  "updatedAtPrague": "04. 12. 2026 19:03 CET",
-  "marketStatus": "Cash NDX: otevřeno; intradenní kotace WSJ v 18:59 CET, nikoli závěr.",
+  "updatedAtPrague": "04. 12. 2026 20:02 CET",
+  "marketStatus": "Cash NDX: otevřeno; intradenní kotace WSJ ve 20:00 CET, nikoli závěr.",
   "ndx": {
-    "value": 26928.53,
-    "changePercent": -2.47,
+    "value": 26947.25,
+    "changePercent": -2.4,
     "ath": 31361.37,
-    "asOf": "04. 12. 2026 18:59 CET (intradenní, přesnost na minuty)",
-    "quotedAtUtc": "2026-12-04T17:59:00Z",
+    "asOf": "04. 12. 2026 20:00 CET (intradenní, přesnost na minuty)",
+    "quotedAtUtc": "2026-12-04T19:00:00Z",
     "source": "Wall Street Journal",
     "sourceUrl": "https://www.wsj.com/market-data/index/ndx",
     "isDailyClose": false,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry znovu ověřeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., poslední údaj publisheru; Yahoo historie samostatně nedostupná). VXN 26,46 (3. 12., FRED ověřeno)."
   },
-  "driver": "Cash NDX v 18:59 CET ztrácel 2,47 % a opět prohloubil pokles oproti předchozí hodině. Podle Reuters s odkazem na WSJ dosáhlo anualizované tempo tržeb OpenAI na konci listopadu přibližně 50 mld. USD, téměř 20 % pod interním výhledem; Reuters zprávu nezávisle nepotvrdil. Tlak na AI a polovodiče přetrvává. Kontrola zpráv je částečná; původní časy nových kandidátů nepotvrzeny.",
+  "driver": "Cash NDX ve 20:00 CET ztrácel 2,40 %, mírně méně než v 18:59. Reuters popisuje pokračující tlak na AI akcie kvůli riziku odkladu výkazu NVIDIA a obavám o monetizaci AI po zprávě WSJ o tržbách OpenAI. Slabší americká zaměstnanost současně zmírnila sázky na další zpřísňování Fedu. Kontrola zpráv je částečná; původní časy nových kandidátů nebyly spolehlivě ověřeny.",
   "news": [
     {
       "eventKey": "us-nfp-november-2026",
@@ -192,32 +192,6 @@
       }
     },
     {
-      "eventKey": "us-section122-tariffs-refund-lawsuit-20261203",
-      "title": "USA | Nová hromadná žaloba žádá možnost vrácení až 31 mld. USD dovozcům, kteří platili již neplatná cla podle § 122. V květnu soud označil cla za nezákonná, vláda se odvolala a vrácení širší skupině dovozců závisí na výsledku odvolání. Potenciální dopad na náklady a cash flow dovozců včetně technologického sektoru; nejde o přiznanou náhradu.",
-      "publishedAtUtc": "2026-12-03T18:19:00Z",
-      "publishedAtPrague": "03. 12. 2026 19:19",
-      "time": "03. 12. 2026 19:19",
-      "importanceScore": 76,
-      "category": "trade",
-      "url": "https://www.reuters.com/world/us/lawsuit-seeks-31-billion-refunds-us-expired-global-tariffs-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/lawsuit-seeks-31-billion-refunds-us-expired-global-tariffs-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "translations": {
-        "title": {
-          "cs": "USA | Nová hromadná žaloba žádá možnost vrácení až 31 mld. USD dovozcům, kteří platili již neplatná cla podle § 122. V květnu soud označil cla za nezákonná, vláda se odvolala a vrácení širší skupině dovozců závisí na výsledku odvolání. Potenciální dopad na náklady a cash flow dovozců včetně technologického sektoru; nejde o přiznanou náhradu.",
-          "en": "USA | A new class action seeks potential refunds of up to $31 billion for importers who paid the now-invalid Section 122 tariffs. In May, a court ruled the tariffs unlawful, the government appealed, and refunds for a broader group of importers depend on the appeal outcome. Potential impact on importers' costs and cash flow, including the technology sector; no compensation has been awarded."
-        }
-      }
-    },
-    {
       "eventKey": "cognition-funding-20261203",
       "title": "AI | Cognition získala přes 3 mld. USD při ocenění 78 mld. USD oproti 48 mld. USD v září; anualizované tempo tržeb podle firmy vzrostlo z téměř 900 mil. USD na více než 1,4 mld. USD. Kapitál má financovat vývoj týmů softwarových AI agentů a hledání zranitelností. Relevantní pro konkurenci a poptávku po AI softwaru; mezi zákazníky patří NVIDIA.",
       "publishedAtUtc": "2026-12-03T20:13:00Z",
@@ -273,14 +247,14 @@
   "leaders": [
     {
       "ticker": "MU",
-      "changePercent": -5,
-      "impact": "Řádná seance 4. 12. 18:47 CET (WSJ, čas na minuty).",
+      "changePercent": -3.71,
+      "impact": "Řádná seance 4. 12. 19:49 CET (WSJ, čas na minuty).",
       "sourceUrl": "https://www.wsj.com/market-data/stock/mu"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -7.89,
-      "impact": "Řádná seance 4. 12. 18:53 CET (WSJ, čas na minuty).",
+      "changePercent": -7.61,
+      "impact": "Řádná seance 4. 12. 19:53 CET (WSJ, čas na minuty).",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -318,16 +292,16 @@
   },
   "archive": [
     {
-      "time": "04. 12. 2026 19:03 CET",
-      "summary": "Cash NDX 26 928,53 b. (−2,47 %, 18:59 CET, WSJ) opět prohloubil pokles. Reuters s odkazem na WSJ uvádí anualizované tempo tržeb OpenAI kolem 50 mld. USD, téměř 20 % pod interním výhledem; nezávisle nepotvrzeno. VXN 26,46 k 3. 12.; kontrola zpráv částečná.",
+      "time": "04. 12. 2026 20:02 CET",
+      "summary": "Cash NDX 26 947,25 b. (−2,40 %, 20:00 CET, WSJ) mírně zmírnil pokles. Tlak na AI a riziko odkladu výkazu NVIDIA přetrvávají; VXN 26,46 k 3. 12. Kontrola zpráv částečná.",
       "sourceLinks": [
         {
           "label": "WSJ",
           "url": "https://www.wsj.com/market-data/index/ndx"
         },
         {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
         },
         {
           "label": "FRED",
@@ -336,8 +310,8 @@
       ],
       "translations": {
         "summary": {
-          "cs": "Cash NDX 26 928,53 b. (−2,47 %, 18:59 CET, WSJ) opět prohloubil pokles. Reuters s odkazem na WSJ uvádí anualizované tempo tržeb OpenAI kolem 50 mld. USD, téměř 20 % pod interním výhledem; nezávisle nepotvrzeno. VXN 26,46 k 3. 12.; kontrola zpráv částečná.",
-          "en": "Cash NDX at 26,928.53 points (−2.47%, 18:59 CET, WSJ) deepened its decline again. Reuters, citing WSJ, reported an OpenAI annualized revenue run rate of around $50 billion, nearly 20% below its internal outlook; not independently verified. VXN 26.46 as of 3 December; news checks partial."
+          "cs": "Cash NDX 26 947,25 b. (−2,40 %, 20:00 CET, WSJ) mírně zmírnil pokles. Tlak na AI a riziko odkladu výkazu NVIDIA přetrvávají; VXN 26,46 k 3. 12. Kontrola zpráv částečná.",
+          "en": "Cash NDX at 26,947.25 points (−2.40%, 20:00 CET, WSJ) slightly pared its decline. Pressure on AI and the risk of a delayed NVIDIA filing persist; VXN 26.46 as of 3 December. News checks partial."
         }
       }
     }
@@ -2722,7 +2696,7 @@
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
     },
     {
-      "name": "Reuters – global markets",
+      "name": "Reuters – globální trhy",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
     },
     {
@@ -2810,11 +2784,11 @@
       "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184"
     }
   ],
-  "reportAtUtc": "2026-12-04T18:03:31Z",
+  "reportAtUtc": "2026-12-04T19:02:49Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX v 18:59 CET ztrácel 2,47 % a opět prohloubil pokles oproti předchozí hodině. Podle Reuters s odkazem na WSJ dosáhlo anualizované tempo tržeb OpenAI na konci listopadu přibližně 50 mld. USD, téměř 20 % pod interním výhledem; Reuters zprávu nezávisle nepotvrdil. Tlak na AI a polovodiče přetrvává. Kontrola zpráv je částečná; původní časy nových kandidátů nepotvrzeny.",
-      "en": "Cash NDX was down 2.47% at 18:59 CET, deepening its decline compared with the previous hour. Reuters, citing WSJ, reported that OpenAI's annualized revenue run rate was approximately $50 billion at the end of November, nearly 20% below its internal outlook; Reuters did not independently verify the report. Pressure on AI and semiconductor stocks persists. News checks are partial; original publication times of new candidates have not been confirmed."
+      "cs": "Cash NDX ve 20:00 CET ztrácel 2,40 %, mírně méně než v 18:59. Reuters popisuje pokračující tlak na AI akcie kvůli riziku odkladu výkazu NVIDIA a obavám o monetizaci AI po zprávě WSJ o tržbách OpenAI. Slabší americká zaměstnanost současně zmírnila sázky na další zpřísňování Fedu. Kontrola zpráv je částečná; původní časy nových kandidátů nebyly spolehlivě ověřeny.",
+      "en": "Cash NDX was down 2.40% at 20:00 CET, slightly less than at 18:59. Reuters describes continued pressure on AI stocks amid the risk of a delayed NVIDIA filing and concerns about AI monetization following WSJ's report on OpenAI revenue. Weaker US employment also tempered bets on further Fed tightening. News checks are partial; original publication times of new candidates could not be reliably verified."
     },
     "macro": {
       "cs": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen). Michigan | 4. 12.: předběžná prosincová důvěra 55,7 vs. 51,5 v listopadu; roční inflační očekávání 3,5 % vs. 3,7 %, dlouhodobá 3,2 % vs. 3,3 %.",
