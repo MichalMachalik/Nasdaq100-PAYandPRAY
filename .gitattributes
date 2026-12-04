@@ -1,0 +1,26 @@
+# Repository language classification; no runtime or line-ending changes.
+
+# First-party source and authored configuration (GitHub Linguist).
+*.js linguist-language=JavaScript linguist-detectable -linguist-documentation
+*.mjs linguist-language=JavaScript linguist-detectable -linguist-documentation
+*.ts linguist-language=TypeScript linguist-detectable -linguist-documentation
+*.py linguist-language=Python linguist-detectable -linguist-documentation
+*.html linguist-language=HTML linguist-detectable -linguist-documentation
+*.css linguist-language=CSS linguist-detectable -linguist-documentation
+*.sql linguist-language=SQL linguist-detectable -linguist-documentation
+/.github/**/*.yml linguist-language=YAML linguist-detectable -linguist-documentation
+/.github/**/*.yaml linguist-language=YAML linguist-detectable -linguist-documentation
+/config/*.json linguist-language=JSON linguist-detectable -linguist-documentation
+/schemas/*.json linguist-language=JSON linguist-detectable -linguist-documentation
+/package.json linguist-language=JSON linguist-detectable -linguist-documentation
+/tsconfig.json linguist-language=JSON linguist-detectable -linguist-documentation
+/pyproject.toml linguist-language=TOML linguist-detectable -linguist-documentation
+
+# Generated output, dependency code and non-source data.
+/frontend/js/api.js linguist-generated
+/frontend/js/financial.js linguist-generated
+/data/** -linguist-detectable
+/archive/** -linguist-detectable
+/inbox/** -linguist-detectable
+package-lock.json linguist-generated
+/docs/assets/** linguist-documentation
