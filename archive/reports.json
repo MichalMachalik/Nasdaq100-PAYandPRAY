@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "04. 12. 2026 23:58 CET",
+      "summary": "NDX závěr 4. 12. 26 895,39 b. (−2,59 %). NVIDIA potvrdila odklad 10-Q a závažné nedostatky finančních kontrol; další slyšení CEO 10. 12. Breadth obnovena na 47,5 %, RSI14 na 45,19 dle publisheru. Kontrola zpráv částečná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters – odklad 10-Q",
+          "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+        },
+        {
+          "label": "Reuters – slyšení",
+          "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX závěr 4. 12. 26 895,39 b. (−2,59 %). NVIDIA potvrdila odklad 10-Q a závažné nedostatky finančních kontrol; další slyšení CEO 10. 12. Breadth obnovena na 47,5 %, RSI14 na 45,19 dle publisheru. Kontrola zpráv částečná.",
+          "en": "NDX closed on 4 December at 26,895.39 points (−2.59%). NVIDIA confirmed a 10-Q delay and material weaknesses in financial controls; another CEO hearing is scheduled for 10 December. Breadth refreshed to 47.5% and RSI14 to 45.19 according to the publisher. News checks partial."
+        }
+      }
+    },
+    {
       "time": "04. 12. 2026 22:58 CET",
       "summary": "Cash NDX uzavřel na 26 895,39 b. (−2,59 %); NVDA −7,81 %, tlak na AI přetrvává. Treasury za 3. 12. nezávisle potvrzeny. Kontrola zpráv částečná, breadth vykazuje rozpor a RSI čeká na nový závěr.",
       "sourceLinks": [
