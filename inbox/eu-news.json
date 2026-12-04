@@ -153,7 +153,7 @@
     },
     {
       "eventKey": "europe-stoxx600-ai-pressure-20261204",
-      "title": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI.",
+      "title": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI. Podle dpa-AFX (zpráva z 18:23 CET) uzavřel EURO STOXX 50 na 6 201,54 bodu, denní změna −0,31 %, a ukončil šestidenní růstovou sérii; za týden přidal 1,8 %. Slabší americká zaměstnanost nejprve zmírnila obavy ze sazeb, následně však na evropské akcie opět dolehl tlak na americké technologie.",
       "publishedAtUtc": "2026-12-04T08:10:00Z",
       "publishedAtPrague": "04. 12. 2026, 09:10",
       "time": "04. 12. 2026, 09:10",
@@ -165,14 +165,18 @@
         {
           "label": "Reuters / Investing.com",
           "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405"
+        },
+        {
+          "label": "dpa-AFX / Investing.com",
+          "url": "https://de.investing.com/news/economy-news/roundupaktien-europa-schluss-eurostoxx-unterbricht-erholung-nach-sechs-tagen-3799003"
         }
       ],
       "publicationTimeVerified": true,
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI.",
-          "en": "EU | At 09:00 CET, the STOXX 600 was down 0.25% to 654.91 points and the technology sector was down 1.24% after a WSJ report that OpenAI's annualized revenue at the end of November reached $50 billion, nearly 20% below its internal outlook for the quarter. The decline in European technology stocks highlights the risk of a reassessment of expected returns on AI investments."
+          "cs": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI. Podle dpa-AFX (zpráva z 18:23 CET) uzavřel EURO STOXX 50 na 6 201,54 bodu, denní změna −0,31 %, a ukončil šestidenní růstovou sérii; za týden přidal 1,8 %. Slabší americká zaměstnanost nejprve zmírnila obavy ze sazeb, následně však na evropské akcie opět dolehl tlak na americké technologie.",
+          "en": "EU | At 09:00 CET, the STOXX 600 was down 0.25% to 654.91 points and the technology sector was down 1.24% after a WSJ report that OpenAI's annualized revenue at the end of November reached $50 billion, nearly 20% below its internal outlook for the quarter. The decline in European technology stocks highlights the risk of a reassessment of expected returns on AI investments. According to dpa-AFX (report at 18:23 CET), the EURO STOXX 50 closed at 6,201.54 points, down 0.31% on the day, ending a six-session winning streak; it gained 1.8% over the week. Weaker US employment initially eased rate concerns, but renewed pressure on US technology stocks subsequently weighed on European equities."
         }
       }
     },
@@ -355,31 +359,6 @@
         "title": {
           "cs": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
           "en": "SPIE | More than 27,000 employees in 18 countries joined the employee share plan (nearly 25,000 last year), including more than 6,000 first-time participants. Employees invested €67 million; the company issued 2,427,355 new shares on 3 December. The subscription price after a 20% discount was €35.36, and participants could receive up to 20 additional shares. Employees now hold approximately 9% of the capital through these plans. SPIE plans a share buyback in early 2027 to partly offset dilution from this plan and the long-term incentive plan; the size has not yet been disclosed. Relevant to the European technical services group's capital structure."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-made-in-europe-morocco-20261203",
-      "title": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
-      "publishedAtUtc": "2026-12-03T19:08:00Z",
-      "publishedAtPrague": "03. 12. 2026 20:08",
-      "time": "03. 12. 2026 20:08",
-      "importanceScore": 69,
-      "category": "regulation",
-      "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
-          "en": "EU | Morocco is seeking inclusion in the Made in Europe framework. According to Reuters, the current proposal restricts future vehicles manufactured in Morocco from accessing European public procurement and incentives. According to the Moroccan employers' association, 60% of the parts in these vehicles come from Europe; Moroccan automotive exports amounted to 154.4 billion dirhams ($15.4 billion) in 2025. Risk to Renault and Stellantis supply chains; the proposal is not an adopted rule."
         }
       }
     },
@@ -617,5 +596,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-04T06:00:33.282Z",
-  "lastAttemptAtUtc": "2026-12-04T19:02:49Z"
+  "lastAttemptAtUtc": "2026-12-04T19:17:04.118Z"
 }
