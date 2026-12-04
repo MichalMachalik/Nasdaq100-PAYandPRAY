@@ -17,7 +17,13 @@
           "label": "BLS",
           "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
         }
-      ]
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). FT: obnovené obavy o AI před NFP; futures pod tlakem. Breadth 51,5 % potvrzeno; rankingy částečně ověřeny.",
+          "en": "NDX 27,610.99 points (+0.89%, 3 December close confirmed by Nasdaq). FT: renewed AI concerns ahead of NFP; futures under pressure. Breadth of 51.5% confirmed; rankings partially verified."
+        }
+      }
     },
     {
       "time": "04. 12. 2026 09:56 CET",

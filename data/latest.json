@@ -41,7 +41,13 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "continuing"
+      "kind": "continuing",
+      "translations": {
+        "title": {
+          "cs": "ANT | Nasdaq oficiálně oznámil zařazení Anthropic do Nasdaq-100 před otevřením trhu 21. 12. 2026 v rámci pravidel Fast Entry a pravidelné prosincové rekonstituce. Kompletní seznam dalších přijetí a vyřazení bude zveřejněn po závěru 11. 12. 2026. Zařazení vyvolá úpravy portfolií fondů sledujících index a změní jeho expozici vůči AI; konkrétní váha zatím nezveřejněna.",
+          "en": "ANT | Nasdaq officially announced Anthropic's inclusion in the Nasdaq-100 before the market opens on 21 December 2026 under the Fast Entry rules and the regular December reconstitution. The complete list of other additions and removals will be announced after the close on 11 December 2026. Inclusion will trigger portfolio adjustments by index-tracking funds and change the index's AI exposure; the specific weight has not yet been published."
+        }
+      }
     },
     {
       "eventKey": "trump-fed-rates-20261203",
@@ -61,7 +67,13 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "continuing"
+      "kind": "continuing",
+      "translations": {
+        "title": {
+          "cs": "FED | Prezident Trump podle Reuters vyzval ke snížení amerických úrokových sazeb a uvedl, že mu ráno telefonoval předseda Fedu Kevin Warsh. Nejde o rozhodnutí FOMC ani potvrzení změny sazeb; relevantní pro očekávanou měnovou politiku a diskontní sazby technologických akcií.",
+          "en": "FED | According to Reuters, President Trump called for lower US interest rates and said Fed chair Kevin Warsh had called him that morning. This is neither an FOMC decision nor confirmation of a rate change; it is relevant to monetary-policy expectations and discount rates for technology equities."
+        }
+      }
     },
     {
       "eventKey": "tsla-spcx-merger-annual-meeting-20261203",
@@ -85,7 +97,13 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "continuing"
+      "kind": "continuing",
+      "translations": {
+        "title": {
+          "cs": "TSLA | Na valné hromadě předsedkyně Robyn Denholm uvedla, že zvláštní výbor Tesly stále nedospěl k dohodě se SpaceX o možné fúzi formou výměny akcií. Výbory a poradci řeší složité otázky; dohodu nelze zaručit. Podle Reuters by kombinovaná společnost měla hodnotu přibližně 3,5 bil. USD. Fúze nebyla na programu hlasování; případná transakce vyžaduje souhlas většiny všech akcií Tesly. Nejistota směnného poměru ovlivňuje valuaci obou firem.",
+          "en": "TSLA | At the annual meeting, chair Robyn Denholm said Tesla's special committee had still not reached an agreement with SpaceX on a possible all-stock merger. The committees and advisers are working through complex issues; a deal cannot be guaranteed. According to Reuters, the combined company would be worth approximately $3.5 trillion. The merger was not on the voting agenda; any transaction requires approval by a majority of all Tesla shares. Uncertainty over the exchange ratio affects both companies' valuations."
+        }
+      }
     },
     {
       "eventKey": "us-section122-tariffs-refund-lawsuit-20261203",
@@ -105,7 +123,13 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "continuing"
+      "kind": "continuing",
+      "translations": {
+        "title": {
+          "cs": "USA | Nová hromadná žaloba žádá možnost vrácení až 31 mld. USD dovozcům, kteří platili již neplatná cla podle § 122. V květnu soud označil cla za nezákonná, vláda se odvolala a vrácení širší skupině dovozců závisí na výsledku odvolání. Potenciální dopad na náklady a cash flow dovozců včetně technologického sektoru; nejde o přiznanou náhradu.",
+          "en": "USA | A new class action seeks potential refunds of up to $31 billion for importers who paid the now-invalid Section 122 tariffs. In May, a court ruled the tariffs unlawful, the government appealed, and refunds for a broader group of importers depend on the appeal outcome. Potential impact on importers' costs and cash flow, including the technology sector; no compensation has been awarded."
+        }
+      }
     },
     {
       "eventKey": "us-initial-jobless-claims-week-20261128",
@@ -129,7 +153,13 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "continuing"
+      "kind": "continuing",
+      "translations": {
+        "title": {
+          "cs": "USA | Nové žádosti o podporu v nezaměstnanosti za týden do 28. 11. klesly o 10 000 na sezonně očištěných 181 000, nejníže od května 1969; konsenzus Reuters byl 195 000. Pokračující žádosti za týden do 21. 11. vzrostly o 44 000 na 1,730 mil. Sváteční týden může údaje zkreslovat. Nízký počet nových žádostí podporuje argument pro restriktivní Fed, což je riziko pro valuace NDX. WSJ nezávisle potvrdil 181 000 nových a 1,730 mil. pokračujících žádostí; jeho vlastní konsenzus byl 196 000.",
+          "en": "USA | Initial unemployment claims for the week ending 28 November fell by 10,000 to a seasonally adjusted 181,000, the lowest since May 1969; the Reuters consensus was 195,000. Continuing claims for the week ending 21 November rose by 44,000 to 1.730 million. The holiday week may distort the data. Low initial claims support the case for a restrictive Fed, a risk for NDX valuations. WSJ independently confirmed 181,000 initial and 1.730 million continuing claims; its own consensus was 196,000."
+        }
+      }
     },
     {
       "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
@@ -157,7 +187,13 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "continuing"
+      "kind": "continuing",
+      "translations": {
+        "title": {
+          "cs": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys. Meta předběžné závěry odmítá a hodlá pokračovat v jednání s regulátorem.",
+          "en": "META | According to Reuters, the European Commission preliminarily found DSA infringements in the handling of fraudulent advertising on Facebook and Instagram, including AI-generated content, fake accounts and inadequate reporting tools. It is requesting advertiser verification and cooperation with banks. A fine of up to 6% of global annual turnover is possible; no final decision has been made and Meta may defend itself. Risk to compliance costs and the advertising business. Meta rejects the preliminary findings and intends to continue discussions with the regulator."
+        }
+      }
     },
     {
       "eventKey": "nvda-senate-public-export-hearing-20261203",
@@ -185,7 +221,13 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "continuing"
+      "kind": "continuing",
+      "translations": {
+        "title": {
+          "cs": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady. Při veřejném slyšení Huang uvedl, že se nedomnívá, že poskytl citlivé informace; senátoři zkoumají účinnost exportních kontrol a požadují podrobnosti o geografickém vykazování tržeb. Výsledek slyšení ani nová omezení zatím nejsou potvrzeny. Podle WSJ Huang při veřejném slyšení uvedl, že se podle něj do Číny pašují počítače obsahující čipy NVIDIA. Jde o výpověď, nikoli rozhodnutí o porušení zákona nebo nová exportní pravidla. Reuters dále uvedl, že předseda bankovního výboru Senátu Tim Scott vyzval NVIDIA k uchování všech relevantních dokumentů; Huang popřel vědomý prodej omezených čipů zákazníkům, u nichž očekával jejich přesměrování do Číny. Nové exportní omezení nebylo potvrzeno. Reuters v souhrnu slyšení uvedl, že Huang připustil pašování počítačů s čipy NVIDIA do Číny; současně popřel prodej omezených čipů zákazníkům, u nichž firma očekávala jejich odklon do Číny. Kritika zazněla od obou stran Senátu; nové restrikce nebyly oznámeny.",
+          "en": "NVDA | Before the public Senate hearing, Reuters reported that NVIDIA had established an export compliance committee and three senior oversight positions in November and voluntarily suspended H200 shipments to China. The CEO's prepared testimony denied knowingly disclosing sensitive information. The hearing's outcome and any new restrictions were not yet confirmed; Chinese revenue and regulatory costs are at risk. At the public hearing, Huang said he did not believe he had provided sensitive information; senators are examining the effectiveness of export controls and requesting details of geographical revenue reporting. The hearing's outcome and new restrictions were not yet confirmed. According to WSJ, Huang said during the public hearing that he believed computers containing NVIDIA chips were being smuggled into China. This was testimony, not a finding of a legal violation or a new export rule. Reuters also reported that Senate Banking Committee chair Tim Scott called on NVIDIA to preserve all relevant documents; Huang denied knowingly selling restricted chips to customers he expected to divert them to China. No new export restriction was confirmed. In its hearing summary, Reuters reported that Huang acknowledged the smuggling of computers containing NVIDIA chips into China while denying sales of restricted chips to customers the company expected to divert them to China. Criticism came from both sides of the Senate; no new restrictions were announced."
+        }
+      }
     },
     {
       "eventKey": "dash-ai-cyberattack-disclosure-20261203",
@@ -205,7 +247,13 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "continuing"
+      "kind": "continuing",
+      "translations": {
+        "title": {
+          "cs": "DASH | DoorDash podle Reuters oznámila, že v listopadu neoprávněné osoby využily nástroje AI k získání kontaktních údajů uživatelů (jména, e-maily, telefony a doručovací adresy). Úplné bankovní údaje, údaje platebních karet ani hesla podle firmy kompromitovány nebyly. Firma přístup zastavila, zahájila vyšetřování a informovala dotčené uživatele. Riziko pro náklady na zabezpečení a důvěru zákazníků; finanční dopad nevyčíslen.",
+          "en": "DASH | According to Reuters, DoorDash announced that unauthorized parties had used AI tools in November to obtain users' contact details (names, emails, phone numbers and delivery addresses). The company said full bank details, payment card information and passwords had not been compromised. It stopped the access, launched an investigation and notified affected users. Risk to security costs and customer trust; the financial impact has not been quantified."
+        }
+      }
     },
     {
       "eventKey": "cognition-funding-20261203",
@@ -225,7 +273,13 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "continuing"
+      "kind": "continuing",
+      "translations": {
+        "title": {
+          "cs": "AI | Cognition získala přes 3 mld. USD při ocenění 78 mld. USD oproti 48 mld. USD v září; anualizované tempo tržeb podle firmy vzrostlo z téměř 900 mil. USD na více než 1,4 mld. USD. Kapitál má financovat vývoj týmů softwarových AI agentů a hledání zranitelností. Relevantní pro konkurenci a poptávku po AI softwaru; mezi zákazníky patří NVIDIA.",
+          "en": "AI | Cognition raised more than $3 billion at a $78 billion valuation, compared with $48 billion in September; according to the company, its annualized revenue run rate increased from nearly $900 million to more than $1.4 billion. The capital is intended to fund development of teams of software AI agents and vulnerability discovery. Relevant to competition and demand for AI software; NVIDIA is among its customers."
+        }
+      }
     },
     {
       "eventKey": "us-premarket-nvda-senate-cyber-crypto-20261203",
@@ -245,7 +299,13 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "continuing"
+      "kind": "continuing",
+      "translations": {
+        "title": {
+          "cs": "USA | Americké akcie otevřely 3. 12. níže: Dow Jones −0,79 %, S&P 500 −0,60 % a Nasdaq Composite −0,49 %. Reuters poukazuje na regulatorní nejistotu před slyšením CEO NVIDIA a propad kryptoměn při obavách o šifrování. Nasdaq Composite není cash NDX. V průběhu seance Reuters v 11:47 ET zaznamenal růst Nasdaq Composite o 0,54 %; polovodičový SOX byl v poslední uvedené kotaci o 4,4 % výše. Růst polovodičů tlumí slabost velkých technologických titulů.",
+          "en": "USA | US stocks opened lower on 3 December: Dow Jones −0.79%, S&P 500 −0.60% and Nasdaq Composite −0.49%. Reuters points to regulatory uncertainty ahead of the NVIDIA CEO's hearing and a cryptocurrency sell-off amid encryption concerns. The Nasdaq Composite is not cash NDX. During the session, Reuters reported at 11:47 ET that the Nasdaq Composite had risen 0.54%; the semiconductor SOX index was up 4.4% at the last quoted observation. Semiconductor gains offset weakness in major technology stocks."
+        }
+      }
     }
   ],
   "leaders": [
@@ -286,7 +346,13 @@
   },
   "catalyst": {
     "event": "USA | Listopadová zaměstnanost (NFP), míra nezaměstnanosti a mzdy",
-    "timePrague": "04. 12. 2026 14:30 CET"
+    "timePrague": "04. 12. 2026 14:30 CET",
+    "translations": {
+      "event": {
+        "cs": "USA | Listopadová zaměstnanost (NFP), míra nezaměstnanosti a mzdy",
+        "en": "USA | November employment (NFP), unemployment rate and wages"
+      }
+    }
   },
   "archive": [
     {
@@ -305,7 +371,13 @@
           "label": "BLS",
           "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
         }
-      ]
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). FT: obnovené obavy o AI před NFP; futures pod tlakem. Breadth 51,5 % potvrzeno; rankingy částečně ověřeny.",
+          "en": "NDX 27,610.99 points (+0.89%, 3 December close confirmed by Nasdaq). FT: renewed AI concerns ahead of NFP; futures under pressure. Breadth of 51.5% confirmed; rankings partially verified."
+        }
+      }
     },
     {
       "time": "04. 12. 2026 09:56 CET",
@@ -2976,5 +3048,15 @@
       "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
     }
   ],
-  "reportAtUtc": "2026-12-04T09:56:40Z"
+  "reportAtUtc": "2026-12-04T09:56:40Z",
+  "translations": {
+    "driver": {
+      "cs": "FT a Reuters 4. 12.: tlak na AI přetrvává před NFP; podle ranního přehledu FT oslabují Nasdaq futures o 2,1 % (čas konkrétní kotace nezveřejněn; nejde o cash NDX). Reuters v 08:00 UTC zaznamenal pokles evropských technologií o 1,24 % a ASML o 4,4 %. ECB 4. 12. zveřejnila projev viceprezidenta Vujčiće o potenciálu AI zvýšit roční růst produktivity eurozóny o 0,3–0,4 p. b. v příštím desetiletí; odhad, nikoli realizovaný výsledek. Původní časy nových článků nezávisle nepotvrzeny, rankingy částečně ověřeny.",
+      "en": "FT and Reuters, 4 December: pressure on AI persists ahead of NFP; according to the FT morning overview, Nasdaq futures are down 2.1% (the precise quote time was not published; this is not cash NDX). At 08:00 UTC, Reuters reported European technology stocks down 1.24% and ASML down 4.4%. On 4 December, the ECB published a speech by vice-president Vujčić on AI's potential to increase annual euro area productivity growth by 0.3–0.4 percentage points over the next decade; an estimate, not a realized outcome. The original publication times of new articles have not been independently confirmed; the rankings are partially verified."
+    },
+    "macro": {
+      "cs": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; 3. 12. v publisheru nezávisle nepotvrzeno).",
+      "en": "US10Y | 2 Dec: 5.07% | 1 Dec: 5.06% | +1 bp (FRED; 3 Dec not independently confirmed by the publisher)."
+    }
+  }
 }
