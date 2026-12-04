@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "04. 12. 2026 06:04 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. znovu potvrzen); Nasdaq oficiálně oznámil zařazení Anthropic do NDX od 21. 12.; asijské trhy pod tlakem obav o AI. Kontrola zpráv částečná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Nasdaq – Anthropic",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
+        },
+        {
+          "label": "Reuters – asijské trhy",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+        }
+      ]
+    },
+    {
       "time": "04. 12. 2026 05:01 CET",
       "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen); asijské akcie podle Reuters obrátily do záporu; WSJ uvádí slabší tempo tržeb OpenAI proti internímu výhledu. Kontrola zpráv částečná.",
       "sourceLinks": [

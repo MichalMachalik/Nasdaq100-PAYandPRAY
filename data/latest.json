@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "04. 12. 2026 05:01 CET",
-  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 potvrzen Nasdaq a Yahoo Finance; čas zveřejněné závěrečné kotace 23:15:59 CET.",
+  "updatedAtPrague": "04. 12. 2026 06:04 CET",
+  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 znovu potvrzen Nasdaq. Původní čas zveřejněné závěrečné kotace zachován.",
   "ndx": {
     "value": 27610.99,
     "changePercent": 0.89,
@@ -15,10 +15,34 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle potvrzeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru, historie Yahoo nyní dostupná částečně). VXN 26,46 (2. 12., Cboe/FRED; publisher uvádí stejnou hodnotu za 3. 12., nezávisle nepotvrzeno)."
+    "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle potvrzeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie při této kontrole nedostupná). VXN 26,46 (2. 12., Cboe/FRED; publisher uvádí stejnou hodnotu za 3. 12., nezávisle nepotvrzeno)."
   },
-  "driver": "Reuters 4. 12. popisuje obrat asijských akcií do záporu při obnovených obavách o AI a před americkou zaměstnaností. WSJ uvádí, že listopadové anualizované tempo tržeb OpenAI dosáhlo přibližně 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí; nejde o zveřejněné účetní výsledky. Riziko pro očekávání návratnosti investic do AI. Přesný původní čas článků nebyl potvrzen, proto nejsou nově zařazeny do TOP5. Kontrola zpráv částečná.",
+  "driver": "Reuters 4. 12. popisuje obrat asijských akcií do záporu při obnovených obavách o AI před americkou zaměstnaností. Nasdaq 3. 12. ve 20:00 ET potvrdil zařazení Anthropic do NDX před otevřením 21. 12. v rámci pravidel Fast Entry. Kontrola zpráv Nasdaq a EU částečná; některé původní časy článků nepotvrzeny.",
   "news": [
+    {
+      "eventKey": "anthropic-nasdaq100-fast-entry-confirmed-20261204",
+      "title": "ANT | Nasdaq oficiálně oznámil zařazení Anthropic do Nasdaq-100 před otevřením trhu 21. 12. 2026 v rámci pravidel Fast Entry a pravidelné prosincové rekonstituce. Kompletní seznam dalších přijetí a vyřazení bude zveřejněn po závěru 11. 12. 2026. Zařazení vyvolá úpravy portfolií fondů sledujících index a změní jeho expozici vůči AI; konkrétní váha zatím nezveřejněna.",
+      "publishedAtUtc": "2026-12-04T01:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 02:00",
+      "time": "04. 12. 2026, 02:00",
+      "importanceScore": 86,
+      "category": "corporate",
+      "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+      "source": "Nasdaq",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
+        },
+        {
+          "label": "Nasdaq / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415341/6948/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new"
+    },
     {
       "eventKey": "trump-fed-rates-20261203",
       "title": "FED | Prezident Trump podle Reuters vyzval ke snížení amerických úrokových sazeb a uvedl, že mu ráno telefonoval předseda Fedu Kevin Warsh. Nejde o rozhodnutí FOMC ani potvrzení změny sazeb; relevantní pro očekávanou měnovou politiku a diskontní sazby technologických akcií.",
@@ -362,7 +386,7 @@
       "sourceUrl": "https://www.google.com/finance/quote/NVDA:NASDAQ"
     }
   ],
-  "macro": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; novější datum v publisheru nezávisle nepotvrzeno).",
+  "macro": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; 3. 12. v publisheru nezávisle nepotvrzeno).",
   "regulation": null,
   "technical": {
     "support": null,
@@ -389,6 +413,24 @@
     "timePrague": "04. 12. 2026 14:30 CET"
   },
   "archive": [
+    {
+      "time": "04. 12. 2026 06:04 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. znovu potvrzen); Nasdaq oficiálně oznámil zařazení Anthropic do NDX od 21. 12.; asijské trhy pod tlakem obav o AI. Kontrola zpráv částečná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Nasdaq – Anthropic",
+          "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
+        },
+        {
+          "label": "Reuters – asijské trhy",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+        }
+      ]
+    },
     {
       "time": "04. 12. 2026 05:01 CET",
       "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen); asijské akcie podle Reuters obrátily do záporu; WSJ uvádí slabší tempo tržeb OpenAI proti internímu výhledu. Kontrola zpráv částečná.",
@@ -638,24 +680,6 @@
         {
           "label": "FRED VXN",
           "url": "https://fred.stlouisfed.org/series/VXNCLS"
-        }
-      ]
-    },
-    {
-      "time": "03. 12. 2026 15:09 CET",
-      "summary": "NDX 27 367,56 b. (závěr 2. 12.), −0,57 %. WSJ potvrdil 181 tis. nových žádostí o podporu, pod vlastním konsenzem 196 tis.; pokračující žádosti 1,730 mil. Veřejné slyšení NVIDIA v 16:00 CET.",
-      "sourceLinks": [
-        {
-          "label": "FRED NDX",
-          "url": "https://fred.stlouisfed.org/series/NASDAQ100"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774"
-        },
-        {
-          "label": "Senát USA",
-          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
         }
       ]
     }
@@ -3042,7 +3066,15 @@
     {
       "name": "WSJ – OpenAI",
       "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
+    },
+    {
+      "name": "Nasdaq – Anthropic",
+      "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
+    },
+    {
+      "name": "Nasdaq / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415341/6948/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html"
     }
   ],
-  "reportAtUtc": "2026-12-04T04:01:21Z"
+  "reportAtUtc": "2026-12-04T05:04:02Z"
 }
