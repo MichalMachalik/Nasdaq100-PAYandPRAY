@@ -1,49 +1,47 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-04T08:04:54.475372Z",
+  "generatedAtUtc": "2026-12-04T08:26:55.674831Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T08:03:00.093353Z",
-      "lastAttemptAtUtc": "2026-12-04T08:02:59.987176Z",
+      "lastSuccessAtUtc": "2026-12-04T08:26:25.000689Z",
+      "lastAttemptAtUtc": "2026-12-04T08:26:24.886562Z",
       "details": []
     },
     "top10": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T07:27:09.602535Z",
-      "lastAttemptAtUtc": "2026-12-04T07:27:06.830099Z",
+      "lastSuccessAtUtc": "2026-12-04T08:26:27.743224Z",
+      "lastAttemptAtUtc": "2026-12-04T08:26:25.014268Z",
       "details": []
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T07:27:09.778657Z",
-      "lastAttemptAtUtc": "2026-12-04T07:27:09.626623Z",
+      "lastSuccessAtUtc": "2026-12-04T08:26:27.921189Z",
+      "lastAttemptAtUtc": "2026-12-04T08:26:27.767833Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T07:27:11.117080Z",
-      "lastAttemptAtUtc": "2026-12-04T07:27:11.004425Z",
+      "lastSuccessAtUtc": "2026-12-04T08:26:29.354042Z",
+      "lastAttemptAtUtc": "2026-12-04T08:26:29.225622Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T07:27:11.730431Z",
-      "lastAttemptAtUtc": "2026-12-04T07:27:11.306151Z",
+      "lastSuccessAtUtc": "2026-12-04T08:26:29.982785Z",
+      "lastAttemptAtUtc": "2026-12-04T08:26:29.544901Z",
       "details": []
     },
     "breadth": {
-      "status": "failed",
-      "lastSuccessAtUtc": "2026-12-04T07:06:32.109197Z",
-      "lastAttemptAtUtc": "2026-12-04T08:03:00.226211Z",
-      "details": [
-        "source updater exit 1: ult = func(*args)"
-      ]
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-04T08:26:30.794657Z",
+      "lastAttemptAtUtc": "2026-12-04T08:26:30.375286Z",
+      "details": []
     },
     "risk-model": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T07:27:12.267743Z",
-      "lastAttemptAtUtc": "2026-12-04T07:27:12.113069Z",
+      "lastSuccessAtUtc": "2026-12-04T08:26:32.245451Z",
+      "lastAttemptAtUtc": "2026-12-04T08:26:32.092109Z",
       "details": []
     },
     "report": {
@@ -55,7 +53,7 @@
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-04T08:00:23Z"
+      "lastAttemptAtUtc": "2026-12-04T08:25:25Z"
     },
     "economy": {
       "status": "ok",
