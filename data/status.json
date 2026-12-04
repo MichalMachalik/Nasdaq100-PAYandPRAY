@@ -1,68 +1,63 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-04T21:22:28.902572Z",
+  "generatedAtUtc": "2026-12-04T22:01:09.496125Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T21:21:53.754273Z",
-      "lastAttemptAtUtc": "2026-12-04T21:21:53.621328Z",
+      "lastSuccessAtUtc": "2026-12-04T22:00:38.315992Z",
+      "lastAttemptAtUtc": "2026-12-04T22:00:38.052169Z",
       "details": []
     },
     "top10": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T20:57:57.362154Z",
-      "lastAttemptAtUtc": "2026-12-04T20:57:54.141183Z",
+      "lastSuccessAtUtc": "2026-12-04T22:00:40.603773Z",
+      "lastAttemptAtUtc": "2026-12-04T22:00:38.400070Z",
       "details": []
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T20:57:57.531232Z",
-      "lastAttemptAtUtc": "2026-12-04T20:57:57.395989Z",
+      "lastSuccessAtUtc": "2026-12-04T22:00:40.744016Z",
+      "lastAttemptAtUtc": "2026-12-04T22:00:40.623768Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T20:58:00.105442Z",
-      "lastAttemptAtUtc": "2026-12-04T20:57:59.891765Z",
+      "lastSuccessAtUtc": "2026-12-04T22:00:42.645929Z",
+      "lastAttemptAtUtc": "2026-12-04T22:00:42.533276Z",
       "details": []
     },
     "oversold": {
-      "status": "partial",
-      "lastSuccessAtUtc": "2026-12-04T20:58:00.644638Z",
-      "lastAttemptAtUtc": "2026-12-04T20:58:00.258962Z",
-      "details": [
-        "Daily observation differs from last completed Nasdaq session 2026-12-04"
-      ]
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-04T22:00:43.099025Z",
+      "lastAttemptAtUtc": "2026-12-04T22:00:42.781176Z",
+      "details": []
     },
     "breadth": {
-      "status": "failed",
-      "lastSuccessAtUtc": "2026-12-04T17:26:49.824699Z",
-      "lastAttemptAtUtc": "2026-12-04T21:21:53.979691Z",
-      "details": [
-        "Daily observation differs from last completed Nasdaq session 2026-12-04",
-        "source updater exit 1:    main()"
-      ]
+      "status": "ok",
+      "lastSuccessAtUtc": "2026-12-04T22:00:43.730306Z",
+      "lastAttemptAtUtc": "2026-12-04T22:00:43.409935Z",
+      "details": []
     },
     "risk-model": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T20:58:03.864725Z",
-      "lastAttemptAtUtc": "2026-12-04T20:58:03.725694Z",
+      "lastSuccessAtUtc": "2026-12-04T22:00:46.072066Z",
+      "lastAttemptAtUtc": "2026-12-04T22:00:45.949296Z",
       "details": []
     },
     "report": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T20:55:18Z",
+      "lastSuccessAtUtc": "2026-12-04T21:58:28Z",
       "details": []
     },
     "eu-news": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-04T21:20:16Z"
+      "lastAttemptAtUtc": "2026-12-04T21:58:28Z"
     },
     "economy": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T20:55:18Z",
+      "lastSuccessAtUtc": "2026-12-04T21:58:28Z",
       "details": []
     }
   }
