@@ -153,7 +153,7 @@
     },
     {
       "eventKey": "europe-stoxx600-ai-pressure-20261204",
-      "title": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI. Podle dpa-AFX (zpráva z 18:23 CET) uzavřel EURO STOXX 50 na 6 201,54 bodu, denní změna −0,31 %, a ukončil šestidenní růstovou sérii; za týden přidal 1,8 %. Slabší americká zaměstnanost nejprve zmírnila obavy ze sazeb, následně však na evropské akcie opět dolehl tlak na americké technologie.",
+      "title": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI. Podle dpa-AFX (zpráva z 18:23 CET) uzavřel EURO STOXX 50 na 6 201,54 bodu, denní změna −0,31 %, a ukončil šestidenní růstovou sérii; za týden přidal 1,8 %. Slabší americká zaměstnanost nejprve zmírnila obavy ze sazeb, následně však na evropské akcie opět dolehl tlak na americké technologie. Podle závěrečného přehledu Investing.com uzavřel STOXX 600 bez výrazné denní změny a za týden přidal 2 %; DAX uzavřel s růstem přibližně 0,4 %, CAC 40 klesl o 0,2 % a IBEX 35 o 0,6 %.",
       "publishedAtUtc": "2026-12-04T08:10:00Z",
       "publishedAtPrague": "04. 12. 2026, 09:10",
       "time": "04. 12. 2026, 09:10",
@@ -169,14 +169,18 @@
         {
           "label": "dpa-AFX / Investing.com",
           "url": "https://de.investing.com/news/economy-news/roundupaktien-europa-schluss-eurostoxx-unterbricht-erholung-nach-sechs-tagen-3799003"
+        },
+        {
+          "label": "Investing.com – závěr",
+          "url": "https://ng.investing.com/news/stock-market-news/european-shares-slip-as-ai-doubts-and-nvidia-grilling-snap-sixday-streak-2842909"
         }
       ],
       "publicationTimeVerified": true,
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI. Podle dpa-AFX (zpráva z 18:23 CET) uzavřel EURO STOXX 50 na 6 201,54 bodu, denní změna −0,31 %, a ukončil šestidenní růstovou sérii; za týden přidal 1,8 %. Slabší americká zaměstnanost nejprve zmírnila obavy ze sazeb, následně však na evropské akcie opět dolehl tlak na americké technologie.",
-          "en": "EU | At 09:00 CET, the STOXX 600 was down 0.25% to 654.91 points and the technology sector was down 1.24% after a WSJ report that OpenAI's annualized revenue at the end of November reached $50 billion, nearly 20% below its internal outlook for the quarter. The decline in European technology stocks highlights the risk of a reassessment of expected returns on AI investments. According to dpa-AFX (report at 18:23 CET), the EURO STOXX 50 closed at 6,201.54 points, down 0.31% on the day, ending a six-session winning streak; it gained 1.8% over the week. Weaker US employment initially eased rate concerns, but renewed pressure on US technology stocks subsequently weighed on European equities."
+          "cs": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI. Podle dpa-AFX (zpráva z 18:23 CET) uzavřel EURO STOXX 50 na 6 201,54 bodu, denní změna −0,31 %, a ukončil šestidenní růstovou sérii; za týden přidal 1,8 %. Slabší americká zaměstnanost nejprve zmírnila obavy ze sazeb, následně však na evropské akcie opět dolehl tlak na americké technologie. Podle závěrečného přehledu Investing.com uzavřel STOXX 600 bez výrazné denní změny a za týden přidal 2 %; DAX uzavřel s růstem přibližně 0,4 %, CAC 40 klesl o 0,2 % a IBEX 35 o 0,6 %.",
+          "en": "EU | At 09:00 CET, the STOXX 600 was down 0.25% to 654.91 points and the technology sector was down 1.24% after a WSJ report that OpenAI's annualized revenue at the end of November reached $50 billion, nearly 20% below its internal outlook for the quarter. The decline in European technology stocks highlights the risk of a reassessment of expected returns on AI investments. According to dpa-AFX (report at 18:23 CET), the EURO STOXX 50 closed at 6,201.54 points, down 0.31% on the day, ending a six-session winning streak; it gained 1.8% over the week. Weaker US employment initially eased rate concerns, but renewed pressure on US technology stocks subsequently weighed on European equities. According to Investing.com's closing review, the STOXX 600 finished broadly flat on the day and gained 2% over the week; the DAX closed up around 0.4%, the CAC 40 fell 0.2%, and the IBEX 35 fell 0.6%."
         }
       }
     },
@@ -596,5 +600,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-04T06:00:33.282Z",
-  "lastAttemptAtUtc": "2026-12-04T19:17:04.118Z"
+  "lastAttemptAtUtc": "2026-12-04T19:57:11Z"
 }
