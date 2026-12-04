@@ -113,35 +113,6 @@
       }
     },
     {
-      "eventKey": "stellantis-2027-positive-fcf-target-20261203",
-      "title": "STELLANTIS | Generální ředitel Antonio Filosa 3. 12. potvrdil cíl kladného volného peněžního toku v roce 2027 navzdory zdražování surovin a elektroniky. Firma měsíčně přehodnocuje předpoklady plánu, hodlá přejít u většiny vozů z dražších NMC na levnější LFP baterie a do roku 2028 cílí na úsporu variabilních nákladů 6 mld. EUR. Podle Reuters milánské akcie v 15:40 UTC klesaly o 6,3 % na 3,19 EUR; analytici zpochybňují dosažitelnost cíle. Významné riziko pro cash flow a valuaci evropské automobilky.",
-      "publishedAtUtc": "2026-12-03T14:18:00Z",
-      "publishedAtPrague": "03. 12. 2026 15:18",
-      "time": "03. 12. 2026 15:18",
-      "importanceScore": 77,
-      "category": "corporate",
-      "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year",
-      "source": "Reuters / Euronext",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Euronext – původní zpráva",
-          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year"
-        },
-        {
-          "label": "Reuters / Euronext – doplnění",
-          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-sticks-cash-flow-generation-target-2027-despite-challenges"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "STELLANTIS | Generální ředitel Antonio Filosa 3. 12. potvrdil cíl kladného volného peněžního toku v roce 2027 navzdory zdražování surovin a elektroniky. Firma měsíčně přehodnocuje předpoklady plánu, hodlá přejít u většiny vozů z dražších NMC na levnější LFP baterie a do roku 2028 cílí na úsporu variabilních nákladů 6 mld. EUR. Podle Reuters milánské akcie v 15:40 UTC klesaly o 6,3 % na 3,19 EUR; analytici zpochybňují dosažitelnost cíle. Významné riziko pro cash flow a valuaci evropské automobilky.",
-          "en": "STELLANTIS | On 3 December, CEO Antonio Filosa reaffirmed the target of positive free cash flow in 2027 despite rising raw material and electronics costs. The company reviews its plan assumptions monthly, intends to switch most vehicles from more expensive NMC to cheaper LFP batteries, and targets €6 billion in variable cost savings by 2028. According to Reuters, Milan-listed shares were down 6.3% to €3.19 at 15:40 UTC; analysts question whether the target is achievable. Significant risk to the European automaker's cash flow and valuation."
-        }
-      }
-    },
-    {
       "eventKey": "eu-made-in-europe-morocco-20261203",
       "title": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
       "publishedAtUtc": "2026-12-03T19:08:00Z",
@@ -188,6 +159,35 @@
         "title": {
           "cs": "Itálie | Vláda je připravena přehodnotit plánované zvýšení daní bank a pojišťoven v rozpočtu na rok 2027 po varování ECB před omezením úvěrů a výdajů na IT a kyberbezpečnost. Soubor opatření má finančnímu sektoru přinést dodatečnou daňovou zátěž 5,9 mld. EUR v roce 2027 a celkem 12 mld. EUR do roku 2029; případné úpravy zatím nejsou schválené.",
           "en": "Italy | The government is prepared to reconsider planned tax increases on banks and insurers in the 2027 budget after the ECB warned of constraints on lending and IT and cybersecurity spending. The package is expected to impose an additional €5.9 billion tax burden on the financial sector in 2027 and €12 billion in total through 2029; any adjustments have not yet been approved."
+        }
+      }
+    },
+    {
+      "eventKey": "stellantis-2027-positive-fcf-target-20261203",
+      "title": "STELLANTIS | Generální ředitel Antonio Filosa 3. 12. potvrdil cíl kladného volného peněžního toku v roce 2027 navzdory zdražování surovin a elektroniky. Firma měsíčně přehodnocuje předpoklady plánu, hodlá přejít u většiny vozů z dražších NMC na levnější LFP baterie a do roku 2028 cílí na úsporu variabilních nákladů 6 mld. EUR. Podle Reuters milánské akcie v 15:40 UTC klesaly o 6,3 % na 3,19 EUR; analytici zpochybňují dosažitelnost cíle. Významné riziko pro cash flow a valuaci evropské automobilky.",
+      "publishedAtUtc": "2026-12-03T14:18:00Z",
+      "publishedAtPrague": "03. 12. 2026 15:18",
+      "time": "03. 12. 2026 15:18",
+      "importanceScore": 77,
+      "category": "corporate",
+      "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year",
+      "source": "Reuters / Euronext",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Euronext – původní zpráva",
+          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year"
+        },
+        {
+          "label": "Reuters / Euronext – doplnění",
+          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-sticks-cash-flow-generation-target-2027-despite-challenges"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "STELLANTIS | Generální ředitel Antonio Filosa 3. 12. potvrdil cíl kladného volného peněžního toku v roce 2027 navzdory zdražování surovin a elektroniky. Firma měsíčně přehodnocuje předpoklady plánu, hodlá přejít u většiny vozů z dražších NMC na levnější LFP baterie a do roku 2028 cílí na úsporu variabilních nákladů 6 mld. EUR. Podle Reuters milánské akcie v 15:40 UTC klesaly o 6,3 % na 3,19 EUR; analytici zpochybňují dosažitelnost cíle. Významné riziko pro cash flow a valuaci evropské automobilky.",
+          "en": "STELLANTIS | On 3 December, CEO Antonio Filosa reaffirmed the target of positive free cash flow in 2027 despite rising raw material and electronics costs. The company reviews its plan assumptions monthly, intends to switch most vehicles from more expensive NMC to cheaper LFP batteries, and targets €6 billion in variable cost savings by 2028. According to Reuters, Milan-listed shares were down 6.3% to €3.19 at 15:40 UTC; analysts question whether the target is achievable. Significant risk to the European automaker's cash flow and valuation."
         }
       }
     },
