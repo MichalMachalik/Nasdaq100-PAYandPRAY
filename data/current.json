@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "04. 12. 2026 00:57 CET",
-  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 potvrzen Nasdaq a Google Finance; čas zveřejněné kotace 23:15:59 CET.",
+  "updatedAtPrague": "04. 12. 2026 01:59 CET",
+  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 znovu potvrzen Nasdaq; původní čas zveřejněné závěrečné kotace 23:15:59 CET.",
   "ndx": {
     "value": 27610.99,
     "changePercent": 0.89,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 51,5 % (52/101, 3. 12.; StockCurry 51,49 %); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., poslední výpočet publisheru; Yahoo historie při této kontrole nedostupná). VXN 26,46 (2. 12., Cboe/FRED)."
+    "reason": "MA50 breadth 51,5 % (52/101, 3. 12.; StockCurry 51,49 % nově ověřeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., poslední výpočet publisheru; Yahoo historie při této kontrole nedostupná). VXN 26,46 (2. 12., Cboe/FRED)."
   },
-  "driver": "Cash NDX uzavřel +0,89 % (3. 12.), polovodiče SOX +3,90 % (Reuters); MU +5,78 % a NVDA −0,76 % při závěru. DoorDash oznámila únik kontaktních údajů v souvislosti s využitím AI; hlavní makro katalyzátor jsou dnešní NFP.",
+  "driver": "Cash NDX uzavřel 3. 12. +0,89 %; SOX +3,90 %, MU +5,78 % a NVDA −0,76 %. Před dnešními NFP bez dalších zásadních novinek s ověřeným původním časem.",
   "news": [
     {
       "eventKey": "trump-fed-rates-20261203",
@@ -125,6 +125,10 @@
         {
           "label": "WSJ",
           "url": "https://www.wsj.com/tech/eu-says-meta-might-be-breaching-digital-services-act-over-scam-ad-risks-9e0738d5"
+        },
+        {
+          "label": "Evropská komise",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
         }
       ],
       "publicationTimeVerified": true,
@@ -320,26 +324,6 @@
         }
       ],
       "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
-      "title": "TSLA | Podle The Information Tesla ukončila vývoj čipu AI4.5 kvůli nedostatečné propustnosti paměti. Zvažuje adaptaci AI5/AI6 pro vozidla nebo jejich úspornější verze; Tesla zprávu Reuters bezprostředně nekomentovala.",
-      "eventKey": "tsla-ai45-chip-development-reported-cancellation-20261203",
-      "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T00:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 01:40",
-      "time": "03. 12. 2026, 01:40",
-      "publicationTimeVerified": true,
-      "importanceScore": 73,
-      "category": "semiconductors",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/"
-        }
-      ],
       "ndxRelevant": true,
       "kind": "continuing"
     },
@@ -2246,7 +2230,7 @@
       "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
     },
     {
-      "name": "Reuters – seance 3. 12.",
+      "name": "Reuters závěr Wall Street",
       "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
     },
     {
@@ -2312,7 +2296,11 @@
     {
       "name": "mw",
       "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-nasdaq-s-p-500-cybersecruity-encryption-warning-jensen-huang-public-hearing"
+    },
+    {
+      "name": "Evropská komise Meta",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
     }
   ],
-  "reportAtUtc": "2026-12-03T23:57:06Z"
+  "reportAtUtc": "2026-12-04T00:59:47Z"
 }
