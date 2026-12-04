@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-04T08:04:14.081695Z",
+  "generatedAtUtc": "2026-12-04T08:04:54.475372Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -34,8 +34,8 @@
     },
     "breadth": {
       "status": "failed",
-      "lastAttemptAtUtc": "2026-12-04T08:03:00.226211Z",
       "lastSuccessAtUtc": "2026-12-04T07:06:32.109197Z",
+      "lastAttemptAtUtc": "2026-12-04T08:03:00.226211Z",
       "details": [
         "source updater exit 1: ult = func(*args)"
       ]
