@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "04. 12. 2026 13:56 CET",
-  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 potvrzen Nasdaq. Původní čas kotace zachován.",
+  "updatedAtPrague": "04. 12. 2026 15:03 CET",
+  "marketStatus": "Cash NDX: uzavřeno před otevřením pravidelné seance; závěr 03. 12. 2026 potvrzen Nasdaq. Původní čas kotace zachován.",
   "ndx": {
     "value": 27610.99,
     "changePercent": 0.89,
@@ -17,8 +17,38 @@
     "trend": "→",
     "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle potvrzeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie samostatně nedostupná). VXN 26,46 (2. 12., Cboe/FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen)."
   },
-  "driver": "Reuters 4. 12.: tlak na AI akcie pokračuje po zprávě WSJ o zaostávání tržeb OpenAI za interním plánem. Nasdaq-100 E-mini futures byly v 13:09 CET níže o 1,72 %, nikoli cash NDX ani živá kotace. Trh čeká na NFP ve 14:30 CET. OECD podle Reuters zvýšila výhled světového růstu pro 2026 z 2,9 % na 3,2 % a pro 2027 z 3,0 % na 3,3 %, ale varuje před korekcí při oslabení AI boomu. Jde o výhled, nikoli kvartální HDP. Kontrola zpráv částečná; původní časy nových článků Reuters nebyly ověřeny.",
+  "driver": "Reuters 4. 12.: tlak na AI akcie pokračuje po zprávě WSJ o zaostávání tržeb OpenAI za interním plánem. Po slabších listopadových NFP byly Nasdaq-100 E-mini futures v 14:31 CET níže o 1,38 %, nikoli cash NDX ani živá kotace. Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje riziko pro poptávku; kontrola zpráv zůstává částečná.",
   "news": [
+    {
+      "eventKey": "us-nfp-november-2026",
+      "title": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
+      "publishedAtUtc": "2026-12-04T13:30:00Z",
+      "publishedAtPrague": "04. 12. 2026, 14:30",
+      "time": "04. 12. 2026, 14:30",
+      "importanceScore": 95,
+      "category": "macro",
+      "source": "BLS / Reuters",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "sourceLinks": [
+        {
+          "label": "BLS",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
+          "en": "USA | November nonfarm payrolls fell by 6,000 versus the Reuters consensus of +90,000. Unemployment was 4.0% versus the expected 4.1%. Hourly earnings rose 0.2% month on month and 3.0% year on year to $38.10. September and October payrolls were revised down by a combined 78,000 (October +144,000 instead of +165,000). Weaker employment may temper expectations of Fed tightening but also poses risks to demand and corporate earnings."
+        }
+      },
+      "kind": "new"
+    },
     {
       "eventKey": "anthropic-nasdaq100-fast-entry-confirmed-20261204",
       "title": "ANT | Nasdaq oficiálně oznámil zařazení Anthropic do Nasdaq-100 před otevřením trhu 21. 12. 2026 v rámci pravidel Fast Entry a pravidelné prosincové rekonstituce. Kompletní seznam dalších přijetí a vyřazení bude zveřejněn po závěru 11. 12. 2026. Zařazení vyvolá úpravy portfolií fondů sledujících index a změní jeho expozici vůči AI; konkrétní váha zatím nezveřejněna.",
@@ -132,36 +162,6 @@
       }
     },
     {
-      "eventKey": "us-initial-jobless-claims-week-20261128",
-      "title": "USA | Nové žádosti o podporu v nezaměstnanosti za týden do 28. 11. klesly o 10 000 na sezonně očištěných 181 000, nejníže od května 1969; konsenzus Reuters byl 195 000. Pokračující žádosti za týden do 21. 11. vzrostly o 44 000 na 1,730 mil. Sváteční týden může údaje zkreslovat. Nízký počet nových žádostí podporuje argument pro restriktivní Fed, což je riziko pro valuace NDX. WSJ nezávisle potvrdil 181 000 nových a 1,730 mil. pokračujících žádostí; jeho vlastní konsenzus byl 196 000.",
-      "publishedAtUtc": "2026-12-03T13:44:00Z",
-      "publishedAtPrague": "03. 12. 2026, 14:44",
-      "time": "03. 12. 2026, 14:44",
-      "importanceScore": 82,
-      "category": "macro",
-      "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-decline-further-2026-12-03/"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/economy/jobs/u-s-jobless-claims-unexpectedly-keep-falling-4f465774"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "translations": {
-        "title": {
-          "cs": "USA | Nové žádosti o podporu v nezaměstnanosti za týden do 28. 11. klesly o 10 000 na sezonně očištěných 181 000, nejníže od května 1969; konsenzus Reuters byl 195 000. Pokračující žádosti za týden do 21. 11. vzrostly o 44 000 na 1,730 mil. Sváteční týden může údaje zkreslovat. Nízký počet nových žádostí podporuje argument pro restriktivní Fed, což je riziko pro valuace NDX. WSJ nezávisle potvrdil 181 000 nových a 1,730 mil. pokračujících žádostí; jeho vlastní konsenzus byl 196 000.",
-          "en": "USA | Initial unemployment claims for the week ending 28 November fell by 10,000 to a seasonally adjusted 181,000, the lowest since May 1969; the Reuters consensus was 195,000. Continuing claims for the week ending 21 November rose by 44,000 to 1.730 million. The holiday week may distort the data. Low initial claims support the case for a restrictive Fed, a risk for NDX valuations. WSJ independently confirmed 181,000 initial and 1.730 million continuing claims; its own consensus was 196,000."
-        }
-      }
-    },
-    {
       "eventKey": "dash-ai-cyberattack-disclosure-20261203",
       "title": "DASH | DoorDash podle Reuters oznámila, že v listopadu neoprávněné osoby využily nástroje AI k získání kontaktních údajů uživatelů (jména, e-maily, telefony a doručovací adresy). Úplné bankovní údaje, údaje platebních karet ani hesla podle firmy kompromitovány nebyly. Firma přístup zastavila, zahájila vyšetřování a informovala dotčené uživatele. Riziko pro náklady na zabezpečení a důvěru zákazníků; finanční dopad nevyčíslen.",
       "publishedAtUtc": "2026-12-03T23:11:00Z",
@@ -217,15 +217,15 @@
   "leaders": [
     {
       "ticker": "MU",
-      "changePercent": 5.78,
-      "impact": "Závěr akcie 3. 12. 22:00:01 CET.",
-      "sourceUrl": "https://www.google.com/finance/quote/MU:NASDAQ"
+      "changePercent": -3.79,
+      "impact": "Premarket 4. 12. 13:12:52 CET, nikoli závěr ani živá kotace.",
+      "sourceUrl": "https://finance.yahoo.com/quote/MU/history/"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -0.76,
-      "impact": "Závěr akcie 3. 12. 22:00:00 CET.",
-      "sourceUrl": "https://www.google.com/finance/quote/NVDA:NASDAQ"
+      "changePercent": -3.99,
+      "impact": "Premarket 4. 12. 12:22:26 CET, nikoli závěr ani živá kotace.",
+      "sourceUrl": "https://finance.yahoo.com/quote/NVDA/history/"
     }
   ],
   "macro": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen).",
@@ -251,16 +251,40 @@
     }
   },
   "catalyst": {
-    "event": "USA | Listopadová zaměstnanost (NFP), míra nezaměstnanosti a mzdy",
-    "timePrague": "04. 12. 2026 14:30 CET",
+    "event": "USA | Předběžná prosincová spotřebitelská důvěra a inflační očekávání (University of Michigan)",
+    "timePrague": "04. 12. 2026 16:00 CET",
     "translations": {
       "event": {
-        "cs": "USA | Listopadová zaměstnanost (NFP), míra nezaměstnanosti a mzdy",
-        "en": "USA | November employment (NFP), unemployment rate and wages"
+        "cs": "USA | Předběžná prosincová spotřebitelská důvěra a inflační očekávání (University of Michigan)",
+        "en": "USA | Preliminary December consumer sentiment and inflation expectations (University of Michigan)"
       }
     }
   },
   "archive": [
+    {
+      "time": "04. 12. 2026 15:03 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). BLS: listopadové NFP −6 000 vs. konsenzus Reuters +90 000, nezaměstnanost 4,0 %. NQ E-mini −1,38 % v 14:31 CET. Kontrola rankingů částečná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "BLS",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). BLS: listopadové NFP −6 000 vs. konsenzus Reuters +90 000, nezaměstnanost 4,0 %. NQ E-mini −1,38 % v 14:31 CET. Kontrola rankingů částečná.",
+          "en": "NDX 27,610.99 points (+0.89%, 3 December close confirmed by Nasdaq). BLS: November nonfarm payrolls −6,000 versus Reuters consensus +90,000, unemployment 4.0%. NQ E-mini −1.38% at 14:31 CET. Ranking checks partial."
+        }
+      }
+    },
     {
       "time": "04. 12. 2026 13:56 CET",
       "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: Nasdaq-100 E-mini futures −1,72 % v 13:09 CET; OECD zvýšila výhled světového růstu pro 2026 na 3,2 % a pro 2027 na 3,3 %. Kontrola rankingů částečná.",
@@ -534,24 +558,6 @@
         {
           "label": "FRED US10Y",
           "url": "https://fred.stlouisfed.org/series/DGS10"
-        }
-      ]
-    },
-    {
-      "time": "04. 12. 2026 00:02 CET",
-      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12.); SOX +3,90 %. MA50 breadth 51,5 % (3. 12.). WSJ potvrzuje, že Tesla a SpaceX dosud neuzavřely dohodu. US10Y 5,07 % (2. 12.).",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "StockCurry breadth",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/tesla-chair-says-no-deal-yet-with-spacex-HoVi4LdiRQGsV6k3q7Cb"
         }
       ]
     }
@@ -2982,13 +2988,25 @@
     {
       "name": "Reuters – OECD 4. 12.",
       "url": "https://www.investing.com/news/economic-indicators/oecd-lifts-global-growth-forecasts-as-economy-weathers-energy-shock-5066702"
+    },
+    {
+      "name": "BLS – NFP 4. 12.",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+      "name": "Investing.com – Michigan",
+      "url": "https://www.investing.com/news/stock-market-news/jobs-report-and-michigan-sentiment-among-key-economic-data-due-friday-93CH-5065241"
+    },
+    {
+      "name": "Yahoo Finance MU",
+      "url": "https://finance.yahoo.com/quote/MU/history/"
     }
   ],
-  "reportAtUtc": "2026-12-04T12:56:10Z",
+  "reportAtUtc": "2026-12-04T14:03:52Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 4. 12.: tlak na AI akcie pokračuje po zprávě WSJ o zaostávání tržeb OpenAI za interním plánem. Nasdaq-100 E-mini futures byly v 13:09 CET níže o 1,72 %, nikoli cash NDX ani živá kotace. Trh čeká na NFP ve 14:30 CET. OECD podle Reuters zvýšila výhled světového růstu pro 2026 z 2,9 % na 3,2 % a pro 2027 z 3,0 % na 3,3 %, ale varuje před korekcí při oslabení AI boomu. Jde o výhled, nikoli kvartální HDP. Kontrola zpráv částečná; původní časy nových článků Reuters nebyly ověřeny.",
-      "en": "Reuters, 4 December: AI stocks remain under pressure after a WSJ report that OpenAI revenue is lagging internal targets. Nasdaq-100 E-mini futures were down 1.72% at 13:09 CET; this is neither cash NDX nor a live quote. Markets await NFP at 14:30 CET. According to Reuters, the OECD raised its global growth outlook for 2026 from 2.9% to 3.2% and for 2027 from 3.0% to 3.3%, but warned of a correction if the AI boom weakens. These are forecasts, not quarterly GDP. News checks are partial; the original publication times of new Reuters articles were not verified."
+      "cs": "Reuters 4. 12.: tlak na AI akcie pokračuje po zprávě WSJ o zaostávání tržeb OpenAI za interním plánem. Po slabších listopadových NFP byly Nasdaq-100 E-mini futures v 14:31 CET níže o 1,38 %, nikoli cash NDX ani živá kotace. Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje riziko pro poptávku; kontrola zpráv zůstává částečná.",
+      "en": "Reuters, 4 December: AI stocks remain under pressure after a WSJ report that OpenAI revenue is lagging internal targets. After weaker November payrolls, Nasdaq-100 E-mini futures were down 1.38% at 14:31 CET; this is neither cash NDX nor a live quote. Weaker employment may temper expectations of Fed tightening but poses a risk to demand; news checks remain partial."
     },
     "macro": {
       "cs": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen).",

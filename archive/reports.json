@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "04. 12. 2026 15:03 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). BLS: listopadové NFP −6 000 vs. konsenzus Reuters +90 000, nezaměstnanost 4,0 %. NQ E-mini −1,38 % v 14:31 CET. Kontrola rankingů částečná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "BLS",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). BLS: listopadové NFP −6 000 vs. konsenzus Reuters +90 000, nezaměstnanost 4,0 %. NQ E-mini −1,38 % v 14:31 CET. Kontrola rankingů částečná.",
+          "en": "NDX 27,610.99 points (+0.89%, 3 December close confirmed by Nasdaq). BLS: November nonfarm payrolls −6,000 versus Reuters consensus +90,000, unemployment 4.0%. NQ E-mini −1.38% at 14:31 CET. Ranking checks partial."
+        }
+      }
+    },
+    {
       "time": "04. 12. 2026 13:56 CET",
       "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: Nasdaq-100 E-mini futures −1,72 % v 13:09 CET; OECD zvýšila výhled světového růstu pro 2026 na 3,2 % a pro 2027 na 3,3 %. Kontrola rankingů částečná.",
       "sourceLinks": [
