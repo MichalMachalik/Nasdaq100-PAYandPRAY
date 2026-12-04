@@ -156,7 +156,7 @@ test('English is the default, preferences persist and translations do not change
   await page.locator('#theme').click();
   await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
   await expect(page.locator('#theme')).toHaveAttribute('aria-pressed','true');
-  const bg=await page.locator('body').evaluate(el=>getComputedStyle(el).backgroundColor);
+  const bg=await page.locator('body').evaluate(el=>window.getComputedStyle(el).backgroundColor);
   expect(bg).toBe('rgb(21, 23, 28)');
   await page.reload();
   await expect(page.locator('html')).toHaveAttribute('lang','en');
