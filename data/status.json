@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-04T20:58:57.997736Z",
+  "generatedAtUtc": "2026-12-04T21:21:54.696690Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-04T20:57:54.128167Z",
-      "lastAttemptAtUtc": "2026-12-04T20:57:53.925555Z",
+      "lastSuccessAtUtc": "2026-12-04T21:21:53.754273Z",
+      "lastAttemptAtUtc": "2026-12-04T21:21:53.621328Z",
       "details": []
     },
     "top10": {
@@ -27,17 +27,19 @@
       "details": []
     },
     "oversold": {
-      "status": "ok",
+      "status": "partial",
       "lastSuccessAtUtc": "2026-12-04T20:58:00.644638Z",
       "lastAttemptAtUtc": "2026-12-04T20:58:00.258962Z",
-      "details": []
+      "details": [
+        "Daily observation differs from last completed Nasdaq session 2026-12-04"
+      ]
     },
     "breadth": {
       "status": "failed",
+      "lastAttemptAtUtc": "2026-12-04T21:21:53.979691Z",
       "lastSuccessAtUtc": "2026-12-04T17:26:49.824699Z",
-      "lastAttemptAtUtc": "2026-12-04T20:58:01.080005Z",
       "details": [
-        "source updater exit 1:  \"/home/runner/work/Pay-and-Pray/Pay-and-Pray/scripts/update_breadth.py\", line 178, in main"
+        "source updater exit 1:    main()"
       ]
     },
     "risk-model": {
@@ -55,7 +57,7 @@
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [],
-      "lastAttemptAtUtc": "2026-12-04T20:55:18Z"
+      "lastAttemptAtUtc": "2026-12-04T21:20:16Z"
     },
     "economy": {
       "status": "ok",
