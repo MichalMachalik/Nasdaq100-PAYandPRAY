@@ -5,27 +5,65 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
-      "title": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys. Meta předběžné závěry odmítá a hodlá pokračovat v jednání s regulátorem.",
-      "publishedAtUtc": "2026-12-03T11:03:00Z",
-      "publishedAtPrague": "03. 12. 2026, 12:03",
-      "time": "03. 12. 2026, 12:03",
-      "importanceScore": 86,
-      "category": "regulation",
-      "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/",
-      "source": "Reuters",
+      "eventKey": "swiss-re-2027-outlook-buyback-20261204",
+      "title": "Swiss Re | Švýcarská zajišťovna cílí v roce 2027 na EPS 15 USD a čistý zisk přes 4,2 mld. USD, pod konsenzem 4,54 mld. USD citovaným Reuters a pod cílem 4,5 mld. USD pro rok 2026. Kvůli cenové konkurenci zvyšuje cílový combined ratio P&C z méně než 85 % na méně než 87 %; v Corporate Solutions zůstává cíl pod 91 % a v L&H Re čistý zisk 1,7 mld. USD. Do konce roku 2028 chce snížit provozní náklady o 500 mil. USD. Dokončila odkup za 1,5 mld. USD a od 9. 12. plánuje do konce 2027 mimořádný odkup vlastních akcií až za 1 mld. USD, které následně zruší. Další pravidelný odkup až za 500 mil. USD závisí na dosažení cíle zisku za 2026. Podle Reuters v ranní seanci akcie Swiss Re ztrácely 5,3 % a Hannover Re a SCOR více než 1 %, což dokládá relevanci pro pojišťovny v EU.",
+      "publishedAtUtc": "2026-12-04T06:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 07:00",
+      "importanceScore": 79,
+      "category": "corporate",
+      "source": "Swiss Re / EQS, Reuters",
+      "url": "https://www.eqs-news.com/news/ad-hoc/swiss-re-introduces-earnings-per-share-target-of-usd-15-for-2027-and-announces-usd-1-billion-extraordinary-share-buyback/d002eb3c-a0b5-4b74-8bfe-ea51fdf5a57b_en",
+      "time": "04. 12. 2026, 07:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
+          "label": "Swiss Re / EQS, Reuters",
+          "url": "https://www.eqs-news.com/news/ad-hoc/swiss-re-introduces-earnings-per-share-target-of-usd-15-for-2027-and-announces-usd-1-billion-extraordinary-share-buyback/d002eb3c-a0b5-4b74-8bfe-ea51fdf5a57b_en"
         },
         {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/tech/eu-says-meta-might-be-breaching-digital-services-act-over-scam-ad-risks-9e0738d5"
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/reinsurer-swiss-res-2027-net-income-outlook-misses-expectations"
         },
         {
-          "label": "Evropská komise",
-          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405"
+        }
+      ]
+    },
+    {
+      "eventKey": "alzchem-2030-growth-strategy-20261204",
+      "title": "Alzchem | Dozorčí rada německé chemické skupiny potvrdila strategii organického růstu na přibližně 1 mld. EUR tržeb a EBITDA marži 21–23 % do roku 2030 (tržby 2025 činily 562,1 mil. EUR a EBITDA 116,5 mil. EUR). Tři projekty s investicemi přes 430 mil. EUR zahrnují dokončené rozšíření výroby v Německu za téměř 150 mil. EUR, rozšíření výroby kreatinu za přibližně 130 mil. EUR a plánovaný závod v USA za více než 150 mil. EUR financovaný americkou vládou, jehož spuštění se plánuje na 2029. Růst má zrychlovat od druhého pololetí 2027; výhled nezahrnuje akvizice. Relevantní pro evropský chemický průmysl a investice do výrobních kapacit.",
+      "publishedAtUtc": "2026-12-04T08:34:00Z",
+      "publishedAtPrague": "04. 12. 2026, 09:34",
+      "importanceScore": 65,
+      "category": "corporate",
+      "source": "Alzchem / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/alzchem-group-ag-on-track-for-eur-1-billion-in-revenue-supervisory-board-supports-strategy-to-nearly-double-group-revenue-by-2030/bd21ac11-9937-47f0-ab5c-9e352862a965_en",
+      "time": "04. 12. 2026, 09:34",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Alzchem / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/alzchem-group-ag-on-track-for-eur-1-billion-in-revenue-supervisory-board-supports-strategy-to-nearly-double-group-revenue-by-2030/bd21ac11-9937-47f0-ab5c-9e352862a965_en"
+        }
+      ]
+    },
+    {
+      "eventKey": "spie-share-for-you-2026-capital-increase-20261204",
+      "title": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
+      "publishedAtUtc": "2026-12-04T07:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 08:00",
+      "time": "04. 12. 2026, 08:00",
+      "importanceScore": 60,
+      "category": "corporate",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html",
+      "source": "SPIE SA / GlobeNewswire",
+      "sourceLinks": [
+        {
+          "label": "SPIE SA / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html"
         }
       ],
       "publicationTimeVerified": true,
@@ -51,126 +89,42 @@
       "euRelevant": true
     },
     {
-      "eventKey": "stellantis-2027-positive-fcf-target-20261203",
-      "title": "STELLANTIS | Generální ředitel Antonio Filosa 3. 12. potvrdil cíl kladného volného peněžního toku v roce 2027 navzdory zdražování surovin a elektroniky. Firma měsíčně přehodnocuje předpoklady plánu, hodlá přejít u většiny vozů z dražších NMC na levnější LFP baterie a do roku 2028 cílí na úsporu variabilních nákladů 6 mld. EUR. Podle Reuters milánské akcie v 15:40 UTC klesaly o 6,3 % na 3,19 EUR; analytici zpochybňují dosažitelnost cíle. Významné riziko pro cash flow a valuaci evropské automobilky.",
-      "publishedAtUtc": "2026-12-03T14:18:00Z",
-      "publishedAtPrague": "03. 12. 2026 15:18",
-      "time": "03. 12. 2026 15:18",
-      "importanceScore": 77,
+      "eventKey": "q-beyond-cfo-departure-20261204",
+      "title": "q.beyond | Finanční ředitelka Nora Wolters po téměř čtyřech letech po dohodě s dozorčí radou končí k závěru 4. 12. Její odpovědnosti včetně financí, personalistiky, nákupu a vztahů s investory přebírá generální ředitel Thies Rixen, který bude jediným členem představenstva. Wolters se podílela na reorganizaci kapitálové struktury a převzetí většinového podílu v GITG AG. Relevantní pro kontinuitu řízení a finanční dohled německého poskytovatele cloudových a IT služeb; finanční dopad změny nebyl zveřejněn.",
+      "publishedAtUtc": "2026-12-04T08:12:00Z",
+      "publishedAtPrague": "04. 12. 2026, 09:12",
+      "time": "04. 12. 2026, 09:12",
+      "importanceScore": 48,
       "category": "corporate",
-      "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year",
-      "source": "Reuters / Euronext",
+      "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en",
+      "source": "q.beyond AG (EQS News)",
       "sourceLinks": [
         {
-          "label": "Reuters / Euronext – původní zpráva",
-          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year"
-        },
-        {
-          "label": "Reuters / Euronext – doplnění",
-          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-sticks-cash-flow-generation-target-2027-despite-challenges"
+          "label": "q.beyond AG (EQS News)",
+          "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en"
         }
       ],
       "publicationTimeVerified": true,
       "euRelevant": true
     },
     {
-      "eventKey": "italy-bank-tax-review-ecb-20261203",
-      "title": "Itálie | Vláda je připravena přehodnotit plánované zvýšení daní bank a pojišťoven v rozpočtu na rok 2027 po varování ECB před omezením úvěrů a výdajů na IT a kyberbezpečnost. Soubor opatření má finančnímu sektoru přinést dodatečnou daňovou zátěž 5,9 mld. EUR v roce 2027 a celkem 12 mld. EUR do roku 2029; případné úpravy zatím nejsou schválené.",
-      "publishedAtUtc": "2026-12-03T14:19:00Z",
-      "publishedAtPrague": "03. 12. 2026, 15:19",
-      "time": "03. 12. 2026, 15:19",
-      "importanceScore": 76,
-      "category": "fiscal",
-      "url": "https://www.reuters.com/business/finance/italy-ready-review-tax-hikes-banks-following-ecb-criticism-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/italy-ready-review-tax-hikes-banks-following-ecb-criticism-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "eurostat-eu-eurozone-industrial-producer-prices-october-20261203",
-      "title": "Eurozóna / EU | Podle prvního odhadu Eurostatu vzrostly průmyslové výrobní ceny v říjnu v eurozóně i EU o 1,7 % m/m po zářijových +2,6 %. Meziročně vzrostly o 13,1 % v eurozóně a 12,7 % v EU (v září +11,2 % a +10,9 %). Energie v eurozóně zdražila o 4,6 % m/m a 36,7 % y/y, bez energií ceny stouply o 0,2 % m/m a 3,9 % y/y. Přetrvávající výrobní cenové tlaky jsou relevantní pro výhled inflace, sazby ECB a marže evropského průmyslu.",
-      "publishedAtUtc": "2026-12-03T10:00:00Z",
-      "publishedAtPrague": "03. 12. 2026, 11:00",
-      "time": "03. 12. 2026, 11:00",
-      "importanceScore": 79,
-      "category": "macro",
-      "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/4-03122026-ap",
-      "source": "Eurostat",
-      "sourceLinks": [
-        {
-          "label": "Eurostat – říjnové PPI",
-          "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/4-03122026-ap"
-        },
-        {
-          "label": "Eurostat – pravidla času zveřejnění",
-          "url": "https://ec.europa.eu/eurostat/cache/metadata/en/sts_esms.htm"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "commerzbank-unicredit-confidence-vote-20261203",
-      "title": "Commerzbank | Na 4. 2. 2027 svolá hlasování akcionářů o důvěře každému ze sedmi členů představenstva zvlášť, jak požaduje UniCredit po získání téměř 50% podílu. UniCredit zatím nerozhodla, zda bude hlasovat proti všem sedmi. Spor zvyšuje nejistotu ohledně řízení banky a další konsolidace evropského bankovního sektoru.",
-      "publishedAtUtc": "2026-12-03T14:43:00Z",
-      "publishedAtPrague": "03. 12. 2026, 15:43",
-      "time": "03. 12. 2026, 15:43",
-      "importanceScore": 74,
+      "eventKey": "allane-fleet-leasing-leadership-20261204",
+      "title": "Allane | Christian Gelhard převzal vedení divize leasingu firemních flotil, která spravuje přes 30 000 smluv. Má více než 25 let zkušeností v automobilovém a leasingovém sektoru a dříve řídil prodej v KINTO Deutschland (Toyota). Změna je relevantní pro řízení leasingového portfolia německé společnosti; finanční dopad nebyl zveřejněn.",
+      "publishedAtUtc": "2026-12-04T08:28:00Z",
+      "publishedAtPrague": "04. 12. 2026, 09:28",
+      "importanceScore": 43,
       "category": "corporate",
-      "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/",
-      "source": "Reuters",
+      "source": "Allane / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/allane-mobility-group-christian-gelhard-takes-over-leadership-of-the-fleet-leasing-division/3cee3368-13cd-499b-8bb8-2f810bf44379_en",
+      "time": "04. 12. 2026, 09:28",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/"
+          "label": "Allane / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/allane-mobility-group-christian-gelhard-takes-over-leadership-of-the-fleet-leasing-division/3cee3368-13cd-499b-8bb8-2f810bf44379_en"
         }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "spain-portugal-quantum-payment-security-20261203",
-      "title": "ES/PT | Banco de España koordinuje s portugalskou centrální bankou přechod finančního sektoru na postkvantové šifrování. Ve zprávě o finanční stabilitě varuje před narušením platební infrastruktury a šířením systémového rizika; mezi další hrozby řadí vysoké valuace AI firem, výnosy státních dluhopisů a fiskální rizika. Relevantní pro náklady bank na zabezpečení a stabilitu evropských finančních trhů.",
-      "publishedAtUtc": "2026-12-03T12:03:00Z",
-      "publishedAtPrague": "03. 12. 2026, 13:03",
-      "time": "03. 12. 2026, 13:03",
-      "importanceScore": 75,
-      "category": "regulation",
-      "url": "https://www.reuters.com/business/finance/spain-portugal-eye-quantum-proof-encryption-protect-payments-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/spain-portugal-eye-quantum-proof-encryption-protect-payments-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "spie-share-for-you-2026-capital-increase-20261204",
-      "title": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
-      "publishedAtUtc": "2026-12-04T07:00:00Z",
-      "publishedAtPrague": "04. 12. 2026, 08:00",
-      "time": "04. 12. 2026, 08:00",
-      "importanceScore": 60,
-      "category": "corporate",
-      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html",
-      "source": "SPIE SA / GlobeNewswire",
-      "sourceLinks": [
-        {
-          "label": "SPIE SA / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
+      ]
     },
     {
       "eventKey": "eu-made-in-europe-morocco-20261203",
@@ -186,63 +140,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "eu-industrial-accelerator-act-local-content-debate-20261203",
-      "title": "EU | Členské státy se neshodly na okruhu partnerských zemí v pravidlech Industrial Accelerator Act pro veřejné nákupy a dotace v odvětvích hliníku, cementu, oceli a čistých technologií včetně elektromobilů. Irsko usiluje o dohodu do 9. 12.; poslední návrh připouští evropské země včetně Británie u elektromobilů a Japonsko a Jižní Koreu u komponent. Francie širší zahrnutí komponent odmítá, Španělsko podporuje užší okruh. Výsledná pravidla ovlivní přístup dodavatelů k veřejné podpoře a konkurenceschopnost evropského průmyslu; nejde o schválenou dohodu.",
-      "publishedAtUtc": "2026-12-03T13:47:00Z",
-      "publishedAtPrague": "03. 12. 2026, 14:47",
-      "time": "03. 12. 2026, 14:47",
-      "importanceScore": 73,
-      "category": "regulation",
-      "url": "https://www.reuters.com/sustainability/climate-energy/made-or-with-europe-eu-members-are-split-over-trusted-partners-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/climate-energy/made-or-with-europe-eu-members-are-split-over-trusted-partners-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "ecb-nominees-written-monetary-policy-answers-20261203",
-      "title": "ECB | Kandidáti na vedení ECB Pablo Hernández de Cos, Markus Brunnermeier a Laurence Boone před slyšením v Evropském parlamentu 7. 12. zdůraznili riziko přetrvávající inflace po energetickém šoku. De Cos preferuje přiměřenou reakci, pokud jsou inflační očekávání ukotvena; Brunnermeier zdůraznil riziko sekundárních dopadů a vysokého veřejného dluhu. Boone připouští přiměřené zpřísnění, pokud se cenové tlaky rozšíří. Jde o postoje nominovaných, nikoli nové rozhodnutí o sazbách.",
-      "publishedAtUtc": "2026-12-03T13:24:00Z",
-      "publishedAtPrague": "03. 12. 2026, 14:24",
-      "time": "03. 12. 2026, 14:24",
-      "importanceScore": 73,
-      "category": "macro",
-      "url": "https://www.reuters.com/business/finance/key-quotes-ecb-nominees-ahead-confirmation-hearings-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/key-quotes-ecb-nominees-ahead-confirmation-hearings-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "vw-audi-us-factory-board-meetings-20261203",
-      "title": "DE | Podle zdroje Reuters má dozorčí rada Audi 7. 12. projednat plán montážního závodu v Georgii za 4 mld. USD; jednání dozorčí rady VW 10. 12. může investici řešit podle výsledku prvního jednání. Cílem je omezit dopad amerických cel; odbory se obávají přesunu výroby při restrukturalizaci v Německu.",
-      "publishedAtUtc": "2026-12-03T10:07:00Z",
-      "publishedAtPrague": "03. 12. 2026, 11:07",
-      "time": "03. 12. 2026, 11:07",
-      "importanceScore": 73,
-      "category": "company",
-      "url": "https://www.reuters.com/world/audi-volkswagen-hold-board-meetings-us-plant-next-week-source-says-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/audi-volkswagen-hold-board-meetings-us-plant-next-week-source-says-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -268,44 +165,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "airbus-a330neo-trent7000-repair-20261203",
-      "title": "AIR | Rolls-Royce mění vadné díly hydromechanických jednotek některých motorů Trent 7000 po aktualizaci softwaru. Airbus uvedl, že čtyři potenciálně dotčená letadla A330neo byla opravena na montážní lince a malý počet provozovaných letadel se opravuje. Bloomberg uvádí přibližně dvě desítky strojů; finanční dopad nebyl zveřejněn. Riziko pro tempo dodávek Airbusu.",
-      "publishedAtUtc": "2026-12-03T17:47:00Z",
-      "publishedAtPrague": "03. 12. 2026, 18:47",
-      "time": "03. 12. 2026, 18:47",
-      "importanceScore": 66,
-      "category": "corporate",
-      "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "international-paper-ds-smith-spinoff-ratios-20261203",
-      "title": "DS Smith | International Paper potvrdila distribuční poměry při oddělení obalového podnikání EMEA, zahrnujícího DS Smith získanou v roce 2025 za 7,2 mld. USD. Za jednu běžnou akcii IP připadne 0,359357 ADS DS Smith, za jeden depozitní podíl IP přibližně 1,796784 běžné akcie DS Smith. Obchodování pod symbolem SMDS na LSE a NYSE se očekává 7. 12.; IP dříve uvedla, že si ponechá přibližně 19,9% podíl. Relevantní pro ocenění samostatného evropského obalového podniku.",
-      "publishedAtUtc": "2026-12-03T13:53:00Z",
-      "publishedAtPrague": "03. 12. 2026, 14:53",
-      "time": "03. 12. 2026, 14:53",
-      "importanceScore": 69,
-      "category": "corporate",
-      "url": "https://www.reuters.com/business/international-paper-confirms-final-distribution-ratios-emea-packaging-business-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/international-paper-confirms-final-distribution-ratios-emea-packaging-business-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "asml-dutch-tech-job-cuts-revision-20261203",
       "title": "ASML | Výrobce litografických zařízení podle Reuters nově zvažuje zrušení 441 pracovních míst v nizozemské technologické divizi místo dříve oznámených 1 300; přibližně 110 zaměstnanců z dotčených pozic zvolilo dobrovolný odchod. Revize mění rozsah reorganizace klíčového evropského dodavatele polovodičového průmyslu; finanční dopad nebyl zveřejněn.",
       "publishedAtUtc": "2026-12-03T18:13:00Z",
@@ -325,38 +184,19 @@
       "euRelevant": true
     },
     {
-      "eventKey": "google-heureka-antitrust-payment-20261203",
-      "title": "GOOGL / ČR | Heureka potvrdila přijetí platby od Googlu v celkové výši 423 mil. Kč včetně nákladů (10 mil. EUR plus úroky a náklady) po rozsudku v antimonopolním sporu za období 2013–2017. Plánuje další kroky na Slovensku, v Maďarsku, Rumunsku a ČR za jiné období; pro Alphabet jde o další právní riziko v EU.",
-      "publishedAtUtc": "2026-12-03T10:04:00Z",
-      "publishedAtPrague": "03. 12. 2026, 11:04",
-      "time": "03. 12. 2026, 11:04",
-      "importanceScore": 67,
-      "category": "regulation",
-      "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "fr-rn-fiscal-plan-market-risk-20261203",
-      "title": "FR | Ekonomický stratég RN varuje před reakcí dluhopisových trhů bez snížení deficitu, letos odhadovaného na 5,4 % HDP. Plán RN předpokládá čisté úspory 140 mld. EUR za pět let včetně 19,5 mld. EUR z nižšího příspěvku do rozpočtu EU; část opatření vyžaduje souhlas partnerů či ústavní změnu. Jde o politický návrh, nikoli schválený rozpočet.",
-      "publishedAtUtc": "2026-12-03T10:18:00Z",
-      "publishedAtPrague": "03. 12. 2026, 11:18",
-      "time": "03. 12. 2026, 11:18",
+      "eventKey": "airbus-a330neo-trent7000-repair-20261203",
+      "title": "AIR | Rolls-Royce mění vadné díly hydromechanických jednotek některých motorů Trent 7000 po aktualizaci softwaru. Airbus uvedl, že čtyři potenciálně dotčená letadla A330neo byla opravena na montážní lince a malý počet provozovaných letadel se opravuje. Bloomberg uvádí přibližně dvě desítky strojů; finanční dopad nebyl zveřejněn. Riziko pro tempo dodávek Airbusu.",
+      "publishedAtUtc": "2026-12-03T17:47:00Z",
+      "publishedAtPrague": "03. 12. 2026, 18:47",
+      "time": "03. 12. 2026, 18:47",
       "importanceScore": 66,
-      "category": "fiscal",
-      "url": "https://www.reuters.com/markets/europe/le-pens-economic-strategist-warns-markets-will-punish-failure-cut-deficit-2026-12-03/",
+      "category": "corporate",
+      "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/le-pens-economic-strategist-warns-markets-will-punish-failure-cut-deficit-2026-12-03/"
+          "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -386,38 +226,80 @@
       "euRelevant": true
     },
     {
-      "eventKey": "husqvarna-cost-cutting-jobs-20261203",
-      "title": "HUSQ | Švédská Husqvarna plánuje zrušit přibližně 1 000 pracovních míst celosvětově v roce 2027, většinu v prvním pololetí, v rámci programu s cílem ročních úspor 4 mld. SEK do konce 2030. Reaguje na slabší poptávku; konečný rozsah závisí na místních konzultacích a jednáních. Relevantní pro nákladovou základnu a ziskovost evropského výrobce.",
-      "publishedAtUtc": "2026-12-03T11:47:00Z",
-      "publishedAtPrague": "03. 12. 2026, 12:47",
-      "time": "03. 12. 2026, 12:47",
-      "importanceScore": 64,
+      "eventKey": "stellantis-2027-positive-fcf-target-20261203",
+      "title": "STELLANTIS | Generální ředitel Antonio Filosa 3. 12. potvrdil cíl kladného volného peněžního toku v roce 2027 navzdory zdražování surovin a elektroniky. Firma měsíčně přehodnocuje předpoklady plánu, hodlá přejít u většiny vozů z dražších NMC na levnější LFP baterie a do roku 2028 cílí na úsporu variabilních nákladů 6 mld. EUR. Podle Reuters milánské akcie v 15:40 UTC klesaly o 6,3 % na 3,19 EUR; analytici zpochybňují dosažitelnost cíle. Významné riziko pro cash flow a valuaci evropské automobilky.",
+      "publishedAtUtc": "2026-12-03T14:18:00Z",
+      "publishedAtPrague": "03. 12. 2026 15:18",
+      "time": "03. 12. 2026 15:18",
+      "importanceScore": 77,
       "category": "corporate",
-      "url": "https://www.reuters.com/sustainability/husqvarna-cut-around-1000-positions-part-cost-cutting-measures-2026-12-03/",
-      "source": "Reuters",
+      "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year",
+      "source": "Reuters / Euronext",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/husqvarna-cut-around-1000-positions-part-cost-cutting-measures-2026-12-03/"
+          "label": "Reuters / Euronext – původní zpráva",
+          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year"
+        },
+        {
+          "label": "Reuters / Euronext – doplnění",
+          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-sticks-cash-flow-generation-target-2027-despite-challenges"
         }
       ],
       "publicationTimeVerified": true,
       "euRelevant": true
     },
     {
-      "eventKey": "q-beyond-cfo-departure-20261204",
-      "title": "q.beyond | Finanční ředitelka Nora Wolters po téměř čtyřech letech po dohodě s dozorčí radou končí k závěru 4. 12. Její odpovědnosti včetně financí, personalistiky, nákupu a vztahů s investory přebírá generální ředitel Thies Rixen, který bude jediným členem představenstva. Wolters se podílela na reorganizaci kapitálové struktury a převzetí většinového podílu v GITG AG. Relevantní pro kontinuitu řízení a finanční dohled německého poskytovatele cloudových a IT služeb; finanční dopad změny nebyl zveřejněn.",
-      "publishedAtUtc": "2026-12-04T08:12:00Z",
-      "publishedAtPrague": "04. 12. 2026, 09:12",
-      "time": "04. 12. 2026, 09:12",
-      "importanceScore": 48,
+      "eventKey": "commerzbank-unicredit-confidence-vote-20261203",
+      "title": "Commerzbank | Na 4. 2. 2027 svolá hlasování akcionářů o důvěře každému ze sedmi členů představenstva zvlášť, jak požaduje UniCredit po získání téměř 50% podílu. UniCredit zatím nerozhodla, zda bude hlasovat proti všem sedmi. Spor zvyšuje nejistotu ohledně řízení banky a další konsolidace evropského bankovního sektoru.",
+      "publishedAtUtc": "2026-12-03T14:43:00Z",
+      "publishedAtPrague": "03. 12. 2026, 15:43",
+      "time": "03. 12. 2026, 15:43",
+      "importanceScore": 74,
       "category": "corporate",
-      "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en",
-      "source": "q.beyond AG (EQS News)",
+      "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/",
+      "source": "Reuters",
       "sourceLinks": [
         {
-          "label": "q.beyond AG (EQS News)",
-          "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "italy-bank-tax-review-ecb-20261203",
+      "title": "Itálie | Vláda je připravena přehodnotit plánované zvýšení daní bank a pojišťoven v rozpočtu na rok 2027 po varování ECB před omezením úvěrů a výdajů na IT a kyberbezpečnost. Soubor opatření má finančnímu sektoru přinést dodatečnou daňovou zátěž 5,9 mld. EUR v roce 2027 a celkem 12 mld. EUR do roku 2029; případné úpravy zatím nejsou schválené.",
+      "publishedAtUtc": "2026-12-03T14:19:00Z",
+      "publishedAtPrague": "03. 12. 2026, 15:19",
+      "time": "03. 12. 2026, 15:19",
+      "importanceScore": 76,
+      "category": "fiscal",
+      "url": "https://www.reuters.com/business/finance/italy-ready-review-tax-hikes-banks-following-ecb-criticism-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/italy-ready-review-tax-hikes-banks-following-ecb-criticism-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "eu-industrial-accelerator-act-local-content-debate-20261203",
+      "title": "EU | Členské státy se neshodly na okruhu partnerských zemí v pravidlech Industrial Accelerator Act pro veřejné nákupy a dotace v odvětvích hliníku, cementu, oceli a čistých technologií včetně elektromobilů. Irsko usiluje o dohodu do 9. 12.; poslední návrh připouští evropské země včetně Británie u elektromobilů a Japonsko a Jižní Koreu u komponent. Francie širší zahrnutí komponent odmítá, Španělsko podporuje užší okruh. Výsledná pravidla ovlivní přístup dodavatelů k veřejné podpoře a konkurenceschopnost evropského průmyslu; nejde o schválenou dohodu.",
+      "publishedAtUtc": "2026-12-03T13:47:00Z",
+      "publishedAtPrague": "03. 12. 2026, 14:47",
+      "time": "03. 12. 2026, 14:47",
+      "importanceScore": 73,
+      "category": "regulation",
+      "url": "https://www.reuters.com/sustainability/climate-energy/made-or-with-europe-eu-members-are-split-over-trusted-partners-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/climate-energy/made-or-with-europe-eu-members-are-split-over-trusted-partners-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -443,6 +325,90 @@
       "euRelevant": true
     },
     {
+      "eventKey": "ecb-nominees-written-monetary-policy-answers-20261203",
+      "title": "ECB | Kandidáti na vedení ECB Pablo Hernández de Cos, Markus Brunnermeier a Laurence Boone před slyšením v Evropském parlamentu 7. 12. zdůraznili riziko přetrvávající inflace po energetickém šoku. De Cos preferuje přiměřenou reakci, pokud jsou inflační očekávání ukotvena; Brunnermeier zdůraznil riziko sekundárních dopadů a vysokého veřejného dluhu. Boone připouští přiměřené zpřísnění, pokud se cenové tlaky rozšíří. Jde o postoje nominovaných, nikoli nové rozhodnutí o sazbách.",
+      "publishedAtUtc": "2026-12-03T13:24:00Z",
+      "publishedAtPrague": "03. 12. 2026, 14:24",
+      "time": "03. 12. 2026, 14:24",
+      "importanceScore": 73,
+      "category": "macro",
+      "url": "https://www.reuters.com/business/finance/key-quotes-ecb-nominees-ahead-confirmation-hearings-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/key-quotes-ecb-nominees-ahead-confirmation-hearings-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "international-paper-ds-smith-spinoff-ratios-20261203",
+      "title": "DS Smith | International Paper potvrdila distribuční poměry při oddělení obalového podnikání EMEA, zahrnujícího DS Smith získanou v roce 2025 za 7,2 mld. USD. Za jednu běžnou akcii IP připadne 0,359357 ADS DS Smith, za jeden depozitní podíl IP přibližně 1,796784 běžné akcie DS Smith. Obchodování pod symbolem SMDS na LSE a NYSE se očekává 7. 12.; IP dříve uvedla, že si ponechá přibližně 19,9% podíl. Relevantní pro ocenění samostatného evropského obalového podniku.",
+      "publishedAtUtc": "2026-12-03T13:53:00Z",
+      "publishedAtPrague": "03. 12. 2026, 14:53",
+      "time": "03. 12. 2026, 14:53",
+      "importanceScore": 69,
+      "category": "corporate",
+      "url": "https://www.reuters.com/business/international-paper-confirms-final-distribution-ratios-emea-packaging-business-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/international-paper-confirms-final-distribution-ratios-emea-packaging-business-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
+      "title": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys. Meta předběžné závěry odmítá a hodlá pokračovat v jednání s regulátorem.",
+      "publishedAtUtc": "2026-12-03T11:03:00Z",
+      "publishedAtPrague": "03. 12. 2026, 12:03",
+      "time": "03. 12. 2026, 12:03",
+      "importanceScore": 86,
+      "category": "regulation",
+      "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
+        },
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/tech/eu-says-meta-might-be-breaching-digital-services-act-over-scam-ad-risks-9e0738d5"
+        },
+        {
+          "label": "Evropská komise",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "spain-portugal-quantum-payment-security-20261203",
+      "title": "ES/PT | Banco de España koordinuje s portugalskou centrální bankou přechod finančního sektoru na postkvantové šifrování. Ve zprávě o finanční stabilitě varuje před narušením platební infrastruktury a šířením systémového rizika; mezi další hrozby řadí vysoké valuace AI firem, výnosy státních dluhopisů a fiskální rizika. Relevantní pro náklady bank na zabezpečení a stabilitu evropských finančních trhů.",
+      "publishedAtUtc": "2026-12-03T12:03:00Z",
+      "publishedAtPrague": "03. 12. 2026, 13:03",
+      "time": "03. 12. 2026, 13:03",
+      "importanceScore": 75,
+      "category": "regulation",
+      "url": "https://www.reuters.com/business/finance/spain-portugal-eye-quantum-proof-encryption-protect-payments-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/spain-portugal-eye-quantum-proof-encryption-protect-payments-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "ukraine-euro-reference-currency-transition-20261203",
       "title": "EU / Ukrajina | Ukrajinská centrální banka zahájila přípravy na nahrazení dolaru eurem jako referenční měnou pro oficiální kurz hřivny. Změna nastane nejdříve ve druhé polovině roku 2027 po dokončení provozních a technických příprav; datum oznámí banka předem. Cílem je posílit hospodářské vazby s EU a přizpůsobit kurzovou politiku struktuře ukrajinské ekonomiky.",
       "publishedAtUtc": "2026-12-03T13:10:00Z",
@@ -456,6 +422,25 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "husqvarna-cost-cutting-jobs-20261203",
+      "title": "HUSQ | Švédská Husqvarna plánuje zrušit přibližně 1 000 pracovních míst celosvětově v roce 2027, většinu v prvním pololetí, v rámci programu s cílem ročních úspor 4 mld. SEK do konce 2030. Reaguje na slabší poptávku; konečný rozsah závisí na místních konzultacích a jednáních. Relevantní pro nákladovou základnu a ziskovost evropského výrobce.",
+      "publishedAtUtc": "2026-12-03T11:47:00Z",
+      "publishedAtPrague": "03. 12. 2026, 12:47",
+      "time": "03. 12. 2026, 12:47",
+      "importanceScore": 64,
+      "category": "corporate",
+      "url": "https://www.reuters.com/sustainability/husqvarna-cut-around-1000-positions-part-cost-cutting-measures-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/husqvarna-cut-around-1000-positions-part-cost-cutting-measures-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -483,5 +468,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-04T06:00:33.282Z",
-  "lastAttemptAtUtc": "2026-12-04T09:56:40Z"
+  "lastAttemptAtUtc": "2026-12-04T10:23:28Z"
 }
