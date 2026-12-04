@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "04. 12. 2026 09:00 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: obnovují se obavy o výnosnost AI investic před americkým NFP. Breadth 51,5 % potvrzeno; původní časy nových zpráv neověřeny, kontrola částečná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+        },
+        {
+          "label": "BLS",
+          "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+        }
+      ]
+    },
+    {
       "time": "04. 12. 2026 08:03 CET",
       "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq); Reuters popisuje opětovný tlak na asijské technologie po zprávě WSJ o tržbách OpenAI. Před NFP kontrola zpráv částečná; originální časy nových zpráv neověřeny.",
       "sourceLinks": [

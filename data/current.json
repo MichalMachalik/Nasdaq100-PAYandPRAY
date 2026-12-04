@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "04. 12. 2026 08:03 CET",
+  "updatedAtPrague": "04. 12. 2026 09:00 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 potvrzen Nasdaq. Původní čas kotace zachován.",
   "ndx": {
     "value": 27610.99,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle potvrzeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie samostatně nedostupná). VXN 26,46 (2. 12., Cboe/FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen)."
   },
-  "driver": "Reuters 4. 12. popisuje obnovený tlak na asijské technologie v souvislosti se zprávou WSJ o stagnaci anualizovaných tržeb OpenAI na 50 mld. USD, téměř 20 % pod interním výhledem. Nikkei v ranním přehledu −2,7 %, KOSPI −5 %; přesný čas těchto kotací neuveden. Před NFP se zvyšuje nejistota ohledně návratnosti AI investic a sazeb. Kontrola zpráv Nasdaq a EU částečná; originální čas nových zpráv neověřen, žádné neověřené nové položky nezařazeny.",
+  "driver": "Reuters 4. 12. popisuje obnovené obavy o návratnost investic do AI po zprávě WSJ o nedosažení interních tržeb OpenAI. Před americkými NFP se prohlubuje nejistota ohledně sazeb. Reuters dále popisuje zájem o kyberbezpečnostní akcie po výzvě k posílení šifrování. Přesné původní časy nových článků neověřeny, proto nezařazeny do rankingů; kontrola Nasdaq i EU částečná.",
   "news": [
     {
       "eventKey": "anthropic-nasdaq100-fast-entry-confirmed-20261204",
@@ -298,30 +298,6 @@
       "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
       "source": "Reuters",
       "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
-      "eventKey": "crypto-market-selloff-quantum-encryption-20261203",
-      "title": "MSTR, COIN | Po výzvě technologických firem k postkvantovému šifrování se podle aktualizované zprávy Reuters bitcoin propadl téměř o 12 % k 52 200 USD a ether téměř o 9 % k 1 508 USD. Celková kapitalizace kryptotrhu podle citovaných dat klesla za 24 hodin o 200 mld. USD pod 2 bil. USD; veřejně nebyl prokázán praktický útok na šifrování bitcoinu. V samostatném přehledu Reuters byly MSTR −14 % a COIN −10 % v premarketu. Riziko pro kryptoměnové expozice v Nasdaq-100.",
-      "publishedAtUtc": "2026-12-03T07:36:00Z",
-      "publishedAtPrague": "03. 12. 2026, 08:36",
-      "time": "03. 12. 2026, 08:36",
-      "importanceScore": 78,
-      "category": "markets",
-      "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/"
-        },
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
@@ -2256,7 +2232,11 @@
     {
       "name": "Reuters – ranní trhy",
       "url": "https://ca.investing.com/news/economy-news/morning-bid-from-ai-jitters-to-crypto-nerves-4994949"
+    },
+    {
+      "name": "Reuters / Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152"
     }
   ],
-  "reportAtUtc": "2026-12-04T07:03:50Z"
+  "reportAtUtc": "2026-12-04T08:00:23Z"
 }
