@@ -228,26 +228,6 @@
       "kind": "continuing"
     },
     {
-      "eventKey": "amzn-leo-blue-origin-120-launches-20261203",
-      "title": "AMZN | Amazon objednal od Blue Origin 120 dalších startů pro více než 5 000 satelitů Leo od roku 2029, nad rámec 100 dříve objednaných startů; cena kontraktu nebyla zveřejněna. Z původních 3 236 satelitů je na orbitě přibližně 13 %. Rozšíření zvyšuje kapitálové závazky a konkurenční tlak na Starlink; harmonogram závisí na dostupnosti nosičů.",
-      "publishedAtUtc": "2026-12-03T10:37:00Z",
-      "publishedAtPrague": "03. 12. 2026, 11:37",
-      "time": "03. 12. 2026, 11:37",
-      "importanceScore": 82,
-      "category": "company",
-      "url": "https://www.reuters.com/business/aerospace-defense/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
       "eventKey": "nvda-china-h200-export-guardrails-feedback-20261203",
       "title": "NVDA | Podle shrnutí výpovědi právního ředitele Tima Tetera, které zveřejnil zahraniční výbor Sněmovny reprezentantů USA, NVIDIA předala americkým úřadům připomínky Alibaba a ByteDance k navrhovaným podmínkám pro prodej čipů H200 do Číny; možná se zapojily i Tencent a Baidu. Není jasné, zda ministerstvo obchodu změny přijalo. Rizikem pro NVIDIA je další zpřísnění dohledu nad exportem a podmínkami prodeje.",
       "publishedAtUtc": "2026-12-03T09:40:00Z",
@@ -261,6 +241,26 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "continuing"
+    },
+    {
+      "eventKey": "amzn-leo-blue-origin-120-launches-20261203",
+      "title": "AMZN | Amazon objednal od Blue Origin 120 dalších startů pro více než 5 000 satelitů Leo od roku 2029, nad rámec 100 dříve objednaných startů; cena kontraktu nebyla zveřejněna. Z původních 3 236 satelitů je na orbitě přibližně 13 %. Rozšíření zvyšuje kapitálové závazky a konkurenční tlak na Starlink; harmonogram závisí na dostupnosti nosičů.",
+      "publishedAtUtc": "2026-12-03T10:37:00Z",
+      "publishedAtPrague": "03. 12. 2026, 11:37",
+      "time": "03. 12. 2026, 11:37",
+      "importanceScore": 82,
+      "category": "company",
+      "url": "https://www.reuters.com/business/aerospace-defense/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -285,26 +285,6 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
-      "title": "NVDA | Podle předsedy sněmovního výboru Johna Moolenaara právní ředitel Tim Teter uvedl, že NVIDIA se zavázala nepřesunout klíčovou technologii do USA, aby získala souhlas Číny s akvizicí Mellanox za 7 mld. USD v roce 2020. Rozsah a současná platnost závazku nejsou upřesněny. Čínské antimonopolní šetření dosud nemá konečný závěr.",
-      "publishedAtUtc": "2026-12-03T06:08:00Z",
-      "publishedAtPrague": "03. 12. 2026, 07:08",
-      "time": "03. 12. 2026, 07:08",
-      "publicationTimeVerified": true,
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/",
-      "eventKey": "nvda-mellanox-china-technology-commitment-disclosure-20261203",
-      "ndxRelevant": true,
-      "importanceScore": 84,
-      "category": "regulation",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/nvidia-agreed-keep-key-tech-outside-us-secure-chinas-approval-mellanox-deal-2026-12-03/"
-        }
-      ],
       "kind": "continuing"
     },
     {
