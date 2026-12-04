@@ -61,35 +61,6 @@
       }
     },
     {
-      "eventKey": "europe-equity-fund-inflows-week-to-20261202",
-      "title": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
-      "publishedAtUtc": "2026-12-04T10:23:00Z",
-      "publishedAtPrague": "04. 12. 2026, 11:23",
-      "importanceScore": 72,
-      "category": "markets",
-      "source": "Reuters / LSEG Lipper",
-      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/",
-      "time": "04. 12. 2026, 11:23",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/"
-        },
-        {
-          "label": "Reuters / Investing.com – publication time",
-          "url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
-          "en": "EU | According to LSEG Lipper data cited by Reuters, European equity funds recorded net inflows of USD 11.65 billion in the week to 2 December, 81% above the USD 6.43 billion recorded the previous week. Global equity funds attracted USD 17.14 billion, while global bond funds saw USD 4.49 billion in outflows and money market funds attracted USD 115.37 billion. The figures indicate increased demand for European equity funds during that week, not a guarantee of continued inflows."
-        }
-      }
-    },
-    {
       "eventKey": "eurostat-retail-trade-october-2026-20261204",
       "title": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
       "publishedAtUtc": "2026-12-04T10:00:00Z",
@@ -115,6 +86,35 @@
         "title": {
           "cs": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
           "en": "Eurostat | Retail sales volumes in October 2026 rose by 0.4% month on month in the euro area and 0.3% in the EU, following September declines of 0.7% and 0.5%, respectively. Year on year, volumes increased by 0.1% in the euro area and 0.7% in the EU. In the euro area, monthly sales of non-food products excluding automotive fuel rose 0.7%, while automotive fuel sales fell 1.2%. These preliminary figures are relevant to consumer demand, retail and ECB monetary policy."
+        }
+      }
+    },
+    {
+      "eventKey": "europe-equity-fund-inflows-week-to-20261202",
+      "title": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
+      "publishedAtUtc": "2026-12-04T10:23:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:23",
+      "importanceScore": 72,
+      "category": "markets",
+      "source": "Reuters / LSEG Lipper",
+      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/",
+      "time": "04. 12. 2026, 11:23",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/"
+        },
+        {
+          "label": "Reuters / Investing.com – publication time",
+          "url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
+          "en": "EU | According to LSEG Lipper data cited by Reuters, European equity funds recorded net inflows of USD 11.65 billion in the week to 2 December, 81% above the USD 6.43 billion recorded the previous week. Global equity funds attracted USD 17.14 billion, while global bond funds saw USD 4.49 billion in outflows and money market funds attracted USD 115.37 billion. The figures indicate increased demand for European equity funds during that week, not a guarantee of continued inflows."
         }
       }
     },
@@ -284,6 +284,31 @@
       }
     },
     {
+      "eventKey": "eur-usd-dollar-sixth-week-fed-repricing-20261204",
+      "title": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
+      "publishedAtUtc": "2026-12-04T02:15:00Z",
+      "publishedAtPrague": "04. 12. 2026, 03:15",
+      "time": "04. 12. 2026, 03:15",
+      "importanceScore": 69,
+      "category": "markets",
+      "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973",
+      "source": "Reuters (Investing.com)",
+      "sourceLinks": [
+        {
+          "label": "Reuters (Investing.com)",
+          "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
+          "en": "FX / EU | According to Reuters, the dollar index reached 105.16 on Friday, its highest since March 2025, and gained 1.1% over the week, heading for a sixth consecutive weekly gain. The euro traded at $1.0817 in the morning overview, close to its weakest level since April 2025. According to CME FedWatch, the market was pricing in at least a 25-basis-point Fed rate increase next week, with an 8.7% probability of a 50-basis-point increase. This is a time-specific market estimate, not a Fed decision. A weaker euro raises energy import costs and the cost of other dollar-denominated inputs for European companies."
+        }
+      }
+    },
+    {
       "eventKey": "befesa-mdax-return-20261204",
       "title": "Befesa | Lucemburská společnost zaměřená na recyklaci odpadu z ocelářství a výroby hliníku se 21. 12. vrátí do MDAX. Očekává rekordní upravenou EBITDA za rok 2026 ve výši 286–296 mil. EUR, čtvrtý meziroční růst v řadě, a čistou finanční páku kolem 1,7násobku na konci roku, nejnižší od IPO. Představenstvo posoudí případné dodatečné výnosy pro akcionáře; nejde o schválenou výplatu. Relevantní pro složení německého indexu a finanční kondici evropského průmyslu.",
       "publishedAtUtc": "2026-12-04T08:30:00Z",
@@ -309,27 +334,27 @@
       }
     },
     {
-      "eventKey": "eur-usd-dollar-sixth-week-fed-repricing-20261204",
-      "title": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
-      "publishedAtUtc": "2026-12-04T02:15:00Z",
-      "publishedAtPrague": "04. 12. 2026, 03:15",
-      "time": "04. 12. 2026, 03:15",
-      "importanceScore": 69,
-      "category": "markets",
-      "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973",
-      "source": "Reuters (Investing.com)",
+      "eventKey": "spie-share-for-you-2026-capital-increase-20261204",
+      "title": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
+      "publishedAtUtc": "2026-12-04T07:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 08:00",
+      "time": "04. 12. 2026, 08:00",
+      "importanceScore": 60,
+      "category": "corporate",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html",
+      "source": "SPIE SA / GlobeNewswire",
       "sourceLinks": [
         {
-          "label": "Reuters (Investing.com)",
-          "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973"
+          "label": "SPIE SA / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html"
         }
       ],
       "publicationTimeVerified": true,
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
-          "en": "FX / EU | According to Reuters, the dollar index reached 105.16 on Friday, its highest since March 2025, and gained 1.1% over the week, heading for a sixth consecutive weekly gain. The euro traded at $1.0817 in the morning overview, close to its weakest level since April 2025. According to CME FedWatch, the market was pricing in at least a 25-basis-point Fed rate increase next week, with an 8.7% probability of a 50-basis-point increase. This is a time-specific market estimate, not a Fed decision. A weaker euro raises energy import costs and the cost of other dollar-denominated inputs for European companies."
+          "cs": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
+          "en": "SPIE | More than 27,000 employees in 18 countries joined the employee share plan (nearly 25,000 last year), including more than 6,000 first-time participants. Employees invested €67 million; the company issued 2,427,355 new shares on 3 December. The subscription price after a 20% discount was €35.36, and participants could receive up to 20 additional shares. Employees now hold approximately 9% of the capital through these plans. SPIE plans a share buyback in early 2027 to partly offset dilution from this plan and the long-term incentive plan; the size has not yet been disclosed. Relevant to the European technical services group's capital structure."
         }
       }
     },
@@ -386,31 +411,6 @@
         "title": {
           "cs": "Adven | Finská energetická skupina s Finnish Minerals Group oznámila výsledky pilotního provozu technologie bipolární membránové elektrodialýzy, která téměř šest měsíců zpracovává odpadní vody z výroby bateriových materiálů. Z tuny síranu sodného lze teoreticky získat přibližně 690 kg kyseliny sírové a 560 kg hydroxidu sodného; skutečná výtěžnost závisí na procesu. Technologie by mohla snížit nákup chemikálií a náklady na odpad v evropském bateriovém a kovozpracujícím průmyslu. Komerční nasazení ani finanční úspory zatím nebyly potvrzeny.",
           "en": "Adven | The Finnish energy group, working with Finnish Minerals Group, announced results from a bipolar membrane electrodialysis pilot that has been treating battery-material production wastewater for almost six months. One tonne of sodium sulphate could theoretically yield approximately 690 kg of sulphuric acid and 560 kg of sodium hydroxide; actual recovery depends on the process. The technology could reduce chemical purchases and waste-management costs in the European battery and metals industries. Commercial deployment and financial savings have not yet been confirmed."
-        }
-      }
-    },
-    {
-      "eventKey": "spie-share-for-you-2026-capital-increase-20261204",
-      "title": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
-      "publishedAtUtc": "2026-12-04T07:00:00Z",
-      "publishedAtPrague": "04. 12. 2026, 08:00",
-      "time": "04. 12. 2026, 08:00",
-      "importanceScore": 60,
-      "category": "corporate",
-      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html",
-      "source": "SPIE SA / GlobeNewswire",
-      "sourceLinks": [
-        {
-          "label": "SPIE SA / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
-          "en": "SPIE | More than 27,000 employees in 18 countries joined the employee share plan (nearly 25,000 last year), including more than 6,000 first-time participants. Employees invested €67 million; the company issued 2,427,355 new shares on 3 December. The subscription price after a 20% discount was €35.36, and participants could receive up to 20 additional shares. Employees now hold approximately 9% of the capital through these plans. SPIE plans a share buyback in early 2027 to partly offset dilution from this plan and the long-term incentive plan; the size has not yet been disclosed. Relevant to the European technical services group's capital structure."
         }
       }
     },
@@ -511,31 +511,6 @@
         "title": {
           "cs": "SU / SLYG | Bulharská komise pro finanční dohled povolila zveřejnění nabídky na převzetí akcií Shelly Group ze strany nepřímé plně vlastněné dceřiné společnosti Schneider Electric. Nabízející má tři pracovní dny na zveřejnění nabídky včetně stanoviska vedení Shelly. Jde o regulatorní krok, nikoli dokončení převzetí; relevantní pro evropský trh automatizace budov a IoT.",
           "en": "SU / SLYG | Bulgaria's Financial Supervision Commission authorized publication of a tender offer for Shelly Group shares by an indirect wholly owned subsidiary of Schneider Electric. The bidder has three working days to publish the offer, including Shelly management's opinion. This is a regulatory step, not completion of the takeover; relevant to the European building automation and IoT market."
-        }
-      }
-    },
-    {
-      "eventKey": "asml-dutch-tech-job-cuts-revision-20261203",
-      "title": "ASML | Výrobce litografických zařízení podle Reuters nově zvažuje zrušení 441 pracovních míst v nizozemské technologické divizi místo dříve oznámených 1 300; přibližně 110 zaměstnanců z dotčených pozic zvolilo dobrovolný odchod. Revize mění rozsah reorganizace klíčového evropského dodavatele polovodičového průmyslu; finanční dopad nebyl zveřejněn.",
-      "publishedAtUtc": "2026-12-03T18:13:00Z",
-      "publishedAtPrague": "03. 12. 2026, 19:13",
-      "time": "03. 12. 2026, 19:13",
-      "importanceScore": 65,
-      "category": "corporate",
-      "url": "https://www.reuters.com/business/world-at-work/asml-cut-441-jobs-dutch-tech-unit-not-1300-was-earlier-announced-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/world-at-work/asml-cut-441-jobs-dutch-tech-unit-not-1300-was-earlier-announced-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "ASML | Výrobce litografických zařízení podle Reuters nově zvažuje zrušení 441 pracovních míst v nizozemské technologické divizi místo dříve oznámených 1 300; přibližně 110 zaměstnanců z dotčených pozic zvolilo dobrovolný odchod. Revize mění rozsah reorganizace klíčového evropského dodavatele polovodičového průmyslu; finanční dopad nebyl zveřejněn.",
-          "en": "ASML | According to Reuters, the lithography equipment maker is now considering eliminating 441 jobs in its Dutch technology division instead of the previously announced 1,300; approximately 110 employees in the affected positions opted for voluntary departure. The revision changes the scope of restructuring at a key European semiconductor industry supplier; the financial impact has not been disclosed."
         }
       }
     },
@@ -667,5 +642,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-04T06:00:33.282Z",
-  "lastAttemptAtUtc": "2026-12-04T18:03:31Z"
+  "lastAttemptAtUtc": "2026-12-04T18:19:11Z"
 }
