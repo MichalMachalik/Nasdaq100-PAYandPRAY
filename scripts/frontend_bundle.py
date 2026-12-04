@@ -8,7 +8,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MODULES = ["common","api","news","history","report","markets","indicators","app"]
+MODULES = ["translations","preferences","common","api","news","history","report","markets","indicators","app"]
 
 def test_bundle():
     config = "const RULES=" + json.dumps(json.loads((ROOT / "config/rules.json").read_text())) + ";\n"

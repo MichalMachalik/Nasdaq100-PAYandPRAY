@@ -1,3 +1,4 @@
+import { tr, language, editorial } from './preferences.js';
 import { $, safe, set, fmt, pct, renderSigned, setSentences } from './common.js';
 import { setLatestNews, displayTopNews } from './news.js';
 import { setHistory } from './history.js';
@@ -8,11 +9,11 @@ function renderMarketSentiment(vxn,rsi,breadth,ndx){
   const snapshots=[vxn,rsi,breadth];
   const expected=snapshots.map(x=>x?.asOf||'').sort().pop();
   const metric=(name,snapshot,decimals,unit='')=>{
-    if(!snapshot||!Number.isFinite(snapshot.value))return name+' — (data nedostupná)';
+    if(!snapshot||!Number.isFinite(snapshot.value))return name+tr(' — (data nedostupná)');
     const day=snapshot.asOf;
     const date=String(day).split('-');
     const label=date.length===3?Number(date[2])+'. '+Number(date[1])+'.':String(day);
-    return name+' '+fmt(snapshot.value,decimals)+unit+' ('+label+(expected&&day<expected?' · starší závěr':'')+')';
+    return name+' '+fmt(snapshot.value,decimals)+unit+' ('+label+(expected&&day<expected?tr(' · starší závěr'):'')+')';
   };
   const figures=document.createElement('span');
   figures.className='market-snapshot-values';
@@ -26,33 +27,33 @@ function renderMarketSentiment(vxn,rsi,breadth,ndx){
 const cleanAthReason=value=>{
   const original=String(value??'').trim();
   const cleaned=original.replace(/^\s*(?:(?:cash\s+)?NDX|Nasdaq(?:-100)?)[\s:]*[+−-]?\s*\d+(?:[.,]\d+)?\s*%\s*(?:od\s+(?:historického\s+)?maxima|pod\s+(?:historickým\s+)?maximem)\s*[;,.]?\s*/iu,'').trim();
-  return cleaned||'Čeká na aktualizaci';
+  return cleaned||tr('Čeká na aktualizaci');
 };
 const displayScenario=value=>String(value??'—').split(/\s*\(/u)[0].replace(/(^|[^\p{L}\d])([+−-])(?=\s*\d)/gu,'$1').trim();
 
-function render(d){d=d||{};set('updated',d.updatedAtPrague?safe(d.updatedAtPrague):'Čeká na data');let n=d.ndx||{};// Cash NDX zůstává výhradně ve zdrojovém reportu pro dlouhodobé odhady.
+function render(d){d=d||{};set('updated',d.updatedAtPrague?safe(d.updatedAtPrague):tr('Čeká na data'));let n=d.ndx||{};// Cash NDX zůstává výhradně ve zdrojovém reportu pro dlouhodobé odhady.
 
-let s=d.sentiment||{};set('sentiment',String(s.label||'').replace(/\s*\(subjektivní hodnocení\)/giu,'').trim()||'Čeká na vyhodnocení');$('sentiment').className='status '+(/medvěd|bear|zhorš/i.test(s.label||'')?'red':/býč|bull/i.test(s.label||'')?'green':'neutral');set('sentiment-reason','Načítám ověřené ukazatele…');setSentences('driver',d.driver||'Zatím nezveřejněno');$('driver').className=d.driver?'':'empty';
+let s=d.sentiment||{};set('sentiment',tr(String(s.label||'').replace(/\s*\(subjektivní hodnocení\)/giu,'').trim())||tr('Čeká na vyhodnocení'));$('sentiment').className='status '+(/medvěd|bear|zhorš/i.test(s.label||'')?'red':/býč|bull/i.test(s.label||'')?'green':'neutral');set('sentiment-reason',tr('Načítám ověřené ukazatele…'));setSentences('driver',editorial(d,'driver',tr('Zatím nezveřejněno')));$('driver').className=d.driver?'':'empty';
 setLatestNews(d.news);
 if(Array.isArray(d.archive))setHistory(d.archive);
 displayTopNews();
 
-const macroText=String(d.macro||'Zatím bez údajů')
+const macroText=String(editorial(d,'macro',tr('Zatím bez údajů')))
  .replace(/\s+(?:Reuters|Bloomberg)\s+(?=\d{1,2}:\d{2})/gu,' ')
  .replace(/Δ\s*(?=[+−-]?\d)/gu,'')
  .replace(/\s*\|\s*/gu,' · ');
 renderSigned($('macro'),macroText);let f=d.forecast||{};set('forecast-ath',typeof f.athReturnPercent==='number'?pct(f.athReturnPercent):'—');const athGrowth=Number.isFinite(n.ath)&&Number.isFinite(n.value)&&n.value>0?
   (n.ath/n.value-1)*100:NaN;
-set('forecast-ath-reason','Odhad návratu na Maxima');set('forecast-down',displayScenario(f.downside||'—'));
+set('forecast-ath-reason',tr('Odhad návratu na Maxima'));set('forecast-down',language()==='en'?displayScenario(f.downside||'—').replace(/\s+až\s+/gu,' to ').replace(/(\d),(\d)/g,'$1.$2'):displayScenario(f.downside||'—'));
 const percentages=(String(f.downside||'').match(/\d+(?:[.,]\d+)?/g)||[]).map(v=>Number(v.replace(',','.')));
 if(Number.isFinite(n.value)&&n.value>0&&percentages.length>=2&&percentages[0]>0&&percentages[1]>percentages[0]&&percentages[1]<=100){
   const upper=Math.round(n.value*(1-percentages[0]/100));
   const lower=Math.round(n.value*(1-percentages[1]/100));
-  set('forecast-down-points',fmt(upper,0)+'–'+fmt(lower,0)+' bodů NDX');
+  set('forecast-down-points',fmt(upper,0)+'–'+fmt(lower,0)+tr(' bodů NDX'));
 }else{
-  set('forecast-down-points','Bodový rozsah zatím neověřen');
+  set('forecast-down-points',tr('Bodový rozsah zatím neověřen'));
 }
-set('forecast-down-reason','Modelový 25. percentil · neověřený poslední scénář');let c=d.catalyst||{};setSentences('catalyst',[c.event,c.timePrague].filter(Boolean).join(' • ')||'Zatím nezveřejněno');
+set('forecast-down-reason',tr('Modelový 25. percentil · neověřený poslední scénář'));let c=d.catalyst||{};setSentences('catalyst',[c.event?editorial(c,'event'):null,c.timePrague].filter(Boolean).join(' • ')||tr('Zatím nezveřejněno'));
 }
 
 export { renderMarketSentiment, render };

@@ -1,3 +1,4 @@
+import { tr, numberLocale, language } from './preferences.js';
 import { $, set, fmt, pct, safe, fmtShortPrague, fmtShortDate, link } from './common.js';
 import { fetchJSON } from './api.js';
 
@@ -46,7 +47,7 @@ function showEconomyRows(id,items,kind){
       flag.setAttribute('aria-hidden','true');
       flag.innerHTML=ECONOMY_FLAGS[flagCode];label.append(flag);
     }
-    label.append(economyLink(String(x.id||'—'),x.url));name.append(label);
+    label.append(economyLink(language()==='en'?(({ 'ČNB':'CNB','ČR':'CZ' })[x.id]||String(x.id||'—')):String(x.id||'—'),x.url));name.append(label);
     const price=document.createElement('td');price.className='economy-main';
     const period=document.createElement('td');
     if(kind==='rates'){
@@ -68,13 +69,13 @@ function showEconomyRows(id,items,kind){
   }
   if(!frag.childNodes.length){
     const tr=document.createElement('tr'),td=document.createElement('td');
-    td.colSpan=kind==='rates'?3:4;td.textContent='Data nedostupná';tr.append(td);frag.append(tr);
+    td.colSpan=kind==='rates'?3:4;td.textContent=tr('Data nedostupná');tr.append(td);frag.append(tr);
   }
   target.replaceChildren(frag);
 }
-async function loadEconomy(){
+async function loadEconomy(replay=false){
   try{
-    const d=await fetchJSON('data/economy.json');
+    const d=await fetchJSON('data/economy.json',replay);
     if(!Array.isArray(d.rates)||!Array.isArray(d.gdp))throw Error('Incomplete economy data');
     showEconomyRows('policy-rates',d.rates,'rates');
     showEconomyRows('quarterly-gdp',d.gdp,'gdp');
@@ -105,12 +106,12 @@ function renderMarketRows(rootId,ids,quotes){
     const value=document.createElement('td');
     const movement=document.createElement('td');
     if(q&&Number.isFinite(q.price)&&q.price>0&&Number.isFinite(q.changePercent)&&/^\d{4}-\d{2}-\d{2}$/.test(q.quoteDateISO||'')){
-      value.textContent=q.price.toLocaleString('cs-CZ',{minimumFractionDigits:decimals,maximumFractionDigits:decimals});
+      value.textContent=q.price.toLocaleString(numberLocale(),{minimumFractionDigits:decimals,maximumFractionDigits:decimals});
       const unit=document.createElement('span');unit.className='market-unit';unit.textContent=q.unit||'';
       value.append(unit);
-      movement.textContent=Math.abs(q.changePercent).toLocaleString('cs-CZ',{minimumFractionDigits:2,maximumFractionDigits:2})+' %';
+      movement.textContent=Math.abs(q.changePercent).toLocaleString(numberLocale(),{minimumFractionDigits:2,maximumFractionDigits:2})+' %';
       movement.className=q.changePercent>0?'market-up':q.changePercent<0?'market-down':'';
-      tr.title='Trading Economics · datum kotace '+q.quoteDateISO;
+      tr.title=tr('Trading Economics · datum kotace ')+q.quoteDateISO;
     }else{
       value.textContent='—';movement.textContent='—';
     }
@@ -118,9 +119,9 @@ function renderMarketRows(rootId,ids,quotes){
   }
   tbody.replaceChildren(frag);
 }
-async function loadMarkets(){
+async function loadMarkets(replay=false){
   try{
-    const data=await fetchJSON('data/markets.json');
+    const data=await fetchJSON('data/markets.json',replay);
     if(!Array.isArray(data.quotes))throw Error('Invalid quote data');
     renderMarketRows('commodity-rows',MARKET_ASSETS.slice(0,6).map(x=>x[0]),data.quotes);
     renderMarketRows('fx-rows',['EUR/USD','EUR/CZK','USD/CZK'],data.quotes);
@@ -128,24 +129,24 @@ async function loadMarkets(){
     const marketFreshness=ids=>{
       const rows=ids.map(id=>data.quotes.find(q=>q.id===id));
       const dates=rows.map(q=>Date.parse(q?.fetchedAtUtc||''));
-      if(dates.some(t=>!Number.isFinite(t)))return 'Čas načtení neověřen';
+      if(dates.some(t=>!Number.isFinite(t)))return tr('Čas načtení neověřen');
       const oldest=Math.min(...dates),stale=dates.filter(t=>Date.now()-t>65*60000).length;
-      return 'Načteno '+fmtShortPrague(new Date(oldest).toISOString())+(stale?' · '+stale+'/'+ids.length+' starších údajů':'');
+      return tr('Načteno ')+fmtShortPrague(new Date(oldest).toISOString())+(stale?' · '+stale+'/'+ids.length+tr(' starších údajů'):'');
     };
     set('commodities-updated',marketFreshness(MARKET_ASSETS.slice(0,6).map(x=>x[0])));
     set('fx-updated',marketFreshness(['EUR/USD','EUR/CZK','USD/CZK']));
   }catch(err){
     renderMarketRows('commodity-rows',MARKET_ASSETS.slice(0,6).map(x=>x[0]),[]);
     renderMarketRows('fx-rows',['EUR/USD','EUR/CZK','USD/CZK'],[]);
-    set('commodities-updated','Data nedostupná');set('fx-updated','Data nedostupná');
+    set('commodities-updated',tr('Data nedostupná'));set('fx-updated',tr('Data nedostupná'));
   }
 }
 
-async function loadTop10() {
+async function loadTop10(replay=false) {
   const body=$('top10-body');
   if(!body) return;
   try {
-    const data=await fetchJSON('data/top10.json');
+    const data=await fetchJSON('data/top10.json',replay);
     if(!Array.isArray(data.companies)||data.companies.length<10) throw new Error('incomplete data');
     const items=data.companies.slice().sort((a,b)=>b.marketCapUsd-a.marketCapUsd).slice(0,10);
     const frag=document.createDocumentFragment();
@@ -170,26 +171,26 @@ async function loadTop10() {
       price.textContent='$'+c.priceUsd.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
       const day=document.createElement('td');
       if(Number.isFinite(c.changePercent)) {
-        day.textContent=Math.abs(c.changePercent).toLocaleString('cs-CZ',{minimumFractionDigits:2,maximumFractionDigits:2})+' %';
+        day.textContent=Math.abs(c.changePercent).toLocaleString(numberLocale(),{minimumFractionDigits:2,maximumFractionDigits:2})+' %';
         day.className=c.changePercent>0?'up':c.changePercent<0?'down':'';
       } else {day.textContent='—';}
       tr.append(tdRank,tdName,cap,price,day);frag.append(tr);
     }
     body.replaceChildren(frag);
     const checked=Date.parse(data.fetchedAtUtc||'');
-    set('top10-time',data.fetchedAtPrague?'Načteno '+data.fetchedAtPrague+' Praha'+(Number.isFinite(checked)&&Date.now()-checked>65*60000?' · starší údaje':''):'Poslední ověřená data');
+    set('top10-time',data.fetchedAtPrague?tr('Načteno ')+data.fetchedAtPrague+tr(' Praha')+(Number.isFinite(checked)&&Date.now()-checked>65*60000?tr(' · starší údaje'):''):tr('Poslední ověřená data'));
   } catch(err) {
-    if(body.textContent.includes('Načítání')) {
+    if(body.textContent.includes(tr('Načítání'))) {
       const tr=document.createElement('tr');
-      const td=document.createElement('td');td.colSpan=5;td.textContent='Data nejsou dostupná';
+      const td=document.createElement('td');td.colSpan=5;td.textContent=tr('Data nejsou dostupná');
       tr.append(td);body.replaceChildren(tr);
     }
   }
 }
 
-async function loadFutures(){
+async function loadFutures(replay=false){
   try{
-    const q=await fetchJSON('data/futures.json');
+    const q=await fetchJSON('data/futures.json',replay);
     if(q.symbol!=='NQ=F'||q.instrumentType!=='FUTURES')throw new Error('invalid futures instrument');
     const time=Date.parse(q.quotedAtUtc||'');
     if(!Number.isFinite(time)||!Number.isFinite(q.price)||q.price<=1000)throw new Error('invalid futures quote');
@@ -200,29 +201,29 @@ async function loadFutures(){
     $('futures-change').className='value '+(q.changePercent<0?'red':q.changePercent>0?'green':'neutral');
     const freshness=age>65*60000?'stale':'delayed';
     $('futures-price').setAttribute('data-freshness',freshness);
-    const lag=age>86400000?' · poslední dostupná kotace, starší než 24 h':
-      age>1800000?' · starší údaj':' · zpožděná data';
+    const lag=age>86400000?tr(' · poslední dostupná kotace, starší než 24 h'):
+      age>1800000?tr(' · starší údaj'):tr(' · zpožděná data');
     const checked=fmtShortPrague(q.checkedAtUtc||q.fetchedAtUtc);
-    const quoted=q.quotedAtPrague||fmtShortPrague(q.quotedAtUtc)||'čas neuveden';
-    set('futures-time','Kotace '+String(quoted)+' Praha'+lag+
-      (checked?' · Kontrola '+checked:''));
+    const quoted=q.quotedAtPrague||fmtShortPrague(q.quotedAtUtc)||tr('čas neuveden');
+    set('futures-time',tr('Kotace ')+String(quoted)+tr(' Praha')+lag+
+      (checked?tr(' · Kontrola ')+checked:''));
     // Reference belongs to the NQ futures series, never to the cash NDX ATH.
     const peakEl=$('futures-ath');
     if(peakEl){
       try{
-        const peak=await fetchJSON('data/futures-ath.json');
+        const peak=await fetchJSON('data/futures-ath.json',replay);
         if(peak.symbol!=='NQ=F'||!Number.isFinite(peak.maxPrice)||peak.maxPrice<=1000||
           !['52w','historical'].includes(peak.benchmark))throw new Error('Invalid NQ high');
         const maxPrice=Math.max(q.price,peak.maxPrice);
         const below=Math.max(0,(maxPrice-q.price)/maxPrice*100);
         const historical=peak.benchmark==='historical';
-        const label=historical?'Od historického maxima':'Od maxima za 52 týdnů';
-        peakEl.textContent=label+': '+fmt(below)+' % (maximum: '+fmt(maxPrice)+' bodů)';
+        const label=historical?tr('Od historického maxima'):tr('Od maxima za 52 týdnů');
+        peakEl.textContent=label+': '+fmt(below)+' % (maximum: '+fmt(maxPrice)+tr(' bodů)');
         peakEl.className='futures-ath'+(below<0.005?' is-at-peak':'');
-        peakEl.title='E-mini Nasdaq-100 futures · '+(historical?'historické maximum souvislé řady NQ=F':'maximální high posledních 52 týdnů')+' · '+String(peak.source||'Zdroj neuveden');
+        peakEl.title='E-mini Nasdaq-100 futures · '+(historical?tr('historické maximum souvislé řady NQ=F'):tr('maximální high posledních 52 týdnů'))+' · '+String(peak.source||tr('Zdroj neuveden'));
       }catch(highError){
         peakEl.className='futures-ath is-unavailable';
-        peakEl.textContent='Maximum futures NQ není ověřeno';
+        peakEl.textContent=tr('Maximum futures NQ není ověřeno');
         peakEl.removeAttribute('title');
       }
     }
@@ -230,7 +231,7 @@ async function loadFutures(){
     set('futures-price','—');
     set('futures-change','—');
     $('futures-price').setAttribute('data-freshness','unavailable');
-    set('futures-time','Aktuální futures kotace není ověřena');
+    set('futures-time',tr('Aktuální futures kotace není ověřena'));
     set('futures-ath','');
   }
 }

@@ -1,6 +1,7 @@
+import { tr, numberLocale } from './preferences.js';
 const $=id=>document.getElementById(id);
 const safe=(v,f='—')=>v===null||v===undefined||v===''?f:String(v);
-const fmt=(v,d=2)=>typeof v==='number'?v.toLocaleString('cs-CZ',{minimumFractionDigits:d,maximumFractionDigits:d}):safe(v);
+const fmt=(v,d=2)=>typeof v==='number'?v.toLocaleString(numberLocale(),{minimumFractionDigits:d,maximumFractionDigits:d}):safe(v);
 const set=(id,v)=>{const el=$(id);if(el)el.textContent=safe(v)};
 const pct=v=>typeof v==='number'?fmt(Math.abs(v))+' %':safe(v);
 // Editorial formatter: keep abbreviations together and only color directional values.
@@ -80,7 +81,7 @@ function renderSigned(el,value){
 }
 const setSentences=(id,value)=>{const el=$(id);if(el)renderSigned(el,sentenceBreaks(value))};
 function link(url,label){try{let u=new URL(url);if(u.protocol!=='https:')return document.createTextNode(label);let a=document.createElement('a');a.href=u.href;a.textContent=label;a.rel='noopener noreferrer';a.target='_blank';return a}catch{return document.createTextNode(label)}}
-function rows(id,items,make){let root=$(id);if(!root)return;root.replaceChildren();if(!Array.isArray(items)||items.length===0){root.className='empty';root.textContent='Zatím bez zveřejněných údajů';return}root.className='';items.slice(0,15).forEach(x=>root.append(make(x)))}
+function rows(id,items,make){let root=$(id);if(!root)return;root.replaceChildren();if(!Array.isArray(items)||items.length===0){root.className='empty';root.textContent=tr('Zatím bez zveřejněných údajů');return}root.className='';items.slice(0,15).forEach(x=>root.append(make(x)))}
 const pragueShortClock=new Intl.DateTimeFormat('en-GB',{
   timeZone:'Europe/Prague',year:'numeric',month:'2-digit',
   day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'

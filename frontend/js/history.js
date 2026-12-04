@@ -1,3 +1,4 @@
+import { tr, editorial, validTranslation } from './preferences.js';
 import { RULES } from './config.js';
 import { $, set, rows, safe, renderSigned, link } from './common.js';
 import { pragueTimestamp } from './news.js';
@@ -16,14 +17,22 @@ function newestArchive(items,limit=RULES.history.display){
     .slice(0,limit).map(x=>x.item);
 }
 function setHistory(items){
-  if(Array.isArray(items)){historyItems=[...new Map([...historyItems,...items].map(row=>[JSON.stringify(row),row])).values()];historyLoaded=true;renderHistory(historyItems);}
+  if(Array.isArray(items)){
+    const unique=new Map();
+    for(const row of [...historyItems,...items]){
+      const {translations,...original}=row;
+      const key=JSON.stringify(original);
+      if(!unique.has(key)||validTranslation(row,'summary'))unique.set(key,row);
+    }
+    historyItems=[...unique.values()];historyLoaded=true;renderHistory(historyItems);
+  }
 }
 function renderHistory(items){
 rows('archive',newestArchive(items),x=>{
   const el=document.createElement('div');el.className='news history-entry';
   const time=document.createElement('time');time.textContent=safe(x.time);
   const summary=document.createElement('span');summary.className='history-summary';
-  renderSigned(summary,safe(x.summary));
+  renderSigned(summary,editorial(x,'summary'));
   el.append(time,summary);
   const attached=Array.isArray(x.sourceLinks)?x.sourceLinks
     :Array.isArray(x.sources)?x.sources:[];
@@ -33,7 +42,7 @@ rows('archive',newestArchive(items),x=>{
   if(!links.length&&/\bNDX\b/u.test(String(x.summary||'')))
     links.push({label:'Nasdaq NDX',url:'https://indexes.nasdaq.com/index/Overview/NDX'});
   links.slice(0,3).forEach(ref=>{
-    el.append(document.createTextNode(' · '),link(ref.url,safe(ref.label||ref.name,'Zdroj')));
+    el.append(document.createTextNode(' · '),link(ref.url,safe(ref.label||ref.name,tr('Zdroj'))));
   });
   return el;
 });
@@ -48,9 +57,11 @@ async function loadHistory(){
   }catch(error){
     if(!historyLoaded){
       try{const fallback=await fetchJSON('data/latest.json');setHistory(fallback.archive);}
-      catch{set('archive','Historie nedostupná');}
+      catch{set('archive',tr('Historie nedostupná'));}
     }
   }finally{historyLoading=false;}
 }
 
-export { archiveTimestamp, newestArchive, setHistory, renderHistory, loadHistory };
+function refreshHistoryLanguage(){if(historyLoaded)renderHistory(historyItems);}
+
+export { archiveTimestamp, newestArchive, setHistory, renderHistory, loadHistory, refreshHistoryLanguage };

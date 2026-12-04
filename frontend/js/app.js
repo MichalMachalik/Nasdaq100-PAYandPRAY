@@ -1,3 +1,4 @@
+import { tr, setupPreferences } from './preferences.js';
 import { RULES } from './config.js';
 import { $, set, fmtShortPrague } from './common.js';
 import { fetchJSON } from './api.js';
@@ -5,23 +6,23 @@ import { render, renderMarketSentiment } from './report.js';
 import { loadRiskModel, loadOversold, loadBreadth } from './indicators.js';
 import { loadEconomy, loadMarkets, loadTop10, loadFutures } from './markets.js';
 import { pragueTimestamp, displayTopNews, displayEuNews, loadEuNews } from './news.js';
-import { loadHistory } from './history.js';
+import { loadHistory, refreshHistoryLanguage } from './history.js';
 
 let reportLoadInProgress=false;
-async function load(){
+async function load(replay=false){
   if(reportLoadInProgress)return;
   reportLoadInProgress=true;
   try {
     let report;
     try{
-      report=await fetchJSON('data/current.json');
+      report=await fetchJSON('data/current.json',replay);
       const at=pragueTimestamp(report.updatedAtPrague);
       if(!Number.isFinite(at)||Date.now()-at>RULES.freshness.reportMinutes*60000)throw Error('Public projection stale');
-    }catch{report=await fetchJSON('data/latest.json');}
+    }catch{report=await fetchJSON('data/latest.json',replay);}
     render(report);
-    const [vxn,rsi,breadth]=await Promise.all([loadRiskModel(report.ndx||{}),loadOversold(report.ndx||{}),loadBreadth(report.ndx||{})]);
+    const [vxn,rsi,breadth]=await Promise.all([loadRiskModel(report.ndx||{},replay),loadOversold(report.ndx||{},replay),loadBreadth(report.ndx||{},replay)]);
     renderMarketSentiment(vxn,rsi,breadth,report.ndx||{});
-  }catch(err){set('updated','Data nedostupná');set('sentiment-reason','Ověřené ukazatele nedostupné');}
+  }catch(err){set('updated',tr('Data nedostupná'));set('sentiment-reason',tr('Ověřené ukazatele nedostupné'));}
   finally{reportLoadInProgress=false;}
 }
 $('refresh')?.addEventListener('click',()=>{
@@ -39,21 +40,25 @@ document.addEventListener('keydown',event=>{
     historyMenu.open=false;historyMenu.querySelector('summary')?.focus();
   }
 });
-let refreshInProgress=false;
-async function loadStatus(){
+let refreshInProgress=false, localeReplayPending=false;
+async function loadStatus(replay=false){
   try{
-    const data=await fetchJSON('data/status.json');
+    const data=await fetchJSON('data/status.json',replay);
     const bad=Object.entries(data.blocks||{}).filter(([,b])=>['partial','failed','stale'].includes(b.status)).map(([k])=>k);
     const old=!Number.isFinite(Date.parse(data.generatedAtUtc))||Date.now()-Date.parse(data.generatedAtUtc)>RULES.freshness.sourceCheckMinutes*60000;
-    set('data-health',bad.length?'Neúplné aktualizace: '+bad.join(', '):old?'Kontrola dat opožděná':'Kontrola dat '+fmtShortPrague(data.generatedAtUtc));
-  }catch{set('data-health','Stav automatizace zatím nedostupný');}
+    set('data-health',bad.length?tr('Neúplné aktualizace: ')+bad.join(', '):old?tr('Kontrola dat opožděná'):tr('Kontrola dat ')+fmtShortPrague(data.generatedAtUtc));
+  }catch{set('data-health',tr('Stav automatizace zatím nedostupný'));}
 }
-async function refreshAll(){
-  if(refreshInProgress)return;
+async function refreshAll(replay=false){
+  if(refreshInProgress){if(replay)localeReplayPending=true;return;}
   refreshInProgress=true;
-  try{await Promise.allSettled([load(),loadFutures(),loadTop10(),loadMarkets(),loadEconomy(),loadEuNews(),loadStatus()]);}
-  finally{refreshInProgress=false;}
+  try{await Promise.allSettled([load(replay),loadFutures(replay),loadTop10(replay),loadMarkets(replay),loadEconomy(replay),loadEuNews(replay),loadStatus(replay)]);}
+  finally{
+    refreshInProgress=false;
+    if(localeReplayPending){localeReplayPending=false;refreshAll(true);}
+  }
 }
+setupPreferences(()=>{refreshHistoryLanguage();refreshAll(true);});
 refreshAll();
 let lastDataCheck=Date.now();
 setInterval(()=>{
