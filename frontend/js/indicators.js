@@ -1,3 +1,4 @@
+import { terminalDownsidePct } from './financial.js';
 import { tr } from './preferences.js';
 import { RULES } from './config.js';
 import { $, set, fmt, fmtShortPrague } from './common.js';
@@ -8,10 +9,7 @@ import { fetchJSON } from './api.js';
 // calibrated real-world probability. The QQQ forward P/E and earnings shock
 // scenarios are independent fundamental checks, not additional hidden weights.
 const RISK_Z25=RULES.risk.z25;
-const downsideTerminalPct=(annualVolPct,months)=>{
-  const sigma=annualVolPct/100,years=months/12;
-  return 100*(1-Math.exp(-0.5*sigma*sigma*years+RISK_Z25*sigma*Math.sqrt(years)));
-};
+const downsideTerminalPct=(annualVolPct,months)=>terminalDownsidePct(annualVolPct,months,RISK_Z25);
 function cashObservationDate(ndx){
   const t=String(ndx?.asOf||'').trim();
   const iso=t.match(/^(\d{4})-(\d{2})-(\d{2})\b/);

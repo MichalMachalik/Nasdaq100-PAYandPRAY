@@ -1,3 +1,4 @@
+import { adjustNewsScore } from './financial.js';
 import { tr, editorial } from './preferences.js';
 import { RULES, SOURCES } from './config.js';
 import { $, set, fmtShortPrague, rows, renderSigned, sentenceBreaks, link, safe } from './common.js';
@@ -9,11 +10,7 @@ const NEWS_DECAY_REFERENCE_MS=RULES.news.decayHours*3600000;
 const NEWS_TIME_PENALTY_WEIGHT=RULES.news.penaltyWeight;
 // Vliv stari zvysen o dalsich 25 %: vaha 0.625 -> 0.78125.
 // Zakladni dulezitost pro Nasdaq-100 se nemeni; za 24 h ji stari snizi maximalne o 39.0625 %.
-const newsAdjustedScore=(base,ageMs)=>{
-  const normalizedAge=Math.max(0,Math.min(ageMs,NEWS_WINDOW_MS));
-  const previousAgeFactor=Math.pow(0.5,normalizedAge/NEWS_DECAY_REFERENCE_MS);
-  return Math.round(base*(1-NEWS_TIME_PENALTY_WEIGHT*(1-previousAgeFactor)));
-};
+const newsAdjustedScore=(base,ageMs)=>adjustNewsScore(base,ageMs,NEWS_WINDOW_MS,NEWS_DECAY_REFERENCE_MS,NEWS_TIME_PENALTY_WEIGHT);
 const pragueClock=new Intl.DateTimeFormat('en-GB',{
   timeZone:'Europe/Prague',year:'numeric',month:'2-digit',
   day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'

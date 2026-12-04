@@ -1,3 +1,4 @@
+import { matchingTranslation } from './financial.js';
 import { EN } from './translations.js';
 
 // Localization never changes the financial calculation or publication rules.
@@ -7,11 +8,7 @@ function language() {
 }
 function tr(cs) { return language() === 'en' ? (EN[cs] ?? cs) : cs; }
 function numberLocale() { return language() === 'en' ? 'en-GB' : 'cs-CZ'; }
-function validTranslation(row, key) {
-  const pair = row?.translations?.[key];
-  return typeof row?.[key] === 'string' && pair?.cs === row[key] &&
-    typeof pair?.en === 'string' && pair.en.trim() ? pair.en : null;
-}
+function validTranslation(row, key) { return matchingTranslation(row, key); }
 function editorial(row, key, fallback = '—') {
   const text = typeof row?.[key] === 'string' && row[key].trim() ? row[key] : '';
   if (!text) return fallback;

@@ -8,7 +8,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MODULES = ["translations","preferences","common","api","news","history","report","markets","indicators","app"]
+MODULES = ["financial","translations","preferences","common","api","news","history","report","markets","indicators","app"]
 
 def test_bundle():
     config = "const RULES=" + json.dumps(json.loads((ROOT / "config/rules.json").read_text())) + ";\n"
@@ -16,5 +16,6 @@ def test_bundle():
     parts = [config]
     for name in MODULES:
         code = (ROOT / "frontend/js" / (name + ".js")).read_text(encoding="utf-8")
-        parts.append(re.sub(r"^(?:import .*?;|export \{.*?\};)\s*$", "", code, flags=re.MULTILINE))
+        code = re.sub(r"^(?:import .*?;|export \{.*?\};)\s*$", "", code, flags=re.MULTILINE)
+        parts.append(re.sub(r"^export (?=(?:async )?function\b)", "", code, flags=re.MULTILINE))
     return "\n".join(parts)
