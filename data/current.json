@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "04. 12. 2026 10:56 CET",
+  "updatedAtPrague": "04. 12. 2026 11:58 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 znovu potvrzen Nasdaq. Původní čas kotace zachován.",
   "ndx": {
     "value": 27610.99,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle potvrzeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie samostatně nedostupná). VXN 26,46 (2. 12., Cboe/FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen)."
   },
-  "driver": "FT a Reuters 4. 12.: tlak na AI přetrvává před NFP; podle ranního přehledu FT oslabují Nasdaq futures o 2,1 % (čas konkrétní kotace nezveřejněn; nejde o cash NDX). Reuters v 08:00 UTC zaznamenal pokles evropských technologií o 1,24 % a ASML o 4,4 %. ECB 4. 12. zveřejnila projev viceprezidenta Vujčiće o potenciálu AI zvýšit roční růst produktivity eurozóny o 0,3–0,4 p. b. v příštím desetiletí; odhad, nikoli realizovaný výsledek. Původní časy nových článků nezávisle nepotvrzeny, rankingy částečně ověřeny.",
+  "driver": "Reuters 4. 12.: v 10:53 CET byl STOXX 600 níže o méně než 0,1 %. Trhy zůstávají citlivé na návratnost investic do AI a prosincové rozhodnutí Fedu před dnešní zaměstnaností. Podle Reuters ve zprávě z 4. 12. činil čistý příliv do globálních akciových fondů za týden do 2. 12. 17,14 mld. USD, z toho 11,65 mld. USD do evropských fondů; technologické fondy získaly 570 mil. USD. Jde o zpětná týdenní data, nikoli dnešní obchodní toky. Původní časy nových článků nejsou spolehlivě ověřeny, rankingy částečné.",
   "news": [
     {
       "eventKey": "anthropic-nasdaq100-fast-entry-confirmed-20261204",
@@ -322,7 +322,7 @@
       "sourceUrl": "https://www.google.com/finance/quote/NVDA:NASDAQ"
     }
   ],
-  "macro": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; 3. 12. v publisheru nezávisle nepotvrzeno).",
+  "macro": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen).",
   "regulation": null,
   "technical": {
     "support": null,
@@ -2220,7 +2220,7 @@
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
     },
     {
-      "name": "Reuters",
+      "name": "Reuters – global markets",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
     },
     {
@@ -2258,17 +2258,21 @@
     {
       "name": "ECB – AI produktivita",
       "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html"
+    },
+    {
+      "name": "Reuters – global market flows",
+      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/"
     }
   ],
-  "reportAtUtc": "2026-12-04T09:56:40Z",
+  "reportAtUtc": "2026-12-04T10:58:07Z",
   "translations": {
     "driver": {
-      "cs": "FT a Reuters 4. 12.: tlak na AI přetrvává před NFP; podle ranního přehledu FT oslabují Nasdaq futures o 2,1 % (čas konkrétní kotace nezveřejněn; nejde o cash NDX). Reuters v 08:00 UTC zaznamenal pokles evropských technologií o 1,24 % a ASML o 4,4 %. ECB 4. 12. zveřejnila projev viceprezidenta Vujčiće o potenciálu AI zvýšit roční růst produktivity eurozóny o 0,3–0,4 p. b. v příštím desetiletí; odhad, nikoli realizovaný výsledek. Původní časy nových článků nezávisle nepotvrzeny, rankingy částečně ověřeny.",
-      "en": "FT and Reuters, 4 December: pressure on AI persists ahead of NFP; according to the FT morning overview, Nasdaq futures are down 2.1% (the precise quote time was not published; this is not cash NDX). At 08:00 UTC, Reuters reported European technology stocks down 1.24% and ASML down 4.4%. On 4 December, the ECB published a speech by vice-president Vujčić on AI's potential to increase annual euro area productivity growth by 0.3–0.4 percentage points over the next decade; an estimate, not a realized outcome. The original publication times of new articles have not been independently confirmed; the rankings are partially verified."
+      "cs": "Reuters 4. 12.: v 10:53 CET byl STOXX 600 níže o méně než 0,1 %. Trhy zůstávají citlivé na návratnost investic do AI a prosincové rozhodnutí Fedu před dnešní zaměstnaností. Podle Reuters ve zprávě z 4. 12. činil čistý příliv do globálních akciových fondů za týden do 2. 12. 17,14 mld. USD, z toho 11,65 mld. USD do evropských fondů; technologické fondy získaly 570 mil. USD. Jde o zpětná týdenní data, nikoli dnešní obchodní toky. Původní časy nových článků nejsou spolehlivě ověřeny, rankingy částečné.",
+      "en": "Reuters, 4 December: at 10:53 CET, the STOXX 600 was down less than 0.1%. Markets remain sensitive to returns on AI investment and the December Fed decision ahead of today's employment report. According to Reuters on 4 December, net inflows into global equity funds in the week to 2 December were $17.14 billion, including $11.65 billion into European funds; technology funds attracted $570 million. These are retrospective weekly figures, not today's trading flows. The original publication times of new articles have not been reliably verified; rankings are partial."
     },
     "macro": {
-      "cs": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; 3. 12. v publisheru nezávisle nepotvrzeno).",
-      "en": "US10Y | 2 Dec: 5.07% | 1 Dec: 5.06% | +1 bp (FRED; 3 Dec not independently confirmed by the publisher)."
+      "cs": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen).",
+      "en": "US10Y | 2 Dec: 5.07% | 1 Dec: 5.06% | +1 bp (FRED; the publisher's 3 Dec observation has not been independently confirmed)."
     }
   }
 }
