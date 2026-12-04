@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "04. 12. 2026 03:03 CET",
-  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 opět potvrzen Nasdaq a Google Finance; původní čas zveřejněné závěrečné kotace 23:15:59 CET.",
+  "updatedAtPrague": "04. 12. 2026 03:56 CET",
+  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 znovu potvrzen Nasdaq a Google Finance; původní čas zveřejněné závěrečné kotace 23:15:59 CET.",
   "ndx": {
     "value": 27610.99,
     "changePercent": 0.89,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 51,5 % (52/101, 3. 12.; poslední kontrola publisheru 02:14 CET); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie při nezávislé kontrole nedostupná). VXN 26,46 (2. 12., Cboe/FRED, znovu ověřeno)."
+    "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle ověřeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie při nezávislé kontrole nedostupná). VXN 26,46 (2. 12., Cboe/FRED, znovu ověřeno)."
   },
-  "driver": "Cash NDX uzavřel 3. 12. +0,89 %; MU +5,78 % a NVDA −0,76 %. Dnes pozornost trhu směřuje k americké zaměstnanosti. Při částečné kontrole zpráv nenalezen nový zásadní kandidát s ověřeným původním časem.",
+  "driver": "Cash NDX uzavřel 3. 12. +0,89 %; polovodičový SOX +3,90 %. Reuters 4. 12. uvádí růst asijských technologických akcií, KOSPI +2,7 % a Nikkei +0,7 %. Pozornost trhu směřuje k americké zaměstnanosti. Kontrola zpráv částečná; přesný původní čas nových článků neověřen.",
   "news": [
     {
       "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
@@ -414,16 +414,16 @@
   },
   "archive": [
     {
-      "time": "04. 12. 2026 03:03 CET",
-      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. znovu ověřen); MU +5,78 %, NVDA −0,76 %. VXN 26,46 a US10Y 5,07 % (2. 12.). NFP dnes 14:30 CET; kontrola zpráv částečná.",
+      "time": "04. 12. 2026 03:56 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. znovu ověřen); asijské technologie rostou, NFP dnes 14:30 CET. Kontrola zpráv částečná.",
       "sourceLinks": [
         {
           "label": "Nasdaq NDX",
           "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
-          "label": "FRED VXN",
-          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
         },
         {
           "label": "BLS harmonogram",
@@ -2806,7 +2806,11 @@
     {
       "name": "Evropská komise Meta",
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+    },
+    {
+      "name": "Reuters – asijské trhy 4. 12.",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
     }
   ],
-  "reportAtUtc": "2026-12-04T02:03:33Z"
+  "reportAtUtc": "2026-12-04T02:56:42Z"
 }
