@@ -38,6 +38,35 @@
       }
     },
     {
+      "eventKey": "eurostat-retail-trade-october-2026-20261204",
+      "title": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
+      "publishedAtUtc": "2026-12-04T10:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:00",
+      "importanceScore": 73,
+      "category": "macro",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap",
+      "time": "04. 12. 2026, 11:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap"
+        },
+        {
+          "label": "Investing.com – release time",
+          "url": "https://www.investing.com/economic-calendar/retail-sales-255."
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
+          "en": "Eurostat | Retail sales volumes in October 2026 rose by 0.4% month on month in the euro area and 0.3% in the EU, following September declines of 0.7% and 0.5%, respectively. Year on year, volumes increased by 0.1% in the euro area and 0.7% in the EU. In the euro area, monthly sales of non-food products excluding automotive fuel rose 0.7%, while automotive fuel sales fell 1.2%. These preliminary figures are relevant to consumer demand, retail and ECB monetary policy."
+        }
+      }
+    },
+    {
       "eventKey": "alzchem-2030-growth-strategy-20261204",
       "title": "Alzchem | Dozorčí rada německé chemické skupiny potvrdila strategii organického růstu na přibližně 1 mld. EUR tržeb a EBITDA marži 21–23 % do roku 2030 (tržby 2025 činily 562,1 mil. EUR a EBITDA 116,5 mil. EUR). Tři projekty s investicemi přes 430 mil. EUR zahrnují dokončené rozšíření výroby v Německu za téměř 150 mil. EUR, rozšíření výroby kreatinu za přibližně 130 mil. EUR a plánovaný závod v USA za více než 150 mil. EUR financovaný americkou vládou, jehož spuštění se plánuje na 2029. Růst má zrychlovat od druhého pololetí 2027; výhled nezahrnuje akvizice. Relevantní pro evropský chemický průmysl a investice do výrobních kapacit.",
       "publishedAtUtc": "2026-12-04T08:34:00Z",
@@ -188,31 +217,6 @@
         "title": {
           "cs": "Befesa | Lucemburská společnost zaměřená na recyklaci odpadu z ocelářství a výroby hliníku se 21. 12. vrátí do MDAX. Očekává rekordní upravenou EBITDA za rok 2026 ve výši 286–296 mil. EUR, čtvrtý meziroční růst v řadě, a čistou finanční páku kolem 1,7násobku na konci roku, nejnižší od IPO. Představenstvo posoudí případné dodatečné výnosy pro akcionáře; nejde o schválenou výplatu. Relevantní pro složení německého indexu a finanční kondici evropského průmyslu.",
           "en": "Befesa | The Luxembourg-based steel and aluminium waste recycling company will rejoin the MDAX on 21 December. It expects record adjusted EBITDA of €286–296 million for 2026, its fourth consecutive annual increase, and year-end net leverage of around 1.7x, the lowest since its IPO. The board will evaluate potential additional shareholder returns; no payout has been approved. Relevant to the composition of the German index and the financial health of European industry."
-        }
-      }
-    },
-    {
-      "eventKey": "spain-portugal-quantum-payment-security-20261203",
-      "title": "ES/PT | Banco de España koordinuje s portugalskou centrální bankou přechod finančního sektoru na postkvantové šifrování. Ve zprávě o finanční stabilitě varuje před narušením platební infrastruktury a šířením systémového rizika; mezi další hrozby řadí vysoké valuace AI firem, výnosy státních dluhopisů a fiskální rizika. Relevantní pro náklady bank na zabezpečení a stabilitu evropských finančních trhů.",
-      "publishedAtUtc": "2026-12-03T12:03:00Z",
-      "publishedAtPrague": "03. 12. 2026, 13:03",
-      "time": "03. 12. 2026, 13:03",
-      "importanceScore": 75,
-      "category": "regulation",
-      "url": "https://www.reuters.com/business/finance/spain-portugal-eye-quantum-proof-encryption-protect-payments-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/spain-portugal-eye-quantum-proof-encryption-protect-payments-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "ES/PT | Banco de España koordinuje s portugalskou centrální bankou přechod finančního sektoru na postkvantové šifrování. Ve zprávě o finanční stabilitě varuje před narušením platební infrastruktury a šířením systémového rizika; mezi další hrozby řadí vysoké valuace AI firem, výnosy státních dluhopisů a fiskální rizika. Relevantní pro náklady bank na zabezpečení a stabilitu evropských finančních trhů.",
-          "en": "ES/PT | Banco de España is coordinating the financial sector's transition to post-quantum encryption with Portugal's central bank. Its financial stability report warns of disruption to payment infrastructure and the spread of systemic risk; other threats include high AI company valuations, sovereign bond yields and fiscal risks. Relevant to bank security costs and the stability of European financial markets."
         }
       }
     },
@@ -598,5 +602,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-04T06:00:33.282Z",
-  "lastAttemptAtUtc": "2026-12-04T11:59:09Z"
+  "lastAttemptAtUtc": "2026-12-04T12:20:33Z"
 }
