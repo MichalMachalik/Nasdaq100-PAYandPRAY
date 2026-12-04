@@ -1,4 +1,4 @@
-import { tr, numberLocale, language } from './preferences.js';
+import { tr as translate, numberLocale, language } from './preferences.js';
 import { $, set, fmt, pct, safe, fmtShortPrague, fmtShortDate, link } from './common.js';
 import { fetchJSON } from './api.js';
 
@@ -69,7 +69,7 @@ function showEconomyRows(id,items,kind){
   }
   if(!frag.childNodes.length){
     const tr=document.createElement('tr'),td=document.createElement('td');
-    td.colSpan=kind==='rates'?3:4;td.textContent=tr('Data nedostupná');tr.append(td);frag.append(tr);
+    td.colSpan=kind==='rates'?3:4;td.textContent=translate('Data nedostupná');tr.append(td);frag.append(tr);
   }
   target.replaceChildren(frag);
 }
@@ -111,7 +111,7 @@ function renderMarketRows(rootId,ids,quotes){
       value.append(unit);
       movement.textContent=Math.abs(q.changePercent).toLocaleString(numberLocale(),{minimumFractionDigits:2,maximumFractionDigits:2})+' %';
       movement.className=q.changePercent>0?'market-up':q.changePercent<0?'market-down':'';
-      tr.title=tr('Trading Economics · datum kotace ')+q.quoteDateISO;
+      tr.title=translate('Trading Economics · datum kotace ')+q.quoteDateISO;
     }else{
       value.textContent='—';movement.textContent='—';
     }
@@ -129,16 +129,16 @@ async function loadMarkets(replay=false){
     const marketFreshness=ids=>{
       const rows=ids.map(id=>data.quotes.find(q=>q.id===id));
       const dates=rows.map(q=>Date.parse(q?.fetchedAtUtc||''));
-      if(dates.some(t=>!Number.isFinite(t)))return tr('Čas načtení neověřen');
+      if(dates.some(t=>!Number.isFinite(t)))return translate('Čas načtení neověřen');
       const oldest=Math.min(...dates),stale=dates.filter(t=>Date.now()-t>65*60000).length;
-      return tr('Načteno ')+fmtShortPrague(new Date(oldest).toISOString())+(stale?' · '+stale+'/'+ids.length+tr(' starších údajů'):'');
+      return translate('Načteno ')+fmtShortPrague(new Date(oldest).toISOString())+(stale?' · '+stale+'/'+ids.length+translate(' starších údajů'):'');
     };
     set('commodities-updated',marketFreshness(MARKET_ASSETS.slice(0,6).map(x=>x[0])));
     set('fx-updated',marketFreshness(['EUR/USD','EUR/CZK','USD/CZK']));
   }catch(err){
     renderMarketRows('commodity-rows',MARKET_ASSETS.slice(0,6).map(x=>x[0]),[]);
     renderMarketRows('fx-rows',['EUR/USD','EUR/CZK','USD/CZK'],[]);
-    set('commodities-updated',tr('Data nedostupná'));set('fx-updated',tr('Data nedostupná'));
+    set('commodities-updated',translate('Data nedostupná'));set('fx-updated',translate('Data nedostupná'));
   }
 }
 
@@ -178,11 +178,11 @@ async function loadTop10(replay=false) {
     }
     body.replaceChildren(frag);
     const checked=Date.parse(data.fetchedAtUtc||'');
-    set('top10-time',data.fetchedAtPrague?tr('Načteno ')+data.fetchedAtPrague+tr(' Praha')+(Number.isFinite(checked)&&Date.now()-checked>65*60000?tr(' · starší údaje'):''):tr('Poslední ověřená data'));
+    set('top10-time',data.fetchedAtPrague?translate('Načteno ')+data.fetchedAtPrague+translate(' Praha')+(Number.isFinite(checked)&&Date.now()-checked>65*60000?translate(' · starší údaje'):''):translate('Poslední ověřená data'));
   } catch(err) {
-    if(body.textContent.includes(tr('Načítání'))) {
+    if(body.textContent.includes(translate('Načítání'))) {
       const tr=document.createElement('tr');
-      const td=document.createElement('td');td.colSpan=5;td.textContent=tr('Data nejsou dostupná');
+      const td=document.createElement('td');td.colSpan=5;td.textContent=translate('Data nejsou dostupná');
       tr.append(td);body.replaceChildren(tr);
     }
   }
@@ -201,12 +201,12 @@ async function loadFutures(replay=false){
     $('futures-change').className='value '+(q.changePercent<0?'red':q.changePercent>0?'green':'neutral');
     const freshness=age>65*60000?'stale':'delayed';
     $('futures-price').setAttribute('data-freshness',freshness);
-    const lag=age>86400000?tr(' · poslední dostupná kotace, starší než 24 h'):
-      age>1800000?tr(' · starší údaj'):tr(' · zpožděná data');
+    const lag=age>86400000?translate(' · poslední dostupná kotace, starší než 24 h'):
+      age>1800000?translate(' · starší údaj'):translate(' · zpožděná data');
     const checked=fmtShortPrague(q.checkedAtUtc||q.fetchedAtUtc);
-    const quoted=q.quotedAtPrague||fmtShortPrague(q.quotedAtUtc)||tr('čas neuveden');
-    set('futures-time',tr('Kotace ')+String(quoted)+tr(' Praha')+lag+
-      (checked?tr(' · Kontrola ')+checked:''));
+    const quoted=q.quotedAtPrague||fmtShortPrague(q.quotedAtUtc)||translate('čas neuveden');
+    set('futures-time',translate('Kotace ')+String(quoted)+translate(' Praha')+lag+
+      (checked?translate(' · Kontrola ')+checked:''));
     // Reference belongs to the NQ futures series, never to the cash NDX ATH.
     const peakEl=$('futures-ath');
     if(peakEl){
@@ -217,13 +217,13 @@ async function loadFutures(replay=false){
         const maxPrice=Math.max(q.price,peak.maxPrice);
         const below=Math.max(0,(maxPrice-q.price)/maxPrice*100);
         const historical=peak.benchmark==='historical';
-        const label=historical?tr('Od historického maxima'):tr('Od maxima za 52 týdnů');
-        peakEl.textContent=label+': '+fmt(below)+' % (maximum: '+fmt(maxPrice)+tr(' bodů)');
+        const label=historical?translate('Od historického maxima'):translate('Od maxima za 52 týdnů');
+        peakEl.textContent=label+': '+fmt(below)+' % (maximum: '+fmt(maxPrice)+translate(' bodů)');
         peakEl.className='futures-ath'+(below<0.005?' is-at-peak':'');
-        peakEl.title='E-mini Nasdaq-100 futures · '+(historical?tr('historické maximum souvislé řady NQ=F'):tr('maximální high posledních 52 týdnů'))+' · '+String(peak.source||tr('Zdroj neuveden'));
+        peakEl.title='E-mini Nasdaq-100 futures · '+(historical?translate('historické maximum souvislé řady NQ=F'):translate('maximální high posledních 52 týdnů'))+' · '+String(peak.source||translate('Zdroj neuveden'));
       }catch(highError){
         peakEl.className='futures-ath is-unavailable';
-        peakEl.textContent=tr('Maximum futures NQ není ověřeno');
+        peakEl.textContent=translate('Maximum futures NQ není ověřeno');
         peakEl.removeAttribute('title');
       }
     }
@@ -231,7 +231,7 @@ async function loadFutures(replay=false){
     set('futures-price','—');
     set('futures-change','—');
     $('futures-price').setAttribute('data-freshness','unavailable');
-    set('futures-time',tr('Aktuální futures kotace není ověřena'));
+    set('futures-time',translate('Aktuální futures kotace není ověřena'));
     set('futures-ath','');
   }
 }

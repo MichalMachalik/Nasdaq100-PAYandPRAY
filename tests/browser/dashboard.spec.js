@@ -171,3 +171,75 @@ test('English is the default, preferences persist and translations do not change
   await expect(page.locator('.footer')).toHaveText('© 2026 Michal Machalik');
   expect(errors).toEqual([]);
 });
+
+
+test('market quotes render all nine instruments with source links in both languages', async({page})=>{
+  const snapshot=JSON.parse(readFileSync('data/markets.json','utf8'));
+  const now=new Date('2026-12-04T11:30:00Z');
+  await page.clock.setFixedTime(now);
+  // Keep the fixture independent of when CI runs; use explicit synthetic quotes.
+  const ids=['WTI','Brent','Natural Gas','Gasoline','EU Gas','Gold','EUR/USD','EUR/CZK','USD/CZK'];
+  const precision=[2,2,4,4,2,2,5,4,4];
+  const prices=[82.707,91.038,3.6655,2.4675,78.46,3653.45,1.08005,24.3911,22.5828];
+  const quotes=ids.map((id,i)=>({
+    ...snapshot.quotes.find(q=>q.id===id),id,price:prices[i],
+    changePercent:i%2===0?-1.25:0.75,quoteDateISO:'2026-12-04',fetchedAtUtc:now.toISOString()
+  }));
+  await page.route('**/data/markets.json*',r=>r.fulfill({json:{...snapshot,quotes}}));
+  const errors=[];page.on('pageerror',err=>errors.push(err.message));
+  await page.goto('/#markets');
+  for(const locale of ['en-GB','cs-CZ']){
+    const lang=locale==='en-GB'?'en':'cs';
+    await expect(page.locator('html')).toHaveAttribute('lang',lang);
+    const rows=page.locator('#commodity-rows tr, #fx-rows tr');
+    await expect(rows).toHaveCount(9);
+    for(let i=0;i<ids.length;i++){
+      const row=rows.nth(i),price=row.locator('td').nth(1),change=row.locator('td').nth(2);
+      await expect(row.locator('td').first()).toContainText(ids[i]);
+      const value=prices[i].toLocaleString(locale,{minimumFractionDigits:precision[i],maximumFractionDigits:precision[i]});
+      await expect(price).toContainText(value);
+      await expect(change).toHaveText(Math.abs(quotes[i].changePercent).toLocaleString(locale,{minimumFractionDigits:2,maximumFractionDigits:2})+' %');
+      await expect(change).toHaveClass(i%2===0?'market-down':'market-up');
+      await expect(row.locator('a')).toHaveAttribute('href',quotes[i].sourceUrl);
+      await expect(row).toHaveAttribute('title',(lang==='en'?'Trading Economics · quote date ':'Trading Economics · datum kotace ')+'2026-12-04');
+    }
+    await expect(page.locator('#commodities-updated')).toContainText(lang==='en'?'Retrieved':'Načteno');
+    await expect(page.locator('#fx-updated')).toContainText(lang==='en'?'Retrieved':'Načteno');
+    if(lang==='en')await page.locator('#language').click();
+  }
+  expect(errors).toEqual([]);
+});
+
+test('macroeconomic narrative wraps fully on desktop and mobile in either language', async({page})=>{
+  await page.clock.setFixedTime(new Date('2026-12-04T10:00:00Z'));
+  const base=JSON.parse(readFileSync('data/latest.json','utf8'));
+  const cs='US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb. '+('Dlouhý ověřený makroekonomický komentář. '.repeat(24))+'KONEC TEXTU.';
+  const en="US10Y | 2 Dec: 5.07% | 1 Dec: 5.06% | +1 bp. "+("A complete macroeconomic narrative with source dates and caveats. ".repeat(24))+"END OF TEXT.";
+  const fixture={...base,updatedAtPrague:'04. 12. 2026, 11:00',macro:cs,translations:{...base.translations,macro:{cs,en}}};
+  await page.route('**/data/current.json*',r=>r.fulfill({json:fixture}));
+  await page.route('**/data/latest.json*',r=>r.fulfill({json:fixture}));
+  await page.goto('/#macro');
+  const macro=page.locator('#macro');
+  for(const [lang,end] of [['en','END OF TEXT.'],['cs','KONEC TEXTU.']]){
+    await expect(macro).toContainText('US10Y');
+    await expect(macro).toContainText(end);
+    const size=await macro.evaluate(el=>({width:el.clientWidth,scrollWidth:el.scrollWidth,height:el.clientHeight,line:parseFloat(window.getComputedStyle(el).lineHeight),whiteSpace:window.getComputedStyle(el).whiteSpace}));
+    expect(size.width).toBeGreaterThan(0);
+    expect(size.scrollWidth).toBeLessThanOrEqual(size.width+1);
+    expect(size.height).toBeGreaterThan(size.line*2);
+    expect(size.whiteSpace).toBe('pre-line');
+    if(lang==='en')await page.locator('#language').click();
+  }
+});
+
+test('failed economy and top-ten fetches show explicit localized fallback instead of a renderer exception', async({page})=>{
+  await page.route('**/data/economy.json*',r=>r.fulfill({status:503,body:'Unavailable'}));
+  await page.route('**/data/top10.json*',r=>r.fulfill({status:503,body:'Unavailable'}));
+  const errors=[];page.on('pageerror',err=>errors.push(err.message));
+  await page.goto('/#macro');
+  await expect(page.locator('#policy-rates')).toHaveText('Data unavailable');
+  await expect(page.locator('#quarterly-gdp')).toHaveText('Data unavailable');
+  await page.getByRole('link',{name:'Markets',exact:true}).click();
+  await expect(page.locator('#top10-body')).toHaveText('Data unavailable');
+  expect(errors).toEqual([]);
+});
