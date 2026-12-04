@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-04T21:21:54.696690Z",
+  "generatedAtUtc": "2026-12-04T21:22:28.902572Z",
   "blocks": {
     "futures": {
       "status": "ok",
@@ -36,9 +36,10 @@
     },
     "breadth": {
       "status": "failed",
-      "lastAttemptAtUtc": "2026-12-04T21:21:53.979691Z",
       "lastSuccessAtUtc": "2026-12-04T17:26:49.824699Z",
+      "lastAttemptAtUtc": "2026-12-04T21:21:53.979691Z",
       "details": [
+        "Daily observation differs from last completed Nasdaq session 2026-12-04",
         "source updater exit 1:    main()"
       ]
     },
