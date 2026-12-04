@@ -61,35 +61,6 @@
       }
     },
     {
-      "eventKey": "europe-equity-fund-inflows-week-to-20261202",
-      "title": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
-      "publishedAtUtc": "2026-12-04T10:23:00Z",
-      "publishedAtPrague": "04. 12. 2026, 11:23",
-      "importanceScore": 72,
-      "category": "markets",
-      "source": "Reuters / LSEG Lipper",
-      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/",
-      "time": "04. 12. 2026, 11:23",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/"
-        },
-        {
-          "label": "Reuters / Investing.com – publication time",
-          "url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
-          "en": "EU | According to LSEG Lipper data cited by Reuters, European equity funds recorded net inflows of USD 11.65 billion in the week to 2 December, 81% above the USD 6.43 billion recorded the previous week. Global equity funds attracted USD 17.14 billion, while global bond funds saw USD 4.49 billion in outflows and money market funds attracted USD 115.37 billion. The figures indicate increased demand for European equity funds during that week, not a guarantee of continued inflows."
-        }
-      }
-    },
-    {
       "eventKey": "eurostat-retail-trade-october-2026-20261204",
       "title": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
       "publishedAtUtc": "2026-12-04T10:00:00Z",
@@ -115,6 +86,35 @@
         "title": {
           "cs": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
           "en": "Eurostat | Retail sales volumes in October 2026 rose by 0.4% month on month in the euro area and 0.3% in the EU, following September declines of 0.7% and 0.5%, respectively. Year on year, volumes increased by 0.1% in the euro area and 0.7% in the EU. In the euro area, monthly sales of non-food products excluding automotive fuel rose 0.7%, while automotive fuel sales fell 1.2%. These preliminary figures are relevant to consumer demand, retail and ECB monetary policy."
+        }
+      }
+    },
+    {
+      "eventKey": "europe-equity-fund-inflows-week-to-20261202",
+      "title": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
+      "publishedAtUtc": "2026-12-04T10:23:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:23",
+      "importanceScore": 72,
+      "category": "markets",
+      "source": "Reuters / LSEG Lipper",
+      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/",
+      "time": "04. 12. 2026, 11:23",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/"
+        },
+        {
+          "label": "Reuters / Investing.com – publication time",
+          "url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
+          "en": "EU | According to LSEG Lipper data cited by Reuters, European equity funds recorded net inflows of USD 11.65 billion in the week to 2 December, 81% above the USD 6.43 billion recorded the previous week. Global equity funds attracted USD 17.14 billion, while global bond funds saw USD 4.49 billion in outflows and money market funds attracted USD 115.37 billion. The figures indicate increased demand for European equity funds during that week, not a guarantee of continued inflows."
         }
       }
     },
@@ -153,7 +153,7 @@
     },
     {
       "eventKey": "europe-stoxx600-ai-pressure-20261204",
-      "title": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI.",
+      "title": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI. Podle dpa-AFX (zpráva z 18:23 CET) uzavřel EURO STOXX 50 na 6 201,54 bodu, denní změna −0,31 %, a ukončil šestidenní růstovou sérii; za týden přidal 1,8 %. Slabší americká zaměstnanost nejprve zmírnila obavy ze sazeb, následně však na evropské akcie opět dolehl tlak na americké technologie.",
       "publishedAtUtc": "2026-12-04T08:10:00Z",
       "publishedAtPrague": "04. 12. 2026, 09:10",
       "time": "04. 12. 2026, 09:10",
@@ -165,14 +165,18 @@
         {
           "label": "Reuters / Investing.com",
           "url": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405"
+        },
+        {
+          "label": "dpa-AFX / Investing.com",
+          "url": "https://de.investing.com/news/economy-news/roundupaktien-europa-schluss-eurostoxx-unterbricht-erholung-nach-sechs-tagen-3799003"
         }
       ],
       "publicationTimeVerified": true,
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI.",
-          "en": "EU | At 09:00 CET, the STOXX 600 was down 0.25% to 654.91 points and the technology sector was down 1.24% after a WSJ report that OpenAI's annualized revenue at the end of November reached $50 billion, nearly 20% below its internal outlook for the quarter. The decline in European technology stocks highlights the risk of a reassessment of expected returns on AI investments."
+          "cs": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI. Podle dpa-AFX (zpráva z 18:23 CET) uzavřel EURO STOXX 50 na 6 201,54 bodu, denní změna −0,31 %, a ukončil šestidenní růstovou sérii; za týden přidal 1,8 %. Slabší americká zaměstnanost nejprve zmírnila obavy ze sazeb, následně však na evropské akcie opět dolehl tlak na americké technologie.",
+          "en": "EU | At 09:00 CET, the STOXX 600 was down 0.25% to 654.91 points and the technology sector was down 1.24% after a WSJ report that OpenAI's annualized revenue at the end of November reached $50 billion, nearly 20% below its internal outlook for the quarter. The decline in European technology stocks highlights the risk of a reassessment of expected returns on AI investments. According to dpa-AFX (report at 18:23 CET), the EURO STOXX 50 closed at 6,201.54 points, down 0.31% on the day, ending a six-session winning streak; it gained 1.8% over the week. Weaker US employment initially eased rate concerns, but renewed pressure on US technology stocks subsequently weighed on European equities."
         }
       }
     },
@@ -203,31 +207,6 @@
       }
     },
     {
-      "eventKey": "alzchem-2030-growth-strategy-20261204",
-      "title": "Alzchem | Dozorčí rada německé chemické skupiny potvrdila strategii organického růstu na přibližně 1 mld. EUR tržeb a EBITDA marži 21–23 % do roku 2030 (tržby 2025 činily 562,1 mil. EUR a EBITDA 116,5 mil. EUR). Tři projekty s investicemi přes 430 mil. EUR zahrnují dokončené rozšíření výroby v Německu za téměř 150 mil. EUR, rozšíření výroby kreatinu za přibližně 130 mil. EUR a plánovaný závod v USA za více než 150 mil. EUR financovaný americkou vládou, jehož spuštění se plánuje na 2029. Růst má zrychlovat od druhého pololetí 2027; výhled nezahrnuje akvizice. Relevantní pro evropský chemický průmysl a investice do výrobních kapacit.",
-      "publishedAtUtc": "2026-12-04T08:34:00Z",
-      "publishedAtPrague": "04. 12. 2026, 09:34",
-      "importanceScore": 65,
-      "category": "corporate",
-      "source": "Alzchem / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/alzchem-group-ag-on-track-for-eur-1-billion-in-revenue-supervisory-board-supports-strategy-to-nearly-double-group-revenue-by-2030/bd21ac11-9937-47f0-ab5c-9e352862a965_en",
-      "time": "04. 12. 2026, 09:34",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Alzchem / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/alzchem-group-ag-on-track-for-eur-1-billion-in-revenue-supervisory-board-supports-strategy-to-nearly-double-group-revenue-by-2030/bd21ac11-9937-47f0-ab5c-9e352862a965_en"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "Alzchem | Dozorčí rada německé chemické skupiny potvrdila strategii organického růstu na přibližně 1 mld. EUR tržeb a EBITDA marži 21–23 % do roku 2030 (tržby 2025 činily 562,1 mil. EUR a EBITDA 116,5 mil. EUR). Tři projekty s investicemi přes 430 mil. EUR zahrnují dokončené rozšíření výroby v Německu za téměř 150 mil. EUR, rozšíření výroby kreatinu za přibližně 130 mil. EUR a plánovaný závod v USA za více než 150 mil. EUR financovaný americkou vládou, jehož spuštění se plánuje na 2029. Růst má zrychlovat od druhého pololetí 2027; výhled nezahrnuje akvizice. Relevantní pro evropský chemický průmysl a investice do výrobních kapacit.",
-          "en": "Alzchem | The German chemical group's supervisory board confirmed an organic growth strategy targeting approximately €1 billion in revenue and a 21–23% EBITDA margin by 2030 (2025 revenue was €562.1 million and EBITDA €116.5 million). Three projects involving more than €430 million in investment include a completed German production expansion costing nearly €150 million, a creatine production expansion of approximately €130 million, and a planned US plant costing more than €150 million financed by the US government, scheduled to start in 2029. Growth is expected to accelerate from the second half of 2027; the outlook excludes acquisitions. Relevant to the European chemical industry and investment in production capacity."
-        }
-      }
-    },
-    {
       "eventKey": "pne-chery-wind-sale-20261204",
       "title": "PNE | Německý developer dokončil prodej francouzského projektu větrné elektrárny Chéry společnosti JP Energie Environnement. Dvě turbíny mají celkový výkon 10 MW; upravené povolení zvyšuje očekávanou výrobu o 22 %. Projekt získal podporu ve francouzské aukci PPE2 v listopadu 2025. Cena transakce nezveřejněna. K 30. 9. měla skupina projekty o celkovém výkonu přibližně 21 GW. Relevantní pro evropské investice do obnovitelné energie.",
       "publishedAtUtc": "2026-12-04T13:19:00Z",
@@ -250,6 +229,31 @@
         "title": {
           "cs": "PNE | Německý developer dokončil prodej francouzského projektu větrné elektrárny Chéry společnosti JP Energie Environnement. Dvě turbíny mají celkový výkon 10 MW; upravené povolení zvyšuje očekávanou výrobu o 22 %. Projekt získal podporu ve francouzské aukci PPE2 v listopadu 2025. Cena transakce nezveřejněna. K 30. 9. měla skupina projekty o celkovém výkonu přibližně 21 GW. Relevantní pro evropské investice do obnovitelné energie.",
           "en": "PNE | The German developer completed the sale of its French Chéry wind farm project to JP Energie Environnement. Two turbines have a combined capacity of 10 MW; the revised permit increases projected output by 22%. The project secured support in France's PPE2 auction in November 2025. Transaction price undisclosed. At 30 September the group's project pipeline totaled approximately 21 GW. Relevant to European renewable energy investment."
+        }
+      }
+    },
+    {
+      "eventKey": "alzchem-2030-growth-strategy-20261204",
+      "title": "Alzchem | Dozorčí rada německé chemické skupiny potvrdila strategii organického růstu na přibližně 1 mld. EUR tržeb a EBITDA marži 21–23 % do roku 2030 (tržby 2025 činily 562,1 mil. EUR a EBITDA 116,5 mil. EUR). Tři projekty s investicemi přes 430 mil. EUR zahrnují dokončené rozšíření výroby v Německu za téměř 150 mil. EUR, rozšíření výroby kreatinu za přibližně 130 mil. EUR a plánovaný závod v USA za více než 150 mil. EUR financovaný americkou vládou, jehož spuštění se plánuje na 2029. Růst má zrychlovat od druhého pololetí 2027; výhled nezahrnuje akvizice. Relevantní pro evropský chemický průmysl a investice do výrobních kapacit.",
+      "publishedAtUtc": "2026-12-04T08:34:00Z",
+      "publishedAtPrague": "04. 12. 2026, 09:34",
+      "importanceScore": 65,
+      "category": "corporate",
+      "source": "Alzchem / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/alzchem-group-ag-on-track-for-eur-1-billion-in-revenue-supervisory-board-supports-strategy-to-nearly-double-group-revenue-by-2030/bd21ac11-9937-47f0-ab5c-9e352862a965_en",
+      "time": "04. 12. 2026, 09:34",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Alzchem / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/alzchem-group-ag-on-track-for-eur-1-billion-in-revenue-supervisory-board-supports-strategy-to-nearly-double-group-revenue-by-2030/bd21ac11-9937-47f0-ab5c-9e352862a965_en"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "Alzchem | Dozorčí rada německé chemické skupiny potvrdila strategii organického růstu na přibližně 1 mld. EUR tržeb a EBITDA marži 21–23 % do roku 2030 (tržby 2025 činily 562,1 mil. EUR a EBITDA 116,5 mil. EUR). Tři projekty s investicemi přes 430 mil. EUR zahrnují dokončené rozšíření výroby v Německu za téměř 150 mil. EUR, rozšíření výroby kreatinu za přibližně 130 mil. EUR a plánovaný závod v USA za více než 150 mil. EUR financovaný americkou vládou, jehož spuštění se plánuje na 2029. Růst má zrychlovat od druhého pololetí 2027; výhled nezahrnuje akvizice. Relevantní pro evropský chemický průmysl a investice do výrobních kapacit.",
+          "en": "Alzchem | The German chemical group's supervisory board confirmed an organic growth strategy targeting approximately €1 billion in revenue and a 21–23% EBITDA margin by 2030 (2025 revenue was €562.1 million and EBITDA €116.5 million). Three projects involving more than €430 million in investment include a completed German production expansion costing nearly €150 million, a creatine production expansion of approximately €130 million, and a planned US plant costing more than €150 million financed by the US government, scheduled to start in 2029. Growth is expected to accelerate from the second half of 2027; the outlook excludes acquisitions. Relevant to the European chemical industry and investment in production capacity."
         }
       }
     },
@@ -284,6 +288,31 @@
       }
     },
     {
+      "eventKey": "eur-usd-dollar-sixth-week-fed-repricing-20261204",
+      "title": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
+      "publishedAtUtc": "2026-12-04T02:15:00Z",
+      "publishedAtPrague": "04. 12. 2026, 03:15",
+      "time": "04. 12. 2026, 03:15",
+      "importanceScore": 69,
+      "category": "markets",
+      "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973",
+      "source": "Reuters (Investing.com)",
+      "sourceLinks": [
+        {
+          "label": "Reuters (Investing.com)",
+          "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
+          "en": "FX / EU | According to Reuters, the dollar index reached 105.16 on Friday, its highest since March 2025, and gained 1.1% over the week, heading for a sixth consecutive weekly gain. The euro traded at $1.0817 in the morning overview, close to its weakest level since April 2025. According to CME FedWatch, the market was pricing in at least a 25-basis-point Fed rate increase next week, with an 8.7% probability of a 50-basis-point increase. This is a time-specific market estimate, not a Fed decision. A weaker euro raises energy import costs and the cost of other dollar-denominated inputs for European companies."
+        }
+      }
+    },
+    {
       "eventKey": "befesa-mdax-return-20261204",
       "title": "Befesa | Lucemburská společnost zaměřená na recyklaci odpadu z ocelářství a výroby hliníku se 21. 12. vrátí do MDAX. Očekává rekordní upravenou EBITDA za rok 2026 ve výši 286–296 mil. EUR, čtvrtý meziroční růst v řadě, a čistou finanční páku kolem 1,7násobku na konci roku, nejnižší od IPO. Představenstvo posoudí případné dodatečné výnosy pro akcionáře; nejde o schválenou výplatu. Relevantní pro složení německého indexu a finanční kondici evropského průmyslu.",
       "publishedAtUtc": "2026-12-04T08:30:00Z",
@@ -309,27 +338,27 @@
       }
     },
     {
-      "eventKey": "eur-usd-dollar-sixth-week-fed-repricing-20261204",
-      "title": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
-      "publishedAtUtc": "2026-12-04T02:15:00Z",
-      "publishedAtPrague": "04. 12. 2026, 03:15",
-      "time": "04. 12. 2026, 03:15",
-      "importanceScore": 69,
-      "category": "markets",
-      "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973",
-      "source": "Reuters (Investing.com)",
+      "eventKey": "spie-share-for-you-2026-capital-increase-20261204",
+      "title": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
+      "publishedAtUtc": "2026-12-04T07:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 08:00",
+      "time": "04. 12. 2026, 08:00",
+      "importanceScore": 60,
+      "category": "corporate",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html",
+      "source": "SPIE SA / GlobeNewswire",
       "sourceLinks": [
         {
-          "label": "Reuters (Investing.com)",
-          "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973"
+          "label": "SPIE SA / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html"
         }
       ],
       "publicationTimeVerified": true,
       "euRelevant": true,
       "translations": {
         "title": {
-          "cs": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
-          "en": "FX / EU | According to Reuters, the dollar index reached 105.16 on Friday, its highest since March 2025, and gained 1.1% over the week, heading for a sixth consecutive weekly gain. The euro traded at $1.0817 in the morning overview, close to its weakest level since April 2025. According to CME FedWatch, the market was pricing in at least a 25-basis-point Fed rate increase next week, with an 8.7% probability of a 50-basis-point increase. This is a time-specific market estimate, not a Fed decision. A weaker euro raises energy import costs and the cost of other dollar-denominated inputs for European companies."
+          "cs": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
+          "en": "SPIE | More than 27,000 employees in 18 countries joined the employee share plan (nearly 25,000 last year), including more than 6,000 first-time participants. Employees invested €67 million; the company issued 2,427,355 new shares on 3 December. The subscription price after a 20% discount was €35.36, and participants could receive up to 20 additional shares. Employees now hold approximately 9% of the capital through these plans. SPIE plans a share buyback in early 2027 to partly offset dilution from this plan and the long-term incentive plan; the size has not yet been disclosed. Relevant to the European technical services group's capital structure."
         }
       }
     },
@@ -390,31 +419,6 @@
       }
     },
     {
-      "eventKey": "spie-share-for-you-2026-capital-increase-20261204",
-      "title": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
-      "publishedAtUtc": "2026-12-04T07:00:00Z",
-      "publishedAtPrague": "04. 12. 2026, 08:00",
-      "time": "04. 12. 2026, 08:00",
-      "importanceScore": 60,
-      "category": "corporate",
-      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html",
-      "source": "SPIE SA / GlobeNewswire",
-      "sourceLinks": [
-        {
-          "label": "SPIE SA / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
-          "en": "SPIE | More than 27,000 employees in 18 countries joined the employee share plan (nearly 25,000 last year), including more than 6,000 first-time participants. Employees invested €67 million; the company issued 2,427,355 new shares on 3 December. The subscription price after a 20% discount was €35.36, and participants could receive up to 20 additional shares. Employees now hold approximately 9% of the capital through these plans. SPIE plans a share buyback in early 2027 to partly offset dilution from this plan and the long-term incentive plan; the size has not yet been disclosed. Relevant to the European technical services group's capital structure."
-        }
-      }
-    },
-    {
       "eventKey": "porsche-sales-marketing-board-transition-20261204",
       "title": "PAG911 | Porsche AG oznámila, že člen představenstva pro prodej a marketing Matthias Becker odejde 30. 9. 2027; nástupce oznámí později. Becker od února 2025 vedl reorganizaci prodeje včetně posílení odpovědnosti regionálních týmů. Změnou Porsche dokončuje restrukturalizaci představenstva; finanční dopad nevyčíslilo. Relevantní pro prodejní strategii evropské automobilky.",
       "publishedAtUtc": "2026-12-04T11:12:00Z",
@@ -461,31 +465,6 @@
         "title": {
           "cs": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
           "en": "LS telcom | Preliminary FY2025/2026 revenue rose 6.2% to EUR 38.8 million from EUR 36.6 million, and EBIT increased to EUR 813,000 from EUR 722,000, within guidance. Defence and sporting-event projects supported growth; defence's share of revenue rose from 16.4% to 26.2%, with exports accounting for 89%. Secured orders as of 30 September rose to EUR 40.5 million from EUR 36.4 million. For FY2026/2027, the company expects revenue of EUR 38–44 million and EBIT of EUR 0.5–1.4 million. Relevant to German radio-spectrum management technology and defence orders."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-made-in-europe-morocco-20261203",
-      "title": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
-      "publishedAtUtc": "2026-12-03T19:08:00Z",
-      "publishedAtPrague": "03. 12. 2026 20:08",
-      "time": "03. 12. 2026 20:08",
-      "importanceScore": 69,
-      "category": "regulation",
-      "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
-          "en": "EU | Morocco is seeking inclusion in the Made in Europe framework. According to Reuters, the current proposal restricts future vehicles manufactured in Morocco from accessing European public procurement and incentives. According to the Moroccan employers' association, 60% of the parts in these vehicles come from Europe; Moroccan automotive exports amounted to 154.4 billion dirhams ($15.4 billion) in 2025. Risk to Renault and Stellantis supply chains; the proposal is not an adopted rule."
         }
       }
     },
@@ -617,5 +596,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-04T06:00:33.282Z",
-  "lastAttemptAtUtc": "2026-12-04T19:02:49Z"
+  "lastAttemptAtUtc": "2026-12-04T19:17:04.118Z"
 }
