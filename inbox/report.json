@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "04. 12. 2026 11:58 CET",
-  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 znovu potvrzen Nasdaq. Původní čas kotace zachován.",
+  "updatedAtPrague": "04. 12. 2026 12:59 CET",
+  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 potvrzen Nasdaq. Původní čas kotace zachován.",
   "ndx": {
     "value": 27610.99,
     "changePercent": 0.89,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle potvrzeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie samostatně nedostupná). VXN 26,46 (2. 12., Cboe/FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen)."
   },
-  "driver": "Reuters 4. 12.: v 10:53 CET byl STOXX 600 níže o méně než 0,1 %. Trhy zůstávají citlivé na návratnost investic do AI a prosincové rozhodnutí Fedu před dnešní zaměstnaností. Podle Reuters ve zprávě z 4. 12. činil čistý příliv do globálních akciových fondů za týden do 2. 12. 17,14 mld. USD, z toho 11,65 mld. USD do evropských fondů; technologické fondy získaly 570 mil. USD. Jde o zpětná týdenní data, nikoli dnešní obchodní toky. Původní časy nových článků nejsou spolehlivě ověřeny, rankingy částečné.",
+  "driver": "Reuters 4. 12.: tlak na AI akcie se obnovil po zprávě WSJ o zaostávání tržeb OpenAI za interním plánem. Podle Reuters byly Nasdaq-100 E-mini futures v 10:55 CET níže o 2,19 %; nejde o cash NDX ani aktuální kotaci. Konsenzus Reuters pro listopadové NFP činí +90 000 míst po +165 000 v říjnu, nezaměstnanost 4,1 %. Trh převážně očekává zvýšení sazeb Fedu o 25 bb na zasedání 8.–9. 12.; nejde o rozhodnutí Fedu. Kontrola zpráv je částečná, původní čas nového článku Reuters neověřen.",
   "news": [
     {
       "eventKey": "anthropic-nasdaq100-fast-entry-confirmed-20261204",
@@ -50,40 +50,6 @@
       }
     },
     {
-      "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
-      "title": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys. Meta předběžné závěry odmítá a hodlá pokračovat v jednání s regulátorem.",
-      "publishedAtUtc": "2026-12-03T11:03:00Z",
-      "publishedAtPrague": "03. 12. 2026, 12:03",
-      "time": "03. 12. 2026, 12:03",
-      "importanceScore": 86,
-      "category": "regulation",
-      "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"
-        },
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/tech/eu-says-meta-might-be-breaching-digital-services-act-over-scam-ad-risks-9e0738d5"
-        },
-        {
-          "label": "Evropská komise",
-          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "translations": {
-        "title": {
-          "cs": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys. Meta předběžné závěry odmítá a hodlá pokračovat v jednání s regulátorem.",
-          "en": "META | According to Reuters, the European Commission preliminarily found DSA infringements in the handling of fraudulent advertising on Facebook and Instagram, including AI-generated content, fake accounts and inadequate reporting tools. It is requesting advertiser verification and cooperation with banks. A fine of up to 6% of global annual turnover is possible; no final decision has been made and Meta may defend itself. Risk to compliance costs and the advertising business. Meta rejects the preliminary findings and intends to continue discussions with the regulator."
-        }
-      }
-    },
-    {
       "eventKey": "tsla-spcx-merger-annual-meeting-20261203",
       "title": "TSLA | Na valné hromadě předsedkyně Robyn Denholm uvedla, že zvláštní výbor Tesly stále nedospěl k dohodě se SpaceX o možné fúzi formou výměny akcií. Výbory a poradci řeší složité otázky; dohodu nelze zaručit. Podle Reuters by kombinovaná společnost měla hodnotu přibližně 3,5 bil. USD. Fúze nebyla na programu hlasování; případná transakce vyžaduje souhlas většiny všech akcií Tesly. Nejistota směnného poměru ovlivňuje valuaci obou firem.",
       "publishedAtUtc": "2026-12-03T16:00:00Z",
@@ -110,40 +76,6 @@
         "title": {
           "cs": "TSLA | Na valné hromadě předsedkyně Robyn Denholm uvedla, že zvláštní výbor Tesly stále nedospěl k dohodě se SpaceX o možné fúzi formou výměny akcií. Výbory a poradci řeší složité otázky; dohodu nelze zaručit. Podle Reuters by kombinovaná společnost měla hodnotu přibližně 3,5 bil. USD. Fúze nebyla na programu hlasování; případná transakce vyžaduje souhlas většiny všech akcií Tesly. Nejistota směnného poměru ovlivňuje valuaci obou firem.",
           "en": "TSLA | At the annual meeting, chair Robyn Denholm said Tesla's special committee had still not reached an agreement with SpaceX on a possible all-stock merger. The committees and advisers are working through complex issues; a deal cannot be guaranteed. According to Reuters, the combined company would be worth approximately $3.5 trillion. The merger was not on the voting agenda; any transaction requires approval by a majority of all Tesla shares. Uncertainty over the exchange ratio affects both companies' valuations."
-        }
-      }
-    },
-    {
-      "eventKey": "nvda-senate-public-export-hearing-20261203",
-      "title": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady. Při veřejném slyšení Huang uvedl, že se nedomnívá, že poskytl citlivé informace; senátoři zkoumají účinnost exportních kontrol a požadují podrobnosti o geografickém vykazování tržeb. Výsledek slyšení ani nová omezení zatím nejsou potvrzeny. Podle WSJ Huang při veřejném slyšení uvedl, že se podle něj do Číny pašují počítače obsahující čipy NVIDIA. Jde o výpověď, nikoli rozhodnutí o porušení zákona nebo nová exportní pravidla. Reuters dále uvedl, že předseda bankovního výboru Senátu Tim Scott vyzval NVIDIA k uchování všech relevantních dokumentů; Huang popřel vědomý prodej omezených čipů zákazníkům, u nichž očekával jejich přesměrování do Číny. Nové exportní omezení nebylo potvrzeno. Reuters v souhrnu slyšení uvedl, že Huang připustil pašování počítačů s čipy NVIDIA do Číny; současně popřel prodej omezených čipů zákazníkům, u nichž firma očekávala jejich odklon do Číny. Kritika zazněla od obou stran Senátu; nové restrikce nebyly oznámeny.",
-      "publishedAtUtc": "2026-12-03T11:02:00Z",
-      "publishedAtPrague": "03. 12. 2026, 12:02",
-      "time": "03. 12. 2026, 12:02",
-      "importanceScore": 85,
-      "category": "regulation",
-      "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
-        },
-        {
-          "label": "Senát USA",
-          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
-        },
-        {
-          "label": "Reuters – souhrn slyšení",
-          "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "translations": {
-        "title": {
-          "cs": "NVDA | Před veřejným slyšením v Senátu Reuters uvedl, že NVIDIA v listopadu vytvořila výbor pro dodržování exportních pravidel a tři vedoucí dohledové pozice a dobrovolně pozastavila dodávky H200 do Číny. Připravená výpověď CEO popírá vědomé předání citlivých informací. Výsledek slyšení ani případná nová omezení zatím nejsou potvrzeny; rizikem jsou čínské tržby a regulatorní náklady. Při veřejném slyšení Huang uvedl, že se nedomnívá, že poskytl citlivé informace; senátoři zkoumají účinnost exportních kontrol a požadují podrobnosti o geografickém vykazování tržeb. Výsledek slyšení ani nová omezení zatím nejsou potvrzeny. Podle WSJ Huang při veřejném slyšení uvedl, že se podle něj do Číny pašují počítače obsahující čipy NVIDIA. Jde o výpověď, nikoli rozhodnutí o porušení zákona nebo nová exportní pravidla. Reuters dále uvedl, že předseda bankovního výboru Senátu Tim Scott vyzval NVIDIA k uchování všech relevantních dokumentů; Huang popřel vědomý prodej omezených čipů zákazníkům, u nichž očekával jejich přesměrování do Číny. Nové exportní omezení nebylo potvrzeno. Reuters v souhrnu slyšení uvedl, že Huang připustil pašování počítačů s čipy NVIDIA do Číny; současně popřel prodej omezených čipů zákazníkům, u nichž firma očekávala jejich odklon do Číny. Kritika zazněla od obou stran Senátu; nové restrikce nebyly oznámeny.",
-          "en": "NVDA | Before the public Senate hearing, Reuters reported that NVIDIA had established an export compliance committee and three senior oversight positions in November and voluntarily suspended H200 shipments to China. The CEO's prepared testimony denied knowingly disclosing sensitive information. The hearing's outcome and any new restrictions were not yet confirmed; Chinese revenue and regulatory costs are at risk. At the public hearing, Huang said he did not believe he had provided sensitive information; senators are examining the effectiveness of export controls and requesting details of geographical revenue reporting. The hearing's outcome and new restrictions were not yet confirmed. According to WSJ, Huang said during the public hearing that he believed computers containing NVIDIA chips were being smuggled into China. This was testimony, not a finding of a legal violation or a new export rule. Reuters also reported that Senate Banking Committee chair Tim Scott called on NVIDIA to preserve all relevant documents; Huang denied knowingly selling restricted chips to customers he expected to divert them to China. No new export restriction was confirmed. In its hearing summary, Reuters reported that Huang acknowledged the smuggling of computers containing NVIDIA chips into China while denying sales of restricted chips to customers the company expected to divert them to China. Criticism came from both sides of the Senate; no new restrictions were announced."
         }
       }
     },
@@ -280,32 +212,6 @@
           "en": "DASH | According to Reuters, DoorDash announced that unauthorized parties had used AI tools in November to obtain users' contact details (names, emails, phone numbers and delivery addresses). The company said full bank details, payment card information and passwords had not been compromised. It stopped the access, launched an investigation and notified affected users. Risk to security costs and customer trust; the financial impact has not been quantified."
         }
       }
-    },
-    {
-      "eventKey": "us-premarket-nvda-senate-cyber-crypto-20261203",
-      "title": "USA | Americké akcie otevřely 3. 12. níže: Dow Jones −0,79 %, S&P 500 −0,60 % a Nasdaq Composite −0,49 %. Reuters poukazuje na regulatorní nejistotu před slyšením CEO NVIDIA a propad kryptoměn při obavách o šifrování. Nasdaq Composite není cash NDX. V průběhu seance Reuters v 11:47 ET zaznamenal růst Nasdaq Composite o 0,54 %; polovodičový SOX byl v poslední uvedené kotaci o 4,4 % výše. Růst polovodičů tlumí slabost velkých technologických titulů.",
-      "publishedAtUtc": "2026-12-03T11:18:00Z",
-      "publishedAtPrague": "03. 12. 2026, 12:18",
-      "time": "03. 12. 2026, 12:18",
-      "importanceScore": 74,
-      "category": "market",
-      "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "translations": {
-        "title": {
-          "cs": "USA | Americké akcie otevřely 3. 12. níže: Dow Jones −0,79 %, S&P 500 −0,60 % a Nasdaq Composite −0,49 %. Reuters poukazuje na regulatorní nejistotu před slyšením CEO NVIDIA a propad kryptoměn při obavách o šifrování. Nasdaq Composite není cash NDX. V průběhu seance Reuters v 11:47 ET zaznamenal růst Nasdaq Composite o 0,54 %; polovodičový SOX byl v poslední uvedené kotaci o 4,4 % výše. Růst polovodičů tlumí slabost velkých technologických titulů.",
-          "en": "USA | US stocks opened lower on 3 December: Dow Jones −0.79%, S&P 500 −0.60% and Nasdaq Composite −0.49%. Reuters points to regulatory uncertainty ahead of the NVIDIA CEO's hearing and a cryptocurrency sell-off amid encryption concerns. The Nasdaq Composite is not cash NDX. During the session, Reuters reported at 11:47 ET that the Nasdaq Composite had risen 0.54%; the semiconductor SOX index was up 4.4% at the last quoted observation. Semiconductor gains offset weakness in major technology stocks."
-        }
-      }
     }
   ],
   "leaders": [
@@ -356,8 +262,8 @@
   },
   "archive": [
     {
-      "time": "04. 12. 2026 11:58 CET",
-      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: trhy před NFP pod tlakem obav o AI; STOXX 600 v 10:53 CET mírně v záporu. Rankingy částečně ověřeny.",
+      "time": "04. 12. 2026 12:59 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: Nasdaq-100 E-mini futures −2,19 % v 10:55 CET, obavy o AI; konsenzus NFP +90 000, nezaměstnanost 4,1 %. Kontrola rankingů částečná.",
       "sourceLinks": [
         {
           "label": "Nasdaq NDX",
@@ -365,7 +271,7 @@
         },
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
         },
         {
           "label": "BLS",
@@ -374,8 +280,8 @@
       ],
       "translations": {
         "summary": {
-          "cs": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: trhy před NFP pod tlakem obav o AI; STOXX 600 v 10:53 CET mírně v záporu. Rankingy částečně ověřeny.",
-          "en": "NDX 27,610.99 points (+0.89%, 3 December close confirmed by Nasdaq). Reuters: markets under pressure from AI concerns ahead of NFP; STOXX 600 slightly lower at 10:53 CET. Rankings partially verified."
+          "cs": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: Nasdaq-100 E-mini futures −2,19 % v 10:55 CET, obavy o AI; konsenzus NFP +90 000, nezaměstnanost 4,1 %. Kontrola rankingů částečná.",
+          "en": "NDX 27,610.99 points (+0.89%, 3 December close confirmed by Nasdaq). Reuters: Nasdaq-100 E-mini futures down 2.19% at 10:55 CET amid AI concerns; NFP consensus +90,000, unemployment 4.1%. Ranking checks partial."
         }
       }
     }
@@ -2140,7 +2046,7 @@
       "url": "https://www.reuters.com/business/wall-st-week-ahead-sliding-stock-market-confronts-jobs-data-rate-view-next-tests-2026-11-27/"
     },
     {
-      "name": "BLS",
+      "name": "BLS – NFP kalendář",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
     },
     {
@@ -2798,13 +2704,17 @@
     {
       "name": "Reuters – global market flows",
       "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/"
+    },
+    {
+      "name": "Reuters – AI a NFP 4. 12.",
+      "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
     }
   ],
-  "reportAtUtc": "2026-12-04T10:58:07Z",
+  "reportAtUtc": "2026-12-04T11:59:09Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 4. 12.: v 10:53 CET byl STOXX 600 níže o méně než 0,1 %. Trhy zůstávají citlivé na návratnost investic do AI a prosincové rozhodnutí Fedu před dnešní zaměstnaností. Podle Reuters ve zprávě z 4. 12. činil čistý příliv do globálních akciových fondů za týden do 2. 12. 17,14 mld. USD, z toho 11,65 mld. USD do evropských fondů; technologické fondy získaly 570 mil. USD. Jde o zpětná týdenní data, nikoli dnešní obchodní toky. Původní časy nových článků nejsou spolehlivě ověřeny, rankingy částečné.",
-      "en": "Reuters, 4 December: at 10:53 CET, the STOXX 600 was down less than 0.1%. Markets remain sensitive to returns on AI investment and the December Fed decision ahead of today's employment report. According to Reuters on 4 December, net inflows into global equity funds in the week to 2 December were $17.14 billion, including $11.65 billion into European funds; technology funds attracted $570 million. These are retrospective weekly figures, not today's trading flows. The original publication times of new articles have not been reliably verified; rankings are partial."
+      "cs": "Reuters 4. 12.: tlak na AI akcie se obnovil po zprávě WSJ o zaostávání tržeb OpenAI za interním plánem. Podle Reuters byly Nasdaq-100 E-mini futures v 10:55 CET níže o 2,19 %; nejde o cash NDX ani aktuální kotaci. Konsenzus Reuters pro listopadové NFP činí +90 000 míst po +165 000 v říjnu, nezaměstnanost 4,1 %. Trh převážně očekává zvýšení sazeb Fedu o 25 bb na zasedání 8.–9. 12.; nejde o rozhodnutí Fedu. Kontrola zpráv je částečná, původní čas nového článku Reuters neověřen.",
+      "en": "Reuters, 4 December: pressure on AI stocks returned after a WSJ report that OpenAI revenue was lagging internal targets. According to Reuters, Nasdaq-100 E-mini futures were down 2.19% at 10:55 CET; this is neither cash NDX nor a current quote. Reuters' consensus for November NFP is +90,000 jobs after +165,000 in October, with unemployment at 4.1%. Markets predominantly expect a 25 bp Fed rate increase at the 8–9 December meeting; this is not a Fed decision. News checks are partial; the original publication time of the new Reuters article is unverified."
     },
     "macro": {
       "cs": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen).",
