@@ -61,35 +61,6 @@
       }
     },
     {
-      "eventKey": "eurostat-retail-trade-october-2026-20261204",
-      "title": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
-      "publishedAtUtc": "2026-12-04T10:00:00Z",
-      "publishedAtPrague": "04. 12. 2026, 11:00",
-      "importanceScore": 73,
-      "category": "macro",
-      "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap",
-      "time": "04. 12. 2026, 11:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Eurostat",
-          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap"
-        },
-        {
-          "label": "Investing.com – release time",
-          "url": "https://www.investing.com/economic-calendar/retail-sales-255."
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
-          "en": "Eurostat | Retail sales volumes in October 2026 rose by 0.4% month on month in the euro area and 0.3% in the EU, following September declines of 0.7% and 0.5%, respectively. Year on year, volumes increased by 0.1% in the euro area and 0.7% in the EU. In the euro area, monthly sales of non-food products excluding automotive fuel rose 0.7%, while automotive fuel sales fell 1.2%. These preliminary figures are relevant to consumer demand, retail and ECB monetary policy."
-        }
-      }
-    },
-    {
       "eventKey": "europe-equity-fund-inflows-week-to-20261202",
       "title": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
       "publishedAtUtc": "2026-12-04T10:23:00Z",
@@ -115,6 +86,35 @@
         "title": {
           "cs": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
           "en": "EU | According to LSEG Lipper data cited by Reuters, European equity funds recorded net inflows of USD 11.65 billion in the week to 2 December, 81% above the USD 6.43 billion recorded the previous week. Global equity funds attracted USD 17.14 billion, while global bond funds saw USD 4.49 billion in outflows and money market funds attracted USD 115.37 billion. The figures indicate increased demand for European equity funds during that week, not a guarantee of continued inflows."
+        }
+      }
+    },
+    {
+      "eventKey": "eurostat-retail-trade-october-2026-20261204",
+      "title": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
+      "publishedAtUtc": "2026-12-04T10:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:00",
+      "importanceScore": 73,
+      "category": "macro",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap",
+      "time": "04. 12. 2026, 11:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap"
+        },
+        {
+          "label": "Investing.com – release time",
+          "url": "https://www.investing.com/economic-calendar/retail-sales-255."
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
+          "en": "Eurostat | Retail sales volumes in October 2026 rose by 0.4% month on month in the euro area and 0.3% in the EU, following September declines of 0.7% and 0.5%, respectively. Year on year, volumes increased by 0.1% in the euro area and 0.7% in the EU. In the euro area, monthly sales of non-food products excluding automotive fuel rose 0.7%, while automotive fuel sales fell 1.2%. These preliminary figures are relevant to consumer demand, retail and ECB monetary policy."
         }
       }
     },
