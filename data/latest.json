@@ -220,32 +220,6 @@
           "en": "ANT | Nasdaq officially announced Anthropic's inclusion in the Nasdaq-100 before the market opens on 21 December 2026 under the Fast Entry rules and the regular December reconstitution. The complete list of other additions and removals will be announced after the close on 11 December 2026. Inclusion will trigger portfolio adjustments by index-tracking funds and change the index's AI exposure; the specific weight has not yet been published."
         }
       }
-    },
-    {
-      "eventKey": "dash-ai-cyberattack-disclosure-20261203",
-      "title": "DASH | DoorDash podle Reuters oznámila, že v listopadu neoprávněné osoby využily nástroje AI k získání kontaktních údajů uživatelů (jména, e-maily, telefony a doručovací adresy). Úplné bankovní údaje, údaje platebních karet ani hesla podle firmy kompromitovány nebyly. Firma přístup zastavila, zahájila vyšetřování a informovala dotčené uživatele. Riziko pro náklady na zabezpečení a důvěru zákazníků; finanční dopad nevyčíslen.",
-      "publishedAtUtc": "2026-12-03T23:11:00Z",
-      "publishedAtPrague": "04. 12. 2026 00:11",
-      "time": "04. 12. 2026 00:11",
-      "importanceScore": 65,
-      "category": "corporate",
-      "url": "https://www.reuters.com/business/doordash-says-ai-powered-attack-exposed-user-contact-information-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/doordash-says-ai-powered-attack-exposed-user-contact-information-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing",
-      "translations": {
-        "title": {
-          "cs": "DASH | DoorDash podle Reuters oznámila, že v listopadu neoprávněné osoby využily nástroje AI k získání kontaktních údajů uživatelů (jména, e-maily, telefony a doručovací adresy). Úplné bankovní údaje, údaje platebních karet ani hesla podle firmy kompromitovány nebyly. Firma přístup zastavila, zahájila vyšetřování a informovala dotčené uživatele. Riziko pro náklady na zabezpečení a důvěru zákazníků; finanční dopad nevyčíslen.",
-          "en": "DASH | According to Reuters, DoorDash announced that unauthorized parties had used AI tools in November to obtain users' contact details (names, emails, phone numbers and delivery addresses). The company said full bank details, payment card information and passwords had not been compromised. It stopped the access, launched an investigation and notified affected users. Risk to security costs and customer trust; the financial impact has not been quantified."
-        }
-      }
     }
   ],
   "leaders": [
