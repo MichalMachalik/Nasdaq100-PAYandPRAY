@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "04. 12. 2026 03:56 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. znovu ověřen); asijské technologie rostou, NFP dnes 14:30 CET. Kontrola zpráv částečná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+        },
+        {
+          "label": "BLS harmonogram",
+          "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+        }
+      ]
+    },
+    {
       "time": "04. 12. 2026 03:03 CET",
       "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. znovu ověřen); MU +5,78 %, NVDA −0,76 %. VXN 26,46 a US10Y 5,07 % (2. 12.). NFP dnes 14:30 CET; kontrola zpráv částečná.",
       "sourceLinks": [
