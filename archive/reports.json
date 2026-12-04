@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "04. 12. 2026 07:00 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. znovu potvrzen); Reuters uvádí prudký obrat asijských technologií po zprávě o tržbách OpenAI, před americkým NFP. Kontrola zpráv částečná; původní časy nových článků neověřeny.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://ca.investing.com/news/economy-news/morning-bid-from-ai-jitters-to-crypto-nerves-4994949"
+        },
+        {
+          "label": "BLS – kalendář",
+          "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+        }
+      ]
+    },
+    {
       "time": "04. 12. 2026 06:04 CET",
       "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. znovu potvrzen); Nasdaq oficiálně oznámil zařazení Anthropic do NDX od 21. 12.; asijské trhy pod tlakem obav o AI. Kontrola zpráv částečná.",
       "sourceLinks": [

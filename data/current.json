@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "04. 12. 2026 06:04 CET",
+  "updatedAtPrague": "04. 12. 2026 07:00 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 znovu potvrzen Nasdaq. Původní čas zveřejněné závěrečné kotace zachován.",
   "ndx": {
     "value": 27610.99,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle potvrzeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie při této kontrole nedostupná). VXN 26,46 (2. 12., Cboe/FRED; publisher uvádí stejnou hodnotu za 3. 12., nezávisle nepotvrzeno)."
+    "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle potvrzeno; aktualizátor breadth v posledním publisheru selhal); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie nezávisle nedostupná). VXN 26,46 (2. 12., Cboe/FRED; publisher uvádí stejnou hodnotu za 3. 12., nezávisle nepotvrzeno)."
   },
-  "driver": "Reuters 4. 12. popisuje obrat asijských akcií do záporu při obnovených obavách o AI před americkou zaměstnaností. Nasdaq 3. 12. ve 20:00 ET potvrdil zařazení Anthropic do NDX před otevřením 21. 12. v rámci pravidel Fast Entry. Kontrola zpráv Nasdaq a EU částečná; některé původní časy článků nepotvrzeny.",
+  "driver": "Reuters 4. 12. uvádí prudký obrat asijských technologií po zprávě WSJ o slabších než plánovaných tržbách OpenAI; SoftBank během seance přešel z růstu o 15 % k poklesu až o 10,3 %. Před americkou zaměstnaností přetrvává riziko přecenění AI investic a sazeb. Časy původního vydání nových článků nejsou plně ověřeny; kontrola Nasdaq i EU částečná.",
   "news": [
     {
       "eventKey": "anthropic-nasdaq100-fast-entry-confirmed-20261204",
@@ -228,26 +228,6 @@
       "kind": "continuing"
     },
     {
-      "eventKey": "nvda-china-h200-export-guardrails-feedback-20261203",
-      "title": "NVDA | Podle shrnutí výpovědi právního ředitele Tima Tetera, které zveřejnil zahraniční výbor Sněmovny reprezentantů USA, NVIDIA předala americkým úřadům připomínky Alibaba a ByteDance k navrhovaným podmínkám pro prodej čipů H200 do Číny; možná se zapojily i Tencent a Baidu. Není jasné, zda ministerstvo obchodu změny přijalo. Rizikem pro NVIDIA je další zpřísnění dohledu nad exportem a podmínkami prodeje.",
-      "publishedAtUtc": "2026-12-03T09:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 10:40",
-      "time": "03. 12. 2026, 10:40",
-      "importanceScore": 85,
-      "category": "regulation",
-      "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
       "eventKey": "amzn-leo-blue-origin-120-launches-20261203",
       "title": "AMZN | Amazon objednal od Blue Origin 120 dalších startů pro více než 5 000 satelitů Leo od roku 2029, nad rámec 100 dříve objednaných startů; cena kontraktu nebyla zveřejněna. Z původních 3 236 satelitů je na orbitě přibližně 13 %. Rozšíření zvyšuje kapitálové závazky a konkurenční tlak na Starlink; harmonogram závisí na dostupnosti nosičů.",
       "publishedAtUtc": "2026-12-03T10:37:00Z",
@@ -261,6 +241,26 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/aerospace-defense/amazon-buy-120-blue-origin-rocket-launches-upgraded-internet-satellites-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "continuing"
+    },
+    {
+      "eventKey": "nvda-china-h200-export-guardrails-feedback-20261203",
+      "title": "NVDA | Podle shrnutí výpovědi právního ředitele Tima Tetera, které zveřejnil zahraniční výbor Sněmovny reprezentantů USA, NVIDIA předala americkým úřadům připomínky Alibaba a ByteDance k navrhovaným podmínkám pro prodej čipů H200 do Číny; možná se zapojily i Tencent a Baidu. Není jasné, zda ministerstvo obchodu změny přijalo. Rizikem pro NVIDIA je další zpřísnění dohledu nad exportem a podmínkami prodeje.",
+      "publishedAtUtc": "2026-12-03T09:40:00Z",
+      "publishedAtPrague": "03. 12. 2026, 10:40",
+      "time": "03. 12. 2026, 10:40",
+      "importanceScore": 85,
+      "category": "regulation",
+      "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-planned-chip-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -2292,7 +2292,11 @@
     {
       "name": "Nasdaq / GlobeNewswire",
       "url": "https://www.globenewswire.com/news-release/2026/12/04/3415341/6948/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html"
+    },
+    {
+      "name": "Reuters – ranní trhy",
+      "url": "https://ca.investing.com/news/economy-news/morning-bid-from-ai-jitters-to-crypto-nerves-4994949"
     }
   ],
-  "reportAtUtc": "2026-12-04T05:04:02Z"
+  "reportAtUtc": "2026-12-04T06:00:33.282000Z"
 }
