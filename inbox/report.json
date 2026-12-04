@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "04. 12. 2026 12:59 CET",
+  "updatedAtPrague": "04. 12. 2026 13:56 CET",
   "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 potvrzen Nasdaq. Původní čas kotace zachován.",
   "ndx": {
     "value": 27610.99,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle potvrzeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie samostatně nedostupná). VXN 26,46 (2. 12., Cboe/FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen)."
   },
-  "driver": "Reuters 4. 12.: tlak na AI akcie se obnovil po zprávě WSJ o zaostávání tržeb OpenAI za interním plánem. Podle Reuters byly Nasdaq-100 E-mini futures v 10:55 CET níže o 2,19 %; nejde o cash NDX ani aktuální kotaci. Konsenzus Reuters pro listopadové NFP činí +90 000 míst po +165 000 v říjnu, nezaměstnanost 4,1 %. Trh převážně očekává zvýšení sazeb Fedu o 25 bb na zasedání 8.–9. 12.; nejde o rozhodnutí Fedu. Kontrola zpráv je částečná, původní čas nového článku Reuters neověřen.",
+  "driver": "Reuters 4. 12.: tlak na AI akcie pokračuje po zprávě WSJ o zaostávání tržeb OpenAI za interním plánem. Nasdaq-100 E-mini futures byly v 13:09 CET níže o 1,72 %, nikoli cash NDX ani živá kotace. Trh čeká na NFP ve 14:30 CET. OECD podle Reuters zvýšila výhled světového růstu pro 2026 z 2,9 % na 3,2 % a pro 2027 z 3,0 % na 3,3 %, ale varuje před korekcí při oslabení AI boomu. Jde o výhled, nikoli kvartální HDP. Kontrola zpráv částečná; původní časy nových článků Reuters nebyly ověřeny.",
   "news": [
     {
       "eventKey": "anthropic-nasdaq100-fast-entry-confirmed-20261204",
@@ -262,11 +262,11 @@
   },
   "archive": [
     {
-      "time": "04. 12. 2026 12:59 CET",
-      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: Nasdaq-100 E-mini futures −2,19 % v 10:55 CET, obavy o AI; konsenzus NFP +90 000, nezaměstnanost 4,1 %. Kontrola rankingů částečná.",
+      "time": "04. 12. 2026 13:56 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: Nasdaq-100 E-mini futures −1,72 % v 13:09 CET; OECD zvýšila výhled světového růstu pro 2026 na 3,2 % a pro 2027 na 3,3 %. Kontrola rankingů částečná.",
       "sourceLinks": [
         {
-          "label": "Nasdaq NDX",
+          "label": "Nasdaq",
           "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
@@ -274,14 +274,14 @@
           "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
         },
         {
-          "label": "BLS",
-          "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economic-indicators/oecd-lifts-global-growth-forecasts-as-economy-weathers-energy-shock-5066702"
         }
       ],
       "translations": {
         "summary": {
-          "cs": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: Nasdaq-100 E-mini futures −2,19 % v 10:55 CET, obavy o AI; konsenzus NFP +90 000, nezaměstnanost 4,1 %. Kontrola rankingů částečná.",
-          "en": "NDX 27,610.99 points (+0.89%, 3 December close confirmed by Nasdaq). Reuters: Nasdaq-100 E-mini futures down 2.19% at 10:55 CET amid AI concerns; NFP consensus +90,000, unemployment 4.1%. Ranking checks partial."
+          "cs": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: Nasdaq-100 E-mini futures −1,72 % v 13:09 CET; OECD zvýšila výhled světového růstu pro 2026 na 3,2 % a pro 2027 na 3,3 %. Kontrola rankingů částečná.",
+          "en": "NDX 27,610.99 points (+0.89%, 3 December close confirmed by Nasdaq). Reuters: Nasdaq-100 E-mini futures down 1.72% at 13:09 CET; the OECD raised its global growth outlook to 3.2% for 2026 and 3.3% for 2027. Ranking checks partial."
         }
       }
     }
@@ -2708,13 +2708,17 @@
     {
       "name": "Reuters – AI a NFP 4. 12.",
       "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+    },
+    {
+      "name": "Reuters – OECD 4. 12.",
+      "url": "https://www.investing.com/news/economic-indicators/oecd-lifts-global-growth-forecasts-as-economy-weathers-energy-shock-5066702"
     }
   ],
-  "reportAtUtc": "2026-12-04T11:59:09Z",
+  "reportAtUtc": "2026-12-04T12:56:10Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 4. 12.: tlak na AI akcie se obnovil po zprávě WSJ o zaostávání tržeb OpenAI za interním plánem. Podle Reuters byly Nasdaq-100 E-mini futures v 10:55 CET níže o 2,19 %; nejde o cash NDX ani aktuální kotaci. Konsenzus Reuters pro listopadové NFP činí +90 000 míst po +165 000 v říjnu, nezaměstnanost 4,1 %. Trh převážně očekává zvýšení sazeb Fedu o 25 bb na zasedání 8.–9. 12.; nejde o rozhodnutí Fedu. Kontrola zpráv je částečná, původní čas nového článku Reuters neověřen.",
-      "en": "Reuters, 4 December: pressure on AI stocks returned after a WSJ report that OpenAI revenue was lagging internal targets. According to Reuters, Nasdaq-100 E-mini futures were down 2.19% at 10:55 CET; this is neither cash NDX nor a current quote. Reuters' consensus for November NFP is +90,000 jobs after +165,000 in October, with unemployment at 4.1%. Markets predominantly expect a 25 bp Fed rate increase at the 8–9 December meeting; this is not a Fed decision. News checks are partial; the original publication time of the new Reuters article is unverified."
+      "cs": "Reuters 4. 12.: tlak na AI akcie pokračuje po zprávě WSJ o zaostávání tržeb OpenAI za interním plánem. Nasdaq-100 E-mini futures byly v 13:09 CET níže o 1,72 %, nikoli cash NDX ani živá kotace. Trh čeká na NFP ve 14:30 CET. OECD podle Reuters zvýšila výhled světového růstu pro 2026 z 2,9 % na 3,2 % a pro 2027 z 3,0 % na 3,3 %, ale varuje před korekcí při oslabení AI boomu. Jde o výhled, nikoli kvartální HDP. Kontrola zpráv částečná; původní časy nových článků Reuters nebyly ověřeny.",
+      "en": "Reuters, 4 December: AI stocks remain under pressure after a WSJ report that OpenAI revenue is lagging internal targets. Nasdaq-100 E-mini futures were down 1.72% at 13:09 CET; this is neither cash NDX nor a live quote. Markets await NFP at 14:30 CET. According to Reuters, the OECD raised its global growth outlook for 2026 from 2.9% to 3.2% and for 2027 from 3.0% to 3.3%, but warned of a correction if the AI boom weakens. These are forecasts, not quarterly GDP. News checks are partial; the original publication times of new Reuters articles were not verified."
     },
     "macro": {
       "cs": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen).",
