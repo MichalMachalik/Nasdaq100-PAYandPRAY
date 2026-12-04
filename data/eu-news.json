@@ -35,6 +35,36 @@
       }
     },
     {
+      "eventKey": "oecd-december-economic-outlook-20261204",
+      "title": "OECD | Prosincový výhled zvyšuje odhad světového růstu v roce 2026 z 2,9 % na 3,2 % a v roce 2027 z 3,0 % na 3,3 %; pro rok 2028 čeká rovněž 3,3 %. Pro eurozónu předpokládá růst 1,0 % v roce 2026, 1,1 % v roce 2027 a 1,3 % v roce 2028. Výhled USA zvýšila o 0,3 procentního bodu na 2,5 % pro 2026 a 2,4 % pro 2027. Investice do AI a odolnější ekonomická aktivita tlumí dopady energetického šoku, ale zásoby energií, úspory domácností a fiskální rezervy se ztenčují. Kombinace akciového poklesu, vyšších rizikových prémií a drahých energií by podle alternativního scénáře mohla snížit světový růst o 0,7 procentního bodu v roce 2027 a 0,6 bodu v roce 2028. Jde o prognózu, nikoli realizované kvartální HDP; relevantní pro evropskou poptávku, zisky firem a rizikové prémie.",
+      "publishedAtUtc": "2026-12-04T10:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:00",
+      "time": "04. 12. 2026, 11:00",
+      "importanceScore": 86,
+      "category": "macro",
+      "source": "OECD / Reuters",
+      "url": "https://www.reuters.com/world/china/oecd-lifts-global-growth-forecasts-economy-weathers-energy-shock-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/oecd-lifts-global-growth-forecasts-economy-weathers-energy-shock-2026-12-04/"
+        },
+        {
+          "label": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/economic-indicators/oecd-lifts-global-growth-forecasts-as-economy-weathers-energy-shock-5066702"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "OECD | Prosincový výhled zvyšuje odhad světového růstu v roce 2026 z 2,9 % na 3,2 % a v roce 2027 z 3,0 % na 3,3 %; pro rok 2028 čeká rovněž 3,3 %. Pro eurozónu předpokládá růst 1,0 % v roce 2026, 1,1 % v roce 2027 a 1,3 % v roce 2028. Výhled USA zvýšila o 0,3 procentního bodu na 2,5 % pro 2026 a 2,4 % pro 2027. Investice do AI a odolnější ekonomická aktivita tlumí dopady energetického šoku, ale zásoby energií, úspory domácností a fiskální rezervy se ztenčují. Kombinace akciového poklesu, vyšších rizikových prémií a drahých energií by podle alternativního scénáře mohla snížit světový růst o 0,7 procentního bodu v roce 2027 a 0,6 bodu v roce 2028. Jde o prognózu, nikoli realizované kvartální HDP; relevantní pro evropskou poptávku, zisky firem a rizikové prémie.",
+          "en": "OECD | The December outlook raises projected global growth for 2026 from 2.9% to 3.2% and for 2027 from 3.0% to 3.3%; it also projects 3.3% for 2028. Euro area growth is projected at 1.0% in 2026, 1.1% in 2027 and 1.3% in 2028. US projections were raised by 0.3 percentage points to 2.5% for 2026 and 2.4% for 2027. AI investment and more resilient economic activity cushion the energy shock, but energy inventories, household savings and fiscal buffers are diminishing. In an alternative scenario, falling equities, higher risk premiums and expensive energy could reduce global growth by 0.7 percentage points in 2027 and 0.6 points in 2028. These are forecasts, not actual quarterly GDP figures; relevant to European demand, corporate earnings and risk premiums."
+        }
+      }
+    },
+    {
       "eventKey": "delivery-hero-term-loan-add-on-20261204",
       "title": "Delivery Hero | Německá společnost úspěšně umístila navýšení zajištěného úvěru Term Loan B o 1,25 mld. USD při sazbě Term SOFR +350 bb; celková jistina dosahuje přibližně 2,6 mld. USD, splatnost v prosinci 2029 se nemění. Část čistého výnosu použije na splacení konvertibilních dluhopisů splatných 23. 1. 2027 (6,1 mil. EUR) a za podmínky souhlasu vedení a tržních podmínek na nabídku odkupu dluhopisů splatných 15. 1. 2028 (750 mil. EUR). Zbytek je určen na obecné firemní účely včetně případných dalších odkupů konvertibilních dluhopisů. Relevantní pro náklady financování a profil splatnosti dluhu evropské společnosti.",
       "publishedAtUtc": "2026-12-04T12:38:00Z",
@@ -600,5 +630,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-04T06:00:33.282Z",
-  "lastAttemptAtUtc": "2026-12-04T19:57:11Z"
+  "lastAttemptAtUtc": "2026-12-04T20:17:01Z"
 }
