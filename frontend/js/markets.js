@@ -1,4 +1,4 @@
-import { tr as translate, numberLocale, language } from './preferences.js';
+import { tr, numberLocale, language } from './preferences.js';
 import { $, set, fmt, pct, safe, fmtShortPrague, fmtShortDate, link } from './common.js';
 import { fetchJSON } from './api.js';
 
@@ -11,7 +11,7 @@ const MARKET_ASSETS=[
 const MARKET_ICONS={
   "WTI": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M32 5.5C25.9 17.4 11.1 29.3 11.1 40.3a20.9 20.9 0 0 0 41.8 0C52.9 29.3 38.1 17.4 32 5.5Z\" fill=\"#2383C0\"/><path d=\"M32 10c-2 10.5-14.7 21.7-14.7 30.2A16.7 16.7 0 0 0 33 57c-7-2.5-11.1-9-11.1-15.4C21.9 30.9 29.1 20.3 32 10Z\" fill=\"#54ACDD\"/><path d=\"M20.7 39.1c-.9 7.4 1.5 12.2 6.1 15\" stroke=\"#D1F5FF\" stroke-width=\"3.1\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"49.2\" cy=\"14.8\" r=\"2.1\" fill=\"#8ED9F6\"/><path d=\"M48.8 6.6v3.3M47.2 8.25h3.3\" stroke=\"#8ED9F6\" stroke-width=\"1.7\" stroke-linecap=\"round\"/></svg>",
   "Brent": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"16\" y=\"11\" width=\"32\" height=\"44\" rx=\"7.3\" fill=\"#526EA1\"/><rect x=\"20.5\" y=\"14\" width=\"6\" height=\"38\" rx=\"2.1\" fill=\"#829DD1\"/><rect x=\"35\" y=\"14\" width=\"5.8\" height=\"38\" rx=\"2.1\" fill=\"#385883\"/><ellipse cx=\"32\" cy=\"12.5\" rx=\"16\" ry=\"5.9\" fill=\"#8DA6D3\"/><ellipse cx=\"32\" cy=\"12.1\" rx=\"12.2\" ry=\"3.7\" fill=\"#354F83\"/><path d=\"M16 25.8c6.2 3.3 25.9 3.3 32 0M16 40.2c6.2-3.3 25.9-3.3 32 0\" fill=\"none\" stroke=\"#D2E1FA\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><ellipse cx=\"32\" cy=\"54\" rx=\"16\" ry=\"5\" fill=\"#3D5B91\"/><path d=\"M19 53.5c5.9 3 20.1 3 26 0\" fill=\"none\" stroke=\"#B8CEF3\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>",
-  "Natural Gas": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M36.3 5.1C38.2 20.9 27.8 24 25.6 32c-1.4-8-5.2-12.8-9-15.2-.2 10.4-7.9 18.2-7.9 27.4 0 14 10.2 21.5 23.3 21.5s23.3-7.5 23.3-21.5c0-12.2-10-26.7-19-39.1Z\" fill=\"#F46C47\" transform=\"translate(0 -6) scale(1 .98)\"/><path d=\"M33.7 21.1c1.3 9.8-9.6 15.1-9.6 23.1a9.6 9.6 0 1 0 19.2 0c0-7.2-5.1-16.7-9.6-23.1Z\" fill=\"#FFBA63\"/><path d=\"M34.6 38.9c.6 4.8-4.5 7.2-4.5 11.1a4.7 4.7 0 0 0 9.4 0c0-3.5-2.1-7.9-4.9-11.1Z\" fill=\"#FFF1AE\"/></svg>",
+  "Natural Gas": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M36.3 5.1C38.2 20.9 27.8 24 25.6 32c-1.4-8-5.2-12.8-9-15.2-.2 10.4-7.9 18.2-7.9 27.4 0 14 10.2 21.5 23.3 21.5s23.3-7.5 23.3-21.5c0-12.2-10-26.7-19-39.1Z\" fill=\"#F46C47\" transform=\"tr(0 -6) scale(1 .98)\"/><path d=\"M33.7 21.1c1.3 9.8-9.6 15.1-9.6 23.1a9.6 9.6 0 1 0 19.2 0c0-7.2-5.1-16.7-9.6-23.1Z\" fill=\"#FFBA63\"/><path d=\"M34.6 38.9c.6 4.8-4.5 7.2-4.5 11.1a4.7 4.7 0 0 0 9.4 0c0-3.5-2.1-7.9-4.9-11.1Z\" fill=\"#FFF1AE\"/></svg>",
   "Gasoline": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"8\" y=\"10\" width=\"34\" height=\"43\" rx=\"6.1\" fill=\"#D94B65\"/><rect x=\"12\" y=\"14\" width=\"26\" height=\"18\" rx=\"2.7\" fill=\"#FFF1F2\"/><path d=\"M14 16.5h22v2H14Z\" fill=\"#FFD1D8\"/><path d=\"M12 45h25\" stroke=\"#FFE6EA\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"25\" cy=\"39\" r=\"2.9\" fill=\"#FFB9C6\"/><path d=\"M42.1 17.5l6.3 6.5v17.8a4.7 4.7 0 0 0 9.4 0V34l-5-5.6\" fill=\"none\" stroke=\"#AE3853\" stroke-width=\"4.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M43 19l-4-5\" stroke=\"#AE3853\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
   "EU Gas": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M34.5 7.4C38 22.3 25.3 27.5 25 35.3c-2.6-7.4-5.2-11.2-9.2-13C16 33 10.3 36.2 10.3 44.4a21.7 21.7 0 0 0 43.4 0c0-13-9.6-27.7-19.2-37Z\" fill=\"#3A97D0\"/><path d=\"M35.3 18.5c1.2 10.2-5.8 16.2-8.4 24-.9-4.1-2.6-6.5-4.6-8.7C23.3 46 19.9 48.1 29.2 56a15 15 0 0 0 13.7-14.8c0-6.5-2.4-13.4-7.6-22.7Z\" fill=\"#A4E0F8\"/><path d=\"M33.9 35.4c.4 6.1-6 8.9-6 13.5a6 6 0 0 0 12 0c0-4.3-2.6-9.8-6-13.5Z\" fill=\"#FFD369\"/><polygon points=\"11.00,11.60 11.55,13.24 13.28,13.26 11.89,14.29 12.41,15.94 11.00,14.94 9.59,15.94 10.11,14.29 8.72,13.26 10.45,13.24\" fill=\"#FFCC32\"/><polygon points=\"52.00,12.60 52.55,14.24 54.28,14.26 52.89,15.29 53.41,16.94 52.00,15.94 50.59,16.94 51.11,15.29 49.72,14.26 51.45,14.24\" fill=\"#FFCC32\"/><polygon points=\"50.00,25.20 50.41,26.43 51.71,26.44 50.67,27.22 51.06,28.46 50.00,27.70 48.94,28.46 49.33,27.22 48.29,26.44 49.59,26.43\" fill=\"#FFCC32\"/></svg>",
   "Gold": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M16 31h31.5l7.2 16.1-6.3 3.8H9.3L7 47.1 16 31Z\" fill=\"#D69B1B\"/><path d=\"M16 31h31.5l7.2 16.1H9Z\" fill=\"#F4BF41\"/><path d=\"M19.1 35h25.2l3.9 9.1H15Z\" fill=\"#FFDE7C\"/><path d=\"M19 8.5h26L51.4 28H12.6L19 8.5Z\" fill=\"#F8C953\"/><path d=\"M19 8.5h26l3.6 11H15.4Z\" fill=\"#FFE083\"/><path d=\"M20.2 12.4h22.2M18.7 24.1h26.6M14.9 46.1h34.2\" stroke=\"#FFF1AC\" stroke-width=\"3.1\" stroke-linecap=\"round\"/><path d=\"M9.5 52.2h39\" stroke=\"#B77A0C\" stroke-width=\"3.3\" stroke-linecap=\"round\"/><polygon points=\"51.00,8.80 51.73,10.99 54.04,11.01 52.19,12.39 52.88,14.59 51.00,13.25 49.12,14.59 49.81,12.39 47.96,11.01 50.27,10.99\" fill=\"#F0B626\"/></svg>",
@@ -38,7 +38,7 @@ function showEconomyRows(id,items,kind){
   const target=$(id);if(!target)return;
   const frag=document.createDocumentFragment();
   for(const x of items.slice(0,3)){
-    const tr=document.createElement('tr');
+    const tableRow=document.createElement('tr');
     const name=document.createElement('td');
     const label=document.createElement('span');label.className='economy-symbol';
     const flagCode=({FED:'USA',ECB:'EU','ČNB':'ČR'})[x.id]||x.id;
@@ -55,7 +55,7 @@ function showEconomyRows(id,items,kind){
         price.textContent=fmt(x.lowerPercent)+'–'+fmt(x.upperPercent)+' %';
       }else price.textContent=Number.isFinite(x.valuePercent)?fmt(x.valuePercent)+' %':'—';
       period.textContent=fmtShortDate(x.effectiveDate);
-      tr.append(name,price,period);
+      tableRow.append(name,price,period);
     }else{
       if(Number.isFinite(x.valuePercent)){
         price.textContent=fmt(Math.abs(x.valuePercent))+' %';
@@ -63,13 +63,13 @@ function showEconomyRows(id,items,kind){
       }else price.textContent='—';
       period.textContent=String(x.period||'').replace(/^(\d{4})-Q(\d)$/,'Q$2 $1');
       const pub=document.createElement('td');pub.className='economy-caption';pub.textContent=fmtShortDate(x.releaseDate);
-      tr.append(name,price,period,pub);
+      tableRow.append(name,price,period,pub);
     }
-    frag.append(tr);
+    frag.append(tableRow);
   }
   if(!frag.childNodes.length){
-    const tr=document.createElement('tr'),td=document.createElement('td');
-    td.colSpan=kind==='rates'?3:4;td.textContent=translate('Data nedostupná');tr.append(td);frag.append(tr);
+    const tableRow=document.createElement('tr'),td=document.createElement('td');
+    td.colSpan=kind==='rates'?3:4;td.textContent=tr('Data nedostupná');tableRow.append(td);frag.append(tableRow);
   }
   target.replaceChildren(frag);
 }
@@ -92,7 +92,7 @@ function renderMarketRows(rootId,ids,quotes){
   for(const ident of ids){
     const decimals=MARKET_ASSETS.find(x=>x[0]===ident)?.[1]??2;
     const q=byId.get(ident);
-    const tr=document.createElement('tr');
+    const tableRow=document.createElement('tr');
     const first=document.createElement('td');
     const symbol=document.createElement('span');symbol.className='market-symbol';
     const pictogram=document.createElement('span');pictogram.className='market-icon';
@@ -111,11 +111,11 @@ function renderMarketRows(rootId,ids,quotes){
       value.append(unit);
       movement.textContent=Math.abs(q.changePercent).toLocaleString(numberLocale(),{minimumFractionDigits:2,maximumFractionDigits:2})+' %';
       movement.className=q.changePercent>0?'market-up':q.changePercent<0?'market-down':'';
-      tr.title=translate('Trading Economics · datum kotace ')+q.quoteDateISO;
+      tableRow.title=tr('Trading Economics · datum kotace ')+q.quoteDateISO;
     }else{
       value.textContent='—';movement.textContent='—';
     }
-    tr.append(first,value,movement);frag.append(tr);
+    tableRow.append(first,value,movement);frag.append(tableRow);
   }
   tbody.replaceChildren(frag);
 }
@@ -129,16 +129,16 @@ async function loadMarkets(replay=false){
     const marketFreshness=ids=>{
       const rows=ids.map(id=>data.quotes.find(q=>q.id===id));
       const dates=rows.map(q=>Date.parse(q?.fetchedAtUtc||''));
-      if(dates.some(t=>!Number.isFinite(t)))return translate('Čas načtení neověřen');
+      if(dates.some(t=>!Number.isFinite(t)))return tr('Čas načtení neověřen');
       const oldest=Math.min(...dates),stale=dates.filter(t=>Date.now()-t>65*60000).length;
-      return translate('Načteno ')+fmtShortPrague(new Date(oldest).toISOString())+(stale?' · '+stale+'/'+ids.length+translate(' starších údajů'):'');
+      return tr('Načteno ')+fmtShortPrague(new Date(oldest).toISOString())+(stale?' · '+stale+'/'+ids.length+tr(' starších údajů'):'');
     };
     set('commodities-updated',marketFreshness(MARKET_ASSETS.slice(0,6).map(x=>x[0])));
     set('fx-updated',marketFreshness(['EUR/USD','EUR/CZK','USD/CZK']));
   }catch(err){
     renderMarketRows('commodity-rows',MARKET_ASSETS.slice(0,6).map(x=>x[0]),[]);
     renderMarketRows('fx-rows',['EUR/USD','EUR/CZK','USD/CZK'],[]);
-    set('commodities-updated',translate('Data nedostupná'));set('fx-updated',translate('Data nedostupná'));
+    set('commodities-updated',tr('Data nedostupná'));set('fx-updated',tr('Data nedostupná'));
   }
 }
 
@@ -152,7 +152,7 @@ async function loadTop10(replay=false) {
     const frag=document.createDocumentFragment();
     for(const [i,c] of items.entries()) {
       if(!/^[A-Z]{1,6}$/.test(c.ticker)||!Number.isFinite(c.marketCapUsd)||!Number.isFinite(c.priceUsd)) throw new Error('invalid company data');
-      const tr=document.createElement('tr');
+      const tableRow=document.createElement('tr');
       const tdRank=document.createElement('td');tdRank.textContent=String(i+1);
       const tdName=document.createElement('td');
       const wrap=document.createElement('div');wrap.className='top10-name';
@@ -174,16 +174,16 @@ async function loadTop10(replay=false) {
         day.textContent=Math.abs(c.changePercent).toLocaleString(numberLocale(),{minimumFractionDigits:2,maximumFractionDigits:2})+' %';
         day.className=c.changePercent>0?'up':c.changePercent<0?'down':'';
       } else {day.textContent='—';}
-      tr.append(tdRank,tdName,cap,price,day);frag.append(tr);
+      tableRow.append(tdRank,tdName,cap,price,day);frag.append(tableRow);
     }
     body.replaceChildren(frag);
     const checked=Date.parse(data.fetchedAtUtc||'');
-    set('top10-time',data.fetchedAtPrague?translate('Načteno ')+data.fetchedAtPrague+translate(' Praha')+(Number.isFinite(checked)&&Date.now()-checked>65*60000?translate(' · starší údaje'):''):translate('Poslední ověřená data'));
+    set('top10-time',data.fetchedAtPrague?tr('Načteno ')+data.fetchedAtPrague+tr(' Praha')+(Number.isFinite(checked)&&Date.now()-checked>65*60000?tr(' · starší údaje'):''):tr('Poslední ověřená data'));
   } catch(err) {
-    if(body.textContent.includes(translate('Načítání'))) {
-      const tr=document.createElement('tr');
-      const td=document.createElement('td');td.colSpan=5;td.textContent=translate('Data nejsou dostupná');
-      tr.append(td);body.replaceChildren(tr);
+    if(body.textContent.includes(tr('Načítání'))) {
+      const tableRow=document.createElement('tr');
+      const td=document.createElement('td');td.colSpan=5;td.textContent=tr('Data nejsou dostupná');
+      tableRow.append(td);body.replaceChildren(tableRow);
     }
   }
 }
@@ -201,12 +201,12 @@ async function loadFutures(replay=false){
     $('futures-change').className='value '+(q.changePercent<0?'red':q.changePercent>0?'green':'neutral');
     const freshness=age>65*60000?'stale':'delayed';
     $('futures-price').setAttribute('data-freshness',freshness);
-    const lag=age>86400000?translate(' · poslední dostupná kotace, starší než 24 h'):
-      age>1800000?translate(' · starší údaj'):translate(' · zpožděná data');
+    const lag=age>86400000?tr(' · poslední dostupná kotace, starší než 24 h'):
+      age>1800000?tr(' · starší údaj'):tr(' · zpožděná data');
     const checked=fmtShortPrague(q.checkedAtUtc||q.fetchedAtUtc);
-    const quoted=q.quotedAtPrague||fmtShortPrague(q.quotedAtUtc)||translate('čas neuveden');
-    set('futures-time',translate('Kotace ')+String(quoted)+translate(' Praha')+lag+
-      (checked?translate(' · Kontrola ')+checked:''));
+    const quoted=q.quotedAtPrague||fmtShortPrague(q.quotedAtUtc)||tr('čas neuveden');
+    set('futures-time',tr('Kotace ')+String(quoted)+tr(' Praha')+lag+
+      (checked?tr(' · Kontrola ')+checked:''));
     // Reference belongs to the NQ futures series, never to the cash NDX ATH.
     const peakEl=$('futures-ath');
     if(peakEl){
@@ -217,13 +217,13 @@ async function loadFutures(replay=false){
         const maxPrice=Math.max(q.price,peak.maxPrice);
         const below=Math.max(0,(maxPrice-q.price)/maxPrice*100);
         const historical=peak.benchmark==='historical';
-        const label=historical?translate('Od historického maxima'):translate('Od maxima za 52 týdnů');
-        peakEl.textContent=label+': '+fmt(below)+' % (maximum: '+fmt(maxPrice)+translate(' bodů)');
+        const label=historical?tr('Od historického maxima'):tr('Od maxima za 52 týdnů');
+        peakEl.textContent=label+': '+fmt(below)+' % (maximum: '+fmt(maxPrice)+tr(' bodů)');
         peakEl.className='futures-ath'+(below<0.005?' is-at-peak':'');
-        peakEl.title='E-mini Nasdaq-100 futures · '+(historical?translate('historické maximum souvislé řady NQ=F'):translate('maximální high posledních 52 týdnů'))+' · '+String(peak.source||translate('Zdroj neuveden'));
+        peakEl.title='E-mini Nasdaq-100 futures · '+(historical?tr('historické maximum souvislé řady NQ=F'):tr('maximální high posledních 52 týdnů'))+' · '+String(peak.source||tr('Zdroj neuveden'));
       }catch(highError){
         peakEl.className='futures-ath is-unavailable';
-        peakEl.textContent=translate('Maximum futures NQ není ověřeno');
+        peakEl.textContent=tr('Maximum futures NQ není ověřeno');
         peakEl.removeAttribute('title');
       }
     }
@@ -231,7 +231,7 @@ async function loadFutures(replay=false){
     set('futures-price','—');
     set('futures-change','—');
     $('futures-price').setAttribute('data-freshness','unavailable');
-    set('futures-time',translate('Aktuální futures kotace není ověřena'));
+    set('futures-time',tr('Aktuální futures kotace není ověřena'));
     set('futures-ath','');
   }
 }
