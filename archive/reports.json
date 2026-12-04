@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "04. 12. 2026 09:56 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: evropský technologický sektor v 08:00 UTC −1,24 %, před NFP pokračují obavy o AI. Breadth 51,5 % potvrzeno; rankingy částečně ověřeny.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/european-shares-slip-tech-weakness-set-weekly-gain-2026-12-04/"
+        },
+        {
+          "label": "BLS",
+          "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+        }
+      ]
+    },
+    {
       "time": "04. 12. 2026 09:00 CET",
       "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: obnovují se obavy o výnosnost AI investic před americkým NFP. Breadth 51,5 % potvrzeno; původní časy nových zpráv neověřeny, kontrola částečná.",
       "sourceLinks": [
