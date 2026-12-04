@@ -1,12 +1,12 @@
 {
-  "updatedAtPrague": "04. 12. 2026 17:59 CET",
-  "marketStatus": "Cash NDX: otevřeno; intradenní kotace WSJ v 17:58 CET, nikoli závěr.",
+  "updatedAtPrague": "04. 12. 2026 19:03 CET",
+  "marketStatus": "Cash NDX: otevřeno; intradenní kotace WSJ v 18:59 CET, nikoli závěr.",
   "ndx": {
-    "value": 27125.7,
-    "changePercent": -1.76,
+    "value": 26928.53,
+    "changePercent": -2.47,
     "ath": 31361.37,
-    "asOf": "04. 12. 2026 17:58 CET (intradenní, přesnost na minuty)",
-    "quotedAtUtc": "2026-12-04T16:58:00Z",
+    "asOf": "04. 12. 2026 18:59 CET (intradenní, přesnost na minuty)",
+    "quotedAtUtc": "2026-12-04T17:59:00Z",
     "source": "Wall Street Journal",
     "sourceUrl": "https://www.wsj.com/market-data/index/ndx",
     "isDailyClose": false,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry znovu ověřeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., poslední údaj publisheru; Yahoo historie samostatně nedostupná). VXN 26,46 (3. 12., FRED ověřeno)."
   },
-  "driver": "Cash NDX v 17:58 CET ztrácel 1,76 %, část dřívějšího poklesu umazal. Tlak na AI a polovodiče přetrvává kvůli obavám o návratnost investic a výkaz NVIDIA; návrh 3% digitální daně EU přidává potenciální nákladové riziko velkým technologickým firmám. Kontrola zpráv je částečná.",
+  "driver": "Cash NDX v 18:59 CET ztrácel 2,47 % a opět prohloubil pokles oproti předchozí hodině. Podle Reuters s odkazem na WSJ dosáhlo anualizované tempo tržeb OpenAI na konci listopadu přibližně 50 mld. USD, téměř 20 % pod interním výhledem; Reuters zprávu nezávisle nepotvrdil. Tlak na AI a polovodiče přetrvává. Kontrola zpráv je částečná; původní časy nových kandidátů nepotvrzeny.",
   "news": [
     {
       "eventKey": "us-nfp-november-2026",
@@ -273,14 +273,14 @@
   "leaders": [
     {
       "ticker": "MU",
-      "changePercent": -3.81,
-      "impact": "Řádná seance 4. 12. 17:55 CET (WSJ, čas na minuty).",
+      "changePercent": -5,
+      "impact": "Řádná seance 4. 12. 18:47 CET (WSJ, čas na minuty).",
       "sourceUrl": "https://www.wsj.com/market-data/stock/mu"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -7.77,
-      "impact": "Řádná seance 4. 12. 17:46 CET (WSJ, čas na minuty).",
+      "changePercent": -7.89,
+      "impact": "Řádná seance 4. 12. 18:53 CET (WSJ, čas na minuty).",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -2264,13 +2264,17 @@
     {
       "name": "Reuters – NVDA 10-Q",
       "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+    },
+    {
+      "name": "Reuters – výhled OpenAI",
+      "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184"
     }
   ],
-  "reportAtUtc": "2026-12-04T16:59:02Z",
+  "reportAtUtc": "2026-12-04T18:03:31Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX v 17:58 CET ztrácel 1,76 %, část dřívějšího poklesu umazal. Tlak na AI a polovodiče přetrvává kvůli obavám o návratnost investic a výkaz NVIDIA; návrh 3% digitální daně EU přidává potenciální nákladové riziko velkým technologickým firmám. Kontrola zpráv je částečná.",
-      "en": "Cash NDX was down 1.76% at 17:58 CET, paring part of its earlier decline. Pressure on AI and semiconductor stocks persists amid concerns about investment returns and NVIDIA's filing; the proposed 3% EU digital tax adds potential cost risk for major technology companies. News checks are partial."
+      "cs": "Cash NDX v 18:59 CET ztrácel 2,47 % a opět prohloubil pokles oproti předchozí hodině. Podle Reuters s odkazem na WSJ dosáhlo anualizované tempo tržeb OpenAI na konci listopadu přibližně 50 mld. USD, téměř 20 % pod interním výhledem; Reuters zprávu nezávisle nepotvrdil. Tlak na AI a polovodiče přetrvává. Kontrola zpráv je částečná; původní časy nových kandidátů nepotvrzeny.",
+      "en": "Cash NDX was down 2.47% at 18:59 CET, deepening its decline compared with the previous hour. Reuters, citing WSJ, reported that OpenAI's annualized revenue run rate was approximately $50 billion at the end of November, nearly 20% below its internal outlook; Reuters did not independently verify the report. Pressure on AI and semiconductor stocks persists. News checks are partial; original publication times of new candidates have not been confirmed."
     },
     "macro": {
       "cs": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen). Michigan | 4. 12.: předběžná prosincová důvěra 55,7 vs. 51,5 v listopadu; roční inflační očekávání 3,5 % vs. 3,7 %, dlouhodobá 3,2 % vs. 3,3 %.",

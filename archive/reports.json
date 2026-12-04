@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "04. 12. 2026 19:03 CET",
+      "summary": "Cash NDX 26 928,53 b. (−2,47 %, 18:59 CET, WSJ) opět prohloubil pokles. Reuters s odkazem na WSJ uvádí anualizované tempo tržeb OpenAI kolem 50 mld. USD, téměř 20 % pod interním výhledem; nezávisle nepotvrzeno. VXN 26,46 k 3. 12.; kontrola zpráv částečná.",
+      "sourceLinks": [
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184"
+        },
+        {
+          "label": "FRED",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 928,53 b. (−2,47 %, 18:59 CET, WSJ) opět prohloubil pokles. Reuters s odkazem na WSJ uvádí anualizované tempo tržeb OpenAI kolem 50 mld. USD, téměř 20 % pod interním výhledem; nezávisle nepotvrzeno. VXN 26,46 k 3. 12.; kontrola zpráv částečná.",
+          "en": "Cash NDX at 26,928.53 points (−2.47%, 18:59 CET, WSJ) deepened its decline again. Reuters, citing WSJ, reported an OpenAI annualized revenue run rate of around $50 billion, nearly 20% below its internal outlook; not independently verified. VXN 26.46 as of 3 December; news checks partial."
+        }
+      }
+    },
+    {
       "time": "04. 12. 2026 17:59 CET",
       "summary": "Cash NDX 27 125,70 b. (−1,76 %, 17:58 CET, WSJ) umazal část poklesu. Ribera podpořila navrhovanou 3% digitální daň EU; nejde o schválenou daň. VXN 26,46 k 3. 12. potvrzen FRED. Kontrola zpráv částečná.",
       "sourceLinks": [
