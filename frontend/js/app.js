@@ -1,12 +1,11 @@
 import { tr, setupPreferences } from './preferences.js?v=ca3f5881bf735e53';
 import { RULES } from './config.js?v=3d9b559124f4926b';
-import { $, set, fmtShortPrague } from './common.js?v=deee652cffe9a766';
+import { set, fmtShortPrague } from './common.js?v=deee652cffe9a766';
 import { fetchJSON } from './api.js?v=1e7a39c00a88f5c0';
-import { render, renderMarketSentiment } from './report.js?v=8b453b392ba89496';
+import { render, renderMarketSentiment } from './report.js?v=4626a5e421431ab0';
 import { loadRiskModel, loadOversold, loadBreadth } from './indicators.js?v=6c287270cdc8a24e';
 import { loadEconomy, loadMarkets, loadTop10, loadFutures } from './markets.js?v=1a33b2530fb56ea0';
 import { pragueTimestamp, displayTopNews, displayEuNews, loadEuNews } from './news.js?v=bc2d4677a6bd7fd3';
-import { loadHistory, refreshHistoryLanguage } from './history.js?v=3bbb4275b1b4b687';
 
 let reportLoadInProgress=false;
 async function load(replay=false){
@@ -25,21 +24,6 @@ async function load(replay=false){
   }catch(err){set('updated',tr('Data nedostupná'));set('sentiment-reason',tr('Ověřené ukazatele nedostupné'));}
   finally{reportLoadInProgress=false;}
 }
-$('refresh')?.addEventListener('click',()=>{
-  const button=$('refresh');button.disabled=true;button.classList.add('is-loading');
-  const url=new URL(window.location.href);url.searchParams.set('refresh',String(Date.now()));
-  window.location.replace(url.toString());
-});
-const historyMenu=document.querySelector('.history-menu');
-historyMenu?.addEventListener('toggle',()=>{if(historyMenu.open)loadHistory();});
-document.addEventListener('pointerdown',event=>{
-  if(historyMenu?.open&&!historyMenu.contains(event.target))historyMenu.open=false;
-});
-document.addEventListener('keydown',event=>{
-  if(event.key==='Escape'&&historyMenu?.open) {
-    historyMenu.open=false;historyMenu.querySelector('summary')?.focus();
-  }
-});
 let refreshInProgress=false, localeReplayPending=false;
 async function loadStatus(replay=false){
   try{
@@ -58,7 +42,7 @@ async function refreshAll(replay=false){
     if(localeReplayPending){localeReplayPending=false;refreshAll(true);}
   }
 }
-setupPreferences(()=>{refreshHistoryLanguage();refreshAll(true);});
+setupPreferences(()=>refreshAll(true));
 refreshAll();
 let lastDataCheck=Date.now();
 setInterval(()=>{

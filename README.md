@@ -120,7 +120,7 @@ flowchart TD
 
 Native ES modules poskytují dostatečnou modularitu bez runtime frameworku a zbytečné vrstvy sestavování frontendu. Python je odpovědný za datové operace a finanční matematiku. JSON představuje jednoduchý, inspektovatelný a verzovatelný kontrakt mezi oběma vrstvami.
 
-Historie je oddělena od kompaktního aktuálního reportu a frontend ji načítá na vyžádání. GitHub zde slouží jako verzovací systém, orchestrace a distribuční vrstva — nikoli jako nezávislý zdroj finančních informací.
+Historie je oddělena od kompaktního aktuálního reportu a zůstává dostupná v [úplném archivu](archive/reports.json). Dashboard se aktualizuje automaticky; zjednodušená hlavička obsahuje pouze přepínače jazyka a motivu. GitHub zde slouží jako verzovací systém, orchestrace a distribuční vrstva — nikoli jako nezávislý zdroj finančních informací.
 
 ### Typová bezpečnost a historická analýza
 

@@ -30,7 +30,7 @@ test('EU news separates publication, full check and partial check times',async({
     'Úplná kontrola 30. 11. 03:20 · Poslední pokus o kontrolu 03. 12. 02:18 · neúplné ověření');
 });
 
-test('full summaries, archive ordering and no clipping on real browsers',async({page})=>{
+test('full summaries and no clipping on real browsers',async({page})=>{
   await useCzech(page);
   const latest=JSON.parse(readFileSync('data/latest.json','utf8'));
   const now=new Date(),time=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Prague',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
@@ -59,8 +59,6 @@ test('full summaries, archive ordering and no clipping on real browsers',async({
     const unclipped=await text.evaluate(el=>el.scrollHeight<=el.clientHeight+1&&el.scrollWidth<=el.clientWidth+1);
     expect(unclipped).toBe(true);
   }
-  await page.locator('.history-menu summary').click();
-  await expect(page.locator('#archive .history-entry').first()).toContainText('Nejnovější report');
   expect(errors).toEqual([]);
 });
 
@@ -112,7 +110,11 @@ test('five views preserve the report DOM and support deep links and browser hist
   await page.goto('/#analysis');
   await expect(page.locator('#analysis')).toBeVisible();
   await expect(page.locator('#updated')).toBeVisible();
-  await expect(page.locator('#refresh')).toBeVisible();
+  await expect(page.locator('#refresh')).toHaveCount(0);
+  await expect(page.locator('.history-menu')).toHaveCount(0);
+  await expect(page.locator('#language')).toBeVisible();
+  await expect(page.locator('#theme')).toBeVisible();
+  await expect(page.locator('.header-actions button')).toHaveCount(2);
   expect(await page.locator('[id]').evaluateAll(nodes=>new Set(nodes.map(el=>el.id)).size===nodes.length)).toBe(true);
   expect(errors).toEqual([]);
 });

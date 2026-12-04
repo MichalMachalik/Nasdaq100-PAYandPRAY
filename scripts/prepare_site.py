@@ -35,11 +35,13 @@ def prepare():
     soup = BeautifulSoup(html, 'html.parser')
     if soup.select_one('#regulation') or soup.find('h2', string='AI regulace'):
         raise ValueError('The standalone regulation section remains')
+    if soup.select_one('.history-menu, #refresh'):
+        raise ValueError('Obsolete history or manual refresh toolbar controls remain')
     ids = [node['id'] for node in soup.select('[id]')]
     if len(ids) != len(set(ids)):
         raise ValueError('Duplicate DOM ids')
     required = {'news','top10-body','top10-time','macro','driver','forecast-ath',
-                'forecast-down','futures-price','refresh','updated','archive','eu-news','data-health','commodity-rows','fx-rows','commodities-updated','fx-updated','policy-rates','quarterly-gdp'}
+                'forecast-down','futures-price','updated','language','theme','eu-news','data-health','commodity-rows','fx-rows','commodities-updated','fx-updated','policy-rates','quarterly-gdp'}
     if not required.issubset(ids):
         raise ValueError('Missing dashboard DOM targets: '+str(required-set(ids)))
     # Validate the period and comparison for each quarterly growth figure.

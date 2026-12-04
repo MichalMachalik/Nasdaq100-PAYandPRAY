@@ -1,7 +1,6 @@
 import { tr, language, editorial } from './preferences.js?v=ca3f5881bf735e53';
 import { $, safe, set, fmt, pct, renderSigned, setSentences } from './common.js?v=deee652cffe9a766';
 import { setLatestNews, displayTopNews } from './news.js?v=bc2d4677a6bd7fd3';
-import { setHistory } from './history.js?v=3bbb4275b1b4b687';
 
 function renderMarketSentiment(vxn,rsi,breadth,ndx){
   const root=$('sentiment-reason');
@@ -35,7 +34,6 @@ function render(d){d=d||{};set('updated',d.updatedAtPrague?safe(d.updatedAtPragu
 
 let s=d.sentiment||{};set('sentiment',tr(String(s.label||'').replace(/\s*\(subjektivní hodnocení\)/giu,'').trim())||tr('Čeká na vyhodnocení'));$('sentiment').className='status '+(/medvěd|bear|zhorš/i.test(s.label||'')?'red':/býč|bull/i.test(s.label||'')?'green':'neutral');set('sentiment-reason',tr('Načítám ověřené ukazatele…'));setSentences('driver',editorial(d,'driver',tr('Zatím nezveřejněno')));$('driver').className=d.driver?'':'empty';
 setLatestNews(d.news);
-if(Array.isArray(d.archive))setHistory(d.archive);
 displayTopNews();
 
 const macroText=String(editorial(d,'macro',tr('Zatím bez údajů')))
