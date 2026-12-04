@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "04. 12. 2026 01:59 CET",
-  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 znovu potvrzen Nasdaq; původní čas zveřejněné závěrečné kotace 23:15:59 CET.",
+  "updatedAtPrague": "04. 12. 2026 03:03 CET",
+  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 opět potvrzen Nasdaq a Google Finance; původní čas zveřejněné závěrečné kotace 23:15:59 CET.",
   "ndx": {
     "value": 27610.99,
     "changePercent": 0.89,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 51,5 % (52/101, 3. 12.; StockCurry 51,49 % nově ověřeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., poslední výpočet publisheru; Yahoo historie při této kontrole nedostupná). VXN 26,46 (2. 12., Cboe/FRED)."
+    "reason": "MA50 breadth 51,5 % (52/101, 3. 12.; poslední kontrola publisheru 02:14 CET); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie při nezávislé kontrole nedostupná). VXN 26,46 (2. 12., Cboe/FRED, znovu ověřeno)."
   },
-  "driver": "Cash NDX uzavřel 3. 12. +0,89 %; SOX +3,90 %, MU +5,78 % a NVDA −0,76 %. Před dnešními NFP bez dalších zásadních novinek s ověřeným původním časem.",
+  "driver": "Cash NDX uzavřel 3. 12. +0,89 %; MU +5,78 % a NVDA −0,76 %. Dnes pozornost trhu směřuje k americké zaměstnanosti. Při částečné kontrole zpráv nenalezen nový zásadní kandidát s ověřeným původním časem.",
   "news": [
     {
       "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
@@ -370,30 +370,6 @@
       "publicationTimeVerified": true,
       "ndxRelevant": true,
       "kind": "continuing"
-    },
-    {
-      "title": "Makro | Asijské akcie mimo Japonsko podle Reuters přidaly v ranní seanci 3. 12. 1,1 %, v čele s Koreou a Tchaj-wanem. Podle CME FedWatch citovaného Reuters trh očekával zvýšení sazeb Fedu 9. 12. o 25 bb s pravděpodobností 91,3 %, zbývající pravděpodobnost připadala na 50 bb. Vyšší diskontní sazby a nejistota kolem exportu čipů zůstávají rizikem pro Nasdaq-100.",
-      "eventKey": "us-asia-session-chip-pressure-fed-pricing-20261203",
-      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T01:44:00Z",
-      "publishedAtPrague": "03. 12. 2026, 02:44",
-      "time": "03. 12. 2026, 02:44",
-      "importanceScore": 65,
-      "category": "market",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-03/"
-        },
-        {
-          "label": "Reuters Morning Bid",
-          "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
     }
   ],
   "leaders": [
@@ -438,20 +414,20 @@
   },
   "archive": [
     {
-      "time": "04. 12. 2026 01:59 CET",
-      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. znovu ověřen), SOX +3,90 %. Bez nové zásadní zprávy s ověřeným časem; US10Y 5,07 % (2. 12.). NFP 4. 12. 14:30 CET.",
+      "time": "04. 12. 2026 03:03 CET",
+      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. znovu ověřen); MU +5,78 %, NVDA −0,76 %. VXN 26,46 a US10Y 5,07 % (2. 12.). NFP dnes 14:30 CET; kontrola zpráv částečná.",
       "sourceLinks": [
         {
           "label": "Nasdaq NDX",
           "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
-          "label": "Reuters závěr Wall Street",
-          "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
+          "label": "FRED VXN",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
         },
         {
-          "label": "FRED US10Y",
-          "url": "https://fred.stlouisfed.org/series/DGS10"
+          "label": "BLS harmonogram",
+          "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
         }
       ]
     }
@@ -2832,5 +2808,5 @@
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
     }
   ],
-  "reportAtUtc": "2026-12-04T00:59:47Z"
+  "reportAtUtc": "2026-12-04T02:03:33Z"
 }
