@@ -5,6 +5,25 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "eur-usd-dollar-sixth-week-fed-repricing-20261204",
+      "title": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
+      "publishedAtUtc": "2026-12-04T02:15:00Z",
+      "publishedAtPrague": "04. 12. 2026, 03:15",
+      "time": "04. 12. 2026, 03:15",
+      "importanceScore": 69,
+      "category": "markets",
+      "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973",
+      "source": "Reuters (Investing.com)",
+      "sourceLinks": [
+        {
+          "label": "Reuters (Investing.com)",
+          "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "meta-eu-dsa-scam-advertising-preliminary-findings-20261203",
       "title": "META | Evropská komise podle Reuters předběžně shledala porušení DSA při potírání podvodných reklam na Facebooku a Instagramu, včetně obsahu vytvořeného AI, falešných účtů a nedostatečných nástrojů hlášení. Požaduje ověřování inzerentů a spolupráci s bankami. Hrozí pokuta až 6 % celosvětového ročního obratu; konečné rozhodnutí dosud nepadlo a Meta se může hájit. Riziko pro náklady na compliance a reklamní byznys. Meta předběžné závěry odmítá a hodlá pokračovat v jednání s regulátorem.",
       "publishedAtUtc": "2026-12-03T11:03:00Z",
@@ -26,6 +45,86 @@
         {
           "label": "Evropská komise",
           "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "stellantis-2027-positive-fcf-target-20261203",
+      "title": "STELLANTIS | Generální ředitel Antonio Filosa 3. 12. potvrdil cíl kladného volného peněžního toku v roce 2027 navzdory zdražování surovin a elektroniky. Firma měsíčně přehodnocuje předpoklady plánu, hodlá přejít u většiny vozů z dražších NMC na levnější LFP baterie a do roku 2028 cílí na úsporu variabilních nákladů 6 mld. EUR. Podle Reuters milánské akcie v 15:40 UTC klesaly o 6,3 % na 3,19 EUR; analytici zpochybňují dosažitelnost cíle. Významné riziko pro cash flow a valuaci evropské automobilky.",
+      "publishedAtUtc": "2026-12-03T14:18:00Z",
+      "publishedAtPrague": "03. 12. 2026 15:18",
+      "time": "03. 12. 2026 15:18",
+      "importanceScore": 77,
+      "category": "corporate",
+      "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year",
+      "source": "Reuters / Euronext",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Euronext – původní zpráva",
+          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year"
+        },
+        {
+          "label": "Reuters / Euronext – doplnění",
+          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-sticks-cash-flow-generation-target-2027-despite-challenges"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "eu-made-in-europe-morocco-20261203",
+      "title": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
+      "publishedAtUtc": "2026-12-03T19:08:00Z",
+      "publishedAtPrague": "03. 12. 2026 20:08",
+      "time": "03. 12. 2026 20:08",
+      "importanceScore": 69,
+      "category": "regulation",
+      "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "italy-bank-tax-review-ecb-20261203",
+      "title": "Itálie | Vláda je připravena přehodnotit plánované zvýšení daní bank a pojišťoven v rozpočtu na rok 2027 po varování ECB před omezením úvěrů a výdajů na IT a kyberbezpečnost. Soubor opatření má finančnímu sektoru přinést dodatečnou daňovou zátěž 5,9 mld. EUR v roce 2027 a celkem 12 mld. EUR do roku 2029; případné úpravy zatím nejsou schválené.",
+      "publishedAtUtc": "2026-12-03T14:19:00Z",
+      "publishedAtPrague": "03. 12. 2026, 15:19",
+      "time": "03. 12. 2026, 15:19",
+      "importanceScore": 76,
+      "category": "fiscal",
+      "url": "https://www.reuters.com/business/finance/italy-ready-review-tax-hikes-banks-following-ecb-criticism-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/italy-ready-review-tax-hikes-banks-following-ecb-criticism-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "commerzbank-unicredit-confidence-vote-20261203",
+      "title": "Commerzbank | Na 4. 2. 2027 svolá hlasování akcionářů o důvěře každému ze sedmi členů představenstva zvlášť, jak požaduje UniCredit po získání téměř 50% podílu. UniCredit zatím nerozhodla, zda bude hlasovat proti všem sedmi. Spor zvyšuje nejistotu ohledně řízení banky a další konsolidace evropského bankovního sektoru.",
+      "publishedAtUtc": "2026-12-03T14:43:00Z",
+      "publishedAtPrague": "03. 12. 2026, 15:43",
+      "time": "03. 12. 2026, 15:43",
+      "importanceScore": 74,
+      "category": "corporate",
+      "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -74,166 +173,6 @@
       "euRelevant": true
     },
     {
-      "eventKey": "safran-theon-majority-acquisition-agreement-20261203",
-      "title": "SAF / THEON | Safran, prodávající a Theon International uzavřeli memorandum o zamýšleném nákupu 70,1 % akcií Theon za základní cenu 47 EUR za akcii (přibližně 2,59 mld. EUR za podíl); ocenění vlastního kapitálu 3,65 mld. EUR, EV 3,92 mld. EUR a prémie 62 % k tříměsíčnímu VWAP. Podpis definitivní smlouvy závisí na konzultaci se zaměstnanci a dokončení na regulatorních schváleních. Safran financuje transakci vlastní hotovostí, dokončení nákupu podílu očekává ve druhé polovině 2027; poté musí učinit povinnou peněžní nabídku na zbývající akcie se záměrem získat plnou kontrolu a stáhnout Theon z burzy. Očekává roční přínos k provoznímu zisku 100 mil. EUR pět let po dokončení; akvizice rozšiřuje evropskou obrannou optoelektroniku a systémy využívající AI.",
-      "publishedAtUtc": "2026-12-03T06:17:00Z",
-      "publishedAtPrague": "03. 12. 2026, 07:17",
-      "time": "03. 12. 2026, 07:17",
-      "importanceScore": 79,
-      "category": "corporate",
-      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414447/0/en/safran-to-acquire-70-1-stake-in-theon-with-intention-to-acquire-full-ownership.html",
-      "source": "THEON International (GlobeNewswire)",
-      "sourceLinks": [
-        {
-          "label": "THEON – oficiální tisková zpráva",
-          "url": "https://www.globenewswire.com/news-release/2026/12/03/3414447/0/en/safran-to-acquire-70-1-stake-in-theon-with-intention-to-acquire-full-ownership.html"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/transactional/safran-buy-70-stake-theon-valuing-night-vision-firm-392-billion-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "italy-services-pmi-november-20261203",
-      "title": "Itálie | Listopadový PMI služeb S&P Global klesl na 49,1 z říjnových 52,0 proti konsenzu Reuters 51,7; první pokles aktivity po pěti měsících růstu. Zaměstnanost 49,8 z 50,8, nové zakázky 49,9 z 53,5; kompozitní PMI 49,2 z 50,8. Cenové tlaky zmírnily, ale vstupní ceny zůstávají v expanzi (64,5).",
-      "publishedAtUtc": "2026-12-03T08:47:00Z",
-      "publishedAtPrague": "03. 12. 2026, 09:47",
-      "time": "03. 12. 2026, 09:47",
-      "importanceScore": 78,
-      "category": "macro",
-      "url": "https://www.reuters.com/markets/europe/italy-service-sector-contracts-first-time-six-months-pmi-shows-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/italy-service-sector-contracts-first-time-six-months-pmi-shows-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "stellantis-2027-positive-fcf-target-20261203",
-      "title": "STELLANTIS | Generální ředitel Antonio Filosa 3. 12. potvrdil cíl kladného volného peněžního toku v roce 2027 navzdory zdražování surovin a elektroniky. Firma měsíčně přehodnocuje předpoklady plánu, hodlá přejít u většiny vozů z dražších NMC na levnější LFP baterie a do roku 2028 cílí na úsporu variabilních nákladů 6 mld. EUR. Podle Reuters milánské akcie v 15:40 UTC klesaly o 6,3 % na 3,19 EUR; analytici zpochybňují dosažitelnost cíle. Významné riziko pro cash flow a valuaci evropské automobilky.",
-      "publishedAtUtc": "2026-12-03T14:18:00Z",
-      "publishedAtPrague": "03. 12. 2026 15:18",
-      "time": "03. 12. 2026 15:18",
-      "importanceScore": 77,
-      "category": "corporate",
-      "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year",
-      "source": "Reuters / Euronext",
-      "sourceLinks": [
-        {
-          "label": "Reuters / Euronext – původní zpráva",
-          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-reaffirms-cash-flow-generation-target-next-year"
-        },
-        {
-          "label": "Reuters / Euronext – doplnění",
-          "url": "https://live.euronext.com/en/financial-news/stellantis-ceo-sticks-cash-flow-generation-target-2027-despite-challenges"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "italy-bank-tax-review-ecb-20261203",
-      "title": "Itálie | Vláda je připravena přehodnotit plánované zvýšení daní bank a pojišťoven v rozpočtu na rok 2027 po varování ECB před omezením úvěrů a výdajů na IT a kyberbezpečnost. Soubor opatření má finančnímu sektoru přinést dodatečnou daňovou zátěž 5,9 mld. EUR v roce 2027 a celkem 12 mld. EUR do roku 2029; případné úpravy zatím nejsou schválené.",
-      "publishedAtUtc": "2026-12-03T14:19:00Z",
-      "publishedAtPrague": "03. 12. 2026, 15:19",
-      "time": "03. 12. 2026, 15:19",
-      "importanceScore": 76,
-      "category": "fiscal",
-      "url": "https://www.reuters.com/business/finance/italy-ready-review-tax-hikes-banks-following-ecb-criticism-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/italy-ready-review-tax-hikes-banks-following-ecb-criticism-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "germany-services-pmi-november-20261203",
-      "title": "Německo | Listopadový PMI služeb vzrostl na 55,1 z říjnových 52,5 proti předběžným 54,0, nejrychlejší expanze za více než tři roky. Domácí zakázky podpořily obnovu růstu nového obchodu, exportní zakázky klesaly nejrychleji od června. Zaměstnanost klesala druhý měsíc, vstupní cenové tlaky zpomalily na pětiměsíční minimum, růst účtovaných cen však mírně zrychlil.",
-      "publishedAtUtc": "2026-12-03T09:00:00Z",
-      "publishedAtPrague": "03. 12. 2026, 10:00",
-      "time": "03. 12. 2026, 10:00",
-      "importanceScore": 76,
-      "category": "macro",
-      "url": "https://www.reuters.com/world/europe/german-services-sector-growth-hits-highest-more-than-three-years-pmi-shows-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/europe/german-services-sector-growth-hits-highest-more-than-three-years-pmi-shows-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "france-services-pmi-november-20261203",
-      "title": "Francie | Listopadový PMI služeb vzrostl na 47,7 z říjnových 46,2, ale signalizuje desátý pokles za jedenáct měsíců. Nové zakázky klesly čtvrtý měsíc a zaměstnanost sedmý měsíc v řadě, zatímco exportní tržby rostly nejrychleji od dubna 2022. Kompozitní PMI vzrostl na 47,1 z 46,6; slabá domácí poptávka a nejistota před prezidentskou volbou přetrvávají. Růst účtovaných cen byl nejpomalejší za osm měsíců.",
-      "publishedAtUtc": "2026-12-03T08:53:00Z",
-      "publishedAtPrague": "03. 12. 2026, 09:53",
-      "time": "03. 12. 2026, 09:53",
-      "importanceScore": 76,
-      "category": "macro",
-      "url": "https://www.reuters.com/markets/europe/french-services-activity-contracts-10th-time-11-months-pmi-shows-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/french-services-activity-contracts-10th-time-11-months-pmi-shows-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "spain-portugal-quantum-payment-security-20261203",
-      "title": "ES/PT | Banco de España koordinuje s portugalskou centrální bankou přechod finančního sektoru na postkvantové šifrování. Ve zprávě o finanční stabilitě varuje před narušením platební infrastruktury a šířením systémového rizika; mezi další hrozby řadí vysoké valuace AI firem, výnosy státních dluhopisů a fiskální rizika. Relevantní pro náklady bank na zabezpečení a stabilitu evropských finančních trhů.",
-      "publishedAtUtc": "2026-12-03T12:03:00Z",
-      "publishedAtPrague": "03. 12. 2026, 13:03",
-      "time": "03. 12. 2026, 13:03",
-      "importanceScore": 75,
-      "category": "regulation",
-      "url": "https://www.reuters.com/business/finance/spain-portugal-eye-quantum-proof-encryption-protect-payments-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/spain-portugal-eye-quantum-proof-encryption-protect-payments-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "commerzbank-unicredit-confidence-vote-20261203",
-      "title": "Commerzbank | Na 4. 2. 2027 svolá hlasování akcionářů o důvěře každému ze sedmi členů představenstva zvlášť, jak požaduje UniCredit po získání téměř 50% podílu. UniCredit zatím nerozhodla, zda bude hlasovat proti všem sedmi. Spor zvyšuje nejistotu ohledně řízení banky a další konsolidace evropského bankovního sektoru.",
-      "publishedAtUtc": "2026-12-03T14:43:00Z",
-      "publishedAtPrague": "03. 12. 2026, 15:43",
-      "time": "03. 12. 2026, 15:43",
-      "importanceScore": 74,
-      "category": "corporate",
-      "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/commerzbank-calls-shareholder-vote-february-4-unicredit-moves-oust-board-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "eu-industrial-accelerator-act-local-content-debate-20261203",
       "title": "EU | Členské státy se neshodly na okruhu partnerských zemí v pravidlech Industrial Accelerator Act pro veřejné nákupy a dotace v odvětvích hliníku, cementu, oceli a čistých technologií včetně elektromobilů. Irsko usiluje o dohodu do 9. 12.; poslední návrh připouští evropské země včetně Británie u elektromobilů a Japonsko a Jižní Koreu u komponent. Francie širší zahrnutí komponent odmítá, Španělsko podporuje užší okruh. Výsledná pravidla ovlivní přístup dodavatelů k veřejné podpoře a konkurenceschopnost evropského průmyslu; nejde o schválenou dohodu.",
       "publishedAtUtc": "2026-12-03T13:47:00Z",
@@ -272,209 +211,19 @@
       "euRelevant": true
     },
     {
-      "eventKey": "vw-audi-us-factory-board-meetings-20261203",
-      "title": "DE | Podle zdroje Reuters má dozorčí rada Audi 7. 12. projednat plán montážního závodu v Georgii za 4 mld. USD; jednání dozorčí rady VW 10. 12. může investici řešit podle výsledku prvního jednání. Cílem je omezit dopad amerických cel; odbory se obávají přesunu výroby při restrukturalizaci v Německu.",
-      "publishedAtUtc": "2026-12-03T10:07:00Z",
-      "publishedAtPrague": "03. 12. 2026, 11:07",
-      "time": "03. 12. 2026, 11:07",
-      "importanceScore": 73,
-      "category": "company",
-      "url": "https://www.reuters.com/world/audi-volkswagen-hold-board-meetings-us-plant-next-week-source-says-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/audi-volkswagen-hold-board-meetings-us-plant-next-week-source-says-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "orlen-unipetrol-czech-windfall-tax-eu-challenge-20261203",
-      "title": "PKN | Orlen Unipetrol požádal Evropskou komisi o posouzení plánované české mimořádné daně z rafinerií z hlediska pravidel hospodářské soutěže a státní podpory. Návrh pro roky 2026–2027 počítá s 50% zdaněním nárůstu hrubé rafinérské marže proti roku 2025; ministerstvo financí očekává v roce 2026 nejméně 5,5 mld. Kč. Jediný český rafinér namítá selektivní dopad na svou skupinu a ohrožení modernizačních investic; zahraniční konkurenti a dovozci stejnému zatížení nepodléhají. EK zatím o podnětu nerozhodla.",
-      "publishedAtUtc": "2026-12-03T09:01:00Z",
-      "publishedAtPrague": "03. 12. 2026, 10:01",
-      "time": "03. 12. 2026, 10:01",
-      "importanceScore": 73,
+      "eventKey": "spain-portugal-quantum-payment-security-20261203",
+      "title": "ES/PT | Banco de España koordinuje s portugalskou centrální bankou přechod finančního sektoru na postkvantové šifrování. Ve zprávě o finanční stabilitě varuje před narušením platební infrastruktury a šířením systémového rizika; mezi další hrozby řadí vysoké valuace AI firem, výnosy státních dluhopisů a fiskální rizika. Relevantní pro náklady bank na zabezpečení a stabilitu evropských finančních trhů.",
+      "publishedAtUtc": "2026-12-03T12:03:00Z",
+      "publishedAtPrague": "03. 12. 2026, 13:03",
+      "time": "03. 12. 2026, 13:03",
+      "importanceScore": 75,
       "category": "regulation",
-      "url": "https://www.reuters.com/business/energy/orlens-czech-refining-unit-takes-windfall-tax-fight-eu-2026-12-03/",
+      "url": "https://www.reuters.com/business/finance/spain-portugal-eye-quantum-proof-encryption-protect-payments-2026-12-03/",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/business/energy/orlens-czech-refining-unit-takes-windfall-tax-fight-eu-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "alstom-southeastern-metro-contracts-20261203",
-      "title": "ALSTOM | Francouzský výrobce získal britské kontrakty za přibližně 1,7 mld. GBP (1,9 mld. EUR): dodávku 149 elektrických vlakových jednotek pro Southeastern za 1,6 mld. GBP a osmiletý servis za přibližně 140 mil. GBP. Zakázka bude zaúčtována do objednávek ve třetím fiskálním čtvrtletí 2026/27; posiluje zakázkovou knihu evropského železničního průmyslu.",
-      "publishedAtUtc": "2026-12-03T07:00:00Z",
-      "publishedAtPrague": "03. 12. 2026, 08:00",
-      "time": "03. 12. 2026, 08:00",
-      "importanceScore": 73,
-      "category": "corporate",
-      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414470/0/en/alstom-s-a-alstom-secures-1-7-billion-1-9-billion-contracts-for-transformation-of-southeastern-s-metro-fleet-in-the-united-kingdom.html",
-      "source": "Alstom / GlobeNewswire",
-      "sourceLinks": [
-        {
-          "label": "Alstom / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/03/3414470/0/en/alstom-s-a-alstom-secures-1-7-billion-1-9-billion-contracts-for-transformation-of-southeastern-s-metro-fleet-in-the-united-kingdom.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "stm-picadvanced-acquisition-20261203",
-      "title": "STMicroelectronics | Dohodla koupi portugalské PICadvanced, která navrhuje, prototypuje a testuje fotonické a související elektronické čipy. Rozšíření kompetencí má podpořit rychlé optické spoje v AI datacentrech; ST vyrábí křemíkovou fotoniku na 300mm waferech ve Francii. Cena nezveřejněna, uzavření transakce očekává do konce 2026 při splnění běžných podmínek.",
-      "publishedAtUtc": "2026-12-03T07:19:00Z",
-      "publishedAtPrague": "03. 12. 2026, 08:19",
-      "time": "03. 12. 2026, 08:19",
-      "importanceScore": 72,
-      "category": "semiconductors",
-      "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "spain-services-pmi-november-20261203",
-      "title": "Španělsko | Listopadový PMI služeb klesl na 51,5 z říjnových 57,2, nejpomalejší expanze za šest měsíců. Generální stávka a nejistota před volbami 29. 11. oslabily poptávku; nové zakázky rostly nejpomaleji od května, exportní zakázky klesly třetí měsíc a zaměstnanost rostla nejpomaleji od ledna 2023. Inflace vstupních nákladů klesla na tříměsíční minimum a růst prodejních cen zpomalil na nejnižší tempo od srpna.",
-      "publishedAtUtc": "2026-12-03T08:17:00Z",
-      "publishedAtPrague": "03. 12. 2026, 09:17",
-      "time": "03. 12. 2026, 09:17",
-      "importanceScore": 70,
-      "category": "macro",
-      "url": "https://www.reuters.com/markets/europe/spanish-services-growth-slowed-sharply-ahead-election-pmi-shows-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/spanish-services-growth-slowed-sharply-ahead-election-pmi-shows-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "eur-usd-dollar-sixth-week-fed-repricing-20261204",
-      "title": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
-      "publishedAtUtc": "2026-12-04T02:15:00Z",
-      "publishedAtPrague": "04. 12. 2026, 03:15",
-      "time": "04. 12. 2026, 03:15",
-      "importanceScore": 69,
-      "category": "markets",
-      "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973",
-      "source": "Reuters (Investing.com)",
-      "sourceLinks": [
-        {
-          "label": "Reuters (Investing.com)",
-          "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "eu-made-in-europe-morocco-20261203",
-      "title": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
-      "publishedAtUtc": "2026-12-03T19:08:00Z",
-      "publishedAtPrague": "03. 12. 2026 20:08",
-      "time": "03. 12. 2026 20:08",
-      "importanceScore": 69,
-      "category": "regulation",
-      "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "international-paper-ds-smith-spinoff-ratios-20261203",
-      "title": "DS Smith | International Paper potvrdila distribuční poměry při oddělení obalového podnikání EMEA, zahrnujícího DS Smith získanou v roce 2025 za 7,2 mld. USD. Za jednu běžnou akcii IP připadne 0,359357 ADS DS Smith, za jeden depozitní podíl IP přibližně 1,796784 běžné akcie DS Smith. Obchodování pod symbolem SMDS na LSE a NYSE se očekává 7. 12.; IP dříve uvedla, že si ponechá přibližně 19,9% podíl. Relevantní pro ocenění samostatného evropského obalového podniku.",
-      "publishedAtUtc": "2026-12-03T13:53:00Z",
-      "publishedAtPrague": "03. 12. 2026, 14:53",
-      "time": "03. 12. 2026, 14:53",
-      "importanceScore": 69,
-      "category": "corporate",
-      "url": "https://www.reuters.com/business/international-paper-confirms-final-distribution-ratios-emea-packaging-business-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/international-paper-confirms-final-distribution-ratios-emea-packaging-business-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "google-heureka-antitrust-payment-20261203",
-      "title": "GOOGL / ČR | Heureka potvrdila přijetí platby od Googlu v celkové výši 423 mil. Kč včetně nákladů (10 mil. EUR plus úroky a náklady) po rozsudku v antimonopolním sporu za období 2013–2017. Plánuje další kroky na Slovensku, v Maďarsku, Rumunsku a ČR za jiné období; pro Alphabet jde o další právní riziko v EU.",
-      "publishedAtUtc": "2026-12-03T10:04:00Z",
-      "publishedAtPrague": "03. 12. 2026, 11:04",
-      "time": "03. 12. 2026, 11:04",
-      "importanceScore": 67,
-      "category": "regulation",
-      "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "airbus-a330neo-trent7000-repair-20261203",
-      "title": "AIR | Rolls-Royce mění vadné díly hydromechanických jednotek některých motorů Trent 7000 po aktualizaci softwaru. Airbus uvedl, že čtyři potenciálně dotčená letadla A330neo byla opravena na montážní lince a malý počet provozovaných letadel se opravuje. Bloomberg uvádí přibližně dvě desítky strojů; finanční dopad nebyl zveřejněn. Riziko pro tempo dodávek Airbusu.",
-      "publishedAtUtc": "2026-12-03T17:47:00Z",
-      "publishedAtPrague": "03. 12. 2026, 18:47",
-      "time": "03. 12. 2026, 18:47",
-      "importanceScore": 66,
-      "category": "corporate",
-      "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "fr-rn-fiscal-plan-market-risk-20261203",
-      "title": "FR | Ekonomický stratég RN varuje před reakcí dluhopisových trhů bez snížení deficitu, letos odhadovaného na 5,4 % HDP. Plán RN předpokládá čisté úspory 140 mld. EUR za pět let včetně 19,5 mld. EUR z nižšího příspěvku do rozpočtu EU; část opatření vyžaduje souhlas partnerů či ústavní změnu. Jde o politický návrh, nikoli schválený rozpočet.",
-      "publishedAtUtc": "2026-12-03T10:18:00Z",
-      "publishedAtPrague": "03. 12. 2026, 11:18",
-      "time": "03. 12. 2026, 11:18",
-      "importanceScore": 66,
-      "category": "fiscal",
-      "url": "https://www.reuters.com/markets/europe/le-pens-economic-strategist-warns-markets-will-punish-failure-cut-deficit-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/le-pens-economic-strategist-warns-markets-will-punish-failure-cut-deficit-2026-12-03/"
+          "url": "https://www.reuters.com/business/finance/spain-portugal-eye-quantum-proof-encryption-protect-payments-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -500,61 +249,156 @@
       "euRelevant": true
     },
     {
-      "eventKey": "eu-stoxx600-open-tech-industrials-20261203",
-      "title": "EU akcie | STOXX 600 v 09:13 CET vzrostl o 0,3 % na 658,02 bodu; technologický sektor přidal 0,9 %, AT&S 4 % a Soitec 2,7 %. Trh čeká na veřejné slyšení NVIDIA v americkém Senátu a nové signály o sazbách. V 10:42 CET STOXX 600 přidával 0,2 % na 657,37 bodu. Průmyslové akcie rostly o 1,2 %, Daimler Truck o 4 % po zprávě o listopadovém růstu objednávek těžkých nákladních vozů v Severní Americe; Alstom o 2,6 % po získání britských zakázek za 1,7 mld. GBP. Zdravotnictví +0,6 % na rekord, Novo Nordisk +3,9 %; banky a finanční služby ztrácely přes 1 %. Volvo přidávalo 2,3 % a GSK 3,3 % po zvýšení doporučení J.P. Morgan z underweight na neutral. Samostatný ranní přehled Dow Jones v 09:23 CET uváděl také DAX +0,4 %, CAC 40 +0,15 % a ASML +2,4 %. V závěru 3. 12. STOXX 600 dosáhl 656,67 bodu, šestý růstový den v řadě. Obranný sektor +2,1 %, technologie +1,7 %, STMicroelectronics +5,5 % po oznámení akvizice PICadvanced; banky a finanční služby −1,4 %, pojišťovny −1,6 %. Alstom uzavřel +3,4 %, Daimler Truck +3,5 %, Novo Nordisk +1,6 % a GSK +1,7 %.",
-      "publishedAtUtc": "2026-12-03T08:28:00Z",
-      "publishedAtPrague": "03. 12. 2026, 09:28",
-      "time": "03. 12. 2026, 09:28",
-      "importanceScore": 65,
-      "category": "markets",
-      "url": "https://www.reuters.com/markets/europe/european-shares-gain-industrials-tech-boost-ahead-huang-testimony-economic-data-2026-12-03/",
+      "eventKey": "airbus-a330neo-trent7000-repair-20261203",
+      "title": "AIR | Rolls-Royce mění vadné díly hydromechanických jednotek některých motorů Trent 7000 po aktualizaci softwaru. Airbus uvedl, že čtyři potenciálně dotčená letadla A330neo byla opravena na montážní lince a malý počet provozovaných letadel se opravuje. Bloomberg uvádí přibližně dvě desítky strojů; finanční dopad nebyl zveřejněn. Riziko pro tempo dodávek Airbusu.",
+      "publishedAtUtc": "2026-12-03T17:47:00Z",
+      "publishedAtPrague": "03. 12. 2026, 18:47",
+      "time": "03. 12. 2026, 18:47",
+      "importanceScore": 66,
+      "category": "corporate",
+      "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/markets/europe/european-shares-gain-industrials-tech-boost-ahead-huang-testimony-economic-data-2026-12-03/"
+          "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "italy-services-pmi-november-20261203",
+      "title": "Itálie | Listopadový PMI služeb S&P Global klesl na 49,1 z říjnových 52,0 proti konsenzu Reuters 51,7; první pokles aktivity po pěti měsících růstu. Zaměstnanost 49,8 z 50,8, nové zakázky 49,9 z 53,5; kompozitní PMI 49,2 z 50,8. Cenové tlaky zmírnily, ale vstupní ceny zůstávají v expanzi (64,5).",
+      "publishedAtUtc": "2026-12-03T08:47:00Z",
+      "publishedAtPrague": "03. 12. 2026, 09:47",
+      "time": "03. 12. 2026, 09:47",
+      "importanceScore": 78,
+      "category": "macro",
+      "url": "https://www.reuters.com/markets/europe/italy-service-sector-contracts-first-time-six-months-pmi-shows-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/italy-service-sector-contracts-first-time-six-months-pmi-shows-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "international-paper-ds-smith-spinoff-ratios-20261203",
+      "title": "DS Smith | International Paper potvrdila distribuční poměry při oddělení obalového podnikání EMEA, zahrnujícího DS Smith získanou v roce 2025 za 7,2 mld. USD. Za jednu běžnou akcii IP připadne 0,359357 ADS DS Smith, za jeden depozitní podíl IP přibližně 1,796784 běžné akcie DS Smith. Obchodování pod symbolem SMDS na LSE a NYSE se očekává 7. 12.; IP dříve uvedla, že si ponechá přibližně 19,9% podíl. Relevantní pro ocenění samostatného evropského obalového podniku.",
+      "publishedAtUtc": "2026-12-03T13:53:00Z",
+      "publishedAtPrague": "03. 12. 2026, 14:53",
+      "time": "03. 12. 2026, 14:53",
+      "importanceScore": 69,
+      "category": "corporate",
+      "url": "https://www.reuters.com/business/international-paper-confirms-final-distribution-ratios-emea-packaging-business-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/international-paper-confirms-final-distribution-ratios-emea-packaging-business-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "germany-services-pmi-november-20261203",
+      "title": "Německo | Listopadový PMI služeb vzrostl na 55,1 z říjnových 52,5 proti předběžným 54,0, nejrychlejší expanze za více než tři roky. Domácí zakázky podpořily obnovu růstu nového obchodu, exportní zakázky klesaly nejrychleji od června. Zaměstnanost klesala druhý měsíc, vstupní cenové tlaky zpomalily na pětiměsíční minimum, růst účtovaných cen však mírně zrychlil.",
+      "publishedAtUtc": "2026-12-03T09:00:00Z",
+      "publishedAtPrague": "03. 12. 2026, 10:00",
+      "time": "03. 12. 2026, 10:00",
+      "importanceScore": 76,
+      "category": "macro",
+      "url": "https://www.reuters.com/world/europe/german-services-sector-growth-hits-highest-more-than-three-years-pmi-shows-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/europe/german-services-sector-growth-hits-highest-more-than-three-years-pmi-shows-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "vw-audi-us-factory-board-meetings-20261203",
+      "title": "DE | Podle zdroje Reuters má dozorčí rada Audi 7. 12. projednat plán montážního závodu v Georgii za 4 mld. USD; jednání dozorčí rady VW 10. 12. může investici řešit podle výsledku prvního jednání. Cílem je omezit dopad amerických cel; odbory se obávají přesunu výroby při restrukturalizaci v Německu.",
+      "publishedAtUtc": "2026-12-03T10:07:00Z",
+      "publishedAtPrague": "03. 12. 2026, 11:07",
+      "time": "03. 12. 2026, 11:07",
+      "importanceScore": 73,
+      "category": "company",
+      "url": "https://www.reuters.com/world/audi-volkswagen-hold-board-meetings-us-plant-next-week-source-says-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/audi-volkswagen-hold-board-meetings-us-plant-next-week-source-says-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "france-services-pmi-november-20261203",
+      "title": "Francie | Listopadový PMI služeb vzrostl na 47,7 z říjnových 46,2, ale signalizuje desátý pokles za jedenáct měsíců. Nové zakázky klesly čtvrtý měsíc a zaměstnanost sedmý měsíc v řadě, zatímco exportní tržby rostly nejrychleji od dubna 2022. Kompozitní PMI vzrostl na 47,1 z 46,6; slabá domácí poptávka a nejistota před prezidentskou volbou přetrvávají. Růst účtovaných cen byl nejpomalejší za osm měsíců.",
+      "publishedAtUtc": "2026-12-03T08:53:00Z",
+      "publishedAtPrague": "03. 12. 2026, 09:53",
+      "time": "03. 12. 2026, 09:53",
+      "importanceScore": 76,
+      "category": "macro",
+      "url": "https://www.reuters.com/markets/europe/french-services-activity-contracts-10th-time-11-months-pmi-shows-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/french-services-activity-contracts-10th-time-11-months-pmi-shows-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "safran-theon-majority-acquisition-agreement-20261203",
+      "title": "SAF / THEON | Safran, prodávající a Theon International uzavřeli memorandum o zamýšleném nákupu 70,1 % akcií Theon za základní cenu 47 EUR za akcii (přibližně 2,59 mld. EUR za podíl); ocenění vlastního kapitálu 3,65 mld. EUR, EV 3,92 mld. EUR a prémie 62 % k tříměsíčnímu VWAP. Podpis definitivní smlouvy závisí na konzultaci se zaměstnanci a dokončení na regulatorních schváleních. Safran financuje transakci vlastní hotovostí, dokončení nákupu podílu očekává ve druhé polovině 2027; poté musí učinit povinnou peněžní nabídku na zbývající akcie se záměrem získat plnou kontrolu a stáhnout Theon z burzy. Očekává roční přínos k provoznímu zisku 100 mil. EUR pět let po dokončení; akvizice rozšiřuje evropskou obrannou optoelektroniku a systémy využívající AI.",
+      "publishedAtUtc": "2026-12-03T06:17:00Z",
+      "publishedAtPrague": "03. 12. 2026, 07:17",
+      "time": "03. 12. 2026, 07:17",
+      "importanceScore": 79,
+      "category": "corporate",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414447/0/en/safran-to-acquire-70-1-stake-in-theon-with-intention-to-acquire-full-ownership.html",
+      "source": "THEON International (GlobeNewswire)",
+      "sourceLinks": [
+        {
+          "label": "THEON – oficiální tisková zpráva",
+          "url": "https://www.globenewswire.com/news-release/2026/12/03/3414447/0/en/safran-to-acquire-70-1-stake-in-theon-with-intention-to-acquire-full-ownership.html"
         },
         {
-          "label": "Dow Jones / WSJ",
-          "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-3-led-by-ai-related-stocks-7dfcf8fc"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/transactional/safran-buy-70-stake-theon-valuing-night-vision-firm-392-billion-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
       "euRelevant": true
     },
     {
-      "eventKey": "husqvarna-cost-cutting-jobs-20261203",
-      "title": "HUSQ | Švédská Husqvarna plánuje zrušit přibližně 1 000 pracovních míst celosvětově v roce 2027, většinu v prvním pololetí, v rámci programu s cílem ročních úspor 4 mld. SEK do konce 2030. Reaguje na slabší poptávku; konečný rozsah závisí na místních konzultacích a jednáních. Relevantní pro nákladovou základnu a ziskovost evropského výrobce.",
-      "publishedAtUtc": "2026-12-03T11:47:00Z",
-      "publishedAtPrague": "03. 12. 2026, 12:47",
-      "time": "03. 12. 2026, 12:47",
-      "importanceScore": 64,
-      "category": "corporate",
-      "url": "https://www.reuters.com/sustainability/husqvarna-cut-around-1000-positions-part-cost-cutting-measures-2026-12-03/",
+      "eventKey": "orlen-unipetrol-czech-windfall-tax-eu-challenge-20261203",
+      "title": "PKN | Orlen Unipetrol požádal Evropskou komisi o posouzení plánované české mimořádné daně z rafinerií z hlediska pravidel hospodářské soutěže a státní podpory. Návrh pro roky 2026–2027 počítá s 50% zdaněním nárůstu hrubé rafinérské marže proti roku 2025; ministerstvo financí očekává v roce 2026 nejméně 5,5 mld. Kč. Jediný český rafinér namítá selektivní dopad na svou skupinu a ohrožení modernizačních investic; zahraniční konkurenti a dovozci stejnému zatížení nepodléhají. EK zatím o podnětu nerozhodla.",
+      "publishedAtUtc": "2026-12-03T09:01:00Z",
+      "publishedAtPrague": "03. 12. 2026, 10:01",
+      "time": "03. 12. 2026, 10:01",
+      "importanceScore": 73,
+      "category": "regulation",
+      "url": "https://www.reuters.com/business/energy/orlens-czech-refining-unit-takes-windfall-tax-fight-eu-2026-12-03/",
       "source": "Reuters",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/husqvarna-cut-around-1000-positions-part-cost-cutting-measures-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
-      "eventKey": "ukraine-euro-reference-currency-transition-20261203",
-      "title": "EU / Ukrajina | Ukrajinská centrální banka zahájila přípravy na nahrazení dolaru eurem jako referenční měnou pro oficiální kurz hřivny. Změna nastane nejdříve ve druhé polovině roku 2027 po dokončení provozních a technických příprav; datum oznámí banka předem. Cílem je posílit hospodářské vazby s EU a přizpůsobit kurzovou politiku struktuře ukrajinské ekonomiky.",
-      "publishedAtUtc": "2026-12-03T13:10:00Z",
-      "publishedAtPrague": "03. 12. 2026, 14:10",
-      "importanceScore": 61,
-      "category": "macro",
-      "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/",
-      "time": "03. 12. 2026, 14:10",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/"
+          "url": "https://www.reuters.com/business/energy/orlens-czech-refining-unit-takes-windfall-tax-fight-eu-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -584,6 +428,25 @@
       "euRelevant": true
     },
     {
+      "eventKey": "alstom-southeastern-metro-contracts-20261203",
+      "title": "ALSTOM | Francouzský výrobce získal britské kontrakty za přibližně 1,7 mld. GBP (1,9 mld. EUR): dodávku 149 elektrických vlakových jednotek pro Southeastern za 1,6 mld. GBP a osmiletý servis za přibližně 140 mil. GBP. Zakázka bude zaúčtována do objednávek ve třetím fiskálním čtvrtletí 2026/27; posiluje zakázkovou knihu evropského železničního průmyslu.",
+      "publishedAtUtc": "2026-12-03T07:00:00Z",
+      "publishedAtPrague": "03. 12. 2026, 08:00",
+      "time": "03. 12. 2026, 08:00",
+      "importanceScore": 73,
+      "category": "corporate",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414470/0/en/alstom-s-a-alstom-secures-1-7-billion-1-9-billion-contracts-for-transformation-of-southeastern-s-metro-fleet-in-the-united-kingdom.html",
+      "source": "Alstom / GlobeNewswire",
+      "sourceLinks": [
+        {
+          "label": "Alstom / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/03/3414470/0/en/alstom-s-a-alstom-secures-1-7-billion-1-9-billion-contracts-for-transformation-of-southeastern-s-metro-fleet-in-the-united-kingdom.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
       "eventKey": "air-france-klm-aravel-group-sas-strategy-20261203",
       "title": "Air France-KLM | Skupina oznámila přechod na zastřešující značku Aravel Group; právní změnu názvu předloží akcionářům 14. 4. 2027, burzovní symbol a ISIN zůstávají. Integrace SAS od roku 2027 podléhá souhlasu regulátorů hospodářské soutěže. Skupina s tržbami 33 mld. EUR za rok 2025 investuje do obnovy flotily více než 2 mld. EUR ročně a do roku 2030 cílí na 80 % letadel nejnovější generace. Relevantní pro konsolidaci a investice evropské letecké dopravy.",
       "publishedAtUtc": "2026-12-03T15:45:00Z",
@@ -597,6 +460,143 @@
         {
           "label": "Air France-KLM (GlobeNewswire)",
           "url": "https://www.globenewswire.com/news-release/2026/12/03/3414996/0/en/air-france-klm-opens-a-new-era-and-becomes-aravel-group.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "google-heureka-antitrust-payment-20261203",
+      "title": "GOOGL / ČR | Heureka potvrdila přijetí platby od Googlu v celkové výši 423 mil. Kč včetně nákladů (10 mil. EUR plus úroky a náklady) po rozsudku v antimonopolním sporu za období 2013–2017. Plánuje další kroky na Slovensku, v Maďarsku, Rumunsku a ČR za jiné období; pro Alphabet jde o další právní riziko v EU.",
+      "publishedAtUtc": "2026-12-03T10:04:00Z",
+      "publishedAtPrague": "03. 12. 2026, 11:04",
+      "time": "03. 12. 2026, 11:04",
+      "importanceScore": 67,
+      "category": "regulation",
+      "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/czech-price-site-heureka-says-it-received-google-settlement-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "spain-services-pmi-november-20261203",
+      "title": "Španělsko | Listopadový PMI služeb klesl na 51,5 z říjnových 57,2, nejpomalejší expanze za šest měsíců. Generální stávka a nejistota před volbami 29. 11. oslabily poptávku; nové zakázky rostly nejpomaleji od května, exportní zakázky klesly třetí měsíc a zaměstnanost rostla nejpomaleji od ledna 2023. Inflace vstupních nákladů klesla na tříměsíční minimum a růst prodejních cen zpomalil na nejnižší tempo od srpna.",
+      "publishedAtUtc": "2026-12-03T08:17:00Z",
+      "publishedAtPrague": "03. 12. 2026, 09:17",
+      "time": "03. 12. 2026, 09:17",
+      "importanceScore": 70,
+      "category": "macro",
+      "url": "https://www.reuters.com/markets/europe/spanish-services-growth-slowed-sharply-ahead-election-pmi-shows-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/spanish-services-growth-slowed-sharply-ahead-election-pmi-shows-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "stm-picadvanced-acquisition-20261203",
+      "title": "STMicroelectronics | Dohodla koupi portugalské PICadvanced, která navrhuje, prototypuje a testuje fotonické a související elektronické čipy. Rozšíření kompetencí má podpořit rychlé optické spoje v AI datacentrech; ST vyrábí křemíkovou fotoniku na 300mm waferech ve Francii. Cena nezveřejněna, uzavření transakce očekává do konce 2026 při splnění běžných podmínek.",
+      "publishedAtUtc": "2026-12-03T07:19:00Z",
+      "publishedAtPrague": "03. 12. 2026, 08:19",
+      "time": "03. 12. 2026, 08:19",
+      "importanceScore": 72,
+      "category": "semiconductors",
+      "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/stmicro-to-buy-portugals-picadvanced-bolster-silicon-photonics-ai-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "husqvarna-cost-cutting-jobs-20261203",
+      "title": "HUSQ | Švédská Husqvarna plánuje zrušit přibližně 1 000 pracovních míst celosvětově v roce 2027, většinu v prvním pololetí, v rámci programu s cílem ročních úspor 4 mld. SEK do konce 2030. Reaguje na slabší poptávku; konečný rozsah závisí na místních konzultacích a jednáních. Relevantní pro nákladovou základnu a ziskovost evropského výrobce.",
+      "publishedAtUtc": "2026-12-03T11:47:00Z",
+      "publishedAtPrague": "03. 12. 2026, 12:47",
+      "time": "03. 12. 2026, 12:47",
+      "importanceScore": 64,
+      "category": "corporate",
+      "url": "https://www.reuters.com/sustainability/husqvarna-cut-around-1000-positions-part-cost-cutting-measures-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/husqvarna-cut-around-1000-positions-part-cost-cutting-measures-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "fr-rn-fiscal-plan-market-risk-20261203",
+      "title": "FR | Ekonomický stratég RN varuje před reakcí dluhopisových trhů bez snížení deficitu, letos odhadovaného na 5,4 % HDP. Plán RN předpokládá čisté úspory 140 mld. EUR za pět let včetně 19,5 mld. EUR z nižšího příspěvku do rozpočtu EU; část opatření vyžaduje souhlas partnerů či ústavní změnu. Jde o politický návrh, nikoli schválený rozpočet.",
+      "publishedAtUtc": "2026-12-03T10:18:00Z",
+      "publishedAtPrague": "03. 12. 2026, 11:18",
+      "time": "03. 12. 2026, 11:18",
+      "importanceScore": 66,
+      "category": "fiscal",
+      "url": "https://www.reuters.com/markets/europe/le-pens-economic-strategist-warns-markets-will-punish-failure-cut-deficit-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/le-pens-economic-strategist-warns-markets-will-punish-failure-cut-deficit-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "ukraine-euro-reference-currency-transition-20261203",
+      "title": "EU / Ukrajina | Ukrajinská centrální banka zahájila přípravy na nahrazení dolaru eurem jako referenční měnou pro oficiální kurz hřivny. Změna nastane nejdříve ve druhé polovině roku 2027 po dokončení provozních a technických příprav; datum oznámí banka předem. Cílem je posílit hospodářské vazby s EU a přizpůsobit kurzovou politiku struktuře ukrajinské ekonomiky.",
+      "publishedAtUtc": "2026-12-03T13:10:00Z",
+      "publishedAtPrague": "03. 12. 2026, 14:10",
+      "importanceScore": 61,
+      "category": "macro",
+      "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/",
+      "time": "03. 12. 2026, 14:10",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/ukraine-switch-reference-currency-euro-central-bank-says-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true
+    },
+    {
+      "eventKey": "eu-stoxx600-open-tech-industrials-20261203",
+      "title": "EU akcie | STOXX 600 v 09:13 CET vzrostl o 0,3 % na 658,02 bodu; technologický sektor přidal 0,9 %, AT&S 4 % a Soitec 2,7 %. Trh čeká na veřejné slyšení NVIDIA v americkém Senátu a nové signály o sazbách. V 10:42 CET STOXX 600 přidával 0,2 % na 657,37 bodu. Průmyslové akcie rostly o 1,2 %, Daimler Truck o 4 % po zprávě o listopadovém růstu objednávek těžkých nákladních vozů v Severní Americe; Alstom o 2,6 % po získání britských zakázek za 1,7 mld. GBP. Zdravotnictví +0,6 % na rekord, Novo Nordisk +3,9 %; banky a finanční služby ztrácely přes 1 %. Volvo přidávalo 2,3 % a GSK 3,3 % po zvýšení doporučení J.P. Morgan z underweight na neutral. Samostatný ranní přehled Dow Jones v 09:23 CET uváděl také DAX +0,4 %, CAC 40 +0,15 % a ASML +2,4 %. V závěru 3. 12. STOXX 600 dosáhl 656,67 bodu, šestý růstový den v řadě. Obranný sektor +2,1 %, technologie +1,7 %, STMicroelectronics +5,5 % po oznámení akvizice PICadvanced; banky a finanční služby −1,4 %, pojišťovny −1,6 %. Alstom uzavřel +3,4 %, Daimler Truck +3,5 %, Novo Nordisk +1,6 % a GSK +1,7 %.",
+      "publishedAtUtc": "2026-12-03T08:28:00Z",
+      "publishedAtPrague": "03. 12. 2026, 09:28",
+      "time": "03. 12. 2026, 09:28",
+      "importanceScore": 65,
+      "category": "markets",
+      "url": "https://www.reuters.com/markets/europe/european-shares-gain-industrials-tech-boost-ahead-huang-testimony-economic-data-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/markets/europe/european-shares-gain-industrials-tech-boost-ahead-huang-testimony-economic-data-2026-12-03/"
+        },
+        {
+          "label": "Dow Jones / WSJ",
+          "url": "https://www.wsj.com/finance/stocks/nikkei-rises-0-3-led-by-ai-related-stocks-7dfcf8fc"
         }
       ],
       "publicationTimeVerified": true,
@@ -622,19 +622,19 @@
       "euRelevant": true
     },
     {
-      "title": "EU | V ranním přehledu Reuters 3. 12. panevropské akciové futures +0,1 %, DAX futures beze změny. Dnes budou zveřejněny finální listopadové PMI služeb eurozóny a říjnové PPI eurozóny. Podle citovaného CME FedWatch připisovaly futures 91,3 % zvýšení sazeb Fedu o 25 bb příští týden a zbývající pravděpodobnost zvýšení o 50 bb; dolarový index dosáhl 105,02 (+0,2 %), což je relevantní pro evropské exportéry a kurz eura.",
-      "eventKey": "eu-market-futures-morning-20261203",
-      "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T05:33:20Z",
-      "publishedAtPrague": "03. 12. 2026, 06:33",
-      "time": "03. 12. 2026, 06:33",
-      "importanceScore": 52,
-      "category": "markets",
-      "source": "Reuters",
+      "eventKey": "shelly-schneider-fsc-tender-publication-20261203",
+      "title": "SU / SLYG | Bulharská komise pro finanční dohled povolila zveřejnění nabídky na převzetí akcií Shelly Group ze strany nepřímé plně vlastněné dceřiné společnosti Schneider Electric. Nabízející má tři pracovní dny na zveřejnění nabídky včetně stanoviska vedení Shelly. Jde o regulatorní krok, nikoli dokončení převzetí; relevantní pro evropský trh automatizace budov a IoT.",
+      "publishedAtUtc": "2026-12-03T18:30:00Z",
+      "publishedAtPrague": "03. 12. 2026, 19:30",
+      "time": "03. 12. 2026, 19:30",
+      "importanceScore": 66,
+      "category": "corporate",
+      "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-bulgarian-fsc-approved-schneider-electrics-tender-offer/83377c9a-69c5-4a1b-a8ac-b110d0206a11_en",
+      "source": "Shelly Group / EQS",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/"
+          "label": "Shelly Group / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-bulgarian-fsc-approved-schneider-electrics-tender-offer/83377c9a-69c5-4a1b-a8ac-b110d0206a11_en"
         }
       ],
       "publicationTimeVerified": true,
@@ -642,6 +642,6 @@
     }
   ],
   "checkStatus": "partial",
-  "contentCommittedAtUtc": "2026-12-04T05:18:39Z",
-  "lastAttemptAtUtc": "2026-12-04T05:18:39Z"
+  "contentCommittedAtUtc": "2026-12-04T06:00:33.282Z",
+  "lastAttemptAtUtc": "2026-12-04T06:00:33.282Z"
 }
