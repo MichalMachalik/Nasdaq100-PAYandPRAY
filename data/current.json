@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "04. 12. 2026 07:00 CET",
-  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 znovu potvrzen Nasdaq. Původní čas zveřejněné závěrečné kotace zachován.",
+  "updatedAtPrague": "04. 12. 2026 08:03 CET",
+  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 potvrzen Nasdaq. Původní čas kotace zachován.",
   "ndx": {
     "value": 27610.99,
     "changePercent": 0.89,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle potvrzeno; aktualizátor breadth v posledním publisheru selhal); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie nezávisle nedostupná). VXN 26,46 (2. 12., Cboe/FRED; publisher uvádí stejnou hodnotu za 3. 12., nezávisle nepotvrzeno)."
+    "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle potvrzeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie samostatně nedostupná). VXN 26,46 (2. 12., Cboe/FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen)."
   },
-  "driver": "Reuters 4. 12. uvádí prudký obrat asijských technologií po zprávě WSJ o slabších než plánovaných tržbách OpenAI; SoftBank během seance přešel z růstu o 15 % k poklesu až o 10,3 %. Před americkou zaměstnaností přetrvává riziko přecenění AI investic a sazeb. Časy původního vydání nových článků nejsou plně ověřeny; kontrola Nasdaq i EU částečná.",
+  "driver": "Reuters 4. 12. popisuje obnovený tlak na asijské technologie v souvislosti se zprávou WSJ o stagnaci anualizovaných tržeb OpenAI na 50 mld. USD, téměř 20 % pod interním výhledem. Nikkei v ranním přehledu −2,7 %, KOSPI −5 %; přesný čas těchto kotací neuveden. Před NFP se zvyšuje nejistota ohledně návratnosti AI investic a sazeb. Kontrola zpráv Nasdaq a EU částečná; originální čas nových zpráv neověřen, žádné neověřené nové položky nezařazeny.",
   "news": [
     {
       "eventKey": "anthropic-nasdaq100-fast-entry-confirmed-20261204",
@@ -41,7 +41,7 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "eventKey": "trump-fed-rates-20261203",
@@ -205,7 +205,7 @@
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new"
+      "kind": "continuing"
     },
     {
       "eventKey": "cognition-funding-20261203",
@@ -325,26 +325,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "continuing"
-    },
-    {
-      "eventKey": "rapidus-2nm-phased-production-delay-20261203",
-      "title": "Polovodiče | Japonský Rapidus odložil sériovou výrobu části pokročilých čipů do fiskálního roku končícího v březnu 2029 či později kvůli náročnějším parametrům požadovaným zákazníky AI. U části čipů zůstává plán výroby do března 2028; firma s veřejnou podporou 15 mld. USD zatím komerčně nevyrábí a míří na 2nm proces. Relevance pro NDX: alternativní kapacita výroby AI čipů a závislost návrhářů na zavedených foundry.",
-      "publishedAtUtc": "2026-12-03T06:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 07:40",
-      "time": "03. 12. 2026, 07:40",
-      "importanceScore": 64,
-      "category": "semiconductors",
-      "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-2026-12-03/"
         }
       ],
       "publicationTimeVerified": true,
@@ -2258,7 +2238,7 @@
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
     },
     {
-      "name": "Reuters – asijské trhy",
+      "name": "Reuters",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
     },
     {
@@ -2278,5 +2258,5 @@
       "url": "https://ca.investing.com/news/economy-news/morning-bid-from-ai-jitters-to-crypto-nerves-4994949"
     }
   ],
-  "reportAtUtc": "2026-12-04T06:00:33.282000Z"
+  "reportAtUtc": "2026-12-04T07:03:50Z"
 }
