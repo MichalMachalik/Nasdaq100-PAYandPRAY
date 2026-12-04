@@ -22,6 +22,10 @@
         {
           "label": "WSJ",
           "url": "https://www.wsj.com/tech/eu-says-meta-might-be-breaching-digital-services-act-over-scam-ad-risks-9e0738d5"
+        },
+        {
+          "label": "Evropská komise",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
         }
       ],
       "publicationTimeVerified": true,
@@ -591,25 +595,6 @@
       ]
     },
     {
-      "title": "EUR/USD | Euro v asijské seanci oslabilo na 1,0832, nejnižší úroveň od dubna 2025. DXY dosáhl 104,9; trhy podle Reuters očekávají tři zvýšení sazeb Fedu do poloviny roku 2027. Podle následně aktualizované zprávy Reuters EUR/USD dosáhl 1,0825 a DXY 104,97; trh plně započítává zvýšení sazeb Fedu o 25 bb příští týden a přibližně 9% pravděpodobnost zvýšení o 50 bb.",
-      "eventKey": "eur-usd-21-month-low-20261203",
-      "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/",
-      "publishedAtUtc": "2026-12-03T00:40:00Z",
-      "publishedAtPrague": "03. 12. 2026, 01:40",
-      "time": "03. 12. 2026, 01:40",
-      "importanceScore": 64,
-      "category": "fx",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/africa/dollar-climbs-traders-bet-us-growth-interest-rate-hikes-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true
-    },
-    {
       "eventKey": "redeia-chair-transition-20261203",
       "title": "RED / Španělsko | Předsedkyně společnosti Redeia Beatriz Corredor odejde, dosud však nepodala rezignaci a povede představenstvo v přechodném období očekávaném do začátku roku 2027. Společnost vlastní provozovatele přenosové soustavy Red Eléctrica; španělský stát drží přes SEPI přibližně 20 % akcií. Změna vedení přichází po kritice řízení soustavy v souvislosti s výpadkem elektřiny ve Španělsku a Portugalsku v dubnu 2025, jehož spouštěčem bylo podle vyšetřování přepětí. Jde o změnu správy strategické energetické infrastruktury.",
       "publishedAtUtc": "2026-12-03T12:55:00Z",
@@ -650,5 +635,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-03T11:16:57Z",
-  "lastAttemptAtUtc": "2026-12-04T00:19:27Z"
+  "lastAttemptAtUtc": "2026-12-04T00:59:47Z"
 }
