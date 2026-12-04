@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "04. 12. 2026 21:55 CET",
+      "summary": "Cash NDX 26 861,13 b. (−2,72 %, 21:34 CET, WSJ) prohloubil pokles. Tlak na AI a NVIDIA pokračuje; Reuters informuje o slyšení ministra obchodu 17. 12. Kontrola zpráv částečná, breadth vykazuje rozpor.",
+      "sourceLinks": [
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
+        },
+        {
+          "label": "Reuters – trhy",
+          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 861,13 b. (−2,72 %, 21:34 CET, WSJ) prohloubil pokles. Tlak na AI a NVIDIA pokračuje; Reuters informuje o slyšení ministra obchodu 17. 12. Kontrola zpráv částečná, breadth vykazuje rozpor.",
+          "en": "Cash NDX at 26,861.13 points (−2.72%, 21:34 CET, WSJ) extended its decline. Pressure on AI and NVIDIA continues; Reuters reports on the Commerce Secretary's 17 December hearing. News checks partial, breadth data inconsistent."
+        }
+      }
+    },
+    {
       "time": "04. 12. 2026 20:57 CET",
       "summary": "Cash NDX 27 008,14 b. (−2,18 %, 20:34 CET, WSJ) částečně umazal pokles. Tlak na AI a polovodiče přetrvává; VXN 26,46 k 3. 12. Kontrola zpráv částečná, breadth vykazuje rozpor.",
       "sourceLinks": [
