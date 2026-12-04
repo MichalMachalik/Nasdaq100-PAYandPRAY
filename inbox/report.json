@@ -1,24 +1,54 @@
 {
-  "updatedAtPrague": "04. 12. 2026 15:03 CET",
-  "marketStatus": "Cash NDX: uzavřeno před otevřením pravidelné seance; závěr 03. 12. 2026 potvrzen Nasdaq. Původní čas kotace zachován.",
+  "updatedAtPrague": "04. 12. 2026 16:04 CET",
+  "marketStatus": "Cash NDX: otevřeno; intradenní kotace WSJ v 16:03 CET, nikoli závěr.",
   "ndx": {
-    "value": 27610.99,
-    "changePercent": 0.89,
+    "value": 27011.42,
+    "changePercent": -2.17,
     "ath": 31361.37,
-    "asOf": "03. 12. 2026 23:15:59 CET (čas zveřejněné závěrečné kotace)",
-    "quotedAtUtc": "2026-12-03T22:15:59Z",
-    "source": "Nasdaq / Yahoo Finance",
-    "sourceUrl": "https://indexes.nasdaq.com/index/Overview/NDX",
-    "isDailyClose": true,
-    "state": "closed"
+    "asOf": "04. 12. 2026 16:03 CET (intradenní, přesnost na minuty)",
+    "quotedAtUtc": "2026-12-04T15:03:00Z",
+    "source": "Wall Street Journal",
+    "sourceUrl": "https://www.wsj.com/market-data/index/ndx",
+    "isDailyClose": false,
+    "state": "open"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle potvrzeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie samostatně nedostupná). VXN 26,46 (2. 12., Cboe/FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen)."
+    "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle ověřeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie samostatně nedostupná). VXN 26,46 (3. 12., FRED ověřeno)."
   },
-  "driver": "Reuters 4. 12.: tlak na AI akcie pokračuje po zprávě WSJ o zaostávání tržeb OpenAI za interním plánem. Po slabších listopadových NFP byly Nasdaq-100 E-mini futures v 14:31 CET níže o 1,38 %, nikoli cash NDX ani živá kotace. Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje riziko pro poptávku; kontrola zpráv zůstává částečná.",
+  "driver": "Tlak na AI a polovodiče po zprávě WSJ o zaostávání tržeb OpenAI za plánem přetrvává. NDX v 16:03 CET ztrácel 2,17 %. Slabší listopadová zaměstnanost a pokles inflačních očekávání Michigan mohou zmírnit tlak na zpřísňování Fedu, důvěra spotřebitelů se zlepšila. Kontrola zpráv je částečná.",
   "news": [
+    {
+      "eventKey": "us-nfp-november-2026",
+      "title": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
+      "publishedAtUtc": "2026-12-04T13:30:00Z",
+      "publishedAtPrague": "04. 12. 2026, 14:30",
+      "time": "04. 12. 2026, 14:30",
+      "importanceScore": 95,
+      "category": "macro",
+      "source": "BLS / Reuters",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "sourceLinks": [
+        {
+          "label": "BLS",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
+          "en": "USA | November nonfarm payrolls fell by 6,000 versus the Reuters consensus of +90,000. Unemployment was 4.0% versus the expected 4.1%. Hourly earnings rose 0.2% month on month and 3.0% year on year to $38.10. September and October payrolls were revised down by a combined 78,000 (October +144,000 instead of +165,000). Weaker employment may temper expectations of Fed tightening but also poses risks to demand and corporate earnings."
+        }
+      },
+      "kind": "new"
+    },
     {
       "eventKey": "anthropic-nasdaq100-fast-entry-confirmed-20261204",
       "title": "ANT | Nasdaq oficiálně oznámil zařazení Anthropic do Nasdaq-100 před otevřením trhu 21. 12. 2026 v rámci pravidel Fast Entry a pravidelné prosincové rekonstituce. Kompletní seznam dalších přijetí a vyřazení bude zveřejněn po závěru 11. 12. 2026. Zařazení vyvolá úpravy portfolií fondů sledujících index a změní jeho expozici vůči AI; konkrétní váha zatím nezveřejněna.",
@@ -184,51 +214,47 @@
       }
     },
     {
-      "eventKey": "us-nfp-november-2026",
-      "title": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
-      "publishedAtUtc": "2026-12-04T13:30:00Z",
-      "publishedAtPrague": "04. 12. 2026, 14:30",
-      "time": "04. 12. 2026, 14:30",
-      "importanceScore": 95,
-      "category": "macro",
-      "source": "BLS / Reuters",
-      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+      "eventKey": "sp-global-credit-outlook-ai-capex-20261204",
+      "title": "S&P Global Ratings | Výhled úvěrového trhu pro rok 2027 předpokládá celkové kapitálové výdaje hyperscalerů přes 8 bil. USD v letech 2025–2030 a růst globální emise dluhopisů o 2,7 % v roce 2027. Agentura očekává stabilní míru defaultů, ale upozorňuje na rostoucí zadlužení, koncentraci a riziko pomalé monetizace AI. Zpomalení investic by zasáhlo i polovodiče a infrastrukturu; jde o výhled, nikoli změnu ratingu.",
+      "publishedAtUtc": "2026-12-04T10:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:00",
+      "time": "04. 12. 2026, 11:00",
+      "importanceScore": 75,
+      "category": "sector",
+      "source": "S&P Global Ratings / PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html",
       "sourceLinks": [
         {
-          "label": "BLS",
-          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+          "label": "S&P Global Ratings / PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html"
         }
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
+      "kind": "new",
       "translations": {
         "title": {
-          "cs": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
-          "en": "USA | November nonfarm payrolls fell by 6,000 versus the Reuters consensus of +90,000. Unemployment was 4.0% versus the expected 4.1%. Hourly earnings rose 0.2% month on month and 3.0% year on year to $38.10. September and October payrolls were revised down by a combined 78,000 (October +144,000 instead of +165,000). Weaker employment may temper expectations of Fed tightening but also poses risks to demand and corporate earnings."
+          "cs": "S&P Global Ratings | Výhled úvěrového trhu pro rok 2027 předpokládá celkové kapitálové výdaje hyperscalerů přes 8 bil. USD v letech 2025–2030 a růst globální emise dluhopisů o 2,7 % v roce 2027. Agentura očekává stabilní míru defaultů, ale upozorňuje na rostoucí zadlužení, koncentraci a riziko pomalé monetizace AI. Zpomalení investic by zasáhlo i polovodiče a infrastrukturu; jde o výhled, nikoli změnu ratingu.",
+          "en": "S&P Global Ratings | Its 2027 credit outlook projects total hyperscaler capital expenditure above USD 8 trillion in 2025–2030 and global bond issuance growth of 2.7% in 2027. It expects stable default rates but warns of rising leverage, concentration and the risk of slow AI monetization. An investment slowdown would also affect semiconductors and infrastructure; this is an outlook, not a rating action."
         }
-      },
-      "kind": "new"
+      }
     }
   ],
   "leaders": [
     {
       "ticker": "MU",
-      "changePercent": -3.79,
-      "impact": "Premarket 4. 12. 13:12:52 CET, nikoli závěr ani živá kotace.",
-      "sourceUrl": "https://finance.yahoo.com/quote/MU/history/"
+      "changePercent": -6.16,
+      "impact": "Řádná seance 4. 12. 16:04 CET (WSJ, čas na minuty).",
+      "sourceUrl": "https://www.wsj.com/market-data/stock/mu"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -3.99,
-      "impact": "Premarket 4. 12. 12:22:26 CET, nikoli závěr ani živá kotace.",
-      "sourceUrl": "https://finance.yahoo.com/quote/NVDA/history/"
+      "changePercent": -7.31,
+      "impact": "Řádná seance 4. 12. 15:41 CET (WSJ, čas na minuty).",
+      "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
-  "macro": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen).",
+  "macro": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen). Michigan | 4. 12.: předběžná prosincová důvěra 55,7 vs. 51,5 v listopadu; roční inflační očekávání 3,5 % vs. 3,7 %, dlouhodobá 3,2 % vs. 3,3 %.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -236,13 +262,13 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Odhad beze změny: NDX 4,04 % pod MA50 (závěr 3. 12., poslední výpočet publisheru); VXN 26,46 (2. 12.).",
+    "athReason": "Subjektivní odhad beze změny: NDX 4,04 % pod MA50 k závěru 3. 12. a VXN 26,46 (3. 12.).",
     "downside": "−5,3 až −9,3 %",
-    "downsideReason": "Modelový 25. percentil koncové ceny; VXN 26,46 (2026-12-02). Referenční NDX modelu 2026-11-20.",
+    "downsideReason": "Modelový 25. percentil koncové ceny; VXN 26,46 (2026-12-03). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
-      "vxnAsOf": "2026-12-02",
+      "vxnAsOf": "2026-12-03",
       "cashNdxReferenceAsOf": "2026-11-20",
       "modelQuantile": 0.25,
       "month1Pct": 5.3,
@@ -251,37 +277,37 @@
     }
   },
   "catalyst": {
-    "event": "USA | Předběžná prosincová spotřebitelská důvěra a inflační očekávání (University of Michigan)",
-    "timePrague": "04. 12. 2026 16:00 CET",
+    "event": "USA | Spotřebitelský úvěr G.19 (Fed); následně rozhodnutí FOMC 9. 12. ve 20:00 CET",
+    "timePrague": "07. 12. 2026 21:00 CET",
     "translations": {
       "event": {
-        "cs": "USA | Předběžná prosincová spotřebitelská důvěra a inflační očekávání (University of Michigan)",
-        "en": "USA | Preliminary December consumer sentiment and inflation expectations (University of Michigan)"
+        "cs": "USA | Spotřebitelský úvěr G.19 (Fed); následně rozhodnutí FOMC 9. 12. ve 20:00 CET",
+        "en": "USA | Consumer credit G.19 (Fed); followed by the FOMC decision on 9 December at 20:00 CET"
       }
     }
   },
   "archive": [
     {
-      "time": "04. 12. 2026 15:03 CET",
-      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). BLS: listopadové NFP −6 000 vs. konsenzus Reuters +90 000, nezaměstnanost 4,0 %. NQ E-mini −1,38 % v 14:31 CET. Kontrola rankingů částečná.",
+      "time": "04. 12. 2026 16:04 CET",
+      "summary": "Cash NDX 27 011,42 b. (−2,17 %, 16:03 CET, WSJ). Michigan: prosincová důvěra 55,7 vs. 51,5; roční inflační očekávání 3,5 % vs. 3,7 %. VXN 26,46 dne 3. 12. potvrzen FRED. Kontrola zpráv částečná.",
       "sourceLinks": [
         {
-          "label": "Nasdaq",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+          "label": "WSJ",
+          "url": "https://www.wsj.com/market-data/index/ndx"
         },
         {
-          "label": "BLS",
-          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+          "label": "University of Michigan",
+          "url": "https://www.sca.isr.umich.edu/"
         },
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
+          "label": "FRED",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
         }
       ],
       "translations": {
         "summary": {
-          "cs": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). BLS: listopadové NFP −6 000 vs. konsenzus Reuters +90 000, nezaměstnanost 4,0 %. NQ E-mini −1,38 % v 14:31 CET. Kontrola rankingů částečná.",
-          "en": "NDX 27,610.99 points (+0.89%, 3 December close confirmed by Nasdaq). BLS: November nonfarm payrolls −6,000 versus Reuters consensus +90,000, unemployment 4.0%. NQ E-mini −1.38% at 14:31 CET. Ranking checks partial."
+          "cs": "Cash NDX 27 011,42 b. (−2,17 %, 16:03 CET, WSJ). Michigan: prosincová důvěra 55,7 vs. 51,5; roční inflační očekávání 3,5 % vs. 3,7 %. VXN 26,46 dne 3. 12. potvrzen FRED. Kontrola zpráv částečná.",
+          "en": "Cash NDX 27,011.42 points (−2.17%, 16:03 CET, WSJ). Michigan: December sentiment 55.7 versus 51.5; one-year inflation expectations 3.5% versus 3.7%. VXN 26.46 on 3 December confirmed by FRED. News checks partial."
         }
       }
     }
@@ -1334,7 +1360,7 @@
       "url": "https://www.reuters.com/business/feds-barr-worried-regulation-changes-may-increase-financial-sector-risks-2026-11-19/"
     },
     {
-      "name": "Michigan – kalendář",
+      "name": "University of Michigan",
       "url": "https://www.sca.isr.umich.edu/"
     },
     {
@@ -1654,7 +1680,7 @@
       "url": "https://www.cboe.com/data/quotes/VXN/dashboard"
     },
     {
-      "name": "FRED VXN",
+      "name": "FRED",
       "url": "https://fred.stlouisfed.org/series/VXNCLS"
     },
     {
@@ -2724,17 +2750,29 @@
     {
       "name": "Yahoo Finance MU",
       "url": "https://finance.yahoo.com/quote/MU/history/"
+    },
+    {
+      "name": "WSJ",
+      "url": "https://www.wsj.com/market-data/index/ndx"
+    },
+    {
+      "name": "Fed calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
+    },
+    {
+      "name": "S&P Global Ratings / PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html"
     }
   ],
-  "reportAtUtc": "2026-12-04T14:03:52Z",
+  "reportAtUtc": "2026-12-04T15:04:25Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 4. 12.: tlak na AI akcie pokračuje po zprávě WSJ o zaostávání tržeb OpenAI za interním plánem. Po slabších listopadových NFP byly Nasdaq-100 E-mini futures v 14:31 CET níže o 1,38 %, nikoli cash NDX ani živá kotace. Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje riziko pro poptávku; kontrola zpráv zůstává částečná.",
-      "en": "Reuters, 4 December: AI stocks remain under pressure after a WSJ report that OpenAI revenue is lagging internal targets. After weaker November payrolls, Nasdaq-100 E-mini futures were down 1.38% at 14:31 CET; this is neither cash NDX nor a live quote. Weaker employment may temper expectations of Fed tightening but poses a risk to demand; news checks remain partial."
+      "cs": "Tlak na AI a polovodiče po zprávě WSJ o zaostávání tržeb OpenAI za plánem přetrvává. NDX v 16:03 CET ztrácel 2,17 %. Slabší listopadová zaměstnanost a pokles inflačních očekávání Michigan mohou zmírnit tlak na zpřísňování Fedu, důvěra spotřebitelů se zlepšila. Kontrola zpráv je částečná.",
+      "en": "Pressure on AI and semiconductor stocks persists after a WSJ report that OpenAI revenue is falling short of plans. NDX was down 2.17% at 16:03 CET. Weaker November employment and lower Michigan inflation expectations may ease pressure for Fed tightening, while consumer sentiment improved. News checks remain partial."
     },
     "macro": {
-      "cs": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen).",
-      "en": "US10Y | 2 Dec: 5.07% | 1 Dec: 5.06% | +1 bp (FRED; the publisher's 3 Dec observation has not been independently confirmed)."
+      "cs": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen). Michigan | 4. 12.: předběžná prosincová důvěra 55,7 vs. 51,5 v listopadu; roční inflační očekávání 3,5 % vs. 3,7 %, dlouhodobá 3,2 % vs. 3,3 %.",
+      "en": "US10Y | 2 Dec: 5.07% | 1 Dec: 5.06% | +1 bp (FRED; the publisher's 3 Dec observation has not been independently confirmed). Michigan | 4 Dec: preliminary December consumer sentiment 55.7 versus 51.5 in November; one-year inflation expectations 3.5% versus 3.7%, long-run 3.2% versus 3.3%."
     }
   }
 }
