@@ -29,6 +29,8 @@ Nejde o obchodní platformu ani o generátor nákupních a prodejních signálů
 
 ## Funkční rozsah
 
+**Jazyk a motiv.** Výchozí webové rozhraní je anglické. Přepínač české/anglické verze a světlého/tmavého režimu v hlavičce ukládá preference pouze v prohlížeči. Rozhraní, tabulky, technické indikátory a aktuální redakční texty používají zvolený jazyk; numerické hodnoty, zdroje, skóre a časové značky zůstávají společné. Anglické překlady jsou volitelná metadata `translations.<field>.{cs,en}` svázaná s přesným českým textem. Při chybějícím či neplatném překladu se zobrazí označený český originál. Starší archivní reporty se nemažou ani hromadně nepřepisují. Přepnutí jazyka znovu vykreslí dostupné odpovědi v paměti, nikoli nezávislý reporting nebo požadavek na externí překladač. Hodinové reporty a záložní běh zůstávají české.
+
 Dashboard je rozdělen do pěti tematických pohledů: **Přehled** (`#overview`), **Analýza** (`#analysis`), **Trhy** (`#markets`), **Makro** (`#macro`) a **Evropa** (`#eu`). Navigace pouze přepíná viditelnost stávajících sekcí. Datové uzly zůstávají v DOM a všechny reportovací bloky se nadále obnovují nezávisle na otevřeném pohledu.
 
 Přímé odkazy: [Přehled](https://michalmachalik.github.io/Pay-and-Pray/#overview) · [Analýza](https://michalmachalik.github.io/Pay-and-Pray/#analysis) · [Trhy](https://michalmachalik.github.io/Pay-and-Pray/#markets) · [Makro](https://michalmachalik.github.io/Pay-and-Pray/#macro) · [Evropa](https://michalmachalik.github.io/Pay-and-Pray/#eu). Úplný archiv reportů a historických hodnot zůstává zachován.

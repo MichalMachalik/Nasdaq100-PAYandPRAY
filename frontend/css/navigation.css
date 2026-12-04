@@ -7,7 +7,7 @@
   margin: -12px 0 25px;
   border: 1px solid var(--border);
   border-radius: 9px;
-  background: #f2f2f4;
+  background: var(--tone-f2f2f4,#f2f2f4);
 }
 .dashboard-nav a {
   min-width: 0;
@@ -26,14 +26,14 @@
   text-decoration: none;
   white-space: nowrap;
 }
-.dashboard-nav a:hover { color: var(--ink); background: #e9e9ee; }
+.dashboard-nav a:hover { color: var(--ink); background: var(--tone-e9e9ee,#e9e9ee); }
 .dashboard-nav a[aria-current="page"] {
   color: var(--ink);
-  background: #fff;
-  border-color: #dedee4;
-  box-shadow: 0 1px 3px #2021240a;
+  background: var(--tone-fff,#fff);
+  border-color: var(--tone-dedee4,#dedee4);
+  box-shadow: 0 1px 3px var(--tone-2021240a,#2021240a);
 }
-.dashboard-nav a:focus-visible { outline: 2px solid #83718f; outline-offset: 2px; }
+.dashboard-nav a:focus-visible { outline: 2px solid var(--tone-83718f,#83718f); outline-offset: 2px; }
 .dashboard-view {
   min-width: 0;
   width: 100%;
