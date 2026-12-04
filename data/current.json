@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "04. 12. 2026 11:58 CET",
-  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 znovu potvrzen Nasdaq. Původní čas kotace zachován.",
+  "updatedAtPrague": "04. 12. 2026 12:59 CET",
+  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 potvrzen Nasdaq. Původní čas kotace zachován.",
   "ndx": {
     "value": 27610.99,
     "changePercent": 0.89,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle potvrzeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie samostatně nedostupná). VXN 26,46 (2. 12., Cboe/FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen)."
   },
-  "driver": "Reuters 4. 12.: v 10:53 CET byl STOXX 600 níže o méně než 0,1 %. Trhy zůstávají citlivé na návratnost investic do AI a prosincové rozhodnutí Fedu před dnešní zaměstnaností. Podle Reuters ve zprávě z 4. 12. činil čistý příliv do globálních akciových fondů za týden do 2. 12. 17,14 mld. USD, z toho 11,65 mld. USD do evropských fondů; technologické fondy získaly 570 mil. USD. Jde o zpětná týdenní data, nikoli dnešní obchodní toky. Původní časy nových článků nejsou spolehlivě ověřeny, rankingy částečné.",
+  "driver": "Reuters 4. 12.: tlak na AI akcie se obnovil po zprávě WSJ o zaostávání tržeb OpenAI za interním plánem. Podle Reuters byly Nasdaq-100 E-mini futures v 10:55 CET níže o 2,19 %; nejde o cash NDX ani aktuální kotaci. Konsenzus Reuters pro listopadové NFP činí +90 000 míst po +165 000 v říjnu, nezaměstnanost 4,1 %. Trh převážně očekává zvýšení sazeb Fedu o 25 bb na zasedání 8.–9. 12.; nejde o rozhodnutí Fedu. Kontrola zpráv je částečná, původní čas nového článku Reuters neověřen.",
   "news": [
     {
       "eventKey": "anthropic-nasdaq100-fast-entry-confirmed-20261204",
@@ -1510,7 +1510,7 @@
       "url": "https://www.reuters.com/business/wall-st-week-ahead-sliding-stock-market-confronts-jobs-data-rate-view-next-tests-2026-11-27/"
     },
     {
-      "name": "BLS",
+      "name": "BLS – NFP kalendář",
       "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
     },
     {
@@ -2168,13 +2168,17 @@
     {
       "name": "Reuters – global market flows",
       "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/"
+    },
+    {
+      "name": "Reuters – AI a NFP 4. 12.",
+      "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
     }
   ],
-  "reportAtUtc": "2026-12-04T10:58:07Z",
+  "reportAtUtc": "2026-12-04T11:59:09Z",
   "translations": {
     "driver": {
-      "cs": "Reuters 4. 12.: v 10:53 CET byl STOXX 600 níže o méně než 0,1 %. Trhy zůstávají citlivé na návratnost investic do AI a prosincové rozhodnutí Fedu před dnešní zaměstnaností. Podle Reuters ve zprávě z 4. 12. činil čistý příliv do globálních akciových fondů za týden do 2. 12. 17,14 mld. USD, z toho 11,65 mld. USD do evropských fondů; technologické fondy získaly 570 mil. USD. Jde o zpětná týdenní data, nikoli dnešní obchodní toky. Původní časy nových článků nejsou spolehlivě ověřeny, rankingy částečné.",
-      "en": "Reuters, 4 December: at 10:53 CET, the STOXX 600 was down less than 0.1%. Markets remain sensitive to returns on AI investment and the December Fed decision ahead of today's employment report. According to Reuters on 4 December, net inflows into global equity funds in the week to 2 December were $17.14 billion, including $11.65 billion into European funds; technology funds attracted $570 million. These are retrospective weekly figures, not today's trading flows. The original publication times of new articles have not been reliably verified; rankings are partial."
+      "cs": "Reuters 4. 12.: tlak na AI akcie se obnovil po zprávě WSJ o zaostávání tržeb OpenAI za interním plánem. Podle Reuters byly Nasdaq-100 E-mini futures v 10:55 CET níže o 2,19 %; nejde o cash NDX ani aktuální kotaci. Konsenzus Reuters pro listopadové NFP činí +90 000 míst po +165 000 v říjnu, nezaměstnanost 4,1 %. Trh převážně očekává zvýšení sazeb Fedu o 25 bb na zasedání 8.–9. 12.; nejde o rozhodnutí Fedu. Kontrola zpráv je částečná, původní čas nového článku Reuters neověřen.",
+      "en": "Reuters, 4 December: pressure on AI stocks returned after a WSJ report that OpenAI revenue was lagging internal targets. According to Reuters, Nasdaq-100 E-mini futures were down 2.19% at 10:55 CET; this is neither cash NDX nor a current quote. Reuters' consensus for November NFP is +90,000 jobs after +165,000 in October, with unemployment at 4.1%. Markets predominantly expect a 25 bp Fed rate increase at the 8–9 December meeting; this is not a Fed decision. News checks are partial; the original publication time of the new Reuters article is unverified."
     },
     "macro": {
       "cs": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen).",
