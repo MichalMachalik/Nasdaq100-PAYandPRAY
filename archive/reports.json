@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "04. 12. 2026 16:55 CET",
+      "summary": "Cash NDX 26 909,54 b. (−2,54 %, 16:40 CET, WSJ). NVIDIA může zmeškat termín podání 10-Q; zatím nepotvrzeno. VXN 26,46 k 3. 12. potvrzen FRED. Kontrola zpráv částečná.",
+      "sourceLinks": [
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
+        },
+        {
+          "label": "FRED",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 909,54 b. (−2,54 %, 16:40 CET, WSJ). NVIDIA může zmeškat termín podání 10-Q; zatím nepotvrzeno. VXN 26,46 k 3. 12. potvrzen FRED. Kontrola zpráv částečná.",
+          "en": "Cash NDX 26,909.54 points (−2.54%, 16:40 CET, WSJ). NVIDIA may miss its 10-Q filing deadline; not yet confirmed. VXN 26.46 as of December 3 confirmed by FRED. News checks partial."
+        }
+      }
+    },
+    {
       "time": "04. 12. 2026 16:04 CET",
       "summary": "Cash NDX 27 011,42 b. (−2,17 %, 16:03 CET, WSJ). Michigan: prosincová důvěra 55,7 vs. 51,5; roční inflační očekávání 3,5 % vs. 3,7 %. VXN 26,46 dne 3. 12. potvrzen FRED. Kontrola zpráv částečná.",
       "sourceLinks": [
@@ -8020,6 +8044,10 @@
     {
       "time": "02. 12. 2026 22:00 CET",
       "ndx": 27454.54
+    },
+    {
+      "time": "04. 12. 2026 16:55 CET",
+      "ndx": 26909.54
     }
   ]
 }
