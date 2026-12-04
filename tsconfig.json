@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "lib": [
+      "ES2022",
+      "DOM"
+    ],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noEmitOnError": true,
+    "skipLibCheck": true,
+    "rootDir": "frontend/ts",
+    "outDir": ".ts-build",
+    "types": []
+  },
+  "include": [
+    "frontend/ts/**/*.ts"
+  ]
+}

@@ -6,3 +6,5 @@ playwright-report/
 test-results/
 _site/
 *.tmp
+.ts-build/
+.analysis/

@@ -47,7 +47,7 @@ Přímé odkazy: [Přehled](https://michalmachalik.github.io/Pay-and-Pray/#overv
 
 ## Architektura
 
-Verze 2.0 odděluje získávání informací, finanční výpočty, kontrolu dat a prezentaci. Web zůstává statický: nepotřebuje samostatně provozovaný aplikační server ani SQL databázi.
+Verze 2.0 odděluje získávání informací, finanční výpočty, kontrolu dat a prezentaci. Web zůstává statický: nepotřebuje samostatně provozovaný aplikační server ani produkční SQL databázi. SQLite slouží výhradně jako lokální, obnovitelná analytická projekce archivu.
 
 ### Návrhové principy
 
@@ -121,6 +121,20 @@ flowchart TD
 Native ES modules poskytují dostatečnou modularitu bez runtime frameworku a zbytečné vrstvy sestavování frontendu. Python je odpovědný za datové operace a finanční matematiku. JSON představuje jednoduchý, inspektovatelný a verzovatelný kontrakt mezi oběma vrstvami.
 
 Historie je oddělena od kompaktního aktuálního reportu a frontend ji načítá na vyžádání. GitHub zde slouží jako verzovací systém, orchestrace a distribuční vrstva — nikoli jako nezávislý zdroj finančních informací.
+
+### Typová bezpečnost a historická analýza
+
+První etapa migrace na TypeScript používá režim `strict` a `noUncheckedIndexedAccess`. [frontend/ts/financial.ts](frontend/ts/financial.ts) obsahuje deterministický ranking, rizikový výpočet a kontrolu vazby překladu na původní text. [frontend/ts/api.ts](frontend/ts/api.ts) typuje transport a paměťovou cache; externí JSON zůstává `unknown`, jeho skutečnou validaci nenahrazuje statická typová kontrola. Prohlížeč načítá vygenerované ES2022 moduly z `frontend/js/`. Zbytek frontendu zatím zůstává JavaScript. CI kontroluje shodu vygenerovaného a nasazovaného kódu.
+
+**Historická analýza (SQLite).** [engine/archive_analysis.py](engine/archive_analysis.py) převádí úplný archiv na lokální, odvoditelnou SQL projekci podle [analysis/schema.sql](analysis/schema.sql). Zachovává každý původní záznam, zdrojové odkazy, české i odpovídající anglické texty a otisk SHA-256 zdrojového souboru. Datum bez času se nikdy nemění na kotaci o půlnoci. Nejednoznačné časy a konfliktní ceny se nezahrnují do výpočtů pohybů mezi pozorováními. Výpočty nejsou denními výnosy ani zpětným testem investiční strategie.
+
+```bash
+python -m engine.archive_analysis
+python -m engine.archive_analysis --output .analysis/archive.sqlite
+sqlite3 .analysis/archive.sqlite < analysis/queries.sql
+```
+
+První příkaz vytváří projekci pouze v paměti. Druhý vytváří nový lokální soubor a odmítne přepsat existující soubor; databáze se nepublikuje ani neukládá jako druhý zdroj pravdy. Pro příklady dotazů viz [analysis/queries.sql](analysis/queries.sql). Historie dosud neobsahuje jednotné strukturované signály s ověřeným okamžikem rozhodnutí, takže plnohodnotný point-in-time backtest by vyžadoval jejich další sběr a samostatnou metodiku.
 
 ## Datové kontrakty
 
@@ -305,6 +319,8 @@ Artefakt vytvořený modulem [build_site.py](engine/build_site.py) zahrnuje HTML
 
 ## Vývoj a testování
 
+Po úpravě TypeScriptu spusť `npm run build:types` a zkontroluj vygenerované moduly pomocí `npm run check:types`. Rutinní publisher používá již zkompilovaný JavaScript, bez nové runtime závislosti a bez změny rozvrhu.
+
 ### Technologický stack
 
 | Vrstva | Technologie |
@@ -314,7 +330,7 @@ Artefakt vytvořený modulem [build_site.py](engine/build_site.py) zahrnuje HTML
 | Datové kontrakty | JSON · JSON Schema Draft 2020-12 |
 | Zpracování zdrojů | Standardní Python knihovny · Beautiful Soup |
 | Obchodní kalendáře | pandas-market-calendars |
-| Kvalita a testování | Ruff · ESLint · pytest · Node test runner · Playwright |
+| Kvalita a testování | Ruff · ESLint · TypeScript strict · pytest · Node test runner · Playwright |
 | Automatizace a hosting | GitHub Actions · GitHub Pages · Dependabot |
 
 ### Lokální prostředí
@@ -350,6 +366,8 @@ Režim --force požaduje obnovu všech strojových zdrojových bloků bez ohledu
 ~~~sh
 ruff check engine scripts tests
 npm run lint
+npm run typecheck
+npm run check:types
 
 python -m pytest -q
 python scripts/prepare_site.py

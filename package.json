@@ -5,10 +5,14 @@
   "scripts": {
     "lint": "eslint frontend/js tests/browser",
     "test": "node --test tests/frontend.test.js",
-    "test:browser": "playwright test"
+    "test:browser": "playwright test",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build:types": "tsc -p tsconfig.json --outDir frontend/js",
+    "check:types": "tsc -p tsconfig.json && node scripts/check-generated.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.52.0",
-    "eslint": "9.28.0"
+    "eslint": "9.28.0",
+    "typescript": "5.8.3"
   }
 }
