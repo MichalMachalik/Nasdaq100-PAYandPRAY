@@ -5,31 +5,28 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "eventKey": "eurostat-retail-trade-october-2026-20261204",
-      "title": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
-      "publishedAtUtc": "2026-12-04T10:00:00Z",
-      "publishedAtPrague": "04. 12. 2026, 11:00",
-      "importanceScore": 73,
-      "category": "macro",
-      "source": "Eurostat",
-      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap",
-      "time": "04. 12. 2026, 11:00",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
+      "eventKey": "delivery-hero-term-loan-add-on-20261204",
+      "title": "Delivery Hero | Německá společnost úspěšně umístila navýšení zajištěného úvěru Term Loan B o 1,25 mld. USD při sazbě Term SOFR +350 bb; celková jistina dosahuje přibližně 2,6 mld. USD, splatnost v prosinci 2029 se nemění. Část čistého výnosu použije na splacení konvertibilních dluhopisů splatných 23. 1. 2027 (6,1 mil. EUR) a za podmínky souhlasu vedení a tržních podmínek na nabídku odkupu dluhopisů splatných 15. 1. 2028 (750 mil. EUR). Zbytek je určen na obecné firemní účely včetně případných dalších odkupů konvertibilních dluhopisů. Relevantní pro náklady financování a profil splatnosti dluhu evropské společnosti.",
+      "publishedAtUtc": "2026-12-04T12:38:00Z",
+      "publishedAtPrague": "04. 12. 2026, 13:38",
+      "time": "04. 12. 2026, 13:38",
+      "importanceScore": 78,
+      "category": "corporate",
+      "source": "Delivery Hero / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/delivery-hero-successfully-allocates-add-on-to-term-loan-b-facility/b938272f-c31d-4df1-b43b-183b67f936ee_en",
       "sourceLinks": [
         {
-          "label": "Eurostat",
-          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap"
-        },
-        {
-          "label": "Investing.com – release time",
-          "url": "https://www.investing.com/economic-calendar/retail-sales-255."
+          "label": "Delivery Hero / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/delivery-hero-successfully-allocates-add-on-to-term-loan-b-facility/b938272f-c31d-4df1-b43b-183b67f936ee_en"
         }
       ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
       "translations": {
         "title": {
-          "cs": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
-          "en": "Eurostat | Retail sales volumes in October 2026 rose by 0.4% month on month in the euro area and 0.3% in the EU, following September declines of 0.7% and 0.5%, respectively. Year on year, volumes increased by 0.1% in the euro area and 0.7% in the EU. In the euro area, monthly sales of non-food products excluding automotive fuel rose 0.7%, while automotive fuel sales fell 1.2%. These preliminary figures are relevant to consumer demand, retail and ECB monetary policy."
+          "cs": "Delivery Hero | Německá společnost úspěšně umístila navýšení zajištěného úvěru Term Loan B o 1,25 mld. USD při sazbě Term SOFR +350 bb; celková jistina dosahuje přibližně 2,6 mld. USD, splatnost v prosinci 2029 se nemění. Část čistého výnosu použije na splacení konvertibilních dluhopisů splatných 23. 1. 2027 (6,1 mil. EUR) a za podmínky souhlasu vedení a tržních podmínek na nabídku odkupu dluhopisů splatných 15. 1. 2028 (750 mil. EUR). Zbytek je určen na obecné firemní účely včetně případných dalších odkupů konvertibilních dluhopisů. Relevantní pro náklady financování a profil splatnosti dluhu evropské společnosti.",
+          "en": "Delivery Hero | The German company successfully allocated a USD 1.25 billion add-on to its secured Term Loan B at Term SOFR plus 350 basis points; total principal is approximately USD 2.6 billion, with maturity unchanged in December 2029. Part of the net proceeds will repay convertible bonds due 23 January 2027 (EUR 6.1 million) and, subject to board approvals and market conditions, finance a tender for convertible bonds due 15 January 2028 (EUR 750 million). The remainder is for general corporate purposes, including possible further convertible bond repurchases. Relevant to the European company's funding costs and debt maturity profile."
         }
       }
     },
@@ -63,6 +60,64 @@
         "title": {
           "cs": "Swiss Re | Švýcarská zajišťovna cílí v roce 2027 na EPS 15 USD a čistý zisk přes 4,2 mld. USD, pod konsenzem 4,54 mld. USD citovaným Reuters a pod cílem 4,5 mld. USD pro rok 2026. Kvůli cenové konkurenci zvyšuje cílový combined ratio P&C z méně než 85 % na méně než 87 %; v Corporate Solutions zůstává cíl pod 91 % a v L&H Re čistý zisk 1,7 mld. USD. Do konce roku 2028 chce snížit provozní náklady o 500 mil. USD. Dokončila odkup za 1,5 mld. USD a od 9. 12. plánuje do konce 2027 mimořádný odkup vlastních akcií až za 1 mld. USD, které následně zruší. Další pravidelný odkup až za 500 mil. USD závisí na dosažení cíle zisku za 2026. Podle Reuters v ranní seanci akcie Swiss Re ztrácely 5,3 % a Hannover Re a SCOR více než 1 %, což dokládá relevanci pro pojišťovny v EU.",
           "en": "Swiss Re | The Swiss reinsurer targets 2027 EPS of $15 and net income above $4.2 billion, below the $4.54 billion consensus cited by Reuters and the $4.5 billion target for 2026. Due to pricing competition, it is raising its P&C combined-ratio target from below 85% to below 87%; the Corporate Solutions target remains below 91% and the L&H Re net income target is $1.7 billion. It aims to reduce operating costs by $500 million by the end of 2028. It completed a $1.5 billion buyback and plans an extraordinary buyback of up to $1 billion from 9 December through the end of 2027, with the repurchased shares subsequently cancelled. A further regular buyback of up to $500 million depends on achieving the 2026 earnings target. According to Reuters, in morning trading Swiss Re shares were down 5.3% and Hannover Re and SCOR more than 1%, demonstrating relevance to EU insurers."
+        }
+      }
+    },
+    {
+      "eventKey": "eurostat-retail-trade-october-2026-20261204",
+      "title": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
+      "publishedAtUtc": "2026-12-04T10:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:00",
+      "importanceScore": 73,
+      "category": "macro",
+      "source": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap",
+      "time": "04. 12. 2026, 11:00",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Eurostat",
+          "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-04122026-ap"
+        },
+        {
+          "label": "Investing.com – release time",
+          "url": "https://www.investing.com/economic-calendar/retail-sales-255."
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
+          "en": "Eurostat | Retail sales volumes in October 2026 rose by 0.4% month on month in the euro area and 0.3% in the EU, following September declines of 0.7% and 0.5%, respectively. Year on year, volumes increased by 0.1% in the euro area and 0.7% in the EU. In the euro area, monthly sales of non-food products excluding automotive fuel rose 0.7%, while automotive fuel sales fell 1.2%. These preliminary figures are relevant to consumer demand, retail and ECB monetary policy."
+        }
+      }
+    },
+    {
+      "eventKey": "europe-equity-fund-inflows-week-to-20261202",
+      "title": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
+      "publishedAtUtc": "2026-12-04T10:23:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:23",
+      "importanceScore": 72,
+      "category": "markets",
+      "source": "Reuters / LSEG Lipper",
+      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/",
+      "time": "04. 12. 2026, 11:23",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/"
+        },
+        {
+          "label": "Reuters / Investing.com – publication time",
+          "url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
+          "en": "EU | According to LSEG Lipper data cited by Reuters, European equity funds recorded net inflows of USD 11.65 billion in the week to 2 December, 81% above the USD 6.43 billion recorded the previous week. Global equity funds attracted USD 17.14 billion, while global bond funds saw USD 4.49 billion in outflows and money market funds attracted USD 115.37 billion. The figures indicate increased demand for European equity funds during that week, not a guarantee of continued inflows."
         }
       }
     },
@@ -117,31 +172,6 @@
       }
     },
     {
-      "eventKey": "befesa-mdax-return-20261204",
-      "title": "Befesa | Lucemburská společnost zaměřená na recyklaci odpadu z ocelářství a výroby hliníku se 21. 12. vrátí do MDAX. Očekává rekordní upravenou EBITDA za rok 2026 ve výši 286–296 mil. EUR, čtvrtý meziroční růst v řadě, a čistou finanční páku kolem 1,7násobku na konci roku, nejnižší od IPO. Představenstvo posoudí případné dodatečné výnosy pro akcionáře; nejde o schválenou výplatu. Relevantní pro složení německého indexu a finanční kondici evropského průmyslu.",
-      "publishedAtUtc": "2026-12-04T08:30:00Z",
-      "publishedAtPrague": "04. 12. 2026, 09:30",
-      "time": "04. 12. 2026, 09:30",
-      "importanceScore": 60,
-      "category": "corporate",
-      "source": "Befesa / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/befesa-to-rejoin-the-mdax-amid-strong-business-momentum-and-a-strengthened-financial-position/9d066aa5-c054-4470-8a7f-a3d29cc3597a_en",
-      "sourceLinks": [
-        {
-          "label": "Befesa / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/befesa-to-rejoin-the-mdax-amid-strong-business-momentum-and-a-strengthened-financial-position/9d066aa5-c054-4470-8a7f-a3d29cc3597a_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Befesa | Lucemburská společnost zaměřená na recyklaci odpadu z ocelářství a výroby hliníku se 21. 12. vrátí do MDAX. Očekává rekordní upravenou EBITDA za rok 2026 ve výši 286–296 mil. EUR, čtvrtý meziroční růst v řadě, a čistou finanční páku kolem 1,7násobku na konci roku, nejnižší od IPO. Představenstvo posoudí případné dodatečné výnosy pro akcionáře; nejde o schválenou výplatu. Relevantní pro složení německého indexu a finanční kondici evropského průmyslu.",
-          "en": "Befesa | The Luxembourg-based steel and aluminium waste recycling company will rejoin the MDAX on 21 December. It expects record adjusted EBITDA of €286–296 million for 2026, its fourth consecutive annual increase, and year-end net leverage of around 1.7x, the lowest since its IPO. The board will evaluate potential additional shareholder returns; no payout has been approved. Relevant to the composition of the German index and the financial health of European industry."
-        }
-      }
-    },
-    {
       "eventKey": "eur-usd-dollar-sixth-week-fed-repricing-20261204",
       "title": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
       "publishedAtUtc": "2026-12-04T02:15:00Z",
@@ -163,386 +193,6 @@
         "title": {
           "cs": "FX / EU | Podle Reuters dolarový index v pátek dosáhl 105,16, nejvýše od března 2025, a za týden přidal 1,1 %; směřuje k šestému růstovému týdnu. Euro se v ranním přehledu obchodovalo za 1,0817 USD, blízko nejslabší úrovně od dubna 2025. Trh podle CME FedWatch započítával nejméně zvýšení sazeb Fedu o 25 bb příští týden, s 8,7% pravděpodobností zvýšení o 50 bb. Jde o časově omezený tržní odhad, nikoli rozhodnutí Fedu. Slabší euro zvyšuje náklady dovozu energií a dalších dolarových vstupů evropských firem.",
           "en": "FX / EU | According to Reuters, the dollar index reached 105.16 on Friday, its highest since March 2025, and gained 1.1% over the week, heading for a sixth consecutive weekly gain. The euro traded at $1.0817 in the morning overview, close to its weakest level since April 2025. According to CME FedWatch, the market was pricing in at least a 25-basis-point Fed rate increase next week, with an 8.7% probability of a 50-basis-point increase. This is a time-specific market estimate, not a Fed decision. A weaker euro raises energy import costs and the cost of other dollar-denominated inputs for European companies."
-        }
-      }
-    },
-    {
-      "eventKey": "spie-share-for-you-2026-capital-increase-20261204",
-      "title": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
-      "publishedAtUtc": "2026-12-04T07:00:00Z",
-      "publishedAtPrague": "04. 12. 2026, 08:00",
-      "time": "04. 12. 2026, 08:00",
-      "importanceScore": 60,
-      "category": "corporate",
-      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html",
-      "source": "SPIE SA / GlobeNewswire",
-      "sourceLinks": [
-        {
-          "label": "SPIE SA / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
-          "en": "SPIE | More than 27,000 employees in 18 countries joined the employee share plan (nearly 25,000 last year), including more than 6,000 first-time participants. Employees invested €67 million; the company issued 2,427,355 new shares on 3 December. The subscription price after a 20% discount was €35.36, and participants could receive up to 20 additional shares. Employees now hold approximately 9% of the capital through these plans. SPIE plans a share buyback in early 2027 to partly offset dilution from this plan and the long-term incentive plan; the size has not yet been disclosed. Relevant to the European technical services group's capital structure."
-        }
-      }
-    },
-    {
-      "eventKey": "porsche-sales-marketing-board-transition-20261204",
-      "title": "PAG911 | Porsche AG oznámila, že člen představenstva pro prodej a marketing Matthias Becker odejde 30. 9. 2027; nástupce oznámí později. Becker od února 2025 vedl reorganizaci prodeje včetně posílení odpovědnosti regionálních týmů. Změnou Porsche dokončuje restrukturalizaci představenstva; finanční dopad nevyčíslilo. Relevantní pro prodejní strategii evropské automobilky.",
-      "publishedAtUtc": "2026-12-04T11:12:00Z",
-      "publishedAtPrague": "04. 12. 2026, 12:12",
-      "time": "04. 12. 2026, 12:12",
-      "importanceScore": 53,
-      "category": "corporate",
-      "source": "Porsche AG / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/porsche-sets-the-course-for-the-next-phase-of-development-in-sales-and-marketing/431c3df8-3cf5-48e5-a92c-a9c1a456854f_en",
-      "sourceLinks": [
-        {
-          "label": "Porsche AG / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/porsche-sets-the-course-for-the-next-phase-of-development-in-sales-and-marketing/431c3df8-3cf5-48e5-a92c-a9c1a456854f_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "PAG911 | Porsche AG oznámila, že člen představenstva pro prodej a marketing Matthias Becker odejde 30. 9. 2027; nástupce oznámí později. Becker od února 2025 vedl reorganizaci prodeje včetně posílení odpovědnosti regionálních týmů. Změnou Porsche dokončuje restrukturalizaci představenstva; finanční dopad nevyčíslilo. Relevantní pro prodejní strategii evropské automobilky.",
-          "en": "PAG911 | Porsche AG announced that sales and marketing executive board member Matthias Becker will leave on 30 September 2027; his successor will be announced later. Since February 2025, Becker has led a sales reorganization including increased responsibility for regional teams. The change completes Porsche's executive board restructuring; no financial impact was quantified. Relevant to the European automaker's sales strategy."
-        }
-      }
-    },
-    {
-      "eventKey": "ls-telcom-fy2026-preliminary-guidance-20261204",
-      "title": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
-      "publishedAtUtc": "2026-12-04T11:41:00Z",
-      "publishedAtPrague": "04. 12. 2026, 12:41",
-      "time": "04. 12. 2026, 12:41",
-      "importanceScore": 51,
-      "category": "corporate",
-      "source": "LS telcom / EQS",
-      "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "LS telcom / EQS",
-          "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
-          "en": "LS telcom | Preliminary FY2025/2026 revenue rose 6.2% to EUR 38.8 million from EUR 36.6 million, and EBIT increased to EUR 813,000 from EUR 722,000, within guidance. Defence and sporting-event projects supported growth; defence's share of revenue rose from 16.4% to 26.2%, with exports accounting for 89%. Secured orders as of 30 September rose to EUR 40.5 million from EUR 36.4 million. For FY2026/2027, the company expects revenue of EUR 38–44 million and EBIT of EUR 0.5–1.4 million. Relevant to German radio-spectrum management technology and defence orders."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-made-in-europe-morocco-20261203",
-      "title": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
-      "publishedAtUtc": "2026-12-03T19:08:00Z",
-      "publishedAtPrague": "03. 12. 2026 20:08",
-      "time": "03. 12. 2026 20:08",
-      "importanceScore": 69,
-      "category": "regulation",
-      "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
-          "en": "EU | Morocco is seeking inclusion in the Made in Europe framework. According to Reuters, the current proposal restricts future vehicles manufactured in Morocco from accessing European public procurement and incentives. According to the Moroccan employers' association, 60% of the parts in these vehicles come from Europe; Moroccan automotive exports amounted to 154.4 billion dirhams ($15.4 billion) in 2025. Risk to Renault and Stellantis supply chains; the proposal is not an adopted rule."
-        }
-      }
-    },
-    {
-      "eventKey": "shelly-schneider-fsc-tender-publication-20261203",
-      "title": "SU / SLYG | Bulharská komise pro finanční dohled povolila zveřejnění nabídky na převzetí akcií Shelly Group ze strany nepřímé plně vlastněné dceřiné společnosti Schneider Electric. Nabízející má tři pracovní dny na zveřejnění nabídky včetně stanoviska vedení Shelly. Jde o regulatorní krok, nikoli dokončení převzetí; relevantní pro evropský trh automatizace budov a IoT.",
-      "publishedAtUtc": "2026-12-03T18:30:00Z",
-      "publishedAtPrague": "03. 12. 2026, 19:30",
-      "time": "03. 12. 2026, 19:30",
-      "importanceScore": 66,
-      "category": "corporate",
-      "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-bulgarian-fsc-approved-schneider-electrics-tender-offer/83377c9a-69c5-4a1b-a8ac-b110d0206a11_en",
-      "source": "Shelly Group / EQS",
-      "sourceLinks": [
-        {
-          "label": "Shelly Group / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-bulgarian-fsc-approved-schneider-electrics-tender-offer/83377c9a-69c5-4a1b-a8ac-b110d0206a11_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "SU / SLYG | Bulharská komise pro finanční dohled povolila zveřejnění nabídky na převzetí akcií Shelly Group ze strany nepřímé plně vlastněné dceřiné společnosti Schneider Electric. Nabízející má tři pracovní dny na zveřejnění nabídky včetně stanoviska vedení Shelly. Jde o regulatorní krok, nikoli dokončení převzetí; relevantní pro evropský trh automatizace budov a IoT.",
-          "en": "SU / SLYG | Bulgaria's Financial Supervision Commission authorized publication of a tender offer for Shelly Group shares by an indirect wholly owned subsidiary of Schneider Electric. The bidder has three working days to publish the offer, including Shelly management's opinion. This is a regulatory step, not completion of the takeover; relevant to the European building automation and IoT market."
-        }
-      }
-    },
-    {
-      "eventKey": "asml-dutch-tech-job-cuts-revision-20261203",
-      "title": "ASML | Výrobce litografických zařízení podle Reuters nově zvažuje zrušení 441 pracovních míst v nizozemské technologické divizi místo dříve oznámených 1 300; přibližně 110 zaměstnanců z dotčených pozic zvolilo dobrovolný odchod. Revize mění rozsah reorganizace klíčového evropského dodavatele polovodičového průmyslu; finanční dopad nebyl zveřejněn.",
-      "publishedAtUtc": "2026-12-03T18:13:00Z",
-      "publishedAtPrague": "03. 12. 2026, 19:13",
-      "time": "03. 12. 2026, 19:13",
-      "importanceScore": 65,
-      "category": "corporate",
-      "url": "https://www.reuters.com/business/world-at-work/asml-cut-441-jobs-dutch-tech-unit-not-1300-was-earlier-announced-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/world-at-work/asml-cut-441-jobs-dutch-tech-unit-not-1300-was-earlier-announced-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "ASML | Výrobce litografických zařízení podle Reuters nově zvažuje zrušení 441 pracovních míst v nizozemské technologické divizi místo dříve oznámených 1 300; přibližně 110 zaměstnanců z dotčených pozic zvolilo dobrovolný odchod. Revize mění rozsah reorganizace klíčového evropského dodavatele polovodičového průmyslu; finanční dopad nebyl zveřejněn.",
-          "en": "ASML | According to Reuters, the lithography equipment maker is now considering eliminating 441 jobs in its Dutch technology division instead of the previously announced 1,300; approximately 110 employees in the affected positions opted for voluntary departure. The revision changes the scope of restructuring at a key European semiconductor industry supplier; the financial impact has not been disclosed."
-        }
-      }
-    },
-    {
-      "eventKey": "airbus-a330neo-trent7000-repair-20261203",
-      "title": "AIR | Rolls-Royce mění vadné díly hydromechanických jednotek některých motorů Trent 7000 po aktualizaci softwaru. Airbus uvedl, že čtyři potenciálně dotčená letadla A330neo byla opravena na montážní lince a malý počet provozovaných letadel se opravuje. Bloomberg uvádí přibližně dvě desítky strojů; finanční dopad nebyl zveřejněn. Riziko pro tempo dodávek Airbusu.",
-      "publishedAtUtc": "2026-12-03T17:47:00Z",
-      "publishedAtPrague": "03. 12. 2026, 18:47",
-      "time": "03. 12. 2026, 18:47",
-      "importanceScore": 66,
-      "category": "corporate",
-      "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "AIR | Rolls-Royce mění vadné díly hydromechanických jednotek některých motorů Trent 7000 po aktualizaci softwaru. Airbus uvedl, že čtyři potenciálně dotčená letadla A330neo byla opravena na montážní lince a malý počet provozovaných letadel se opravuje. Bloomberg uvádí přibližně dvě desítky strojů; finanční dopad nebyl zveřejněn. Riziko pro tempo dodávek Airbusu.",
-          "en": "AIR | Rolls-Royce is replacing defective hydromechanical unit components in certain Trent 7000 engines following a software update. Airbus said four potentially affected A330neo aircraft had been repaired on the assembly line and a small number of in-service aircraft were undergoing repairs. Bloomberg reports approximately two dozen aircraft; the financial impact has not been disclosed. Risk to Airbus's delivery pace."
-        }
-      }
-    },
-    {
-      "eventKey": "q-beyond-cfo-departure-20261204",
-      "title": "q.beyond | Finanční ředitelka Nora Wolters po téměř čtyřech letech po dohodě s dozorčí radou končí k závěru 4. 12. Její odpovědnosti včetně financí, personalistiky, nákupu a vztahů s investory přebírá generální ředitel Thies Rixen, který bude jediným členem představenstva. Wolters se podílela na reorganizaci kapitálové struktury a převzetí většinového podílu v GITG AG. Relevantní pro kontinuitu řízení a finanční dohled německého poskytovatele cloudových a IT služeb; finanční dopad změny nebyl zveřejněn.",
-      "publishedAtUtc": "2026-12-04T08:12:00Z",
-      "publishedAtPrague": "04. 12. 2026, 09:12",
-      "time": "04. 12. 2026, 09:12",
-      "importanceScore": 48,
-      "category": "corporate",
-      "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en",
-      "source": "q.beyond AG (EQS News)",
-      "sourceLinks": [
-        {
-          "label": "q.beyond AG (EQS News)",
-          "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "q.beyond | Finanční ředitelka Nora Wolters po téměř čtyřech letech po dohodě s dozorčí radou končí k závěru 4. 12. Její odpovědnosti včetně financí, personalistiky, nákupu a vztahů s investory přebírá generální ředitel Thies Rixen, který bude jediným členem představenstva. Wolters se podílela na reorganizaci kapitálové struktury a převzetí většinového podílu v GITG AG. Relevantní pro kontinuitu řízení a finanční dohled německého poskytovatele cloudových a IT služeb; finanční dopad změny nebyl zveřejněn.",
-          "en": "q.beyond | After almost four years, CFO Nora Wolters is leaving at the close of 4 December by agreement with the supervisory board. Her responsibilities, including finance, human resources, procurement and investor relations, are being taken over by CEO Thies Rixen, who will be the sole member of the management board. Wolters participated in the capital structure reorganization and acquisition of a majority stake in GITG AG. Relevant to management continuity and financial oversight at the German cloud and IT services provider; the financial impact of the change has not been disclosed."
-        }
-      }
-    },
-    {
-      "eventKey": "nakiki-convertible-bonds-20261204",
-      "title": "Nakiki SE | Německá společnost schválila emisi dvou sérií konvertibilních dluhopisů každou až za 550 tis. EUR, celkem až 1,1 mil. EUR, za 100 % nominálu, s úrokem 2,75 % ročně a počáteční konverzní cenou 2 EUR za akcii. Splatnost je 31. 12. 2029, přednostní úpis akcionářů 8.–22. 12. 2026. Relevantní pro financování emitenta a možné ředění akcií.",
-      "publishedAtUtc": "2026-12-04T10:32:00Z",
-      "publishedAtPrague": "04. 12. 2026, 11:32",
-      "time": "04. 12. 2026, 11:32",
-      "importanceScore": 42,
-      "category": "corporate",
-      "source": "Nakiki / EQS",
-      "url": "https://www.eqs-news.com/de/news/ad-hoc/nakiki-se-beschliesst-begebung-von-zwei-wandelanleiheserien-ueber-bis-zu-11-mio-eur/f4441463-e70a-49b2-a1f5-d65607e3d1ed_de",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Nakiki / EQS",
-          "url": "https://www.eqs-news.com/de/news/ad-hoc/nakiki-se-beschliesst-begebung-von-zwei-wandelanleiheserien-ueber-bis-zu-11-mio-eur/f4441463-e70a-49b2-a1f5-d65607e3d1ed_de"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "Nakiki SE | Německá společnost schválila emisi dvou sérií konvertibilních dluhopisů každou až za 550 tis. EUR, celkem až 1,1 mil. EUR, za 100 % nominálu, s úrokem 2,75 % ročně a počáteční konverzní cenou 2 EUR za akcii. Splatnost je 31. 12. 2029, přednostní úpis akcionářů 8.–22. 12. 2026. Relevantní pro financování emitenta a možné ředění akcií.",
-          "en": "Nakiki SE | The German company approved the issuance of two series of convertible bonds of up to EUR 550,000 each, totalling up to EUR 1.1 million, at 100% of face value, with annual interest of 2.75% and an initial conversion price of EUR 2 per share. Maturity is 31 December 2029, and shareholders' pre-emptive subscription period runs from 8 to 22 December 2026. Relevant to issuer financing and potential share dilution."
-        }
-      }
-    },
-    {
-      "eventKey": "amundi-global-outlook-ai-inflation-china-20261203",
-      "title": "Amundi | Investiční ředitel největšího evropského správce aktiv, který spravuje téměř 2,6 bil. EUR, v rozhovoru pro Reuters očekává zmírnění inflace v roce 2027 díky stabilizaci energií, bazickému efektu a ochlazování trhu bydlení. Ve druhém čtvrtletí 2027 očekává přecenění AI akcií kvůli méně příznivému výhledu dalších let a riziku nedostatečného financování datacenter. Amundi v listopadu zmírnila podvážení čínských akcií, nadále však zůstává opatrná; jde o názor správce aktiv, nikoli potvrzený budoucí vývoj. Relevantní pro alokaci evropských fondů a ocenění technologického sektoru.",
-      "publishedAtUtc": "2026-12-03T17:26:00Z",
-      "publishedAtPrague": "03. 12. 2026, 18:26",
-      "time": "03. 12. 2026, 18:26",
-      "importanceScore": 60,
-      "category": "markets",
-      "url": "https://www.reuters.com/business/finance/amundi-is-bullish-chinas-economy-wary-its-stocks-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/amundi-is-bullish-chinas-economy-wary-its-stocks-2026-12-03/"
-        },
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/economy-news/amundi-is-bullish-on-chinas-economy-but-wary-of-its-stocks-5065150"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Amundi | Investiční ředitel největšího evropského správce aktiv, který spravuje téměř 2,6 bil. EUR, v rozhovoru pro Reuters očekává zmírnění inflace v roce 2027 díky stabilizaci energií, bazickému efektu a ochlazování trhu bydlení. Ve druhém čtvrtletí 2027 očekává přecenění AI akcií kvůli méně příznivému výhledu dalších let a riziku nedostatečného financování datacenter. Amundi v listopadu zmírnila podvážení čínských akcií, nadále však zůstává opatrná; jde o názor správce aktiv, nikoli potvrzený budoucí vývoj. Relevantní pro alokaci evropských fondů a ocenění technologického sektoru.",
-          "en": "Amundi | In a Reuters interview, the chief investment officer of Europe's largest asset manager, which manages nearly €2.6 trillion, expects inflation to ease in 2027 due to stabilizing energy prices, base effects and a cooling housing market. In the second quarter of 2027, he expects a repricing of AI equities due to a less favorable outlook for subsequent years and the risk of insufficient data-center financing. Amundi reduced its underweight in Chinese equities in November but remains cautious; this is the asset manager's view, not a confirmed future outcome. Relevant to European fund allocations and technology sector valuations."
-        }
-      }
-    },
-    {
-      "eventKey": "dierig-holding-scale-segment-transfer-20261204",
-      "title": "Dierig Holding | Představenstvo a dozorčí rada německé společnosti schválily přechod akcií z regulovaného trhu do segmentu Scale frankfurtské burzy, podmíněný splněním všech požadavků k 23. 12. 2026. Společnost očekává nižší regulatorní a administrativní zátěž a uvolnění zdrojů pro provozní činnost; organizované obchodování ve Frankfurtu má pokračovat. Finanční úspory nebyly vyčísleny. Relevantní pro náklady emitenta a režim obchodování jeho akcií.",
-      "publishedAtUtc": "2026-12-04T09:30:00Z",
-      "publishedAtPrague": "04. 12. 2026, 10:30",
-      "importanceScore": 42,
-      "category": "corporate",
-      "source": "Dierig Holding / EQS",
-      "url": "https://www.eqs-news.com/de/news/ad-hoc/dierig-holding-aktiengesellschaft-beabsichtigt-wechsel-vom-regulierten-markt-in-das-scale-segment-im-freiverkehr-der-frankfurter-wertpapierborse/853daf0c-60b9-4ee4-adf9-34267655cbbb",
-      "time": "04. 12. 2026, 10:30",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Dierig Holding / EQS",
-          "url": "https://www.eqs-news.com/de/news/ad-hoc/dierig-holding-aktiengesellschaft-beabsichtigt-wechsel-vom-regulierten-markt-in-das-scale-segment-im-freiverkehr-der-frankfurter-wertpapierborse/853daf0c-60b9-4ee4-adf9-34267655cbbb"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "Dierig Holding | Představenstvo a dozorčí rada německé společnosti schválily přechod akcií z regulovaného trhu do segmentu Scale frankfurtské burzy, podmíněný splněním všech požadavků k 23. 12. 2026. Společnost očekává nižší regulatorní a administrativní zátěž a uvolnění zdrojů pro provozní činnost; organizované obchodování ve Frankfurtu má pokračovat. Finanční úspory nebyly vyčísleny. Relevantní pro náklady emitenta a režim obchodování jeho akcií.",
-          "en": "Dierig Holding | The German company's management and supervisory boards approved moving its shares from the regulated market to the Frankfurt Stock Exchange's Scale segment, subject to all requirements being met by 23 December 2026. The company expects a lower regulatory and administrative burden and more resources for operating activities; organized trading in Frankfurt is to continue. Financial savings have not been quantified. Relevant to the issuer's costs and the trading framework for its shares."
-        }
-      }
-    },
-    {
-      "eventKey": "allane-fleet-leasing-leadership-20261204",
-      "title": "Allane | Christian Gelhard převzal vedení divize leasingu firemních flotil, která spravuje přes 30 000 smluv. Má více než 25 let zkušeností v automobilovém a leasingovém sektoru a dříve řídil prodej v KINTO Deutschland (Toyota). Změna je relevantní pro řízení leasingového portfolia německé společnosti; finanční dopad nebyl zveřejněn.",
-      "publishedAtUtc": "2026-12-04T08:28:00Z",
-      "publishedAtPrague": "04. 12. 2026, 09:28",
-      "importanceScore": 43,
-      "category": "corporate",
-      "source": "Allane / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/allane-mobility-group-christian-gelhard-takes-over-leadership-of-the-fleet-leasing-division/3cee3368-13cd-499b-8bb8-2f810bf44379_en",
-      "time": "04. 12. 2026, 09:28",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Allane / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/allane-mobility-group-christian-gelhard-takes-over-leadership-of-the-fleet-leasing-division/3cee3368-13cd-499b-8bb8-2f810bf44379_en"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "Allane | Christian Gelhard převzal vedení divize leasingu firemních flotil, která spravuje přes 30 000 smluv. Má více než 25 let zkušeností v automobilovém a leasingovém sektoru a dříve řídil prodej v KINTO Deutschland (Toyota). Změna je relevantní pro řízení leasingového portfolia německé společnosti; finanční dopad nebyl zveřejněn.",
-          "en": "Allane | Christian Gelhard took over leadership of the corporate fleet leasing division, which manages more than 30,000 contracts. He has more than 25 years of experience in the automotive and leasing sectors and previously led sales at KINTO Deutschland (Toyota). The change is relevant to management of the German company's leasing portfolio; the financial impact has not been disclosed."
-        }
-      }
-    },
-    {
-      "eventKey": "air-france-klm-aravel-group-sas-strategy-20261203",
-      "title": "Air France-KLM | Skupina oznámila přechod na zastřešující značku Aravel Group; právní změnu názvu předloží akcionářům 14. 4. 2027, burzovní symbol a ISIN zůstávají. Integrace SAS od roku 2027 podléhá souhlasu regulátorů hospodářské soutěže. Skupina s tržbami 33 mld. EUR za rok 2025 investuje do obnovy flotily více než 2 mld. EUR ročně a do roku 2030 cílí na 80 % letadel nejnovější generace. Relevantní pro konsolidaci a investice evropské letecké dopravy.",
-      "publishedAtUtc": "2026-12-03T15:45:00Z",
-      "publishedAtPrague": "03. 12. 2026, 16:45",
-      "time": "03. 12. 2026, 16:45",
-      "importanceScore": 60,
-      "category": "corporate",
-      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414996/0/en/air-france-klm-opens-a-new-era-and-becomes-aravel-group.html",
-      "source": "Air France-KLM / GlobeNewswire",
-      "sourceLinks": [
-        {
-          "label": "Air France-KLM (GlobeNewswire)",
-          "url": "https://www.globenewswire.com/news-release/2026/12/03/3414996/0/en/air-france-klm-opens-a-new-era-and-becomes-aravel-group.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Air France-KLM | Skupina oznámila přechod na zastřešující značku Aravel Group; právní změnu názvu předloží akcionářům 14. 4. 2027, burzovní symbol a ISIN zůstávají. Integrace SAS od roku 2027 podléhá souhlasu regulátorů hospodářské soutěže. Skupina s tržbami 33 mld. EUR za rok 2025 investuje do obnovy flotily více než 2 mld. EUR ročně a do roku 2030 cílí na 80 % letadel nejnovější generace. Relevantní pro konsolidaci a investice evropské letecké dopravy.",
-          "en": "Air France-KLM | The group announced a transition to the umbrella brand Aravel Group; it will submit the legal name change to shareholders on 14 April 2027, while the ticker and ISIN remain unchanged. SAS integration from 2027 is subject to competition regulator approval. The group, with €33 billion in 2025 revenue, invests more than €2 billion annually in fleet renewal and targets 80% latest-generation aircraft by 2030. Relevant to consolidation and investment in European air transport."
-        }
-      }
-    },
-    {
-      "eventKey": "cairn-homes-buyback-20261203",
-      "title": "Cairn Homes | Irský developer 3. 12. odkoupil 100 000 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,8623 EUR a 30 000 v Londýně za 2,3861 GBP. Akcie následně zruší; po vypořádání a zrušení zůstane 621 756 464 akcií v oběhu. Relevantní pro kapitálovou politiku evropského rezidenčního developmentu.",
-      "publishedAtUtc": "2026-12-04T07:00:00Z",
-      "publishedAtPrague": "04. 12. 2026, 08:00",
-      "time": "04. 12. 2026, 08:00",
-      "importanceScore": 42,
-      "category": "corporate",
-      "source": "Cairn Homes / EQS",
-      "url": "https://www.tradingview.com/news/eqs:a6afc0d6d094b:0-cairn-homes-plc-transaction-in-own-shares/",
-      "sourceLinks": [
-        {
-          "label": "Cairn Homes / EQS (TradingView)",
-          "url": "https://www.tradingview.com/news/eqs:a6afc0d6d094b:0-cairn-homes-plc-transaction-in-own-shares/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Cairn Homes | Irský developer 3. 12. odkoupil 100 000 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,8623 EUR a 30 000 v Londýně za 2,3861 GBP. Akcie následně zruší; po vypořádání a zrušení zůstane 621 756 464 akcií v oběhu. Relevantní pro kapitálovou politiku evropského rezidenčního developmentu.",
-          "en": "Cairn Homes | The Irish homebuilder repurchased 100,000 of its own shares on 3 December, including 70,000 in Dublin at a volume-weighted average price of €2.8623 and 30,000 in London at £2.3861. It will subsequently cancel the shares; following settlement and cancellation, 621,756,464 shares will remain outstanding. Relevant to capital allocation in European residential development."
-        }
-      }
-    },
-    {
-      "eventKey": "delivery-hero-term-loan-add-on-20261204",
-      "title": "Delivery Hero | Německá společnost úspěšně umístila navýšení zajištěného úvěru Term Loan B o 1,25 mld. USD při sazbě Term SOFR +350 bb; celková jistina dosahuje přibližně 2,6 mld. USD, splatnost v prosinci 2029 se nemění. Část čistého výnosu použije na splacení konvertibilních dluhopisů splatných 23. 1. 2027 (6,1 mil. EUR) a za podmínky souhlasu vedení a tržních podmínek na nabídku odkupu dluhopisů splatných 15. 1. 2028 (750 mil. EUR). Zbytek je určen na obecné firemní účely včetně případných dalších odkupů konvertibilních dluhopisů. Relevantní pro náklady financování a profil splatnosti dluhu evropské společnosti.",
-      "publishedAtUtc": "2026-12-04T12:38:00Z",
-      "publishedAtPrague": "04. 12. 2026, 13:38",
-      "time": "04. 12. 2026, 13:38",
-      "importanceScore": 78,
-      "category": "corporate",
-      "source": "Delivery Hero / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/delivery-hero-successfully-allocates-add-on-to-term-loan-b-facility/b938272f-c31d-4df1-b43b-183b67f936ee_en",
-      "sourceLinks": [
-        {
-          "label": "Delivery Hero / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/delivery-hero-successfully-allocates-add-on-to-term-loan-b-facility/b938272f-c31d-4df1-b43b-183b67f936ee_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Delivery Hero | Německá společnost úspěšně umístila navýšení zajištěného úvěru Term Loan B o 1,25 mld. USD při sazbě Term SOFR +350 bb; celková jistina dosahuje přibližně 2,6 mld. USD, splatnost v prosinci 2029 se nemění. Část čistého výnosu použije na splacení konvertibilních dluhopisů splatných 23. 1. 2027 (6,1 mil. EUR) a za podmínky souhlasu vedení a tržních podmínek na nabídku odkupu dluhopisů splatných 15. 1. 2028 (750 mil. EUR). Zbytek je určen na obecné firemní účely včetně případných dalších odkupů konvertibilních dluhopisů. Relevantní pro náklady financování a profil splatnosti dluhu evropské společnosti.",
-          "en": "Delivery Hero | The German company successfully allocated a USD 1.25 billion add-on to its secured Term Loan B at Term SOFR plus 350 basis points; total principal is approximately USD 2.6 billion, with maturity unchanged in December 2029. Part of the net proceeds will repay convertible bonds due 23 January 2027 (EUR 6.1 million) and, subject to board approvals and market conditions, finance a tender for convertible bonds due 15 January 2028 (EUR 750 million). The remainder is for general corporate purposes, including possible further convertible bond repurchases. Relevant to the European company's funding costs and debt maturity profile."
         }
       }
     },
@@ -597,9 +247,388 @@
           "en": "PNE | The German developer completed the sale of its French Chéry wind farm project to JP Energie Environnement. Two turbines have a combined capacity of 10 MW; the revised permit increases projected output by 22%. The project secured support in France's PPE2 auction in November 2025. Transaction price undisclosed. At 30 September the group's project pipeline totaled approximately 21 GW. Relevant to European renewable energy investment."
         }
       }
+    },
+    {
+      "eventKey": "befesa-mdax-return-20261204",
+      "title": "Befesa | Lucemburská společnost zaměřená na recyklaci odpadu z ocelářství a výroby hliníku se 21. 12. vrátí do MDAX. Očekává rekordní upravenou EBITDA za rok 2026 ve výši 286–296 mil. EUR, čtvrtý meziroční růst v řadě, a čistou finanční páku kolem 1,7násobku na konci roku, nejnižší od IPO. Představenstvo posoudí případné dodatečné výnosy pro akcionáře; nejde o schválenou výplatu. Relevantní pro složení německého indexu a finanční kondici evropského průmyslu.",
+      "publishedAtUtc": "2026-12-04T08:30:00Z",
+      "publishedAtPrague": "04. 12. 2026, 09:30",
+      "time": "04. 12. 2026, 09:30",
+      "importanceScore": 60,
+      "category": "corporate",
+      "source": "Befesa / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/befesa-to-rejoin-the-mdax-amid-strong-business-momentum-and-a-strengthened-financial-position/9d066aa5-c054-4470-8a7f-a3d29cc3597a_en",
+      "sourceLinks": [
+        {
+          "label": "Befesa / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/befesa-to-rejoin-the-mdax-amid-strong-business-momentum-and-a-strengthened-financial-position/9d066aa5-c054-4470-8a7f-a3d29cc3597a_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Befesa | Lucemburská společnost zaměřená na recyklaci odpadu z ocelářství a výroby hliníku se 21. 12. vrátí do MDAX. Očekává rekordní upravenou EBITDA za rok 2026 ve výši 286–296 mil. EUR, čtvrtý meziroční růst v řadě, a čistou finanční páku kolem 1,7násobku na konci roku, nejnižší od IPO. Představenstvo posoudí případné dodatečné výnosy pro akcionáře; nejde o schválenou výplatu. Relevantní pro složení německého indexu a finanční kondici evropského průmyslu.",
+          "en": "Befesa | The Luxembourg-based steel and aluminium waste recycling company will rejoin the MDAX on 21 December. It expects record adjusted EBITDA of €286–296 million for 2026, its fourth consecutive annual increase, and year-end net leverage of around 1.7x, the lowest since its IPO. The board will evaluate potential additional shareholder returns; no payout has been approved. Relevant to the composition of the German index and the financial health of European industry."
+        }
+      }
+    },
+    {
+      "eventKey": "spie-share-for-you-2026-capital-increase-20261204",
+      "title": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
+      "publishedAtUtc": "2026-12-04T07:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 08:00",
+      "time": "04. 12. 2026, 08:00",
+      "importanceScore": 60,
+      "category": "corporate",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html",
+      "source": "SPIE SA / GlobeNewswire",
+      "sourceLinks": [
+        {
+          "label": "SPIE SA / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
+          "en": "SPIE | More than 27,000 employees in 18 countries joined the employee share plan (nearly 25,000 last year), including more than 6,000 first-time participants. Employees invested €67 million; the company issued 2,427,355 new shares on 3 December. The subscription price after a 20% discount was €35.36, and participants could receive up to 20 additional shares. Employees now hold approximately 9% of the capital through these plans. SPIE plans a share buyback in early 2027 to partly offset dilution from this plan and the long-term incentive plan; the size has not yet been disclosed. Relevant to the European technical services group's capital structure."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-made-in-europe-morocco-20261203",
+      "title": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
+      "publishedAtUtc": "2026-12-03T19:08:00Z",
+      "publishedAtPrague": "03. 12. 2026 20:08",
+      "time": "03. 12. 2026 20:08",
+      "importanceScore": 69,
+      "category": "regulation",
+      "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
+          "en": "EU | Morocco is seeking inclusion in the Made in Europe framework. According to Reuters, the current proposal restricts future vehicles manufactured in Morocco from accessing European public procurement and incentives. According to the Moroccan employers' association, 60% of the parts in these vehicles come from Europe; Moroccan automotive exports amounted to 154.4 billion dirhams ($15.4 billion) in 2025. Risk to Renault and Stellantis supply chains; the proposal is not an adopted rule."
+        }
+      }
+    },
+    {
+      "eventKey": "porsche-sales-marketing-board-transition-20261204",
+      "title": "PAG911 | Porsche AG oznámila, že člen představenstva pro prodej a marketing Matthias Becker odejde 30. 9. 2027; nástupce oznámí později. Becker od února 2025 vedl reorganizaci prodeje včetně posílení odpovědnosti regionálních týmů. Změnou Porsche dokončuje restrukturalizaci představenstva; finanční dopad nevyčíslilo. Relevantní pro prodejní strategii evropské automobilky.",
+      "publishedAtUtc": "2026-12-04T11:12:00Z",
+      "publishedAtPrague": "04. 12. 2026, 12:12",
+      "time": "04. 12. 2026, 12:12",
+      "importanceScore": 53,
+      "category": "corporate",
+      "source": "Porsche AG / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/porsche-sets-the-course-for-the-next-phase-of-development-in-sales-and-marketing/431c3df8-3cf5-48e5-a92c-a9c1a456854f_en",
+      "sourceLinks": [
+        {
+          "label": "Porsche AG / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/porsche-sets-the-course-for-the-next-phase-of-development-in-sales-and-marketing/431c3df8-3cf5-48e5-a92c-a9c1a456854f_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "PAG911 | Porsche AG oznámila, že člen představenstva pro prodej a marketing Matthias Becker odejde 30. 9. 2027; nástupce oznámí později. Becker od února 2025 vedl reorganizaci prodeje včetně posílení odpovědnosti regionálních týmů. Změnou Porsche dokončuje restrukturalizaci představenstva; finanční dopad nevyčíslilo. Relevantní pro prodejní strategii evropské automobilky.",
+          "en": "PAG911 | Porsche AG announced that sales and marketing executive board member Matthias Becker will leave on 30 September 2027; his successor will be announced later. Since February 2025, Becker has led a sales reorganization including increased responsibility for regional teams. The change completes Porsche's executive board restructuring; no financial impact was quantified. Relevant to the European automaker's sales strategy."
+        }
+      }
+    },
+    {
+      "eventKey": "shelly-schneider-fsc-tender-publication-20261203",
+      "title": "SU / SLYG | Bulharská komise pro finanční dohled povolila zveřejnění nabídky na převzetí akcií Shelly Group ze strany nepřímé plně vlastněné dceřiné společnosti Schneider Electric. Nabízející má tři pracovní dny na zveřejnění nabídky včetně stanoviska vedení Shelly. Jde o regulatorní krok, nikoli dokončení převzetí; relevantní pro evropský trh automatizace budov a IoT.",
+      "publishedAtUtc": "2026-12-03T18:30:00Z",
+      "publishedAtPrague": "03. 12. 2026, 19:30",
+      "time": "03. 12. 2026, 19:30",
+      "importanceScore": 66,
+      "category": "corporate",
+      "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-bulgarian-fsc-approved-schneider-electrics-tender-offer/83377c9a-69c5-4a1b-a8ac-b110d0206a11_en",
+      "source": "Shelly Group / EQS",
+      "sourceLinks": [
+        {
+          "label": "Shelly Group / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-bulgarian-fsc-approved-schneider-electrics-tender-offer/83377c9a-69c5-4a1b-a8ac-b110d0206a11_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "SU / SLYG | Bulharská komise pro finanční dohled povolila zveřejnění nabídky na převzetí akcií Shelly Group ze strany nepřímé plně vlastněné dceřiné společnosti Schneider Electric. Nabízející má tři pracovní dny na zveřejnění nabídky včetně stanoviska vedení Shelly. Jde o regulatorní krok, nikoli dokončení převzetí; relevantní pro evropský trh automatizace budov a IoT.",
+          "en": "SU / SLYG | Bulgaria's Financial Supervision Commission authorized publication of a tender offer for Shelly Group shares by an indirect wholly owned subsidiary of Schneider Electric. The bidder has three working days to publish the offer, including Shelly management's opinion. This is a regulatory step, not completion of the takeover; relevant to the European building automation and IoT market."
+        }
+      }
+    },
+    {
+      "eventKey": "airbus-a330neo-trent7000-repair-20261203",
+      "title": "AIR | Rolls-Royce mění vadné díly hydromechanických jednotek některých motorů Trent 7000 po aktualizaci softwaru. Airbus uvedl, že čtyři potenciálně dotčená letadla A330neo byla opravena na montážní lince a malý počet provozovaných letadel se opravuje. Bloomberg uvádí přibližně dvě desítky strojů; finanční dopad nebyl zveřejněn. Riziko pro tempo dodávek Airbusu.",
+      "publishedAtUtc": "2026-12-03T17:47:00Z",
+      "publishedAtPrague": "03. 12. 2026, 18:47",
+      "time": "03. 12. 2026, 18:47",
+      "importanceScore": 66,
+      "category": "corporate",
+      "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/rolls-royce-replaces-faulty-part-some-trent-7000-engines-powering-airbus-a330s-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "AIR | Rolls-Royce mění vadné díly hydromechanických jednotek některých motorů Trent 7000 po aktualizaci softwaru. Airbus uvedl, že čtyři potenciálně dotčená letadla A330neo byla opravena na montážní lince a malý počet provozovaných letadel se opravuje. Bloomberg uvádí přibližně dvě desítky strojů; finanční dopad nebyl zveřejněn. Riziko pro tempo dodávek Airbusu.",
+          "en": "AIR | Rolls-Royce is replacing defective hydromechanical unit components in certain Trent 7000 engines following a software update. Airbus said four potentially affected A330neo aircraft had been repaired on the assembly line and a small number of in-service aircraft were undergoing repairs. Bloomberg reports approximately two dozen aircraft; the financial impact has not been disclosed. Risk to Airbus's delivery pace."
+        }
+      }
+    },
+    {
+      "eventKey": "asml-dutch-tech-job-cuts-revision-20261203",
+      "title": "ASML | Výrobce litografických zařízení podle Reuters nově zvažuje zrušení 441 pracovních míst v nizozemské technologické divizi místo dříve oznámených 1 300; přibližně 110 zaměstnanců z dotčených pozic zvolilo dobrovolný odchod. Revize mění rozsah reorganizace klíčového evropského dodavatele polovodičového průmyslu; finanční dopad nebyl zveřejněn.",
+      "publishedAtUtc": "2026-12-03T18:13:00Z",
+      "publishedAtPrague": "03. 12. 2026, 19:13",
+      "time": "03. 12. 2026, 19:13",
+      "importanceScore": 65,
+      "category": "corporate",
+      "url": "https://www.reuters.com/business/world-at-work/asml-cut-441-jobs-dutch-tech-unit-not-1300-was-earlier-announced-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/world-at-work/asml-cut-441-jobs-dutch-tech-unit-not-1300-was-earlier-announced-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "ASML | Výrobce litografických zařízení podle Reuters nově zvažuje zrušení 441 pracovních míst v nizozemské technologické divizi místo dříve oznámených 1 300; přibližně 110 zaměstnanců z dotčených pozic zvolilo dobrovolný odchod. Revize mění rozsah reorganizace klíčového evropského dodavatele polovodičového průmyslu; finanční dopad nebyl zveřejněn.",
+          "en": "ASML | According to Reuters, the lithography equipment maker is now considering eliminating 441 jobs in its Dutch technology division instead of the previously announced 1,300; approximately 110 employees in the affected positions opted for voluntary departure. The revision changes the scope of restructuring at a key European semiconductor industry supplier; the financial impact has not been disclosed."
+        }
+      }
+    },
+    {
+      "eventKey": "ls-telcom-fy2026-preliminary-guidance-20261204",
+      "title": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
+      "publishedAtUtc": "2026-12-04T11:41:00Z",
+      "publishedAtPrague": "04. 12. 2026, 12:41",
+      "time": "04. 12. 2026, 12:41",
+      "importanceScore": 51,
+      "category": "corporate",
+      "source": "LS telcom / EQS",
+      "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "LS telcom / EQS",
+          "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
+          "en": "LS telcom | Preliminary FY2025/2026 revenue rose 6.2% to EUR 38.8 million from EUR 36.6 million, and EBIT increased to EUR 813,000 from EUR 722,000, within guidance. Defence and sporting-event projects supported growth; defence's share of revenue rose from 16.4% to 26.2%, with exports accounting for 89%. Secured orders as of 30 September rose to EUR 40.5 million from EUR 36.4 million. For FY2026/2027, the company expects revenue of EUR 38–44 million and EBIT of EUR 0.5–1.4 million. Relevant to German radio-spectrum management technology and defence orders."
+        }
+      }
+    },
+    {
+      "eventKey": "amundi-global-outlook-ai-inflation-china-20261203",
+      "title": "Amundi | Investiční ředitel největšího evropského správce aktiv, který spravuje téměř 2,6 bil. EUR, v rozhovoru pro Reuters očekává zmírnění inflace v roce 2027 díky stabilizaci energií, bazickému efektu a ochlazování trhu bydlení. Ve druhém čtvrtletí 2027 očekává přecenění AI akcií kvůli méně příznivému výhledu dalších let a riziku nedostatečného financování datacenter. Amundi v listopadu zmírnila podvážení čínských akcií, nadále však zůstává opatrná; jde o názor správce aktiv, nikoli potvrzený budoucí vývoj. Relevantní pro alokaci evropských fondů a ocenění technologického sektoru.",
+      "publishedAtUtc": "2026-12-03T17:26:00Z",
+      "publishedAtPrague": "03. 12. 2026, 18:26",
+      "time": "03. 12. 2026, 18:26",
+      "importanceScore": 60,
+      "category": "markets",
+      "url": "https://www.reuters.com/business/finance/amundi-is-bullish-chinas-economy-wary-its-stocks-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/amundi-is-bullish-chinas-economy-wary-its-stocks-2026-12-03/"
+        },
+        {
+          "label": "Reuters / Investing.com",
+          "url": "https://www.investing.com/news/economy-news/amundi-is-bullish-on-chinas-economy-but-wary-of-its-stocks-5065150"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Amundi | Investiční ředitel největšího evropského správce aktiv, který spravuje téměř 2,6 bil. EUR, v rozhovoru pro Reuters očekává zmírnění inflace v roce 2027 díky stabilizaci energií, bazickému efektu a ochlazování trhu bydlení. Ve druhém čtvrtletí 2027 očekává přecenění AI akcií kvůli méně příznivému výhledu dalších let a riziku nedostatečného financování datacenter. Amundi v listopadu zmírnila podvážení čínských akcií, nadále však zůstává opatrná; jde o názor správce aktiv, nikoli potvrzený budoucí vývoj. Relevantní pro alokaci evropských fondů a ocenění technologického sektoru.",
+          "en": "Amundi | In a Reuters interview, the chief investment officer of Europe's largest asset manager, which manages nearly €2.6 trillion, expects inflation to ease in 2027 due to stabilizing energy prices, base effects and a cooling housing market. In the second quarter of 2027, he expects a repricing of AI equities due to a less favorable outlook for subsequent years and the risk of insufficient data-center financing. Amundi reduced its underweight in Chinese equities in November but remains cautious; this is the asset manager's view, not a confirmed future outcome. Relevant to European fund allocations and technology sector valuations."
+        }
+      }
+    },
+    {
+      "eventKey": "q-beyond-cfo-departure-20261204",
+      "title": "q.beyond | Finanční ředitelka Nora Wolters po téměř čtyřech letech po dohodě s dozorčí radou končí k závěru 4. 12. Její odpovědnosti včetně financí, personalistiky, nákupu a vztahů s investory přebírá generální ředitel Thies Rixen, který bude jediným členem představenstva. Wolters se podílela na reorganizaci kapitálové struktury a převzetí většinového podílu v GITG AG. Relevantní pro kontinuitu řízení a finanční dohled německého poskytovatele cloudových a IT služeb; finanční dopad změny nebyl zveřejněn.",
+      "publishedAtUtc": "2026-12-04T08:12:00Z",
+      "publishedAtPrague": "04. 12. 2026, 09:12",
+      "time": "04. 12. 2026, 09:12",
+      "importanceScore": 48,
+      "category": "corporate",
+      "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en",
+      "source": "q.beyond AG (EQS News)",
+      "sourceLinks": [
+        {
+          "label": "q.beyond AG (EQS News)",
+          "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "q.beyond | Finanční ředitelka Nora Wolters po téměř čtyřech letech po dohodě s dozorčí radou končí k závěru 4. 12. Její odpovědnosti včetně financí, personalistiky, nákupu a vztahů s investory přebírá generální ředitel Thies Rixen, který bude jediným členem představenstva. Wolters se podílela na reorganizaci kapitálové struktury a převzetí většinového podílu v GITG AG. Relevantní pro kontinuitu řízení a finanční dohled německého poskytovatele cloudových a IT služeb; finanční dopad změny nebyl zveřejněn.",
+          "en": "q.beyond | After almost four years, CFO Nora Wolters is leaving at the close of 4 December by agreement with the supervisory board. Her responsibilities, including finance, human resources, procurement and investor relations, are being taken over by CEO Thies Rixen, who will be the sole member of the management board. Wolters participated in the capital structure reorganization and acquisition of a majority stake in GITG AG. Relevant to management continuity and financial oversight at the German cloud and IT services provider; the financial impact of the change has not been disclosed."
+        }
+      }
+    },
+    {
+      "eventKey": "air-france-klm-aravel-group-sas-strategy-20261203",
+      "title": "Air France-KLM | Skupina oznámila přechod na zastřešující značku Aravel Group; právní změnu názvu předloží akcionářům 14. 4. 2027, burzovní symbol a ISIN zůstávají. Integrace SAS od roku 2027 podléhá souhlasu regulátorů hospodářské soutěže. Skupina s tržbami 33 mld. EUR za rok 2025 investuje do obnovy flotily více než 2 mld. EUR ročně a do roku 2030 cílí na 80 % letadel nejnovější generace. Relevantní pro konsolidaci a investice evropské letecké dopravy.",
+      "publishedAtUtc": "2026-12-03T15:45:00Z",
+      "publishedAtPrague": "03. 12. 2026, 16:45",
+      "time": "03. 12. 2026, 16:45",
+      "importanceScore": 60,
+      "category": "corporate",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414996/0/en/air-france-klm-opens-a-new-era-and-becomes-aravel-group.html",
+      "source": "Air France-KLM / GlobeNewswire",
+      "sourceLinks": [
+        {
+          "label": "Air France-KLM (GlobeNewswire)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/03/3414996/0/en/air-france-klm-opens-a-new-era-and-becomes-aravel-group.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Air France-KLM | Skupina oznámila přechod na zastřešující značku Aravel Group; právní změnu názvu předloží akcionářům 14. 4. 2027, burzovní symbol a ISIN zůstávají. Integrace SAS od roku 2027 podléhá souhlasu regulátorů hospodářské soutěže. Skupina s tržbami 33 mld. EUR za rok 2025 investuje do obnovy flotily více než 2 mld. EUR ročně a do roku 2030 cílí na 80 % letadel nejnovější generace. Relevantní pro konsolidaci a investice evropské letecké dopravy.",
+          "en": "Air France-KLM | The group announced a transition to the umbrella brand Aravel Group; it will submit the legal name change to shareholders on 14 April 2027, while the ticker and ISIN remain unchanged. SAS integration from 2027 is subject to competition regulator approval. The group, with €33 billion in 2025 revenue, invests more than €2 billion annually in fleet renewal and targets 80% latest-generation aircraft by 2030. Relevant to consolidation and investment in European air transport."
+        }
+      }
+    },
+    {
+      "eventKey": "nakiki-convertible-bonds-20261204",
+      "title": "Nakiki SE | Německá společnost schválila emisi dvou sérií konvertibilních dluhopisů každou až za 550 tis. EUR, celkem až 1,1 mil. EUR, za 100 % nominálu, s úrokem 2,75 % ročně a počáteční konverzní cenou 2 EUR za akcii. Splatnost je 31. 12. 2029, přednostní úpis akcionářů 8.–22. 12. 2026. Relevantní pro financování emitenta a možné ředění akcií.",
+      "publishedAtUtc": "2026-12-04T10:32:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:32",
+      "time": "04. 12. 2026, 11:32",
+      "importanceScore": 42,
+      "category": "corporate",
+      "source": "Nakiki / EQS",
+      "url": "https://www.eqs-news.com/de/news/ad-hoc/nakiki-se-beschliesst-begebung-von-zwei-wandelanleiheserien-ueber-bis-zu-11-mio-eur/f4441463-e70a-49b2-a1f5-d65607e3d1ed_de",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Nakiki / EQS",
+          "url": "https://www.eqs-news.com/de/news/ad-hoc/nakiki-se-beschliesst-begebung-von-zwei-wandelanleiheserien-ueber-bis-zu-11-mio-eur/f4441463-e70a-49b2-a1f5-d65607e3d1ed_de"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "Nakiki SE | Německá společnost schválila emisi dvou sérií konvertibilních dluhopisů každou až za 550 tis. EUR, celkem až 1,1 mil. EUR, za 100 % nominálu, s úrokem 2,75 % ročně a počáteční konverzní cenou 2 EUR za akcii. Splatnost je 31. 12. 2029, přednostní úpis akcionářů 8.–22. 12. 2026. Relevantní pro financování emitenta a možné ředění akcií.",
+          "en": "Nakiki SE | The German company approved the issuance of two series of convertible bonds of up to EUR 550,000 each, totalling up to EUR 1.1 million, at 100% of face value, with annual interest of 2.75% and an initial conversion price of EUR 2 per share. Maturity is 31 December 2029, and shareholders' pre-emptive subscription period runs from 8 to 22 December 2026. Relevant to issuer financing and potential share dilution."
+        }
+      }
+    },
+    {
+      "eventKey": "allane-fleet-leasing-leadership-20261204",
+      "title": "Allane | Christian Gelhard převzal vedení divize leasingu firemních flotil, která spravuje přes 30 000 smluv. Má více než 25 let zkušeností v automobilovém a leasingovém sektoru a dříve řídil prodej v KINTO Deutschland (Toyota). Změna je relevantní pro řízení leasingového portfolia německé společnosti; finanční dopad nebyl zveřejněn.",
+      "publishedAtUtc": "2026-12-04T08:28:00Z",
+      "publishedAtPrague": "04. 12. 2026, 09:28",
+      "importanceScore": 43,
+      "category": "corporate",
+      "source": "Allane / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/allane-mobility-group-christian-gelhard-takes-over-leadership-of-the-fleet-leasing-division/3cee3368-13cd-499b-8bb8-2f810bf44379_en",
+      "time": "04. 12. 2026, 09:28",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Allane / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/allane-mobility-group-christian-gelhard-takes-over-leadership-of-the-fleet-leasing-division/3cee3368-13cd-499b-8bb8-2f810bf44379_en"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "Allane | Christian Gelhard převzal vedení divize leasingu firemních flotil, která spravuje přes 30 000 smluv. Má více než 25 let zkušeností v automobilovém a leasingovém sektoru a dříve řídil prodej v KINTO Deutschland (Toyota). Změna je relevantní pro řízení leasingového portfolia německé společnosti; finanční dopad nebyl zveřejněn.",
+          "en": "Allane | Christian Gelhard took over leadership of the corporate fleet leasing division, which manages more than 30,000 contracts. He has more than 25 years of experience in the automotive and leasing sectors and previously led sales at KINTO Deutschland (Toyota). The change is relevant to management of the German company's leasing portfolio; the financial impact has not been disclosed."
+        }
+      }
+    },
+    {
+      "eventKey": "dierig-holding-scale-segment-transfer-20261204",
+      "title": "Dierig Holding | Představenstvo a dozorčí rada německé společnosti schválily přechod akcií z regulovaného trhu do segmentu Scale frankfurtské burzy, podmíněný splněním všech požadavků k 23. 12. 2026. Společnost očekává nižší regulatorní a administrativní zátěž a uvolnění zdrojů pro provozní činnost; organizované obchodování ve Frankfurtu má pokračovat. Finanční úspory nebyly vyčísleny. Relevantní pro náklady emitenta a režim obchodování jeho akcií.",
+      "publishedAtUtc": "2026-12-04T09:30:00Z",
+      "publishedAtPrague": "04. 12. 2026, 10:30",
+      "importanceScore": 42,
+      "category": "corporate",
+      "source": "Dierig Holding / EQS",
+      "url": "https://www.eqs-news.com/de/news/ad-hoc/dierig-holding-aktiengesellschaft-beabsichtigt-wechsel-vom-regulierten-markt-in-das-scale-segment-im-freiverkehr-der-frankfurter-wertpapierborse/853daf0c-60b9-4ee4-adf9-34267655cbbb",
+      "time": "04. 12. 2026, 10:30",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Dierig Holding / EQS",
+          "url": "https://www.eqs-news.com/de/news/ad-hoc/dierig-holding-aktiengesellschaft-beabsichtigt-wechsel-vom-regulierten-markt-in-das-scale-segment-im-freiverkehr-der-frankfurter-wertpapierborse/853daf0c-60b9-4ee4-adf9-34267655cbbb"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "Dierig Holding | Představenstvo a dozorčí rada německé společnosti schválily přechod akcií z regulovaného trhu do segmentu Scale frankfurtské burzy, podmíněný splněním všech požadavků k 23. 12. 2026. Společnost očekává nižší regulatorní a administrativní zátěž a uvolnění zdrojů pro provozní činnost; organizované obchodování ve Frankfurtu má pokračovat. Finanční úspory nebyly vyčísleny. Relevantní pro náklady emitenta a režim obchodování jeho akcií.",
+          "en": "Dierig Holding | The German company's management and supervisory boards approved moving its shares from the regulated market to the Frankfurt Stock Exchange's Scale segment, subject to all requirements being met by 23 December 2026. The company expects a lower regulatory and administrative burden and more resources for operating activities; organized trading in Frankfurt is to continue. Financial savings have not been quantified. Relevant to the issuer's costs and the trading framework for its shares."
+        }
+      }
+    },
+    {
+      "eventKey": "cairn-homes-buyback-20261203",
+      "title": "Cairn Homes | Irský developer 3. 12. odkoupil 100 000 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,8623 EUR a 30 000 v Londýně za 2,3861 GBP. Akcie následně zruší; po vypořádání a zrušení zůstane 621 756 464 akcií v oběhu. Relevantní pro kapitálovou politiku evropského rezidenčního developmentu.",
+      "publishedAtUtc": "2026-12-04T07:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 08:00",
+      "time": "04. 12. 2026, 08:00",
+      "importanceScore": 42,
+      "category": "corporate",
+      "source": "Cairn Homes / EQS",
+      "url": "https://www.tradingview.com/news/eqs:a6afc0d6d094b:0-cairn-homes-plc-transaction-in-own-shares/",
+      "sourceLinks": [
+        {
+          "label": "Cairn Homes / EQS (TradingView)",
+          "url": "https://www.tradingview.com/news/eqs:a6afc0d6d094b:0-cairn-homes-plc-transaction-in-own-shares/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Cairn Homes | Irský developer 3. 12. odkoupil 100 000 vlastních akcií, z toho 70 000 v Dublinu za váženou průměrnou cenu 2,8623 EUR a 30 000 v Londýně za 2,3861 GBP. Akcie následně zruší; po vypořádání a zrušení zůstane 621 756 464 akcií v oběhu. Relevantní pro kapitálovou politiku evropského rezidenčního developmentu.",
+          "en": "Cairn Homes | The Irish homebuilder repurchased 100,000 of its own shares on 3 December, including 70,000 in Dublin at a volume-weighted average price of €2.8623 and 30,000 in London at £2.3861. It will subsequently cancel the shares; following settlement and cancellation, 621,756,464 shares will remain outstanding. Relevant to capital allocation in European residential development."
+        }
+      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-04T06:00:33.282Z",
-  "lastAttemptAtUtc": "2026-12-04T15:04:25Z"
+  "lastAttemptAtUtc": "2026-12-04T15:20:51Z"
 }
