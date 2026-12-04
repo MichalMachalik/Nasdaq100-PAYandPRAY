@@ -1,23 +1,23 @@
 {
-  "updatedAtPrague": "04. 12. 2026 03:56 CET",
-  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 znovu potvrzen Nasdaq a Google Finance; původní čas zveřejněné závěrečné kotace 23:15:59 CET.",
+  "updatedAtPrague": "04. 12. 2026 05:01 CET",
+  "marketStatus": "Cash NDX: uzavřeno; závěr 03. 12. 2026 potvrzen Nasdaq a Yahoo Finance; čas zveřejněné závěrečné kotace 23:15:59 CET.",
   "ndx": {
     "value": 27610.99,
     "changePercent": 0.89,
     "ath": 31361.37,
     "asOf": "03. 12. 2026 23:15:59 CET (čas zveřejněné závěrečné kotace)",
     "quotedAtUtc": "2026-12-03T22:15:59Z",
-    "source": "Google Finance / Nasdaq",
-    "sourceUrl": "https://www.google.com/finance/quote/NDX:INDEXNASDAQ",
+    "source": "Nasdaq / Yahoo Finance",
+    "sourceUrl": "https://indexes.nasdaq.com/index/Overview/NDX",
     "isDailyClose": true,
     "state": "closed"
   },
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle ověřeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru; Yahoo historie při nezávislé kontrole nedostupná). VXN 26,46 (2. 12., Cboe/FRED, znovu ověřeno)."
+    "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry nezávisle potvrzeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., výpočet publisheru, historie Yahoo nyní dostupná částečně). VXN 26,46 (2. 12., Cboe/FRED; publisher uvádí stejnou hodnotu za 3. 12., nezávisle nepotvrzeno)."
   },
-  "driver": "Cash NDX uzavřel 3. 12. +0,89 %; polovodičový SOX +3,90 %. Reuters 4. 12. uvádí růst asijských technologických akcií, KOSPI +2,7 % a Nikkei +0,7 %. Pozornost trhu směřuje k americké zaměstnanosti. Kontrola zpráv částečná; přesný původní čas nových článků neověřen.",
+  "driver": "Reuters 4. 12. popisuje obrat asijských akcií do záporu při obnovených obavách o AI a před americkou zaměstnaností. WSJ uvádí, že listopadové anualizované tempo tržeb OpenAI dosáhlo přibližně 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí; nejde o zveřejněné účetní výsledky. Riziko pro očekávání návratnosti investic do AI. Přesný původní čas článků nebyl potvrzen, proto nejsou nově zařazeny do TOP5. Kontrola zpráv částečná.",
   "news": [
     {
       "eventKey": "trump-fed-rates-20261203",
@@ -386,7 +386,7 @@
       "sourceUrl": "https://www.google.com/finance/quote/NVDA:NASDAQ"
     }
   ],
-  "macro": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb",
+  "macro": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; novější datum v publisheru nezávisle nepotvrzeno).",
   "regulation": null,
   "technical": {
     "support": null,
@@ -2278,9 +2278,13 @@
       "url": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
     },
     {
-      "name": "Reuters – asijské trhy 4. 12.",
+      "name": "Reuters – asijské trhy",
       "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
+    },
+    {
+      "name": "WSJ – OpenAI",
+      "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56"
     }
   ],
-  "reportAtUtc": "2026-12-04T02:56:42Z"
+  "reportAtUtc": "2026-12-04T04:01:21Z"
 }
