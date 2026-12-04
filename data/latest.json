@@ -1,12 +1,12 @@
 {
-  "updatedAtPrague": "04. 12. 2026 16:55 CET",
-  "marketStatus": "Cash NDX: otevřeno; intradenní kotace WSJ v 16:40 CET, nikoli závěr.",
+  "updatedAtPrague": "04. 12. 2026 17:59 CET",
+  "marketStatus": "Cash NDX: otevřeno; intradenní kotace WSJ v 17:58 CET, nikoli závěr.",
   "ndx": {
-    "value": 26909.54,
-    "changePercent": -2.54,
+    "value": 27125.7,
+    "changePercent": -1.76,
     "ath": 31361.37,
-    "asOf": "04. 12. 2026 16:40 CET (intradenní, přesnost na minuty)",
-    "quotedAtUtc": "2026-12-04T15:40:00Z",
+    "asOf": "04. 12. 2026 17:58 CET (intradenní, přesnost na minuty)",
+    "quotedAtUtc": "2026-12-04T16:58:00Z",
     "source": "Wall Street Journal",
     "sourceUrl": "https://www.wsj.com/market-data/index/ndx",
     "isDailyClose": false,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 51,5 % (52/101, 3. 12., poslední údaj publisheru); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., publisher; Yahoo historie samostatně nedostupná). VXN 26,46 (3. 12., FRED ověřeno)."
+    "reason": "MA50 breadth 51,5 % (52/101, 3. 12., StockCurry znovu ověřeno); RSI14 50,26 a NDX 4,04 % pod MA50 (3. 12., poslední údaj publisheru; Yahoo historie samostatně nedostupná). VXN 26,46 (3. 12., FRED ověřeno)."
   },
-  "driver": "Výprodej AI a polovodičů pokračuje po zprávách o riziku dalšího odkladu formuláře 10-Q společnosti NVIDIA a zaostávání tržeb OpenAI za plánem. Cash NDX v 16:40 CET ztrácel 2,54 %. Slabší listopadová zaměstnanost může zmírnit tlak na zpřísňování Fedu. Kontrola zpráv je částečná.",
+  "driver": "Cash NDX v 17:58 CET ztrácel 1,76 %, část dřívějšího poklesu umazal. Tlak na AI a polovodiče přetrvává kvůli obavám o návratnost investic a výkaz NVIDIA; návrh 3% digitální daně EU přidává potenciální nákladové riziko velkým technologickým firmám. Kontrola zpráv je částečná.",
   "news": [
     {
       "eventKey": "us-nfp-november-2026",
@@ -76,6 +76,36 @@
         "title": {
           "cs": "NVDA | MarketWatch a Reuters informují, že NVIDIA může zmeškat termín 4. 12. pro podání čtvrtletního formuláře 10-Q u SEC. Výsledky za kvartál končící 25. 10. zveřejnila 17. 11.; podání odložila kvůli dodatečnému přezkumu rizikových informací. Důvod případného dalšího odkladu není potvrzen, firma na žádost Reuters o komentář bezprostředně nereagovala. Riziko pro důvěru investorů, účetní transparentnost a ocenění polovodičového sektoru; nejde o potvrzené zmeškání termínu.",
           "en": "NVDA | MarketWatch and Reuters report that NVIDIA may miss its December 4 deadline for filing its quarterly Form 10-Q with the SEC. It reported results for the quarter ended October 25 on November 17; the filing was delayed for additional review of risk disclosures. The reason for any further delay has not been confirmed, and the company did not immediately respond to Reuters' request for comment. This poses risks to investor confidence, accounting transparency and semiconductor valuations; a missed deadline has not been confirmed."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-ribera-digital-tax-20261204",
+      "title": "EU | Místopředsedkyně Evropské komise Teresa Ribera podpořila navrhovanou 3% digitální daň pro velké technologické společnosti, kterou v listopadu znovu otevřel předseda Evropské rady António Costa. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie návrh podporuje, Irsko, kde sídlí evropské centrály Apple, Alphabet/Google, Meta a Microsoftu, je proti. Návrh není schválen; pro NDX představuje potenciální dodatečné daňové náklady velkých technologických firem.",
+      "publishedAtUtc": "2026-12-04T15:27:00Z",
+      "publishedAtPrague": "04. 12. 2026, 16:27",
+      "time": "04. 12. 2026, 16:27",
+      "importanceScore": 86,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/"
+        },
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "EU | Místopředsedkyně Evropské komise Teresa Ribera podpořila navrhovanou 3% digitální daň pro velké technologické společnosti, kterou v listopadu znovu otevřel předseda Evropské rady António Costa. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie návrh podporuje, Irsko, kde sídlí evropské centrály Apple, Alphabet/Google, Meta a Microsoftu, je proti. Návrh není schválen; pro NDX představuje potenciální dodatečné daňové náklady velkých technologických firem.",
+          "en": "EU | European Commission Executive Vice-President Teresa Ribera backed the proposed 3% digital tax on large technology companies, revived in November by European Council President António Costa. Estimated annual proceeds of EUR 5.9 billion (USD 6.45 billion) could fund European cloud computing, AI and skills development. France supports the proposal, while Ireland, home to the European headquarters of Apple, Alphabet/Google, Meta and Microsoft, opposes it. The proposal has not been approved; for NDX it represents potential additional tax costs for major technology companies."
         }
       }
     },
@@ -243,14 +273,14 @@
   "leaders": [
     {
       "ticker": "MU",
-      "changePercent": -5.99,
-      "impact": "Řádná seance 4. 12. 16:39 CET (WSJ, čas na minuty).",
+      "changePercent": -3.81,
+      "impact": "Řádná seance 4. 12. 17:55 CET (WSJ, čas na minuty).",
       "sourceUrl": "https://www.wsj.com/market-data/stock/mu"
     },
     {
       "ticker": "NVDA",
-      "changePercent": -8.72,
-      "impact": "Řádná seance 4. 12. 16:41 CET (WSJ, čas na minuty).",
+      "changePercent": -7.77,
+      "impact": "Řádná seance 4. 12. 17:46 CET (WSJ, čas na minuty).",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -287,6 +317,30 @@
     }
   },
   "archive": [
+    {
+      "time": "04. 12. 2026 17:59 CET",
+      "summary": "Cash NDX 27 125,70 b. (−1,76 %, 17:58 CET, WSJ) umazal část poklesu. Ribera podpořila navrhovanou 3% digitální daň EU; nejde o schválenou daň. VXN 26,46 k 3. 12. potvrzen FRED. Kontrola zpráv částečná.",
+      "sourceLinks": [
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/"
+        },
+        {
+          "label": "FRED",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 27 125,70 b. (−1,76 %, 17:58 CET, WSJ) umazal část poklesu. Ribera podpořila navrhovanou 3% digitální daň EU; nejde o schválenou daň. VXN 26,46 k 3. 12. potvrzen FRED. Kontrola zpráv částečná.",
+          "en": "Cash NDX 27,125.70 points (−1.76%, 17:58 CET, WSJ) pared part of its decline. Ribera backed the proposed 3% EU digital tax; it has not been approved. VXN 26.46 as of December 3 confirmed by FRED. News checks partial."
+        }
+      }
+    },
     {
       "time": "04. 12. 2026 16:55 CET",
       "summary": "Cash NDX 26 909,54 b. (−2,54 %, 16:40 CET, WSJ). NVIDIA může zmeškat termín podání 10-Q; zatím nepotvrzeno. VXN 26,46 k 3. 12. potvrzen FRED. Kontrola zpráv částečná.",
@@ -574,24 +628,6 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-04/"
-        },
-        {
-          "label": "BLS harmonogram",
-          "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
-        }
-      ]
-    },
-    {
-      "time": "04. 12. 2026 03:03 CET",
-      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. znovu ověřen); MU +5,78 %, NVDA −0,76 %. VXN 26,46 a US10Y 5,07 % (2. 12.). NFP dnes 14:30 CET; kontrola zpráv částečná.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "FRED VXN",
-          "url": "https://fred.stlouisfed.org/series/VXNCLS"
         },
         {
           "label": "BLS harmonogram",
@@ -3064,11 +3100,11 @@
       "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
     }
   ],
-  "reportAtUtc": "2026-12-04T15:55:31Z",
+  "reportAtUtc": "2026-12-04T16:59:02Z",
   "translations": {
     "driver": {
-      "cs": "Výprodej AI a polovodičů pokračuje po zprávách o riziku dalšího odkladu formuláře 10-Q společnosti NVIDIA a zaostávání tržeb OpenAI za plánem. Cash NDX v 16:40 CET ztrácel 2,54 %. Slabší listopadová zaměstnanost může zmírnit tlak na zpřísňování Fedu. Kontrola zpráv je částečná.",
-      "en": "The sell-off in AI and semiconductor stocks continues after reports of a potential further delay to NVIDIA's Form 10-Q and OpenAI revenue falling short of plans. Cash NDX was down 2.54% at 16:40 CET. Weaker November employment may ease pressure for Fed tightening. News checks are partial."
+      "cs": "Cash NDX v 17:58 CET ztrácel 1,76 %, část dřívějšího poklesu umazal. Tlak na AI a polovodiče přetrvává kvůli obavám o návratnost investic a výkaz NVIDIA; návrh 3% digitální daně EU přidává potenciální nákladové riziko velkým technologickým firmám. Kontrola zpráv je částečná.",
+      "en": "Cash NDX was down 1.76% at 17:58 CET, paring part of its earlier decline. Pressure on AI and semiconductor stocks persists amid concerns about investment returns and NVIDIA's filing; the proposed 3% EU digital tax adds potential cost risk for major technology companies. News checks are partial."
     },
     "macro": {
       "cs": "US10Y | 2. 12.: 5,07 % | 1. 12.: 5,06 % | +1 bb (FRED; údaj publisheru za 3. 12. nezávisle nepotvrzen). Michigan | 4. 12.: předběžná prosincová důvěra 55,7 vs. 51,5 v listopadu; roční inflační očekávání 3,5 % vs. 3,7 %, dlouhodobá 3,2 % vs. 3,3 %.",

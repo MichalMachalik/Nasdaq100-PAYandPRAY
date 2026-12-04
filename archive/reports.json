@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "04. 12. 2026 17:59 CET",
+      "summary": "Cash NDX 27 125,70 b. (−1,76 %, 17:58 CET, WSJ) umazal část poklesu. Ribera podpořila navrhovanou 3% digitální daň EU; nejde o schválenou daň. VXN 26,46 k 3. 12. potvrzen FRED. Kontrola zpráv částečná.",
+      "sourceLinks": [
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/"
+        },
+        {
+          "label": "FRED",
+          "url": "https://fred.stlouisfed.org/series/VXNCLS"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 27 125,70 b. (−1,76 %, 17:58 CET, WSJ) umazal část poklesu. Ribera podpořila navrhovanou 3% digitální daň EU; nejde o schválenou daň. VXN 26,46 k 3. 12. potvrzen FRED. Kontrola zpráv částečná.",
+          "en": "Cash NDX 27,125.70 points (−1.76%, 17:58 CET, WSJ) pared part of its decline. Ribera backed the proposed 3% EU digital tax; it has not been approved. VXN 26.46 as of December 3 confirmed by FRED. News checks partial."
+        }
+      }
+    },
+    {
       "time": "04. 12. 2026 16:55 CET",
       "summary": "Cash NDX 26 909,54 b. (−2,54 %, 16:40 CET, WSJ). NVIDIA může zmeškat termín podání 10-Q; zatím nepotvrzeno. VXN 26,46 k 3. 12. potvrzen FRED. Kontrola zpráv částečná.",
       "sourceLinks": [
