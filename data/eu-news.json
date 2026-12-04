@@ -113,31 +113,6 @@
       }
     },
     {
-      "eventKey": "eu-made-in-europe-morocco-20261203",
-      "title": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
-      "publishedAtUtc": "2026-12-03T19:08:00Z",
-      "publishedAtPrague": "03. 12. 2026 20:08",
-      "time": "03. 12. 2026 20:08",
-      "importanceScore": 69,
-      "category": "regulation",
-      "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
-          "en": "EU | Morocco is seeking inclusion in the Made in Europe framework. According to Reuters, the current proposal restricts future vehicles manufactured in Morocco from accessing European public procurement and incentives. According to the Moroccan employers' association, 60% of the parts in these vehicles come from Europe; Moroccan automotive exports amounted to 154.4 billion dirhams ($15.4 billion) in 2025. Risk to Renault and Stellantis supply chains; the proposal is not an adopted rule."
-        }
-      }
-    },
-    {
       "eventKey": "italy-bank-tax-review-ecb-20261203",
       "title": "Itálie | Vláda je připravena přehodnotit plánované zvýšení daní bank a pojišťoven v rozpočtu na rok 2027 po varování ECB před omezením úvěrů a výdajů na IT a kyberbezpečnost. Soubor opatření má finančnímu sektoru přinést dodatečnou daňovou zátěž 5,9 mld. EUR v roce 2027 a celkem 12 mld. EUR do roku 2029; případné úpravy zatím nejsou schválené.",
       "publishedAtUtc": "2026-12-03T14:19:00Z",
@@ -188,6 +163,31 @@
         "title": {
           "cs": "STELLANTIS | Generální ředitel Antonio Filosa 3. 12. potvrdil cíl kladného volného peněžního toku v roce 2027 navzdory zdražování surovin a elektroniky. Firma měsíčně přehodnocuje předpoklady plánu, hodlá přejít u většiny vozů z dražších NMC na levnější LFP baterie a do roku 2028 cílí na úsporu variabilních nákladů 6 mld. EUR. Podle Reuters milánské akcie v 15:40 UTC klesaly o 6,3 % na 3,19 EUR; analytici zpochybňují dosažitelnost cíle. Významné riziko pro cash flow a valuaci evropské automobilky.",
           "en": "STELLANTIS | On 3 December, CEO Antonio Filosa reaffirmed the target of positive free cash flow in 2027 despite rising raw material and electronics costs. The company reviews its plan assumptions monthly, intends to switch most vehicles from more expensive NMC to cheaper LFP batteries, and targets €6 billion in variable cost savings by 2028. According to Reuters, Milan-listed shares were down 6.3% to €3.19 at 15:40 UTC; analysts question whether the target is achievable. Significant risk to the European automaker's cash flow and valuation."
+        }
+      }
+    },
+    {
+      "eventKey": "eu-made-in-europe-morocco-20261203",
+      "title": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
+      "publishedAtUtc": "2026-12-03T19:08:00Z",
+      "publishedAtPrague": "03. 12. 2026 20:08",
+      "time": "03. 12. 2026 20:08",
+      "importanceScore": 69,
+      "category": "regulation",
+      "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/",
+      "source": "Reuters",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/morocco-seeks-avoid-collateral-damage-eus-made-europe-push-2026-12-03/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "EU | Maroko usiluje o zahrnutí do režimu Made in Europe. Podle Reuters současný návrh omezuje přístup budoucích vozů vyrobených v Maroku k evropským veřejným zakázkám a pobídkám. Podle marockého svazu zaměstnavatelů pochází 60 % dílů těchto vozů z Evropy; vývoz automobilového sektoru Maroka v roce 2025 činil 154,4 mld. dirhamů (15,4 mld. USD). Riziko pro dodavatelské řetězce Renaultu a Stellantisu; návrh není schváleným pravidlem.",
+          "en": "EU | Morocco is seeking inclusion in the Made in Europe framework. According to Reuters, the current proposal restricts future vehicles manufactured in Morocco from accessing European public procurement and incentives. According to the Moroccan employers' association, 60% of the parts in these vehicles come from Europe; Moroccan automotive exports amounted to 154.4 billion dirhams ($15.4 billion) in 2025. Risk to Renault and Stellantis supply chains; the proposal is not an adopted rule."
         }
       }
     },
@@ -317,31 +317,6 @@
       }
     },
     {
-      "eventKey": "q-beyond-cfo-departure-20261204",
-      "title": "q.beyond | Finanční ředitelka Nora Wolters po téměř čtyřech letech po dohodě s dozorčí radou končí k závěru 4. 12. Její odpovědnosti včetně financí, personalistiky, nákupu a vztahů s investory přebírá generální ředitel Thies Rixen, který bude jediným členem představenstva. Wolters se podílela na reorganizaci kapitálové struktury a převzetí většinového podílu v GITG AG. Relevantní pro kontinuitu řízení a finanční dohled německého poskytovatele cloudových a IT služeb; finanční dopad změny nebyl zveřejněn.",
-      "publishedAtUtc": "2026-12-04T08:12:00Z",
-      "publishedAtPrague": "04. 12. 2026, 09:12",
-      "time": "04. 12. 2026, 09:12",
-      "importanceScore": 48,
-      "category": "corporate",
-      "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en",
-      "source": "q.beyond AG (EQS News)",
-      "sourceLinks": [
-        {
-          "label": "q.beyond AG (EQS News)",
-          "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "q.beyond | Finanční ředitelka Nora Wolters po téměř čtyřech letech po dohodě s dozorčí radou končí k závěru 4. 12. Její odpovědnosti včetně financí, personalistiky, nákupu a vztahů s investory přebírá generální ředitel Thies Rixen, který bude jediným členem představenstva. Wolters se podílela na reorganizaci kapitálové struktury a převzetí většinového podílu v GITG AG. Relevantní pro kontinuitu řízení a finanční dohled německého poskytovatele cloudových a IT služeb; finanční dopad změny nebyl zveřejněn.",
-          "en": "q.beyond | After almost four years, CFO Nora Wolters is leaving at the close of 4 December by agreement with the supervisory board. Her responsibilities, including finance, human resources, procurement and investor relations, are being taken over by CEO Thies Rixen, who will be the sole member of the management board. Wolters participated in the capital structure reorganization and acquisition of a majority stake in GITG AG. Relevant to management continuity and financial oversight at the German cloud and IT services provider; the financial impact of the change has not been disclosed."
-        }
-      }
-    },
-    {
       "eventKey": "asml-dutch-tech-job-cuts-revision-20261203",
       "title": "ASML | Výrobce litografických zařízení podle Reuters nově zvažuje zrušení 441 pracovních míst v nizozemské technologické divizi místo dříve oznámených 1 300; přibližně 110 zaměstnanců z dotčených pozic zvolilo dobrovolný odchod. Revize mění rozsah reorganizace klíčového evropského dodavatele polovodičového průmyslu; finanční dopad nebyl zveřejněn.",
       "publishedAtUtc": "2026-12-03T18:13:00Z",
@@ -388,6 +363,31 @@
         "title": {
           "cs": "AIR | Rolls-Royce mění vadné díly hydromechanických jednotek některých motorů Trent 7000 po aktualizaci softwaru. Airbus uvedl, že čtyři potenciálně dotčená letadla A330neo byla opravena na montážní lince a malý počet provozovaných letadel se opravuje. Bloomberg uvádí přibližně dvě desítky strojů; finanční dopad nebyl zveřejněn. Riziko pro tempo dodávek Airbusu.",
           "en": "AIR | Rolls-Royce is replacing defective hydromechanical unit components in certain Trent 7000 engines following a software update. Airbus said four potentially affected A330neo aircraft had been repaired on the assembly line and a small number of in-service aircraft were undergoing repairs. Bloomberg reports approximately two dozen aircraft; the financial impact has not been disclosed. Risk to Airbus's delivery pace."
+        }
+      }
+    },
+    {
+      "eventKey": "q-beyond-cfo-departure-20261204",
+      "title": "q.beyond | Finanční ředitelka Nora Wolters po téměř čtyřech letech po dohodě s dozorčí radou končí k závěru 4. 12. Její odpovědnosti včetně financí, personalistiky, nákupu a vztahů s investory přebírá generální ředitel Thies Rixen, který bude jediným členem představenstva. Wolters se podílela na reorganizaci kapitálové struktury a převzetí většinového podílu v GITG AG. Relevantní pro kontinuitu řízení a finanční dohled německého poskytovatele cloudových a IT služeb; finanční dopad změny nebyl zveřejněn.",
+      "publishedAtUtc": "2026-12-04T08:12:00Z",
+      "publishedAtPrague": "04. 12. 2026, 09:12",
+      "time": "04. 12. 2026, 09:12",
+      "importanceScore": 48,
+      "category": "corporate",
+      "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en",
+      "source": "q.beyond AG (EQS News)",
+      "sourceLinks": [
+        {
+          "label": "q.beyond AG (EQS News)",
+          "url": "https://www.eqs-news.com/news/corporate/q-beyond-ag-chief-financial-officer-nora-wolters-stands-down-from-management-board-after-nearly-four-years-in-office/de94ca18-48b3-448f-889b-67f5b1c692ab_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "q.beyond | Finanční ředitelka Nora Wolters po téměř čtyřech letech po dohodě s dozorčí radou končí k závěru 4. 12. Její odpovědnosti včetně financí, personalistiky, nákupu a vztahů s investory přebírá generální ředitel Thies Rixen, který bude jediným členem představenstva. Wolters se podílela na reorganizaci kapitálové struktury a převzetí většinového podílu v GITG AG. Relevantní pro kontinuitu řízení a finanční dohled německého poskytovatele cloudových a IT služeb; finanční dopad změny nebyl zveřejněn.",
+          "en": "q.beyond | After almost four years, CFO Nora Wolters is leaving at the close of 4 December by agreement with the supervisory board. Her responsibilities, including finance, human resources, procurement and investor relations, are being taken over by CEO Thies Rixen, who will be the sole member of the management board. Wolters participated in the capital structure reorganization and acquisition of a majority stake in GITG AG. Relevant to management continuity and financial oversight at the German cloud and IT services provider; the financial impact of the change has not been disclosed."
         }
       }
     },
@@ -517,31 +517,6 @@
         "title": {
           "cs": "Air France-KLM | Skupina oznámila přechod na zastřešující značku Aravel Group; právní změnu názvu předloží akcionářům 14. 4. 2027, burzovní symbol a ISIN zůstávají. Integrace SAS od roku 2027 podléhá souhlasu regulátorů hospodářské soutěže. Skupina s tržbami 33 mld. EUR za rok 2025 investuje do obnovy flotily více než 2 mld. EUR ročně a do roku 2030 cílí na 80 % letadel nejnovější generace. Relevantní pro konsolidaci a investice evropské letecké dopravy.",
           "en": "Air France-KLM | The group announced a transition to the umbrella brand Aravel Group; it will submit the legal name change to shareholders on 14 April 2027, while the ticker and ISIN remain unchanged. SAS integration from 2027 is subject to competition regulator approval. The group, with €33 billion in 2025 revenue, invests more than €2 billion annually in fleet renewal and targets 80% latest-generation aircraft by 2030. Relevant to consolidation and investment in European air transport."
-        }
-      }
-    },
-    {
-      "eventKey": "husqvarna-cost-cutting-jobs-20261203",
-      "title": "HUSQ | Švédská Husqvarna plánuje zrušit přibližně 1 000 pracovních míst celosvětově v roce 2027, většinu v prvním pololetí, v rámci programu s cílem ročních úspor 4 mld. SEK do konce 2030. Reaguje na slabší poptávku; konečný rozsah závisí na místních konzultacích a jednáních. Relevantní pro nákladovou základnu a ziskovost evropského výrobce.",
-      "publishedAtUtc": "2026-12-03T11:47:00Z",
-      "publishedAtPrague": "03. 12. 2026, 12:47",
-      "time": "03. 12. 2026, 12:47",
-      "importanceScore": 64,
-      "category": "corporate",
-      "url": "https://www.reuters.com/sustainability/husqvarna-cut-around-1000-positions-part-cost-cutting-measures-2026-12-03/",
-      "source": "Reuters",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sustainability/husqvarna-cut-around-1000-positions-part-cost-cutting-measures-2026-12-03/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "HUSQ | Švédská Husqvarna plánuje zrušit přibližně 1 000 pracovních míst celosvětově v roce 2027, většinu v prvním pololetí, v rámci programu s cílem ročních úspor 4 mld. SEK do konce 2030. Reaguje na slabší poptávku; konečný rozsah závisí na místních konzultacích a jednáních. Relevantní pro nákladovou základnu a ziskovost evropského výrobce.",
-          "en": "HUSQ | Sweden's Husqvarna plans to eliminate approximately 1,000 jobs worldwide in 2027, most in the first half, as part of a program targeting SEK 4 billion in annual savings by the end of 2030. It is responding to weaker demand; the final scope depends on local consultations and negotiations. Relevant to the European manufacturer's cost base and profitability."
         }
       }
     },
