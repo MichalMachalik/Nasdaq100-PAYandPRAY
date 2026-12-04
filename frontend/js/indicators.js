@@ -1,8 +1,8 @@
-import { terminalDownsidePct } from './financial.js';
-import { tr } from './preferences.js';
-import { RULES } from './config.js';
-import { $, set, fmt, fmtShortPrague } from './common.js';
-import { fetchJSON } from './api.js';
+import { terminalDownsidePct } from './financial.js?v=3d8e7c1547354aa8';
+import { tr } from './preferences.js?v=ca3f5881bf735e53';
+import { RULES } from './config.js?v=3d9b559124f4926b';
+import { $, set, fmt, fmtShortPrague } from './common.js?v=deee652cffe9a766';
+import { fetchJSON } from './api.js?v=1e7a39c00a88f5c0';
 
 // Evidence-based downside band: option-implied 25th-percentile terminal NDX.
 // This is NOT a price target, a prediction of the next local low, or a

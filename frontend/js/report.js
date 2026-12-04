@@ -1,7 +1,7 @@
-import { tr, language, editorial } from './preferences.js';
-import { $, safe, set, fmt, pct, renderSigned, setSentences } from './common.js';
-import { setLatestNews, displayTopNews } from './news.js';
-import { setHistory } from './history.js';
+import { tr, language, editorial } from './preferences.js?v=ca3f5881bf735e53';
+import { $, safe, set, fmt, pct, renderSigned, setSentences } from './common.js?v=deee652cffe9a766';
+import { setLatestNews, displayTopNews } from './news.js?v=bc2d4677a6bd7fd3';
+import { setHistory } from './history.js?v=3bbb4275b1b4b687';
 
 function renderMarketSentiment(vxn,rsi,breadth,ndx){
   const root=$('sentiment-reason');

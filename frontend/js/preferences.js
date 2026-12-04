@@ -1,5 +1,5 @@
-import { matchingTranslation } from './financial.js';
-import { EN } from './translations.js';
+import { matchingTranslation } from './financial.js?v=3d8e7c1547354aa8';
+import { EN } from './translations.js?v=d454e4156c6e7e4e';
 
 // Localization never changes the financial calculation or publication rules.
 function language() {

@@ -1,8 +1,8 @@
-import { tr, editorial, validTranslation } from './preferences.js';
-import { RULES } from './config.js';
-import { $, set, rows, safe, renderSigned, link } from './common.js';
-import { pragueTimestamp } from './news.js';
-import { fetchJSON } from './api.js';
+import { tr, editorial, validTranslation } from './preferences.js?v=ca3f5881bf735e53';
+import { RULES } from './config.js?v=3d9b559124f4926b';
+import { $, set, rows, safe, renderSigned, link } from './common.js?v=deee652cffe9a766';
+import { pragueTimestamp } from './news.js?v=bc2d4677a6bd7fd3';
+import { fetchJSON } from './api.js?v=1e7a39c00a88f5c0';
 
 let historyItems=[],historyLoaded=false,historyLoading=false;
 function archiveTimestamp(row){

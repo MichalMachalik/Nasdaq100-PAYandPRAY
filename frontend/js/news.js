@@ -1,8 +1,8 @@
-import { adjustNewsScore } from './financial.js';
-import { tr, editorial } from './preferences.js';
-import { RULES, SOURCES } from './config.js';
-import { $, set, fmtShortPrague, rows, renderSigned, sentenceBreaks, link, safe } from './common.js';
-import { fetchJSON } from './api.js';
+import { adjustNewsScore } from './financial.js?v=3d8e7c1547354aa8';
+import { tr, editorial } from './preferences.js?v=ca3f5881bf735e53';
+import { RULES, SOURCES } from './config.js?v=3d9b559124f4926b';
+import { $, set, fmtShortPrague, rows, renderSigned, sentenceBreaks, link, safe } from './common.js?v=deee652cffe9a766';
+import { fetchJSON } from './api.js?v=1e7a39c00a88f5c0';
 
 // TOP 5 Nasdaq-100 a TOP 10 EU: společné 24hodinové okno a penalizace stáří.
 const NEWS_WINDOW_MS=RULES.news.windowHours*3600000;

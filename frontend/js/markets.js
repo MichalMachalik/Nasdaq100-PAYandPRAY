@@ -1,6 +1,6 @@
-import { tr, numberLocale, language } from './preferences.js';
-import { $, set, fmt, pct, safe, fmtShortPrague, fmtShortDate, link } from './common.js';
-import { fetchJSON } from './api.js';
+import { tr, numberLocale, language } from './preferences.js?v=ca3f5881bf735e53';
+import { $, set, fmt, pct, safe, fmtShortPrague, fmtShortDate, link } from './common.js?v=deee652cffe9a766';
+import { fetchJSON } from './api.js?v=1e7a39c00a88f5c0';
 
 const MARKET_ASSETS=[
   ["WTI",2],["Brent",2],["Natural Gas",4],["Gasoline",4],

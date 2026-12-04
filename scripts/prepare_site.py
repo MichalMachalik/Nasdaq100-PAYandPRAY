@@ -7,11 +7,13 @@ import tempfile
 from pathlib import Path
 from bs4 import BeautifulSoup
 from frontend_bundle import test_bundle
+from version_assets import sync_assets
 
 PAGE = Path('index.html')
 
 
 def prepare():
+    sync_assets(check=True)
     original = PAGE.read_text(encoding='utf-8')
     html = original
     # Regulation belongs in sourced news items, not an always-visible placeholder.

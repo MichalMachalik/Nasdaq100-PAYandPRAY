@@ -1,4 +1,4 @@
-import { tr, numberLocale } from './preferences.js';
+import { tr, numberLocale } from './preferences.js?v=ca3f5881bf735e53';
 const $=id=>document.getElementById(id);
 const safe=(v,f='—')=>v===null||v===undefined||v===''?f:String(v);
 const fmt=(v,d=2)=>typeof v==='number'?v.toLocaleString(numberLocale(),{minimumFractionDigits:d,maximumFractionDigits:d}):safe(v);
