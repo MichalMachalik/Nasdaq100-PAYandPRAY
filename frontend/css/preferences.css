@@ -1,0 +1,70 @@
+/* Explicit dark palette; light mode retains original colors. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --tone-444: #b8c5ed;
+  --tone-555: #c0c6d0;
+  --tone-666: #adb6c4;
+  --tone-777: #aab3c0;
+  --tone-198269: #62c8a6;
+  --tone-202124: #e7e9ed;
+  --tone-242424: #e7e9ed;
+  --tone-282828: #e7e9ed;
+  --tone-363636: #dce0e7;
+  --tone-606060: #b7bfcc;
+  --tone-727272: #aab3c0;
+  --tone-757575: #aab3c0;
+  --tone-767676: #aab3c0;
+  --tone-858585: #9faab9;
+  --tone-fafafa: #111318;
+  --tone-fff: #15171c;
+  --tone-292b2f: #e7e9ed;
+  --tone-49434e: #d4cbdc;
+  --tone-4d535d: #b9c1cf;
+  --tone-727d96: #b1bdd4;
+  --tone-777c84: #aab3c0;
+  --tone-5d6268: #bac3cf;
+  --tone-aaa: #7f8a9b;
+  --tone-bbb: #8792a2;
+  --tone-b0b0b0: #8590a0;
+  --tone-5366a3: #b3c5ff;
+  --tone-24745c: #62c8a6;
+  --tone-ad3e4b: #ff8b96;
+  --tone-ab424e: #ff8b96;
+  --tone-bd4b55: #ff8b96;
+  --tone-a36c26: #e7b66b;
+  --tone-e5e6e8: #323844;
+  --tone-ececec: #2d333e;
+  --tone-e9e9ed: #353b48;
+  --tone-eee: #2d333e;
+  --tone-f0f0f0: #2c323b;
+  --tone-dedede: #343a45;
+  --tone-e9e9e9: #343a45;
+  --tone-dedee4: #3f4755;
+  --tone-d9d0e2: #54465f;
+  --tone-f0ebf5: #302939;
+  --tone-faf9fc: #232630;
+  --tone-f2f2f4: #20242c;
+  --tone-e9e9ee: #303744;
+  --tone-83718f: #a9a0d4;
+  --tone-d9dcda: #424955;
+  --tone-00000014: #0000004d;
+  --tone-2021240a: #00000033;
+}
+.header .flag-button svg { width: 23px; height: 15px; border: 1px solid var(--border); border-radius: 2px; }
+.header .flag-button .flag-en { display: none; }
+:root[lang="en"] .header .flag-button .flag-en { display: block; }
+:root[lang="en"] .header .flag-button .flag-cs { display: none; }
+.header .theme-toggle .sun-icon { display: none; }
+:root[data-theme="dark"] .header .theme-toggle .moon-icon { display: none; }
+:root[data-theme="dark"] .header .theme-toggle .sun-icon { display: block; }
+:root[data-theme="dark"] .dashboard-nav a[aria-current="page"] { background: #353c49; }
+:root[data-theme="dark"] .history-panel { box-shadow: 0 12px 45px #00000066; }
+:root[data-theme="dark"] .mascot { color: #15171c; }
+@media (max-width: 650px) {
+  .header { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 10px 8px; align-items: center; }
+  .header .brand { grid-column: 1 / -1; }
+  .header .topright { display: contents; }
+  .header .header-actions { grid-column: 2; grid-row: 2; }
+  .header #updated { grid-column: 1; grid-row: 2; justify-self: start; max-width: 100%; }
+  .header .history-panel { right: 0; width: min(420px,calc(100vw - 32px)); }
+}

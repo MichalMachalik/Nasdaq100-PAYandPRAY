@@ -1,7 +1,7 @@
-:root{color-scheme:light;--bg:#fafafa;--ink:#202124;--muted:#777c84;--border:#e5e6e8;--red:#bd4b55;--green:#198269;--blue:#5366a3}
+:root{color-scheme:light;--bg:var(--tone-fafafa,#fafafa);--ink:var(--tone-202124,#202124);--muted:var(--tone-777c84,#777c84);--border:var(--tone-e5e6e8,#e5e6e8);--red:var(--tone-bd4b55,#bd4b55);--green:var(--tone-198269,#198269);--blue:var(--tone-5366a3,#5366a3)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.68 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}button{font:inherit}
-.wrap{max-width:895px;padding:42px 28px 60px;margin:0 auto}.header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:22px;border-bottom:1px solid var(--border);margin-bottom:36px}.brand{display:flex;align-items:center;gap:14px}.mascot{width:31px;height:31px;background:var(--ink);border-radius:5px;color:#fff;display:grid;place-items:center;font:700 16px "Cascadia Code","Cascadia Mono",Consolas,monospace}.pixel{margin:0;font:700 20px/1.25 "Cascadia Code","Cascadia Mono",Consolas,monospace;letter-spacing:-1px}.sub{margin:5px 0 0;font-size:11px;text-transform:uppercase;letter-spacing:.7px;color:var(--muted)}.topright{display:flex;align-items:center;gap:14px}.pill{font-size:11px;color:var(--muted)}.btn{border:0;background:transparent;padding:6px 0;color:var(--ink);cursor:pointer;font-size:12px}.btn:hover{text-decoration:underline}
-.grid{display:flex;flex-direction:column;gap:0}.card{background:transparent;border:0;box-shadow:none;padding:0;margin:0;min-width:0}.metric{min-height:0}.metrics{padding-bottom:34px;border-bottom:1px solid var(--border);margin-bottom:4px}.hero-label,.label{font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.7px;text-transform:uppercase}.headline{display:flex;align-items:baseline;gap:28px;flex-wrap:wrap;margin-top:8px}.headline .value{font-size:clamp(37px,6vw,55px);letter-spacing:-2px;font-weight:600;margin:0}.headline .side{display:flex;gap:30px;align-items:start;flex-wrap:wrap}.small-stat .value{font-size:21px;margin:2px 0 0;font-weight:650;letter-spacing:-.5px}.detail{font-size:12px;color:var(--muted)}.red{color:var(--red)}.green{color:var(--green)}.neutral,.rose{color:var(--ink)}.metric .detail{margin-top:10px}.section{border-bottom:1px solid var(--border);padding:25px 0}.sectiontitle{font-size:11px;line-height:1.5;letter-spacing:.95px;text-transform:uppercase;font-weight:650;color:var(--muted);margin:0 0 13px;display:flex;align-items:baseline;justify-content:space-between;gap:16px}.sectiontitle small{font-weight:400;text-transform:none;letter-spacing:0}.sectiontitle::before{content:none}.status{font-weight:650;font-size:17px;display:inline-flex;align-items:center;gap:10px}.status::before{content:"";height:4px;width:4px;min-width:4px;flex:0 0 4px;background:currentColor;border-radius:50%}.notice{color:var(--muted);margin:8px 0 0;padding:0;background:none;border:0}.line{border:0;border-top:1px solid var(--border);margin:22px 0}.text-body{font-size:14px}.news{padding:12px 0;border-bottom:1px solid var(--border)}.news:last-child{border:0}.news:first-child{padding-top:0}.news time{font-size:11px;color:var(--muted);display:block;margin-bottom:3px}.tag{display:inline-block;font-size:10px;color:var(--muted);font-weight:650;margin-right:7px}.row{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--border);padding:8px 0}.row:last-child{border:0}.row span:last-child{text-align:right;font-variant-numeric:tabular-nums}.empty{color:var(--muted)}.flowline{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}.forecastgrid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.forecast strong{display:block;margin:7px 0 6px;font:600 27px "Cascadia Code","Cascadia Mono",Consolas,monospace;letter-spacing:-.6px}.forecast .label{font-size:10px}.sparkline{width:100%;height:112px;display:block;margin:12px 0 2px}.sparkline path{fill:none;stroke:#727d96;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.sparkline .axis{stroke:var(--border);stroke-width:1;stroke-dasharray:2 5}.sparkline circle{fill:#727d96}.chart-wrap{margin-top:18px}.meta-group{display:grid;grid-template-columns:1fr 1fr;gap:40px}.footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;color:var(--muted);font-size:11px}.mini-title{font-size:11px;text-transform:uppercase;letter-spacing:.65px;color:var(--muted);font-weight:600;margin:0 0 9px}
+.wrap{max-width:895px;padding:42px 28px 60px;margin:0 auto}.header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:22px;border-bottom:1px solid var(--border);margin-bottom:36px}.brand{display:flex;align-items:center;gap:14px}.mascot{width:31px;height:31px;background:var(--ink);border-radius:5px;color:var(--tone-fff,#fff);display:grid;place-items:center;font:700 16px "Cascadia Code","Cascadia Mono",Consolas,monospace}.pixel{margin:0;font:700 20px/1.25 "Cascadia Code","Cascadia Mono",Consolas,monospace;letter-spacing:-1px}.sub{margin:5px 0 0;font-size:11px;text-transform:uppercase;letter-spacing:.7px;color:var(--muted)}.topright{display:flex;align-items:center;gap:14px}.pill{font-size:11px;color:var(--muted)}.btn{border:0;background:transparent;padding:6px 0;color:var(--ink);cursor:pointer;font-size:12px}.btn:hover{text-decoration:underline}
+.grid{display:flex;flex-direction:column;gap:0}.card{background:transparent;border:0;box-shadow:none;padding:0;margin:0;min-width:0}.metric{min-height:0}.metrics{padding-bottom:34px;border-bottom:1px solid var(--border);margin-bottom:4px}.hero-label,.label{font-size:11px;color:var(--muted);font-weight:600;letter-spacing:.7px;text-transform:uppercase}.headline{display:flex;align-items:baseline;gap:28px;flex-wrap:wrap;margin-top:8px}.headline .value{font-size:clamp(37px,6vw,55px);letter-spacing:-2px;font-weight:600;margin:0}.headline .side{display:flex;gap:30px;align-items:start;flex-wrap:wrap}.small-stat .value{font-size:21px;margin:2px 0 0;font-weight:650;letter-spacing:-.5px}.detail{font-size:12px;color:var(--muted)}.red{color:var(--red)}.green{color:var(--green)}.neutral,.rose{color:var(--ink)}.metric .detail{margin-top:10px}.section{border-bottom:1px solid var(--border);padding:25px 0}.sectiontitle{font-size:11px;line-height:1.5;letter-spacing:.95px;text-transform:uppercase;font-weight:650;color:var(--muted);margin:0 0 13px;display:flex;align-items:baseline;justify-content:space-between;gap:16px}.sectiontitle small{font-weight:400;text-transform:none;letter-spacing:0}.sectiontitle::before{content:none}.status{font-weight:650;font-size:17px;display:inline-flex;align-items:center;gap:10px}.status::before{content:"";height:4px;width:4px;min-width:4px;flex:0 0 4px;background:currentColor;border-radius:50%}.notice{color:var(--muted);margin:8px 0 0;padding:0;background:none;border:0}.line{border:0;border-top:1px solid var(--border);margin:22px 0}.text-body{font-size:14px}.news{padding:12px 0;border-bottom:1px solid var(--border)}.news:last-child{border:0}.news:first-child{padding-top:0}.news time{font-size:11px;color:var(--muted);display:block;margin-bottom:3px}.tag{display:inline-block;font-size:10px;color:var(--muted);font-weight:650;margin-right:7px}.row{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--border);padding:8px 0}.row:last-child{border:0}.row span:last-child{text-align:right;font-variant-numeric:tabular-nums}.empty{color:var(--muted)}.flowline{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}.forecastgrid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.forecast strong{display:block;margin:7px 0 6px;font:600 27px "Cascadia Code","Cascadia Mono",Consolas,monospace;letter-spacing:-.6px}.forecast .label{font-size:10px}.sparkline{width:100%;height:112px;display:block;margin:12px 0 2px}.sparkline path{fill:none;stroke:var(--tone-727d96,#727d96);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.sparkline .axis{stroke:var(--border);stroke-width:1;stroke-dasharray:2 5}.sparkline circle{fill:var(--tone-727d96,#727d96)}.chart-wrap{margin-top:18px}.meta-group{display:grid;grid-template-columns:1fr 1fr;gap:40px}.footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;color:var(--muted);font-size:11px}.mini-title{font-size:11px;text-transform:uppercase;letter-spacing:.65px;color:var(--muted);font-weight:600;margin:0 0 9px}
 @media(max-width:650px){.wrap{padding:22px 18px 35px}.header{align-items:start}.topright{flex-direction:column;align-items:end;gap:4px}.pixel{font-size:17px}.headline{gap:16px}.headline .side{gap:22px}.flowline,.meta-group,.forecastgrid{grid-template-columns:1fr;gap:22px}.section{padding:21px 0}.headline .value{font-size:43px}.small-stat .value{font-size:19px}}
 
 /* Compact centered editorial layout — one consistent reading column */
@@ -60,7 +60,7 @@ body{font-size:13px;line-height:1.55}
 .history-menu summary:hover{text-decoration:underline}
 .history-menu summary:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:2px}
 
-.history-panel{position:absolute;top:calc(100% + 12px);right:0;width:min(420px,calc(100vw - 32px));max-height:min(65vh,560px);overflow-y:auto;z-index:20;background:#fff;border:1px solid var(--border);border-radius:8px;padding:19px 21px;box-shadow:0 14px 40px rgba(32,33,36,.11)}
+.history-panel{position:absolute;top:calc(100% + 12px);right:0;width:min(420px,calc(100vw - 32px));max-height:min(65vh,560px);overflow-y:auto;z-index:20;background:var(--tone-fff,#fff);border:1px solid var(--border);border-radius:8px;padding:19px 21px;box-shadow:0 14px 40px rgba(32,33,36,.11)}
 .menu-divider{border-top:1px solid var(--border);margin:18px 0}
 .history-panel .news{overflow-wrap:anywhere}
 @media(max-width:650px){.topright{flex-direction:row;align-items:center;gap:12px}.history-menu{order:0}.history-panel{right:-4px}.topright .pill{max-width:140px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
@@ -70,7 +70,7 @@ body{font-size:13px;line-height:1.55}
 .header{border:0;padding-bottom:0;margin-bottom:22px}
 .metrics{border:0;padding-bottom:10px}
 .section{border:0;padding:11px 0}
-.sectiontitle{margin:0 0 6px;font-size:11px;letter-spacing:.25px;color:#4d535d}
+.sectiontitle{margin:0 0 6px;font-size:11px;letter-spacing:.25px;color:var(--tone-4d535d,#4d535d)}
 .sectiontitle small{font-size:10px}
 .flowline,.meta-group{gap:9px}
 .news{border:0;padding:6px 0}
@@ -102,16 +102,16 @@ body{font-size:13px;line-height:1.55}
 @media(max-width:390px){#leaders .row{grid-template-columns:65px minmax(72px,max-content);gap:10px}}
 
 /* Editorial reading style inspired by clean longform publishing */
-:root{--bg:#fff;--ink:#242424;--muted:#757575;--border:#ececec;--red:#ad3e4b;--green:#24745c;--blue:#444}
-body{background:#fff;color:#242424;font:17px/1.6 Georgia,"Times New Roman",serif;-webkit-font-smoothing:antialiased}
+:root{--bg:var(--tone-fff,#fff);--ink:var(--tone-242424,#242424);--muted:var(--tone-757575,#757575);--border:var(--tone-ececec,#ececec);--red:var(--tone-ad3e4b,#ad3e4b);--green:var(--tone-24745c,#24745c);--blue:var(--tone-444,#444)}
+body{background:var(--tone-fff,#fff);color:var(--tone-242424,#242424);font:17px/1.6 Georgia,"Times New Roman",serif;-webkit-font-smoothing:antialiased}
 .wrap{width:min(100% - 36px,680px);max-width:680px;padding:22px 0 50px}
-.header{border:0;margin:0 0 34px;padding:0 0 19px;border-bottom:1px solid #f0f0f0}
+.header{border:0;margin:0 0 34px;padding:0 0 19px;border-bottom:1px solid var(--tone-f0f0f0,#f0f0f0)}
 .mascot{display:none}
 .brand{gap:0}
 .pixel{font:700 15px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:-.2px}
 .sub{font:11px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:0;text-transform:none}
 .pill,.btn,.history-menu summary{font:12px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
-.btn{color:#555}.history-menu summary{color:#555}
+.btn{color:var(--tone-555,#555)}.history-menu summary{color:var(--tone-555,#555)}
 .metrics{margin:0 0 26px;padding:0}
 
 .hero-label{font:600 11px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.5px}
@@ -124,21 +124,21 @@ body{background:#fff;color:#242424;font:17px/1.6 Georgia,"Times New Roman",serif
 .label,.mini-title{font-size:11px;letter-spacing:.1px;text-transform:none}
 .detail{font-size:12px}
 .section{border:0;padding:0;margin:0 0 25px}
-.sectiontitle{font:700 25px/1.25 Georgia,"Times New Roman",serif;letter-spacing:-.4px;text-transform:none;color:#242424;margin:0 0 9px}
-.sectiontitle small{font:12px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;text-transform:none;color:#777}
+.sectiontitle{font:700 25px/1.25 Georgia,"Times New Roman",serif;letter-spacing:-.4px;text-transform:none;color:var(--tone-242424,#242424);margin:0 0 9px}
+.sectiontitle small{font:12px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;text-transform:none;color:var(--tone-777,#777)}
 .flowline,.meta-group{gap:14px}
 .status{font:600 16px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
-.notice{font:16px/1.55 Georgia,"Times New Roman",serif;color:#606060;margin:4px 0 0}
+.notice{font:16px/1.55 Georgia,"Times New Roman",serif;color:var(--tone-606060,#606060);margin:4px 0 0}
 .text-body{font-size:17px}
 .news{font-size:16px;line-height:1.65;margin:0;padding:10px 0}
-.news time{font:12px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#777;margin-bottom:3px}
-.news a{color:#555;text-underline-offset:3px;text-decoration:underline;text-decoration-color:#aaa}
+.news time{font:12px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--tone-777,#777);margin-bottom:3px}
+.news a{color:var(--tone-555,#555);text-underline-offset:3px;text-decoration:underline;text-decoration-color:var(--tone-aaa,#aaa)}
 #leaders .row{padding:3px 0}
 #leaders .row span:last-child{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 .forecastgrid{gap:30px}
 .forecast strong{font:700 25px/1.3 Georgia,"Times New Roman",serif;margin:6px 0}
 .forecast .detail{font-size:12px;line-height:1.55}
-.history-panel{background:#fff;border:1px solid #eee;box-shadow:0 12px 45px #00000014}
+.history-panel{background:var(--tone-fff,#fff);border:1px solid var(--tone-eee,#eee);box-shadow:0 12px 45px var(--tone-00000014,#00000014)}
 .history-panel .news{font-size:13px}
 @media(max-width:650px){.wrap{width:calc(100% - 30px);padding:20px 0 40px}.header{margin-bottom:25px}.headline{gap:14px}.headline .side{gap:16px}.headline .value{font-size:35px}.headline .small-stat .value{font-size:20px}.section{margin-bottom:21px}.sectiontitle{font-size:23px}.forecastgrid{gap:16px}}
 
@@ -155,7 +155,7 @@ body{background:#fff;color:#242424;font:17px/1.6 Georgia,"Times New Roman",serif
 .forecastgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .forecast{min-width:0}
 .forecast strong{display:block;margin:5px 0 0;font-size:23px}
-.forecast-points{font:600 17px/1.5 "Cascadia Code",Consolas,monospace;color:#363636;margin:3px 0 8px;letter-spacing:-.3px;font-variant-numeric:tabular-nums}
+.forecast-points{font:600 17px/1.5 "Cascadia Code",Consolas,monospace;color:var(--tone-363636,#363636);margin:3px 0 8px;letter-spacing:-.3px;font-variant-numeric:tabular-nums}
 @media(max-width:650px){.headline{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,.9fr);gap:8px}.headline .value{font-size:clamp(26px,6vw,35px)}.headline .small-stat .value{font-size:clamp(15px,3.7vw,19px)}.forecastgrid{gap:12px}.forecast-points{font-size:15px}}
 @media(max-width:390px){.headline{grid-template-columns:repeat(2,minmax(0,1fr))}.headline>.metric{grid-column:1 / -1}.headline .value{font-size:36px}.forecastgrid{grid-template-columns:1fr}.forecast-points{font-size:17px}}
 
@@ -166,15 +166,15 @@ body{background:#fff;color:#242424;font:17px/1.6 Georgia,"Times New Roman",serif
 .header #refresh{order:0}
 .header .icon-control,.header .history-menu summary.icon-control{
   appearance:none;display:inline-flex;align-items:center;justify-content:center;
-  width:34px;height:34px;padding:0;border:1px solid #e9e9ed;border-radius:11px;
-  background:#faf9fc;color:#49434e;cursor:pointer;text-decoration:none;
+  width:34px;height:34px;padding:0;border:1px solid var(--tone-e9e9ed,#e9e9ed);border-radius:11px;
+  background:var(--tone-faf9fc,#faf9fc);color:var(--tone-49434e,#49434e);cursor:pointer;text-decoration:none;
   transition:background .15s,border-color .15s,transform .15s;flex:0 0 auto
 }
 .header .icon-control svg{width:18px;height:18px;display:block}
 .header .icon-control:hover,.header .history-menu summary.icon-control:hover,
-.header .history-menu[open] summary.icon-control{background:#f0ebf5;border-color:#d9d0e2;text-decoration:none}
+.header .history-menu[open] summary.icon-control{background:var(--tone-f0ebf5,#f0ebf5);border-color:var(--tone-d9d0e2,#d9d0e2);text-decoration:none}
 .header .icon-control:active{transform:scale(.95)}
-.header .icon-control:focus-visible{outline:2px solid #83718f;outline-offset:3px}
+.header .icon-control:focus-visible{outline:2px solid var(--tone-83718f,#83718f);outline-offset:3px}
 .header #refresh.is-loading svg{animation:softspin .7s linear infinite}
 @keyframes softspin{to{transform:rotate(360deg)}}
 @media(max-width:650px){
@@ -190,9 +190,9 @@ body{background:#fff;color:#242424;font:17px/1.6 Georgia,"Times New Roman",serif
 
 /* Futures data follows the same underlying market as futures-based indices.
    Cash NDX remains a distinct close-only reference when US stocks are closed. */
-.futures-monitor{margin:0 0 22px;padding:0 0 15px;border-bottom:1px solid #ececec}
+.futures-monitor{margin:0 0 22px;padding:0 0 15px;border-bottom:1px solid var(--tone-ececec,#ececec)}
 .futures-title{font:700 14px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:5px}
-.futures-caption{font:400 11px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#777}
+.futures-caption{font:400 11px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--tone-777,#777)}
 .futures-monitor .tradingview-widget-container{max-width:100%;overflow:hidden}
 .metrics{margin-top:0}
 @media(max-width:650px){.futures-monitor{margin-bottom:17px}.futures-title{gap:5px}}
@@ -204,9 +204,9 @@ body{background:#fff;color:#242424;font:17px/1.6 Georgia,"Times New Roman",serif
 .futures-hero .headline>.side{display:flex;gap:18px;align-items:end}
 .futures-hero #futures-price{font-size:clamp(36px,6vw,48px);line-height:1.1;letter-spacing:-.9px;font-variant-numeric:tabular-nums}
 .futures-hero #futures-change{font-size:clamp(18px,3vw,25px);font-variant-numeric:tabular-nums}
-.futures-time,.futures-provider,.futures-warning{font:12px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#777}
-.futures-provider{display:inline-block;margin-top:4px;text-decoration:underline;text-decoration-color:#bbb;text-underline-offset:3px}
-.futures-warning{margin-top:6px;color:#ab424e}
+.futures-time,.futures-provider,.futures-warning{font:12px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--tone-777,#777)}
+.futures-provider{display:inline-block;margin-top:4px;text-decoration:underline;text-decoration-color:var(--tone-bbb,#bbb);text-underline-offset:3px}
+.futures-warning{margin-top:6px;color:var(--tone-ab424e,#ab424e)}
 @media(max-width:650px){.futures-hero .headline{gap:18px}.futures-hero #futures-price{font-size:38px}.futures-hero #futures-change{font-size:21px}}
 
 /* Centred, color-coded distance to the NQ futures peak (no minus signs). */
@@ -238,5 +238,5 @@ body{background:#fff;color:#242424;font:17px/1.6 Georgia,"Times New Roman",serif
 
 /* Compact vector of the user-provided Aardvarkland logo */
 .brand{display:flex;align-items:center;gap:11px}
-.aardvark-mark{display:block;width:37px;height:30px;flex:0 0 37px;color:#292b2f;overflow:visible}
+.aardvark-mark{display:block;width:37px;height:30px;flex:0 0 37px;color:var(--tone-292b2f,#292b2f);overflow:visible}
 @media(max-width:650px){.brand{gap:8px}.aardvark-mark{width:32px;height:26px;flex-basis:32px}}
