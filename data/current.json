@@ -106,32 +106,6 @@
       }
     },
     {
-      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
-      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-      "publishedAtUtc": "2026-12-04T20:25:00Z",
-      "publishedAtPrague": "04. 12. 2026, 21:25",
-      "time": "04. 12. 2026, 21:25",
-      "importanceScore": 82,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
-        }
-      }
-    },
-    {
       "eventKey": "us-nfp-november-2026",
       "title": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
       "publishedAtUtc": "2026-12-04T13:30:00Z",
@@ -160,6 +134,32 @@
         }
       },
       "kind": "new"
+    },
+    {
+      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
+      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+      "publishedAtUtc": "2026-12-04T20:25:00Z",
+      "publishedAtPrague": "04. 12. 2026, 21:25",
+      "time": "04. 12. 2026, 21:25",
+      "importanceScore": 82,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
+        }
+      }
     },
     {
       "eventKey": "nvda-10q-filing-deadline-risk-20261204",
