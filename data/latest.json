@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "05. 12. 2026 03:56 CET",
-  "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ.",
+  "updatedAtPrague": "05. 12. 2026 05:04 CET",
+  "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen historickou řadou Nasdaq a WSJ; denní změna dle WSJ.",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 47,5 % (48/101, StockCurry 47,52 % k 4. 12.); RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. dle publisheru, historie Yahoo nezávisle nedostupná. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com potvrzuje hodnotu risk-modelu; FRED zatím k 3. 12.)."
+    "reason": "MA50 breadth 47,5 % (48/101; StockCurry 47,52 % k 4. 12. nezávisle potvrzeno); RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. dle publisheru; Yahoo denní závěr potvrzen, RSI nezávisle nepřepočten. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com), FRED zatím k 3. 12."
   },
-  "driver": "Cash NDX o víkendu zůstává na závěru 4. 12. (26 895,39 b., −2,59 %). VXN vzrostl na 30,33 (+14,63 %, závěr 4. 12.), což zvyšuje modelové rozpětí poklesového scénáře. TSMC podle Reuters upřesnila, že 100 mld. USD je již součástí plánovaných 265 mld. USD investic v Arizoně, nikoli novým navýšením. Po řádné seanci NVDA −3,74 % a MU −2,34 % (5. 12. 02:59 CET, WSJ). Kontrola zpráv je částečná; některé články nemají ověřený původní čas.",
+  "driver": "Cash NDX o víkendu zůstává na závěru 4. 12. (26 895,39 b., −2,59 %). Růst VXN na 30,33 (+14,63 % k závěru 4. 12.) ukazuje zvýšenou opční volatilitu; riziko AI a polovodičů přetrvává. TSMC podle Reuters potvrdila, že plánované investice v Arizoně zůstávají 265 mld. USD, zatímco Bílý dům nadále uvádí 365 mld. USD. Kontrola zpráv je částečná; nové články bez ověřeného původního času nebyly přidány.",
   "news": [
     {
       "eventKey": "tsmc-arizona-investment-clarification-20261205",
@@ -265,6 +265,30 @@
     }
   },
   "archive": [
+    {
+      "time": "05. 12. 2026 05:04 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.); VXN 30,33 (+14,63 %, 4. 12.). Breadth 47,5 % potvrzen nezávisle, modelový 25. percentil −6,1 až −10,8 %. TSMC uvádí 265 mld. USD plánovaných investic v Arizoně, Bílý dům 365 mld. USD. Makro 6/6 ověřeno; kontrola zpráv částečná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – NDX",
+          "url": "https://indexes.nasdaq.com/index/History/NDX"
+        },
+        {
+          "label": "Investing.com – VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "Reuters – TSMC",
+          "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.); VXN 30,33 (+14,63 %, 4. 12.). Breadth 47,5 % potvrzen nezávisle, modelový 25. percentil −6,1 až −10,8 %. TSMC uvádí 265 mld. USD plánovaných investic v Arizoně, Bílý dům 365 mld. USD. Makro 6/6 ověřeno; kontrola zpráv částečná.",
+          "en": "Weekend: NDX 26,895.39 points (−2.59%, 4 December close); VXN 30.33 (+14.63%, 4 December). Breadth of 47.5% independently confirmed, modelled 25th percentile −6.1% to −10.8%. TSMC cites USD 265 billion of planned investment in Arizona, the White House USD 365 billion. All six macro readings verified; news checks partial."
+        }
+      }
+    },
     {
       "time": "05. 12. 2026 03:56 CET",
       "summary": "NDX víkend: závěr 4. 12. 26 895,39 b. (−2,59 %). VXN 30,33 (+14,63 %, závěr 4. 12.), modelový 25. percentil −6,1 až −10,8 %. TSMC upřesnila, že arizonské investice zůstávají 265 mld. USD. Kontrola zpráv částečná; makro 6/6.",
@@ -598,30 +622,6 @@
         "summary": {
           "cs": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). BLS: listopadové NFP −6 000 vs. konsenzus Reuters +90 000, nezaměstnanost 4,0 %. NQ E-mini −1,38 % v 14:31 CET. Kontrola rankingů částečná.",
           "en": "NDX 27,610.99 points (+0.89%, 3 December close confirmed by Nasdaq). BLS: November nonfarm payrolls −6,000 versus Reuters consensus +90,000, unemployment 4.0%. NQ E-mini −1.38% at 14:31 CET. Ranking checks partial."
-        }
-      }
-    },
-    {
-      "time": "04. 12. 2026 13:56 CET",
-      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: Nasdaq-100 E-mini futures −1,72 % v 13:09 CET; OECD zvýšila výhled světového růstu pro 2026 na 3,2 % a pro 2027 na 3,3 %. Kontrola rankingů částečná.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
-        },
-        {
-          "label": "Reuters / Investing.com",
-          "url": "https://www.investing.com/news/economic-indicators/oecd-lifts-global-growth-forecasts-as-economy-weathers-energy-shock-5066702"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: Nasdaq-100 E-mini futures −1,72 % v 13:09 CET; OECD zvýšila výhled světového růstu pro 2026 na 3,2 % a pro 2027 na 3,3 %. Kontrola rankingů částečná.",
-          "en": "NDX 27,610.99 points (+0.89%, 3 December close confirmed by Nasdaq). Reuters: Nasdaq-100 E-mini futures down 1.72% at 13:09 CET; the OECD raised its global growth outlook to 3.2% for 2026 and 3.3% for 2027. Ranking checks partial."
         }
       }
     }
@@ -3142,11 +3142,11 @@
       "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
     }
   ],
-  "reportAtUtc": "2026-12-05T02:56:44Z",
+  "reportAtUtc": "2026-12-05T04:04:47Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX o víkendu zůstává na závěru 4. 12. (26 895,39 b., −2,59 %). VXN vzrostl na 30,33 (+14,63 %, závěr 4. 12.), což zvyšuje modelové rozpětí poklesového scénáře. TSMC podle Reuters upřesnila, že 100 mld. USD je již součástí plánovaných 265 mld. USD investic v Arizoně, nikoli novým navýšením. Po řádné seanci NVDA −3,74 % a MU −2,34 % (5. 12. 02:59 CET, WSJ). Kontrola zpráv je částečná; některé články nemají ověřený původní čas.",
-      "en": "Cash NDX remains at the 4 December close over the weekend (26,895.39 points, −2.59%). VXN rose to 30.33 (+14.63%, 4 December close), widening the modelled downside range. Reuters reported that TSMC clarified USD 100 billion is already included in its planned USD 265 billion Arizona investment, not an additional increase. After the regular session NVDA fell 3.74% and MU 2.34% (5 December 02:59 CET, WSJ). News checks are partial; some articles lack a verified original publication time."
+      "cs": "Cash NDX o víkendu zůstává na závěru 4. 12. (26 895,39 b., −2,59 %). Růst VXN na 30,33 (+14,63 % k závěru 4. 12.) ukazuje zvýšenou opční volatilitu; riziko AI a polovodičů přetrvává. TSMC podle Reuters potvrdila, že plánované investice v Arizoně zůstávají 265 mld. USD, zatímco Bílý dům nadále uvádí 365 mld. USD. Kontrola zpráv je částečná; nové články bez ověřeného původního času nebyly přidány.",
+      "en": "Cash NDX remains at the 4 December close over the weekend (26,895.39 points, −2.59%). The increase in VXN to 30.33 (+14.63% at the 4 December close) indicates heightened implied volatility; AI and semiconductor risks persist. Reuters reported that TSMC confirmed its planned Arizona investment remains USD 265 billion, while the White House continues to cite USD 365 billion. News checks are partial; new articles without verified original publication times were not added."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). Michigan | 4. 12.: předběžná prosincová důvěra 55,7 vs. 51,5 v listopadu; roční inflační očekávání 3,5 % vs. 3,7 %, dlouhodobá 3,2 % vs. 3,3 %.",
