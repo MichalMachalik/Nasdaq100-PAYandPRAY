@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 11:57 CET",
+  "updatedAtPrague": "05. 12. 2026 13:03 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ (Nasdaq zobrazuje rozpornou změnu).",
   "ndx": {
     "value": 26895.39,
@@ -15,10 +15,174 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 47,5 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen; FRED zatím k 3. 12."
+    "reason": "MA50 breadth 47,5 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen."
   },
-  "driver": "Páteční pokles cash NDX o 2,59 % a růst VXN na 30,33 (+14,63 %) byly znovu potvrzeny. Přetrvávají obavy z návratnosti investic do AI a regulatorní rizika NVIDIA. Reuters potvrzuje podporu Francie pro asistované řízení Tesla v EU při hlasování 15. 12.; původní čas publikace nebyl ověřen, proto zpráva není zařazena do rankingu. Kontrola zpráv je částečná.",
+  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq uvádí rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Přetrvávají obavy z návratnosti investic do AI a regulatorní rizika NVIDIA. Italská kybernetická agentura vyzvala k přípravě migrace šifrování; nejde o nové závazné lhůty. Kontrola zpráv je částečná.",
   "news": [
+    {
+      "eventKey": "italy-encryption-migration-acn-20261205",
+      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních. Pro Nasdaq-100 jde o potenciální investice do bezpečnostních a cloudových služeb.",
+      "publishedAtUtc": "2026-12-05T08:57:00Z",
+      "publishedAtPrague": "05. 12. 2026, 09:57",
+      "time": "05. 12. 2026, 09:57",
+      "importanceScore": 60,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních. Pro Nasdaq-100 jde o potenciální investice do bezpečnostních a cloudových služeb.",
+          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions. For Nasdaq-100, this represents potential investment in security and cloud services."
+        }
+      }
+    },
+    {
+      "eventKey": "tsmc-arizona-investment-clarification-20261205",
+      "title": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
+      "publishedAtUtc": "2026-12-05T01:46:00Z",
+      "publishedAtPrague": "05. 12. 2026, 02:46",
+      "time": "05. 12. 2026, 02:46",
+      "importanceScore": 77,
+      "category": "sector",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
+          "en": "TSMC | Reuters reported that the company clarified its total planned Arizona investment remains USD 265 billion; USD 100 billion is already included, rather than an increase to USD 365 billion as stated by the White House. The fifth phase broke ground on 4 December; plans encompass 12 fabrication and packaging facilities and a research centre. The clarification is relevant to expected chip supply-chain capacity for Nasdaq-100 companies; it is not a new additional investment commitment."
+        }
+      }
+    },
+    {
+      "eventKey": "nvda-house-transcript-release-20261204",
+      "title": "NVIDIA | Dva výbory Sněmovny reprezentantů USA 4. 12. zveřejnily přepis výpovědi CEO z 1. 12. Huang připustil existenci pašování a důkazy o přesměrování čipů v případu Super Micro, nadále však tvrdí, že NVIDIA dodržovala exportní předpisy. Předsedové výborů požadují přijetí legislativy o vývozních kontrolách do konce roku. Jde o další důkaz regulatorního rizika pro dodávky čipů a vedení společnosti, nikoli nové schválené omezení. Reuters v navazujícím přehledu doplnil, že Huang běžně mazal zprávy a nedokázal si vybavit, zda smazal komunikaci s prezidentem USA nebo ministrem obchodu; zvyšuje to nejistotu ohledně dohledu a dokumentace, nikoli důkaz porušení předpisů.",
+      "publishedAtUtc": "2026-12-05T00:00:00Z",
+      "publishedAtPrague": "05. 12. 2026, 01:00",
+      "time": "05. 12. 2026, 01:00",
+      "importanceScore": 82,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/"
+        },
+        {
+          "label": "US House Foreign Affairs Committee",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0"
+        },
+        {
+          "label": "Reuters – takeaways",
+          "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-huangs-us-house-testimony-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "NVIDIA | Dva výbory Sněmovny reprezentantů USA 4. 12. zveřejnily přepis výpovědi CEO z 1. 12. Huang připustil existenci pašování a důkazy o přesměrování čipů v případu Super Micro, nadále však tvrdí, že NVIDIA dodržovala exportní předpisy. Předsedové výborů požadují přijetí legislativy o vývozních kontrolách do konce roku. Jde o další důkaz regulatorního rizika pro dodávky čipů a vedení společnosti, nikoli nové schválené omezení. Reuters v navazujícím přehledu doplnil, že Huang běžně mazal zprávy a nedokázal si vybavit, zda smazal komunikaci s prezidentem USA nebo ministrem obchodu; zvyšuje to nejistotu ohledně dohledu a dokumentace, nikoli důkaz porušení předpisů.",
+          "en": "NVIDIA | On 4 December two US House committees released the transcript of the CEO's 1 December testimony. Huang acknowledged smuggling and evidence of chip diversion in a case involving Super Micro, but maintains that NVIDIA complied with export-control laws. The committee chairs called for export-control legislation to be passed by year-end. This is further evidence of regulatory risk to chip supply and company management, not a newly enacted restriction. In a follow-up analysis, Reuters added that Huang routinely deleted messages and could not recall whether he had deleted communications with the US president or commerce secretary; this adds uncertainty about oversight and recordkeeping, not evidence of a legal violation."
+        }
+      }
+    },
+    {
+      "eventKey": "nvda-house-intelligence-hearing-20261210",
+      "title": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
+      "publishedAtUtc": "2026-12-04T22:41:00Z",
+      "publishedAtPrague": "04. 12. 2026, 23:41",
+      "time": "04. 12. 2026, 23:41",
+      "importanceScore": 79,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
+          "en": "NVDA | Reuters reported that the US House Intelligence Committee announced NVIDIA CEO Jensen Huang will appear at a classified hearing on 10 December. This will be his third congressional testimony since reports about his relationship with a former Megaspeed executive. Continuing regulatory and reputational risk for NVIDIA; no new export restriction has been announced."
+        }
+      }
+    },
+    {
+      "eventKey": "alphabet-mozilla-p256-migration-20261204",
+      "title": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
+      "publishedAtUtc": "2026-12-05T00:02:00Z",
+      "publishedAtPrague": "05. 12. 2026, 01:02",
+      "time": "05. 12. 2026, 01:02",
+      "importanceScore": 73,
+      "category": "sector",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
+          "en": "Alphabet | On 4 December Google and Mozilla announced a move away from certificates using the P-256 elliptic curve following an NSA warning about potential AI-related effects on cryptography. Chrome will display a full-page warning for affected websites after 15 March; Mozilla gave no deadline. Reuters reported that slightly more than half of certificates issued in November contained a public key derived from P-256. This represents potential migration costs and security risk for Alphabet and cloud companies, not confirmation of a practical break of P-256."
+        }
+      }
+    },
+    {
+      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
+      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+      "publishedAtUtc": "2026-12-04T20:25:00Z",
+      "publishedAtPrague": "04. 12. 2026, 21:25",
+      "time": "04. 12. 2026, 21:25",
+      "importanceScore": 82,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
+        }
+      }
+    },
     {
       "eventKey": "us-nfp-november-2026",
       "title": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
@@ -84,40 +248,6 @@
       }
     },
     {
-      "eventKey": "nvda-house-transcript-release-20261204",
-      "title": "NVIDIA | Dva výbory Sněmovny reprezentantů USA 4. 12. zveřejnily přepis výpovědi CEO z 1. 12. Huang připustil existenci pašování a důkazy o přesměrování čipů v případu Super Micro, nadále však tvrdí, že NVIDIA dodržovala exportní předpisy. Předsedové výborů požadují přijetí legislativy o vývozních kontrolách do konce roku. Jde o další důkaz regulatorního rizika pro dodávky čipů a vedení společnosti, nikoli nové schválené omezení. Reuters v navazujícím přehledu doplnil, že Huang běžně mazal zprávy a nedokázal si vybavit, zda smazal komunikaci s prezidentem USA nebo ministrem obchodu; zvyšuje to nejistotu ohledně dohledu a dokumentace, nikoli důkaz porušení předpisů.",
-      "publishedAtUtc": "2026-12-05T00:00:00Z",
-      "publishedAtPrague": "05. 12. 2026, 01:00",
-      "time": "05. 12. 2026, 01:00",
-      "importanceScore": 82,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/"
-        },
-        {
-          "label": "US House Foreign Affairs Committee",
-          "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0"
-        },
-        {
-          "label": "Reuters – takeaways",
-          "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-huangs-us-house-testimony-2026-12-05/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "NVIDIA | Dva výbory Sněmovny reprezentantů USA 4. 12. zveřejnily přepis výpovědi CEO z 1. 12. Huang připustil existenci pašování a důkazy o přesměrování čipů v případu Super Micro, nadále však tvrdí, že NVIDIA dodržovala exportní předpisy. Předsedové výborů požadují přijetí legislativy o vývozních kontrolách do konce roku. Jde o další důkaz regulatorního rizika pro dodávky čipů a vedení společnosti, nikoli nové schválené omezení. Reuters v navazujícím přehledu doplnil, že Huang běžně mazal zprávy a nedokázal si vybavit, zda smazal komunikaci s prezidentem USA nebo ministrem obchodu; zvyšuje to nejistotu ohledně dohledu a dokumentace, nikoli důkaz porušení předpisů.",
-          "en": "NVIDIA | On 4 December two US House committees released the transcript of the CEO's 1 December testimony. Huang acknowledged smuggling and evidence of chip diversion in a case involving Super Micro, but maintains that NVIDIA complied with export-control laws. The committee chairs called for export-control legislation to be passed by year-end. This is further evidence of regulatory risk to chip supply and company management, not a newly enacted restriction. In a follow-up analysis, Reuters added that Huang routinely deleted messages and could not recall whether he had deleted communications with the US president or commerce secretary; this adds uncertainty about oversight and recordkeeping, not evidence of a legal violation."
-        }
-      }
-    },
-    {
       "eventKey": "eu-ribera-digital-tax-20261204",
       "title": "EU | Místopředsedkyně Evropské komise Teresa Ribera podpořila navrhovanou 3% digitální daň pro velké technologické společnosti, kterou v listopadu znovu otevřel předseda Evropské rady António Costa. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie návrh podporuje, Irsko, kde sídlí evropské centrály Apple, Alphabet/Google, Meta a Microsoftu, je proti. Návrh není schválen; pro NDX představuje potenciální dodatečné daňové náklady velkých technologických firem.",
       "publishedAtUtc": "2026-12-04T15:27:00Z",
@@ -146,110 +276,6 @@
           "en": "EU | European Commission Executive Vice-President Teresa Ribera backed the proposed 3% digital tax on large technology companies, revived in November by European Council President António Costa. Estimated annual proceeds of EUR 5.9 billion (USD 6.45 billion) could fund European cloud computing, AI and skills development. France supports the proposal, while Ireland, home to the European headquarters of Apple, Alphabet/Google, Meta and Microsoft, opposes it. The proposal has not been approved; for NDX it represents potential additional tax costs for major technology companies."
         }
       }
-    },
-    {
-      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
-      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-      "publishedAtUtc": "2026-12-04T20:25:00Z",
-      "publishedAtPrague": "04. 12. 2026, 21:25",
-      "time": "04. 12. 2026, 21:25",
-      "importanceScore": 82,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
-        }
-      }
-    },
-    {
-      "eventKey": "tsmc-arizona-investment-clarification-20261205",
-      "title": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
-      "publishedAtUtc": "2026-12-05T01:46:00Z",
-      "publishedAtPrague": "05. 12. 2026, 02:46",
-      "time": "05. 12. 2026, 02:46",
-      "importanceScore": 77,
-      "category": "sector",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
-          "en": "TSMC | Reuters reported that the company clarified its total planned Arizona investment remains USD 265 billion; USD 100 billion is already included, rather than an increase to USD 365 billion as stated by the White House. The fifth phase broke ground on 4 December; plans encompass 12 fabrication and packaging facilities and a research centre. The clarification is relevant to expected chip supply-chain capacity for Nasdaq-100 companies; it is not a new additional investment commitment."
-        }
-      }
-    },
-    {
-      "eventKey": "nvda-house-intelligence-hearing-20261210",
-      "title": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
-      "publishedAtUtc": "2026-12-04T22:41:00Z",
-      "publishedAtPrague": "04. 12. 2026, 23:41",
-      "time": "04. 12. 2026, 23:41",
-      "importanceScore": 79,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
-          "en": "NVDA | Reuters reported that the US House Intelligence Committee announced NVIDIA CEO Jensen Huang will appear at a classified hearing on 10 December. This will be his third congressional testimony since reports about his relationship with a former Megaspeed executive. Continuing regulatory and reputational risk for NVIDIA; no new export restriction has been announced."
-        }
-      }
-    },
-    {
-      "eventKey": "alphabet-mozilla-p256-migration-20261204",
-      "title": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
-      "publishedAtUtc": "2026-12-05T00:02:00Z",
-      "publishedAtPrague": "05. 12. 2026, 01:02",
-      "time": "05. 12. 2026, 01:02",
-      "importanceScore": 73,
-      "category": "sector",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
-          "en": "Alphabet | On 4 December Google and Mozilla announced a move away from certificates using the P-256 elliptic curve following an NSA warning about potential AI-related effects on cryptography. Chrome will display a full-page warning for affected websites after 15 March; Mozilla gave no deadline. Reuters reported that slightly more than half of certificates issued in November contained a public key derived from P-256. This represents potential migration costs and security risk for Alphabet and cloud companies, not confirmation of a practical break of P-256."
-        }
-      }
     }
   ],
   "leaders": [
@@ -266,7 +292,7 @@
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
-  "macro": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). USA | Listopadové NFP −6 000 proti konsenzu +90 000 (BLS/Reuters, 4. 12.), nezaměstnanost 4,0 % proti očekávaným 4,1 %.",
+  "macro": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -300,8 +326,8 @@
   },
   "archive": [
     {
-      "time": "05. 12. 2026 11:57 CET",
-      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny; MA50 breadth 47,5 % (48/101) potvrzena. Makro 6/6, Treasury 3/3 ověřeno; kontrola zpráv částečná, RSI a futures nezávisle neověřeny. Zpráva o Tesla v EU bez potvrzení původního času mimo ranking.",
+      "time": "05. 12. 2026 13:03 CET",
+      "summary": "Víkend: cash NDX 26 895,39 b. (−2,59 % dle WSJ), VXN 30,33 (+14,63 %) a MA50 breadth 47,5 % potvrzeny k 4. 12. Makro 6/6 a Treasury 3/3 ověřeny. Itálie doporučuje přípravu migrace šifrování. Kontrola zpráv částečná, RSI a futures nezávisle nepotvrzeny, kontrola komodit a FX neúplná.",
       "sourceLinks": [
         {
           "label": "WSJ NDX",
@@ -312,14 +338,14 @@
           "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
         },
         {
-          "label": "Reuters Tesla",
-          "url": "https://www.reuters.com/world/france-support-authorisation-teslas-assisted-driving-technology-eu-level-2026-12-04/"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
         }
       ],
       "translations": {
         "summary": {
-          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny; MA50 breadth 47,5 % (48/101) potvrzena. Makro 6/6, Treasury 3/3 ověřeno; kontrola zpráv částečná, RSI a futures nezávisle neověřeny. Zpráva o Tesla v EU bez potvrzení původního času mimo ranking.",
-          "en": "Weekend: NDX at 26,895.39 points (−2.59%) and VXN at 30.33 (+14.63%) at the 4 December close confirmed; MA50 breadth of 47.5% (48/101) confirmed. All six macro and all three Treasury references verified; news review partial; RSI and futures not independently verified. Tesla EU report excluded from the ranking without confirmation of the original publication time."
+          "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 % dle WSJ), VXN 30,33 (+14,63 %) a MA50 breadth 47,5 % potvrzeny k 4. 12. Makro 6/6 a Treasury 3/3 ověřeny. Itálie doporučuje přípravu migrace šifrování. Kontrola zpráv částečná, RSI a futures nezávisle nepotvrzeny, kontrola komodit a FX neúplná.",
+          "en": "Weekend: cash NDX at 26,895.39 points (−2.59% according to WSJ), VXN at 30.33 (+14.63%) and MA50 breadth of 47.5% confirmed for 4 December. All six macro and all three Treasury references verified. Italy recommends preparing for encryption migration. News review partial, RSI and futures not independently confirmed, commodities and FX review incomplete."
         }
       }
     }
@@ -2858,17 +2884,21 @@
     {
       "name": "Fed December calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
     }
   ],
-  "reportAtUtc": "2026-12-05T10:57:56Z",
+  "reportAtUtc": "2026-12-05T12:03:14Z",
   "translations": {
     "driver": {
-      "cs": "Páteční pokles cash NDX o 2,59 % a růst VXN na 30,33 (+14,63 %) byly znovu potvrzeny. Přetrvávají obavy z návratnosti investic do AI a regulatorní rizika NVIDIA. Reuters potvrzuje podporu Francie pro asistované řízení Tesla v EU při hlasování 15. 12.; původní čas publikace nebyl ověřen, proto zpráva není zařazena do rankingu. Kontrola zpráv je částečná.",
-      "en": "Friday’s 2.59% drop in cash NDX and rise in VXN to 30.33 (+14.63%) were reconfirmed. Concerns about returns on AI investment and NVIDIA’s regulatory risks persist. Reuters confirms France’s support for Tesla assisted driving in the EU at the 15 December vote; the original publication time was not verified, so the item is excluded from the ranking. News review is partial."
+      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq uvádí rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Přetrvávají obavy z návratnosti investic do AI a regulatorní rizika NVIDIA. Italská kybernetická agentura vyzvala k přípravě migrace šifrování; nejde o nové závazné lhůty. Kontrola zpráv je částečná.",
+      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ; Nasdaq reports an inconsistent daily change). VXN rose to 30.33 (+14.63%). Concerns about returns on AI investment and NVIDIA’s regulatory risks persist. Italy’s cybersecurity agency urged preparations for encryption migration; these are not new binding deadlines. News review is partial."
     },
     "macro": {
-      "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). USA | Listopadové NFP −6 000 proti konsenzu +90 000 (BLS/Reuters, 4. 12.), nezaměstnanost 4,0 % proti očekávaným 4,1 %.",
-      "en": "US10Y | 3 December: 5.08% | 2 December: 5.07% | +1 bp (FRED). USA | November nonfarm payrolls −6,000 versus consensus +90,000 (BLS/Reuters, 4 December), unemployment 4.0% versus expected 4.1%."
+      "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
+      "en": "US10Y | 3 December: 5.08% | 2 December: 5.07% | +1 bp (FRED). Official policy rates: Fed 3.75–4.00%, ECB 2.50%, CNB 4.00%; real GDP Q3 2026 year on year: USA +2.3%, EU +1.5%, Czechia +1.7%."
     }
   }
 }
