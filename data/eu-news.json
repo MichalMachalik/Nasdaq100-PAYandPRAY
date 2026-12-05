@@ -5,6 +5,36 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "intesa-mps-government-approval-20261204",
+      "title": "Intesa Sanpaolo | Italská vláda 4. 12. bez dalších závazných podmínek schválila převzetí Monte dei Paschi di Siena za 34,5 mld. EUR. Nabídka byla oznámena v červnu a zahájena v listopadu po povolení ECB a italského regulátora kapitálového trhu; antimonopolní úřad ji tento týden schválil podmíněně. Poslední regulatorní překážka byla odstraněna, nikoli však dokončena samotná transakce. Relevantní pro konsolidaci evropského bankovnictví.",
+      "publishedAtUtc": "2026-12-04T20:19:00Z",
+      "publishedAtPrague": "04. 12. 2026, 21:19",
+      "time": "04. 12. 2026, 21:19",
+      "importanceScore": 84,
+      "category": "corporate",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/intesa-clears-last-regulatory-hurdle-monte-dei-paschi-takeover-bid-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/intesa-clears-last-regulatory-hurdle-monte-dei-paschi-takeover-bid-2026-12-04/"
+        },
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/intesa-clears-last-regulatory-hurdle-monte-dei-paschi-takeover-bid"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Intesa Sanpaolo | Italská vláda 4. 12. bez dalších závazných podmínek schválila převzetí Monte dei Paschi di Siena za 34,5 mld. EUR. Nabídka byla oznámena v červnu a zahájena v listopadu po povolení ECB a italského regulátora kapitálového trhu; antimonopolní úřad ji tento týden schválil podmíněně. Poslední regulatorní překážka byla odstraněna, nikoli však dokončena samotná transakce. Relevantní pro konsolidaci evropského bankovnictví.",
+          "en": "Intesa Sanpaolo | On 4 December the Italian government approved the EUR 34.5 billion takeover of Monte dei Paschi di Siena without additional binding conditions. The bid was announced in June and launched in November following approval from the ECB and Italy's securities regulator; the competition authority granted conditional approval this week. The final regulatory hurdle has been cleared, but the transaction itself has not been completed. Relevant to European banking consolidation."
+        }
+      }
+    },
+    {
       "eventKey": "eu-ribera-digital-tax-20261204",
       "title": "EU | Podle Reuters podpořila místopředsedkyně Evropské komise Teresa Ribera návrh 3% digitální daně pro velké technologické společnosti, který předseda Evropské rady António Costa znovu otevřel v listopadu. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie daň podporuje, Irsko, kde sídlí evropské centrály Apple, Google, Meta a Microsoftu, je proti. Návrh vlády EU teprve projednávají; nejde o schválenou daň. Relevantní pro evropské investice a potenciální daňové náklady technologických firem.",
       "publishedAtUtc": "2026-12-04T15:27:00Z",
@@ -147,6 +177,36 @@
       }
     },
     {
+      "eventKey": "eib-defence-infrastructure-funds-20261204",
+      "title": "EIB | Evropská investiční banka a pět veřejných rozvojových bank z Polska, Francie, Itálie, Německa a Španělska oznámily záměr vložit nejméně 500 mil. EUR (547 mil. USD) do dvou fondů pro evropskou bezpečnostní a obrannou infrastrukturu. Fondy mají v roce 2027 přilákat soukromý kapitál do infrastrukturních podniků a fyzických aktiv včetně logistiky a skladování. Investice a spuštění podléhají prověrce, minimálnímu objemu získaného kapitálu, dohodám a regulatorním postupům. Relevantní pro financování evropské infrastruktury; nejde o již vyplacené prostředky.",
+      "publishedAtUtc": "2026-12-04T10:02:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:02",
+      "time": "04. 12. 2026, 11:02",
+      "importanceScore": 76,
+      "category": "sector",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/six-eu-public-banks-team-up-create-500-million-defence-infrastructure-funds-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/six-eu-public-banks-team-up-create-500-million-defence-infrastructure-funds-2026-12-04/"
+        },
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/six-eu-public-banks-team-create-eu500-million-defence-infrastructure-funds"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "EIB | Evropská investiční banka a pět veřejných rozvojových bank z Polska, Francie, Itálie, Německa a Španělska oznámily záměr vložit nejméně 500 mil. EUR (547 mil. USD) do dvou fondů pro evropskou bezpečnostní a obrannou infrastrukturu. Fondy mají v roce 2027 přilákat soukromý kapitál do infrastrukturních podniků a fyzických aktiv včetně logistiky a skladování. Investice a spuštění podléhají prověrce, minimálnímu objemu získaného kapitálu, dohodám a regulatorním postupům. Relevantní pro financování evropské infrastruktury; nejde o již vyplacené prostředky.",
+          "en": "EIB | The European Investment Bank and five public promotional banks from Poland, France, Italy, Germany and Spain announced plans to invest at least EUR 500 million (USD 547 million) in two European security and defence infrastructure funds. The funds aim to attract private capital in 2027 to infrastructure businesses and physical assets including logistics and warehousing. Investment and launch are subject to due diligence, minimum fundraising targets, agreements and regulatory procedures. Relevant to European infrastructure financing; the funds have not yet been disbursed."
+        }
+      }
+    },
+    {
       "eventKey": "ecb-vujcic-ai-productivity-20261204",
       "title": "ECB | Viceprezident Boris Vujčić uvedl, že podle odhadu pracovníků ECB může rychlé a široké zavádění AI v příštím desetiletí zvýšit roční růst produktivity eurozóny o 0,3–0,4 procentního bodu. V uplynulém desetiletí růst produktivity činil přibližně 0,5–0,6 % ročně. AI v práci využívá více než polovina pracovníků eurozóny, dvojnásobný podíl proti roku 2024; reálné digitální investice od roku 2014 stouply o 73 %, z 2,3 % HDP na 3,3 % v prvním pololetí 2026. Závislost na amerických a čínských technologiích zároveň zvyšuje náklady na duševní vlastnictví a riziko omezení přístupu. Jde o podmíněný odhad, nikoli realizovaný růst; relevantní pro potenciální produkt evropské ekonomiky a investice do digitální infrastruktury.",
       "publishedAtUtc": "2026-12-04T08:20:00Z",
@@ -181,35 +241,6 @@
       }
     },
     {
-      "eventKey": "europe-equity-fund-inflows-week-to-20261202",
-      "title": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
-      "publishedAtUtc": "2026-12-04T10:23:00Z",
-      "publishedAtPrague": "04. 12. 2026, 11:23",
-      "importanceScore": 72,
-      "category": "markets",
-      "source": "Reuters / LSEG Lipper",
-      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/",
-      "time": "04. 12. 2026, 11:23",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/"
-        },
-        {
-          "label": "Reuters / Investing.com – publication time",
-          "url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
-          "en": "EU | According to LSEG Lipper data cited by Reuters, European equity funds recorded net inflows of USD 11.65 billion in the week to 2 December, 81% above the USD 6.43 billion recorded the previous week. Global equity funds attracted USD 17.14 billion, while global bond funds saw USD 4.49 billion in outflows and money market funds attracted USD 115.37 billion. The figures indicate increased demand for European equity funds during that week, not a guarantee of continued inflows."
-        }
-      }
-    },
-    {
       "eventKey": "eurostat-retail-trade-october-2026-20261204",
       "title": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
       "publishedAtUtc": "2026-12-04T10:00:00Z",
@@ -235,6 +266,35 @@
         "title": {
           "cs": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
           "en": "Eurostat | Retail sales volumes in October 2026 rose by 0.4% month on month in the euro area and 0.3% in the EU, following September declines of 0.7% and 0.5%, respectively. Year on year, volumes increased by 0.1% in the euro area and 0.7% in the EU. In the euro area, monthly sales of non-food products excluding automotive fuel rose 0.7%, while automotive fuel sales fell 1.2%. These preliminary figures are relevant to consumer demand, retail and ECB monetary policy."
+        }
+      }
+    },
+    {
+      "eventKey": "europe-equity-fund-inflows-week-to-20261202",
+      "title": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
+      "publishedAtUtc": "2026-12-04T10:23:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:23",
+      "importanceScore": 72,
+      "category": "markets",
+      "source": "Reuters / LSEG Lipper",
+      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/",
+      "time": "04. 12. 2026, 11:23",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/"
+        },
+        {
+          "label": "Reuters / Investing.com – publication time",
+          "url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
+          "en": "EU | According to LSEG Lipper data cited by Reuters, European equity funds recorded net inflows of USD 11.65 billion in the week to 2 December, 81% above the USD 6.43 billion recorded the previous week. Global equity funds attracted USD 17.14 billion, while global bond funds saw USD 4.49 billion in outflows and money market funds attracted USD 115.37 billion. The figures indicate increased demand for European equity funds during that week, not a guarantee of continued inflows."
         }
       }
     },
@@ -477,6 +537,31 @@
       }
     },
     {
+      "eventKey": "spie-share-for-you-2026-capital-increase-20261204",
+      "title": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
+      "publishedAtUtc": "2026-12-04T07:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 08:00",
+      "time": "04. 12. 2026, 08:00",
+      "importanceScore": 60,
+      "category": "corporate",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html",
+      "source": "SPIE SA / GlobeNewswire",
+      "sourceLinks": [
+        {
+          "label": "SPIE SA / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
+          "en": "SPIE | More than 27,000 employees in 18 countries joined the employee share plan (nearly 25,000 last year), including more than 6,000 first-time participants. Employees invested €67 million; the company issued 2,427,355 new shares on 3 December. The subscription price after a 20% discount was €35.36, and participants could receive up to 20 additional shares. Employees now hold approximately 9% of the capital through these plans. SPIE plans a share buyback in early 2027 to partly offset dilution from this plan and the long-term incentive plan; the size has not yet been disclosed. Relevant to the European technical services group's capital structure."
+        }
+      }
+    },
+    {
       "eventKey": "eurobattery-minerals-ceo-change-20261204",
       "title": "Eurobattery Minerals | Švédská těžební společnost s okamžitou účinností odvolala CEO Roberta Garcíu Martíneze a nahradila jej Ilari Kinnunenem, dosavadním jednatelem FinnCobalt Oy. Mimořádná valná hromada 4. 12. odvolala Martíneze také z představenstva, zvolila Ville Salonen a Jakob Fauser jako nové členy a Markuse Ekberga jako předsedu. Relevantní pro kontinuitu řízení evropských projektů těžby kritických surovin; finanční dopad nebyl vyčíslen.",
       "publishedAtUtc": "2026-12-04T17:30:00Z",
@@ -499,31 +584,6 @@
         "title": {
           "cs": "Eurobattery Minerals | Švédská těžební společnost s okamžitou účinností odvolala CEO Roberta Garcíu Martíneze a nahradila jej Ilari Kinnunenem, dosavadním jednatelem FinnCobalt Oy. Mimořádná valná hromada 4. 12. odvolala Martíneze také z představenstva, zvolila Ville Salonen a Jakob Fauser jako nové členy a Markuse Ekberga jako předsedu. Relevantní pro kontinuitu řízení evropských projektů těžby kritických surovin; finanční dopad nebyl vyčíslen.",
           "en": "Eurobattery Minerals | The Swedish mining company dismissed CEO Roberto García Martínez with immediate effect and replaced him with Ilari Kinnunen, managing director of FinnCobalt Oy. The extraordinary general meeting on 4 December also removed Martínez from the board, elected Ville Salonen and Jakob Fauser as new members and Markus Ekberg as chairman. Relevant to management continuity at European critical raw materials mining projects; the financial impact was not quantified."
-        }
-      }
-    },
-    {
-      "eventKey": "spie-share-for-you-2026-capital-increase-20261204",
-      "title": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
-      "publishedAtUtc": "2026-12-04T07:00:00Z",
-      "publishedAtPrague": "04. 12. 2026, 08:00",
-      "time": "04. 12. 2026, 08:00",
-      "importanceScore": 60,
-      "category": "corporate",
-      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html",
-      "source": "SPIE SA / GlobeNewswire",
-      "sourceLinks": [
-        {
-          "label": "SPIE SA / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415377/0/en/spie-announces-the-success-of-its-share-for-you-2026-employee-shareholding-plan.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "SPIE | Do zaměstnaneckého akciového programu se zapojilo přes 27 000 pracovníků v 18 zemích (loni téměř 25 000), z toho přes 6 000 poprvé. Zaměstnanci vložili 67 mil. EUR; společnost 3. 12. vydala 2 427 355 nových akcií. Upisovací cena po 20% slevě činila 35,36 EUR, účastníci mohli získat až 20 akcií navíc. Zaměstnanci nyní prostřednictvím těchto programů drží přibližně 9 % kapitálu. SPIE plánuje začátkem roku 2027 zpětný odkup akcií, který částečně vyrovná ředění z tohoto a dlouhodobého motivačního programu; rozsah odkupu zatím nezveřejnila. Relevantní pro kapitálovou strukturu evropské skupiny technických služeb.",
-          "en": "SPIE | More than 27,000 employees in 18 countries joined the employee share plan (nearly 25,000 last year), including more than 6,000 first-time participants. Employees invested €67 million; the company issued 2,427,355 new shares on 3 December. The subscription price after a 20% discount was €35.36, and participants could receive up to 20 additional shares. Employees now hold approximately 9% of the capital through these plans. SPIE plans a share buyback in early 2027 to partly offset dilution from this plan and the long-term incentive plan; the size has not yet been disclosed. Relevant to the European technical services group's capital structure."
         }
       }
     },
@@ -761,5 +821,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-05T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-05T06:02:35Z"
+  "lastAttemptAtUtc": "2026-12-05T06:21:18Z"
 }
