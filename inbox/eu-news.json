@@ -217,7 +217,7 @@
     },
     {
       "eventKey": "shelly-group-2026-guidance-cut-20261204",
-      "title": "Shelly Group | Bulharská společnost ze segmentu IoT a chytrých budov, obchodovaná ve Frankfurtu a zahrnutá v SDAX, snížila výhled tržeb pro rok 2026 z 195–205 mil. EUR na 180–190 mil. EUR a výhled EBIT z 47–52 mil. EUR na 42–48 mil. EUR. Důvodem jsou odložené uvedení kamer, miniaturních jističů a základních chytrých dveřních zámků, chybějící komponenty zdržující dodávky některých nejprodávanějších produktů a slabá ekonomika Německa, Rakouska a Švýcarska. Relevantní pro očekávané zisky evropského technologického emitenta a poptávku v regionu DACH.",
+      "title": "Shelly Group | Bulharská společnost ze segmentu IoT a chytrých budov, obchodovaná ve Frankfurtu a zahrnutá v SDAX, snížila výhled tržeb pro rok 2026 z 195–205 mil. EUR na 180–190 mil. EUR a výhled EBIT z 47–52 mil. EUR na 42–48 mil. EUR. Důvodem jsou odložené uvedení kamer, miniaturních jističů a základních chytrých dveřních zámků, chybějící komponenty zdržující dodávky některých nejprodávanějších produktů a slabá ekonomika Německa, Rakouska a Švýcarska. Relevantní pro očekávané zisky evropského technologického emitenta a poptávku v regionu DACH. Tržby během akce Black Friday přitom vzrostly téměř o 20 % na přibližně 43 mil. EUR, zejména díky vlastnímu e-shopu a trhům Polska, Pyrenejského poloostrova, Beneluxu a USA.",
       "publishedAtUtc": "2026-12-04T18:50:00Z",
       "publishedAtPrague": "04. 12. 2026, 19:50",
       "time": "04. 12. 2026, 19:50",
@@ -229,6 +229,10 @@
         {
           "label": "Shelly Group / EQS",
           "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-guidance-for-financial-year-2026-adjusted/a6c0f940-4e55-4dfc-bb51-e340d27284b3_en"
+        },
+        {
+          "label": "Shelly Group / EQS – detailed sales release",
+          "url": "https://www.eqs-news.com/news/corporate/shelly-group-grows-on-black-friday-but-lowers-2026-guidance-due-to-delayed-product-launches-and-delivery-delays/422dc07c-c5e8-4cb0-ae05-42a6c26e5a61_en"
         }
       ],
       "publicationTimeVerified": true,
@@ -236,8 +240,8 @@
       "kind": "new",
       "translations": {
         "title": {
-          "cs": "Shelly Group | Bulharská společnost ze segmentu IoT a chytrých budov, obchodovaná ve Frankfurtu a zahrnutá v SDAX, snížila výhled tržeb pro rok 2026 z 195–205 mil. EUR na 180–190 mil. EUR a výhled EBIT z 47–52 mil. EUR na 42–48 mil. EUR. Důvodem jsou odložené uvedení kamer, miniaturních jističů a základních chytrých dveřních zámků, chybějící komponenty zdržující dodávky některých nejprodávanějších produktů a slabá ekonomika Německa, Rakouska a Švýcarska. Relevantní pro očekávané zisky evropského technologického emitenta a poptávku v regionu DACH.",
-          "en": "Shelly Group | The Bulgarian IoT and smart-building company, listed in Frankfurt and included in the SDAX, lowered its 2026 revenue guidance from EUR 195–205 million to EUR 180–190 million and its EBIT guidance from EUR 47–52 million to EUR 42–48 million. The reasons are delayed launches of cameras, miniature circuit breakers and entry-level smart door locks, component shortages delaying deliveries of some best-selling products, and economic weakness in Germany, Austria and Switzerland. Relevant to expected earnings of a European technology issuer and demand in the DACH region."
+          "cs": "Shelly Group | Bulharská společnost ze segmentu IoT a chytrých budov, obchodovaná ve Frankfurtu a zahrnutá v SDAX, snížila výhled tržeb pro rok 2026 z 195–205 mil. EUR na 180–190 mil. EUR a výhled EBIT z 47–52 mil. EUR na 42–48 mil. EUR. Důvodem jsou odložené uvedení kamer, miniaturních jističů a základních chytrých dveřních zámků, chybějící komponenty zdržující dodávky některých nejprodávanějších produktů a slabá ekonomika Německa, Rakouska a Švýcarska. Relevantní pro očekávané zisky evropského technologického emitenta a poptávku v regionu DACH. Tržby během akce Black Friday přitom vzrostly téměř o 20 % na přibližně 43 mil. EUR, zejména díky vlastnímu e-shopu a trhům Polska, Pyrenejského poloostrova, Beneluxu a USA.",
+          "en": "Shelly Group | The Bulgarian IoT and smart-building company, listed in Frankfurt and included in the SDAX, lowered its 2026 revenue guidance from EUR 195–205 million to EUR 180–190 million and its EBIT guidance from EUR 47–52 million to EUR 42–48 million. The reasons are delayed launches of cameras, miniature circuit breakers and entry-level smart door locks, component shortages delaying deliveries of some best-selling products, and economic weakness in Germany, Austria and Switzerland. Relevant to expected earnings of a European technology issuer and demand in the DACH region. Black Friday sales nevertheless rose nearly 20% to approximately EUR 43 million, led by its own online store and the markets of Poland, Iberia, Benelux and the United States."
         }
       }
     },
@@ -716,5 +720,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-04T06:00:33.282Z",
-  "lastAttemptAtUtc": "2026-12-05T00:03:53Z"
+  "lastAttemptAtUtc": "2026-12-05T00:20:33Z"
 }
