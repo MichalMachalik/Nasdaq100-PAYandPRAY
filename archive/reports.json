@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "05. 12. 2026 01:03 CET",
+      "summary": "NDX víkend: potvrzený závěr 4. 12. 26 895,39 b. (−2,59 % dle WSJ). NVDA v after-hours 5. 12. v 01:01 CET −3,43 %. Breadth 47,5 % k 4. 12. potvrzena StockCurry. Kontrola zpráv částečná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – NDX",
+          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+        },
+        {
+          "label": "WSJ – NVDA",
+          "url": "https://www.wsj.com/market-data/stock/nvda"
+        },
+        {
+          "label": "StockCurry – breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX víkend: potvrzený závěr 4. 12. 26 895,39 b. (−2,59 % dle WSJ). NVDA v after-hours 5. 12. v 01:01 CET −3,43 %. Breadth 47,5 % k 4. 12. potvrzena StockCurry. Kontrola zpráv částečná.",
+          "en": "NDX weekend: confirmed 4 December close of 26,895.39 points (−2.59% according to WSJ). NVDA down 3.43% after hours on 5 December at 01:01 CET. Breadth of 47.5% as of 4 December confirmed by StockCurry. News checks partial."
+        }
+      }
+    },
+    {
       "time": "04. 12. 2026 23:58 CET",
       "summary": "NDX závěr 4. 12. 26 895,39 b. (−2,59 %). NVIDIA potvrdila odklad 10-Q a závažné nedostatky finančních kontrol; další slyšení CEO 10. 12. Breadth obnovena na 47,5 %, RSI14 na 45,19 dle publisheru. Kontrola zpráv částečná.",
       "sourceLinks": [
