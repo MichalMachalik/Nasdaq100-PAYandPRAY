@@ -5,19 +5,19 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
-      "eventKey": "mercedes-german-sites-labour-deal-20261205",
-      "title": "Mercedes-Benz | Automobilka a zástupci zaměstnanců se dohodli na zachování německých výrobních závodů a investicích ve výši 7 mld. EUR výměnou za ústupky zaměstnanců, včetně prodloužení pracovní doby o 2,5 hodiny týdně. Relevantní pro kapitálové výdaje a konkurenceschopnost německého automobilového průmyslu.",
-      "publishedAtUtc": "2026-12-05T16:45:00Z",
-      "publishedAtPrague": "05. 12. 2026, 17:45",
-      "time": "05. 12. 2026, 17:45",
-      "importanceScore": 78,
-      "category": "corporate",
-      "source": "Reuters / Euronext",
-      "url": "https://live.euronext.com/en/financial-news/mercedes-reaches-labour-deal-secure-german-sites-cost-row",
+      "eventKey": "eu-ireland-auto-co2-local-content-draft-20261205",
+      "title": "EU | Irsko jako předsednická země EU navrhlo pro nové automobily cíl snížení emisí CO₂ o 90 % do roku 2035 bez povinného dorovnání zbylých 10 %, se zvláštními kredity za malé elektromobily a nízkouhlíkovou ocel či hliník. Vozidla výhradně na způsobilá obnovitelná paliva by mohla tvořit až 4 % nového vozového parku výrobce. Návrh pravidel pro veřejné nákupy a dotace uznává za evropské také elektromobily z Británie a zemí EFTA a díly z Japonska a Jižní Koreje za podmínek reciprocity a bezpečných dodavatelských vazeb. Hlasování členských států se očekává ve středu 9. 12.; nejde o schválenou legislativu. Relevantní pro náklady a konkurenceschopnost evropských automobilek.",
+      "publishedAtUtc": "2026-12-05T17:28:00Z",
+      "publishedAtPrague": "05. 12. 2026, 18:28",
+      "time": "05. 12. 2026, 18:28",
+      "importanceScore": 79,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/sustainability/climate-energy/ireland-makes-new-proposals-car-co2-emissions-made-europe-2026-12-05/",
       "sourceLinks": [
         {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/mercedes-reaches-labour-deal-secure-german-sites-cost-row"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sustainability/climate-energy/ireland-makes-new-proposals-car-co2-emissions-made-europe-2026-12-05/"
         }
       ],
       "publicationTimeVerified": true,
@@ -25,8 +25,34 @@
       "kind": "new",
       "translations": {
         "title": {
-          "cs": "Mercedes-Benz | Automobilka a zástupci zaměstnanců se dohodli na zachování německých výrobních závodů a investicích ve výši 7 mld. EUR výměnou za ústupky zaměstnanců, včetně prodloužení pracovní doby o 2,5 hodiny týdně. Relevantní pro kapitálové výdaje a konkurenceschopnost německého automobilového průmyslu.",
-          "en": "Mercedes-Benz | The carmaker and labour representatives reached an agreement to preserve German production sites and invest EUR 7 billion in exchange for employee concessions, including an additional 2.5 working hours per week. Relevant to capital expenditure and competitiveness of Germany's automotive industry."
+          "cs": "EU | Irsko jako předsednická země EU navrhlo pro nové automobily cíl snížení emisí CO₂ o 90 % do roku 2035 bez povinného dorovnání zbylých 10 %, se zvláštními kredity za malé elektromobily a nízkouhlíkovou ocel či hliník. Vozidla výhradně na způsobilá obnovitelná paliva by mohla tvořit až 4 % nového vozového parku výrobce. Návrh pravidel pro veřejné nákupy a dotace uznává za evropské také elektromobily z Británie a zemí EFTA a díly z Japonska a Jižní Koreje za podmínek reciprocity a bezpečných dodavatelských vazeb. Hlasování členských států se očekává ve středu 9. 12.; nejde o schválenou legislativu. Relevantní pro náklady a konkurenceschopnost evropských automobilek.",
+          "en": "EU | Ireland, holding the EU presidency, proposed a 90% CO₂ reduction target for new cars by 2035 without mandatory compensation for the remaining 10%, with special credits for small EVs and low-carbon steel or aluminium. Vehicles running exclusively on eligible renewable fuels could account for up to 4% of a manufacturer's new fleet. Proposed public procurement and subsidy rules would recognise EVs from Britain and EFTA countries and components from Japan and South Korea as European, subject to reciprocity and secure supply relationships. A member-state vote is expected on Wednesday 9 December; this is not enacted legislation. Relevant to European automakers' costs and competitiveness."
+        }
+      }
+    },
+    {
+      "eventKey": "mercedes-german-sites-labour-deal-20261205",
+      "title": "Mercedes-Benz | Automobilka a zástupci zaměstnanců se dohodli na zachování německých závodů a příslibu investic přes 7 mld. EUR výměnou za 2,5 hodiny práce týdně navíc bez dodatečné mzdy a další mzdové ústupky do začátku příštího desetiletí. Relevantní pro kapitálové výdaje, náklady a konkurenceschopnost německého automobilového průmyslu.",
+      "publishedAtUtc": "2026-12-05T16:45:00Z",
+      "publishedAtPrague": "05. 12. 2026, 17:45",
+      "time": "05. 12. 2026, 17:45",
+      "importanceScore": 78,
+      "category": "corporate",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Mercedes-Benz | Automobilka a zástupci zaměstnanců se dohodli na zachování německých závodů a příslibu investic přes 7 mld. EUR výměnou za 2,5 hodiny práce týdně navíc bez dodatečné mzdy a další mzdové ústupky do začátku příštího desetiletí. Relevantní pro kapitálové výdaje, náklady a konkurenceschopnost německého automobilového průmyslu.",
+          "en": "Mercedes-Benz | The carmaker and labour representatives agreed to preserve German sites and pledge more than EUR 7 billion in investment in exchange for 2.5 extra working hours per week without additional pay and further pay concessions until early next decade. Relevant to capital spending, costs and competitiveness in Germany's automotive industry."
         }
       }
     },
@@ -57,58 +83,6 @@
       }
     },
     {
-      "eventKey": "italy-encryption-migration-acn-20261205",
-      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
-      "publishedAtUtc": "2026-12-05T08:57:00Z",
-      "publishedAtPrague": "05. 12. 2026, 09:57",
-      "time": "05. 12. 2026, 09:57",
-      "importanceScore": 66,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
-          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions."
-        }
-      }
-    },
-    {
-      "eventKey": "iqm-proqure-fabriq-contract-20261205",
-      "title": "IQM Quantum Computers | Finská společnost byla vybrána do čela devítičlenného konsorcia FabriQ v první fázi britského programu ProQure. Dvouletá zakázka na vývoj programovatelného supravodivého kvantového testovacího systému pro korekci chyb má hodnotu přibližně 14 mil. GBP včetně DPH pro celé konsorcium; částka se rozdělí podle vykonané práce. IQM bude svůj dosud nevyčíslený podíl účtovat jako ostatní provozní výnosy průběžně se vznikem projektových nákladů. Relevantní pro evropský kvantový sektor a financování vývoje.",
-      "publishedAtUtc": "2026-12-05T09:00:00Z",
-      "publishedAtPrague": "05. 12. 2026, 10:00",
-      "time": "05. 12. 2026, 10:00",
-      "importanceScore": 65,
-      "category": "corporate",
-      "source": "IQM Quantum Computers via GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/05/3415932/0/en/inside-information-iqm-selected-to-lead-gbp-14-million-uk-government-quantum-computing-consortium.html",
-      "sourceLinks": [
-        {
-          "label": "IQM / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/05/3415932/0/en/inside-information-iqm-selected-to-lead-gbp-14-million-uk-government-quantum-computing-consortium.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "IQM Quantum Computers | Finská společnost byla vybrána do čela devítičlenného konsorcia FabriQ v první fázi britského programu ProQure. Dvouletá zakázka na vývoj programovatelného supravodivého kvantového testovacího systému pro korekci chyb má hodnotu přibližně 14 mil. GBP včetně DPH pro celé konsorcium; částka se rozdělí podle vykonané práce. IQM bude svůj dosud nevyčíslený podíl účtovat jako ostatní provozní výnosy průběžně se vznikem projektových nákladů. Relevantní pro evropský kvantový sektor a financování vývoje.",
-          "en": "IQM Quantum Computers | The Finnish company was selected to lead the nine-member FabriQ consortium in the first phase of the UK's ProQure programme. The two-year contract to develop a programmable superconducting quantum testbed for error correction is worth approximately GBP 14 million including VAT for the entire consortium, with funds allocated according to work performed. IQM will recognize its as-yet unquantified share as other operating income as project costs are incurred. Relevant to the European quantum sector and development funding."
-        }
-      }
-    },
-    {
       "eventKey": "intesa-mps-government-approval-20261204",
       "title": "Intesa Sanpaolo | Italská vláda 4. 12. bez dalších závazných podmínek schválila převzetí Monte dei Paschi di Siena za 34,5 mld. EUR. Nabídka byla oznámena v červnu a zahájena v listopadu po povolení ECB a italského regulátora kapitálového trhu; antimonopolní úřad ji tento týden schválil podmíněně. Poslední regulatorní překážka byla odstraněna, nikoli však dokončena samotná transakce. Relevantní pro konsolidaci evropského bankovnictví.",
       "publishedAtUtc": "2026-12-04T20:19:00Z",
@@ -135,6 +109,88 @@
         "title": {
           "cs": "Intesa Sanpaolo | Italská vláda 4. 12. bez dalších závazných podmínek schválila převzetí Monte dei Paschi di Siena za 34,5 mld. EUR. Nabídka byla oznámena v červnu a zahájena v listopadu po povolení ECB a italského regulátora kapitálového trhu; antimonopolní úřad ji tento týden schválil podmíněně. Poslední regulatorní překážka byla odstraněna, nikoli však dokončena samotná transakce. Relevantní pro konsolidaci evropského bankovnictví.",
           "en": "Intesa Sanpaolo | On 4 December the Italian government approved the EUR 34.5 billion takeover of Monte dei Paschi di Siena without additional binding conditions. The bid was announced in June and launched in November following approval from the ECB and Italy's securities regulator; the competition authority granted conditional approval this week. The final regulatory hurdle has been cleared, but the transaction itself has not been completed. Relevant to European banking consolidation."
+        }
+      }
+    },
+    {
+      "eventKey": "italy-encryption-migration-acn-20261205",
+      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
+      "publishedAtUtc": "2026-12-05T08:57:00Z",
+      "publishedAtPrague": "05. 12. 2026, 09:57",
+      "time": "05. 12. 2026, 09:57",
+      "importanceScore": 66,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
+          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions."
+        }
+      }
+    },
+    {
+      "eventKey": "stellantis-shareholder-support-filosa-20261205",
+      "title": "Stellantis | Podle Investing.com s odkazem na Bloomberg tři největší akcionáři (Exor s podílem 15,5 %, rodina Peugeot a francouzská státní investiční banka Bpifrance) znovu podpořili generálního ředitele Antonia Filosu a jeho strategii do roku 2030. Filosa ve čtvrtek potvrdil cíl kladného cash flow v roce 2027; analytici zpochybňují návrat ke kladnému průmyslovému volnému cash flow kvůli rostoucím nákladům na suroviny a čipy. Akcie v listopadu dosáhly historického minima 3,09 EUR. Podpora akcionářů neznamená dosažení finančního cíle; relevantní pro riziko restrukturalizace evropské automobilky.",
+      "publishedAtUtc": "2026-12-05T09:59:00Z",
+      "publishedAtPrague": "05. 12. 2026, 10:59",
+      "time": "05. 12. 2026, 10:59",
+      "importanceScore": 65,
+      "category": "corporate",
+      "source": "Investing.com (dle Bloomberg)",
+      "url": "https://fr.investing.com/news/company-news/les-principaux-actionnaires-de-stellantis-reaffirment-leur-soutien-au-pdg-filosa-3724639",
+      "sourceLinks": [
+        {
+          "label": "Investing.com – čas CET",
+          "url": "https://fr.investing.com/news/company-news/les-principaux-actionnaires-de-stellantis-reaffirment-leur-soutien-au-pdg-filosa-3724639"
+        },
+        {
+          "label": "Reuters / Euronext – potvrzení",
+          "url": "https://live.euronext.com/en/financial-news/major-stellantis-shareholders-reiterate-support-ceo-bloomberg-reports"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Stellantis | Podle Investing.com s odkazem na Bloomberg tři největší akcionáři (Exor s podílem 15,5 %, rodina Peugeot a francouzská státní investiční banka Bpifrance) znovu podpořili generálního ředitele Antonia Filosu a jeho strategii do roku 2030. Filosa ve čtvrtek potvrdil cíl kladného cash flow v roce 2027; analytici zpochybňují návrat ke kladnému průmyslovému volnému cash flow kvůli rostoucím nákladům na suroviny a čipy. Akcie v listopadu dosáhly historického minima 3,09 EUR. Podpora akcionářů neznamená dosažení finančního cíle; relevantní pro riziko restrukturalizace evropské automobilky.",
+          "en": "Stellantis | According to Investing.com, citing Bloomberg, the three largest shareholders (Exor with a 15.5% stake, the Peugeot family and French state-owned investment bank Bpifrance) reaffirmed their support for CEO Antonio Filosa and his strategy through 2030. On Thursday Filosa reaffirmed the target of positive cash flow in 2027; analysts question the return to positive industrial free cash flow because of rising raw material and chip costs. Shares reached an all-time low of EUR 3.09 in November. Shareholder support does not mean the financial target has been achieved; relevant to the European carmaker's restructuring risk."
+        }
+      }
+    },
+    {
+      "eventKey": "iqm-proqure-fabriq-contract-20261205",
+      "title": "IQM Quantum Computers | Finská společnost byla vybrána do čela devítičlenného konsorcia FabriQ v první fázi britského programu ProQure. Dvouletá zakázka na vývoj programovatelného supravodivého kvantového testovacího systému pro korekci chyb má hodnotu přibližně 14 mil. GBP včetně DPH pro celé konsorcium; částka se rozdělí podle vykonané práce. IQM bude svůj dosud nevyčíslený podíl účtovat jako ostatní provozní výnosy průběžně se vznikem projektových nákladů. Relevantní pro evropský kvantový sektor a financování vývoje.",
+      "publishedAtUtc": "2026-12-05T09:00:00Z",
+      "publishedAtPrague": "05. 12. 2026, 10:00",
+      "time": "05. 12. 2026, 10:00",
+      "importanceScore": 65,
+      "category": "corporate",
+      "source": "IQM Quantum Computers via GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/05/3415932/0/en/inside-information-iqm-selected-to-lead-gbp-14-million-uk-government-quantum-computing-consortium.html",
+      "sourceLinks": [
+        {
+          "label": "IQM / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/05/3415932/0/en/inside-information-iqm-selected-to-lead-gbp-14-million-uk-government-quantum-computing-consortium.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "IQM Quantum Computers | Finská společnost byla vybrána do čela devítičlenného konsorcia FabriQ v první fázi britského programu ProQure. Dvouletá zakázka na vývoj programovatelného supravodivého kvantového testovacího systému pro korekci chyb má hodnotu přibližně 14 mil. GBP včetně DPH pro celé konsorcium; částka se rozdělí podle vykonané práce. IQM bude svůj dosud nevyčíslený podíl účtovat jako ostatní provozní výnosy průběžně se vznikem projektových nákladů. Relevantní pro evropský kvantový sektor a financování vývoje.",
+          "en": "IQM Quantum Computers | The Finnish company was selected to lead the nine-member FabriQ consortium in the first phase of the UK's ProQure programme. The two-year contract to develop a programmable superconducting quantum testbed for error correction is worth approximately GBP 14 million including VAT for the entire consortium, with funds allocated according to work performed. IQM will recognize its as-yet unquantified share as other operating income as project costs are incurred. Relevant to the European quantum sector and development funding."
         }
       }
     },
@@ -192,39 +248,9 @@
           "en": "Nyxoah | The Belgian medical technology company listed on Euronext Brussels and Nasdaq announced that on 3 December it received a Nasdaq notice for failing to meet the $1 minimum bid price for 30 consecutive business days. It has 180 calendar days, until 1 June 2027, to regain compliance; its closing bid price must be at least $1 for at least 10 consecutive business days. It may qualify for an additional 180 days if it meets further requirements; otherwise it faces Nasdaq delisting. Relevant to the Belgian issuer's liquidity and access to capital."
         }
       }
-    },
-    {
-      "eventKey": "stellantis-shareholder-support-filosa-20261205",
-      "title": "Stellantis | Podle Investing.com s odkazem na Bloomberg tři největší akcionáři (Exor s podílem 15,5 %, rodina Peugeot a francouzská státní investiční banka Bpifrance) znovu podpořili generálního ředitele Antonia Filosu a jeho strategii do roku 2030. Filosa ve čtvrtek potvrdil cíl kladného cash flow v roce 2027; analytici zpochybňují návrat ke kladnému průmyslovému volnému cash flow kvůli rostoucím nákladům na suroviny a čipy. Akcie v listopadu dosáhly historického minima 3,09 EUR. Podpora akcionářů neznamená dosažení finančního cíle; relevantní pro riziko restrukturalizace evropské automobilky.",
-      "publishedAtUtc": "2026-12-05T09:59:00Z",
-      "publishedAtPrague": "05. 12. 2026, 10:59",
-      "time": "05. 12. 2026, 10:59",
-      "importanceScore": 65,
-      "category": "corporate",
-      "source": "Investing.com (dle Bloomberg)",
-      "url": "https://fr.investing.com/news/company-news/les-principaux-actionnaires-de-stellantis-reaffirment-leur-soutien-au-pdg-filosa-3724639",
-      "sourceLinks": [
-        {
-          "label": "Investing.com – čas CET",
-          "url": "https://fr.investing.com/news/company-news/les-principaux-actionnaires-de-stellantis-reaffirment-leur-soutien-au-pdg-filosa-3724639"
-        },
-        {
-          "label": "Reuters / Euronext – potvrzení",
-          "url": "https://live.euronext.com/en/financial-news/major-stellantis-shareholders-reiterate-support-ceo-bloomberg-reports"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Stellantis | Podle Investing.com s odkazem na Bloomberg tři největší akcionáři (Exor s podílem 15,5 %, rodina Peugeot a francouzská státní investiční banka Bpifrance) znovu podpořili generálního ředitele Antonia Filosu a jeho strategii do roku 2030. Filosa ve čtvrtek potvrdil cíl kladného cash flow v roce 2027; analytici zpochybňují návrat ke kladnému průmyslovému volnému cash flow kvůli rostoucím nákladům na suroviny a čipy. Akcie v listopadu dosáhly historického minima 3,09 EUR. Podpora akcionářů neznamená dosažení finančního cíle; relevantní pro riziko restrukturalizace evropské automobilky.",
-          "en": "Stellantis | According to Investing.com, citing Bloomberg, the three largest shareholders (Exor with a 15.5% stake, the Peugeot family and French state-owned investment bank Bpifrance) reaffirmed their support for CEO Antonio Filosa and his strategy through 2030. On Thursday Filosa reaffirmed the target of positive cash flow in 2027; analysts question the return to positive industrial free cash flow because of rising raw material and chip costs. Shares reached an all-time low of EUR 3.09 in November. Shareholder support does not mean the financial target has been achieved; relevant to the European carmaker's restructuring risk."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-05T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-05T19:24:51Z"
+  "lastAttemptAtUtc": "2026-12-05T19:57:50Z"
 }
