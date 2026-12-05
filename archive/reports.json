@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "05. 12. 2026 03:56 CET",
+      "summary": "NDX víkend: závěr 4. 12. 26 895,39 b. (−2,59 %). VXN 30,33 (+14,63 %, závěr 4. 12.), modelový 25. percentil −6,1 až −10,8 %. TSMC upřesnila, že arizonské investice zůstávají 265 mld. USD. Kontrola zpráv částečná; makro 6/6.",
+      "sourceLinks": [
+        {
+          "label": "WSJ – NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Investing.com – VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "Reuters – TSMC",
+          "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX víkend: závěr 4. 12. 26 895,39 b. (−2,59 %). VXN 30,33 (+14,63 %, závěr 4. 12.), modelový 25. percentil −6,1 až −10,8 %. TSMC upřesnila, že arizonské investice zůstávají 265 mld. USD. Kontrola zpráv částečná; makro 6/6.",
+          "en": "NDX weekend: 4 December close 26,895.39 points (−2.59%). VXN 30.33 (+14.63%, 4 December close), modelled 25th percentile −6.1% to −10.8%. TSMC clarified Arizona investment remains USD 265 billion. News checks partial; all six official macro readings checked."
+        }
+      }
+    },
+    {
       "time": "05. 12. 2026 03:01 CET",
       "sourceLinks": [
         {

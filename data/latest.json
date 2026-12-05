@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 03:01 CET",
+  "updatedAtPrague": "05. 12. 2026 03:56 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -15,10 +15,36 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 47,5 % (48/101, StockCurry 47,52 % k 4. 12., 3. 12. 48,51 %); RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. dle publisheru, historie Yahoo nezávisle nedostupná. VXN 26,46 k 3. 12. (FRED)."
+    "reason": "MA50 breadth 47,5 % (48/101, StockCurry 47,52 % k 4. 12.); RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. dle publisheru, historie Yahoo nezávisle nedostupná. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com potvrzuje hodnotu risk-modelu; FRED zatím k 3. 12.)."
   },
-  "driver": "Cash NDX zůstává o víkendu na závěru 4. 12. (26 895,39 b., −2,59 %). Podání NVIDIA Form 12b-25 v SEC potvrzuje odklad 10-Q, závažné nedostatky v kontrolách a záměr podat výkaz v pětidenní prodloužené lhůtě. Po řádné seanci pokračoval pokles: NVDA −3,74 % a MU −2,34 % v 02:59 CET dne 5. 12. dle WSJ. Nejde o nové kotace cash NDX. Kontrola zpráv je částečná; některé články nemají ověřený původní čas.",
+  "driver": "Cash NDX o víkendu zůstává na závěru 4. 12. (26 895,39 b., −2,59 %). VXN vzrostl na 30,33 (+14,63 %, závěr 4. 12.), což zvyšuje modelové rozpětí poklesového scénáře. TSMC podle Reuters upřesnila, že 100 mld. USD je již součástí plánovaných 265 mld. USD investic v Arizoně, nikoli novým navýšením. Po řádné seanci NVDA −3,74 % a MU −2,34 % (5. 12. 02:59 CET, WSJ). Kontrola zpráv je částečná; některé články nemají ověřený původní čas.",
   "news": [
+    {
+      "eventKey": "tsmc-arizona-investment-clarification-20261205",
+      "title": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
+      "publishedAtUtc": "2026-12-05T01:46:00Z",
+      "publishedAtPrague": "05. 12. 2026, 02:46",
+      "time": "05. 12. 2026, 02:46",
+      "importanceScore": 77,
+      "category": "sector",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
+          "en": "TSMC | Reuters reported that the company clarified its total planned Arizona investment remains USD 265 billion; USD 100 billion is already included, rather than an increase to USD 365 billion as stated by the White House. The fifth phase broke ground on 4 December; plans encompass 12 fabrication and packaging facilities and a research centre. The clarification is relevant to expected chip supply-chain capacity for Nasdaq-100 companies; it is not a new additional investment commitment."
+        }
+      }
+    },
     {
       "eventKey": "nvda-house-intelligence-hearing-20261210",
       "title": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
@@ -214,17 +240,17 @@
   },
   "forecast": {
     "athReturnPercent": 16,
-    "athReason": "Subjektivní odhad beze změny: NDX 6,30 % pod MA50 k závěru 4. 12. (publisher) a VXN 26,46 (3. 12.). Nové regulatorní a účetní riziko NVIDIA; bez kalibrovaného přepočtu pravděpodobnosti.",
-    "downside": "−5,3 až −9,3 %",
-    "downsideReason": "Modelový 25. percentil koncové ceny; VXN 26,46 (2026-12-03). Referenční NDX modelu 2026-11-20.",
+    "athReason": "Subjektivní odhad beze změny: NDX 6,30 % pod MA50 k závěru 4. 12. (publisher) a VXN 30,33 (4. 12., Investing.com). Riziko NVIDIA přetrvává; bez kalibrovaného přepočtu pravděpodobnosti.",
+    "downside": "−6,1 až −10,8 %",
+    "downsideReason": "Modelový 25. percentil koncové ceny; VXN 30,33 (2026-12-04). Referenční NDX modelu 2026-11-20.",
     "downsideModel": {
       "id": "ndx-evidence-volatility-v1",
       "dataFile": "data/risk-model.json",
-      "vxnAsOf": "2026-12-03",
+      "vxnAsOf": "2026-12-04",
       "cashNdxReferenceAsOf": "2026-11-20",
       "modelQuantile": 0.25,
-      "month1Pct": 5.3,
-      "month3Pct": 9.3,
+      "month1Pct": 6.1,
+      "month3Pct": 10.8,
       "warning": "Modelová 25% hladina koncové ceny při nulovém očekávaném jednoduchém výnosu a konstantní opční volatilitě; nikoli empiricky kalibrovaná pravděpodobnost ani záruka."
     }
   },
@@ -239,6 +265,30 @@
     }
   },
   "archive": [
+    {
+      "time": "05. 12. 2026 03:56 CET",
+      "summary": "NDX víkend: závěr 4. 12. 26 895,39 b. (−2,59 %). VXN 30,33 (+14,63 %, závěr 4. 12.), modelový 25. percentil −6,1 až −10,8 %. TSMC upřesnila, že arizonské investice zůstávají 265 mld. USD. Kontrola zpráv částečná; makro 6/6.",
+      "sourceLinks": [
+        {
+          "label": "WSJ – NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Investing.com – VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "Reuters – TSMC",
+          "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX víkend: závěr 4. 12. 26 895,39 b. (−2,59 %). VXN 30,33 (+14,63 %, závěr 4. 12.), modelový 25. percentil −6,1 až −10,8 %. TSMC upřesnila, že arizonské investice zůstávají 265 mld. USD. Kontrola zpráv částečná; makro 6/6.",
+          "en": "NDX weekend: 4 December close 26,895.39 points (−2.59%). VXN 30.33 (+14.63%, 4 December close), modelled 25th percentile −6.1% to −10.8%. TSMC clarified Arizona investment remains USD 265 billion. News checks partial; all six official macro readings checked."
+        }
+      }
+    },
     {
       "time": "05. 12. 2026 03:01 CET",
       "sourceLinks": [
@@ -572,30 +622,6 @@
         "summary": {
           "cs": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: Nasdaq-100 E-mini futures −1,72 % v 13:09 CET; OECD zvýšila výhled světového růstu pro 2026 na 3,2 % a pro 2027 na 3,3 %. Kontrola rankingů částečná.",
           "en": "NDX 27,610.99 points (+0.89%, 3 December close confirmed by Nasdaq). Reuters: Nasdaq-100 E-mini futures down 1.72% at 13:09 CET; the OECD raised its global growth outlook to 3.2% for 2026 and 3.3% for 2027. Ranking checks partial."
-        }
-      }
-    },
-    {
-      "time": "04. 12. 2026 12:59 CET",
-      "summary": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: Nasdaq-100 E-mini futures −2,19 % v 10:55 CET, obavy o AI; konsenzus NFP +90 000, nezaměstnanost 4,1 %. Kontrola rankingů částečná.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
-        },
-        {
-          "label": "BLS",
-          "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "NDX 27 610,99 b. (+0,89 %, závěr 3. 12. potvrzen Nasdaq). Reuters: Nasdaq-100 E-mini futures −2,19 % v 10:55 CET, obavy o AI; konsenzus NFP +90 000, nezaměstnanost 4,1 %. Kontrola rankingů částečná.",
-          "en": "NDX 27,610.99 points (+0.89%, 3 December close confirmed by Nasdaq). Reuters: Nasdaq-100 E-mini futures down 2.19% at 10:55 CET amid AI concerns; NFP consensus +90,000, unemployment 4.1%. Ranking checks partial."
         }
       }
     }
@@ -3106,13 +3132,21 @@
     {
       "name": "SEC – NVIDIA filing acceptance",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
+    },
+    {
+      "name": "Investing.com – VXN",
+      "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+    },
+    {
+      "name": "Reuters – TSMC",
+      "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
     }
   ],
-  "reportAtUtc": "2026-12-05T02:01:09Z",
+  "reportAtUtc": "2026-12-05T02:56:44Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX zůstává o víkendu na závěru 4. 12. (26 895,39 b., −2,59 %). Podání NVIDIA Form 12b-25 v SEC potvrzuje odklad 10-Q, závažné nedostatky v kontrolách a záměr podat výkaz v pětidenní prodloužené lhůtě. Po řádné seanci pokračoval pokles: NVDA −3,74 % a MU −2,34 % v 02:59 CET dne 5. 12. dle WSJ. Nejde o nové kotace cash NDX. Kontrola zpráv je částečná; některé články nemají ověřený původní čas.",
-      "en": "Cash NDX remains at the 4 December close over the weekend (26,895.39 points, −2.59%). NVIDIA's Form 12b-25 filed with the SEC confirms the delayed 10-Q, material control weaknesses and the intention to file within the five-day extension. Declines continued after the regular session: NVDA −3.74% and MU −2.34% at 02:59 CET on 5 December according to WSJ. These are not new cash NDX quotes. News checks are partial; some articles lack a verified original publication time."
+      "cs": "Cash NDX o víkendu zůstává na závěru 4. 12. (26 895,39 b., −2,59 %). VXN vzrostl na 30,33 (+14,63 %, závěr 4. 12.), což zvyšuje modelové rozpětí poklesového scénáře. TSMC podle Reuters upřesnila, že 100 mld. USD je již součástí plánovaných 265 mld. USD investic v Arizoně, nikoli novým navýšením. Po řádné seanci NVDA −3,74 % a MU −2,34 % (5. 12. 02:59 CET, WSJ). Kontrola zpráv je částečná; některé články nemají ověřený původní čas.",
+      "en": "Cash NDX remains at the 4 December close over the weekend (26,895.39 points, −2.59%). VXN rose to 30.33 (+14.63%, 4 December close), widening the modelled downside range. Reuters reported that TSMC clarified USD 100 billion is already included in its planned USD 265 billion Arizona investment, not an additional increase. After the regular session NVDA fell 3.74% and MU 2.34% (5 December 02:59 CET, WSJ). News checks are partial; some articles lack a verified original publication time."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). Michigan | 4. 12.: předběžná prosincová důvěra 55,7 vs. 51,5 v listopadu; roční inflační očekávání 3,5 % vs. 3,7 %, dlouhodobá 3,2 % vs. 3,3 %.",
