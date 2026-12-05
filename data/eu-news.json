@@ -280,32 +280,6 @@
       }
     },
     {
-      "eventKey": "legrand-share-buyback-agreement-20261204",
-      "title": "Legrand | Francouzská společnost uzavřela smlouvu s poskytovatelem investičních služeb na odkup nejvýše 250 000 vlastních akcií (přibližně 0,10 % kapitálu), za maximální cenu 250 EUR za akcii podle pověření valné hromady. Odkup má probíhat od 7. do nejpozději 18. 12. 2026; akcie mají být především použity na vypořádání splatných výkonnostních akciových plánů. Jde o oznámení smlouvy, nikoli dokončený odkup; relevantní pro kapitálovou politiku evropského emitenta.",
-      "importanceScore": 50,
-      "euRelevant": true,
-      "source": "Legrand / Business Wire",
-      "url": "https://www.businesswire.com/news/home/20261204848296/en/",
-      "sourceLinks": [
-        {
-          "label": "Legrand / Business Wire (originál identifikován v tiskové zprávě)",
-          "url": "https://www.businesswire.com/news/home/20261204848296/en/"
-        }
-      ],
-      "time": "04. 12. 2026, 18:00",
-      "publishedAtPrague": "04. 12. 2026, 18:00",
-      "publishedAtUtc": "2026-12-04T17:00:00Z",
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Legrand | Francouzská společnost uzavřela smlouvu s poskytovatelem investičních služeb na odkup nejvýše 250 000 vlastních akcií (přibližně 0,10 % kapitálu), za maximální cenu 250 EUR za akcii podle pověření valné hromady. Odkup má probíhat od 7. do nejpozději 18. 12. 2026; akcie mají být především použity na vypořádání splatných výkonnostních akciových plánů. Jde o oznámení smlouvy, nikoli dokončený odkup; relevantní pro kapitálovou politiku evropského emitenta.",
-          "en": "Legrand | The French company signed an agreement with an investment services provider to repurchase up to 250,000 of its own shares (approximately 0.10% of capital), at a maximum price of EUR 250 per share under the shareholders' authorization. Purchases are expected to run from 7 December until 18 December 2026 at the latest; the shares are mainly intended to settle maturing performance share plans. This is the announcement of an agreement, not a completed buyback; relevant to the European issuer's capital policy."
-        }
-      },
-      "category": "corporate",
-      "kind": "new"
-    },
-    {
       "eventKey": "ev-digital-invest-insolvency-plan-20261204",
       "title": "EV Digital Invest | Německý emitent podal insolvenční plán k soudu v Berlíně-Charlottenburgu. Plán počítá s převzetím všech akcií společností MERIDIANA Capital Markets SE nebo jí určenými investory; financování má zlepšit uspokojení nepodřízených věřitelů oproti likvidaci, nestačí však na plné pokrytí jejich pohledávek. Stávající akcionáři neobdrží žádnou platbu ani při schválení plánu. O plánu budou hlasovat věřitelé v termínu stanoveném soudem. Relevantní pro hodnotu akcií německého emitenta a úvěrové riziko.",
       "publishedAtUtc": "2026-12-04T15:56:00Z",
@@ -330,6 +304,32 @@
           "en": "EV Digital Invest | The German issuer filed an insolvency plan with the Berlin-Charlottenburg court. The plan envisages the acquisition of all shares by MERIDIANA Capital Markets SE or investors designated by it; funding is intended to improve recoveries for non-subordinated creditors compared with liquidation but will not fully cover their claims. Existing shareholders will receive no payment even if the plan is approved. Creditors will vote on the plan on a date set by the court. Relevant to the German issuer's equity value and credit risk."
         }
       }
+    },
+    {
+      "eventKey": "legrand-share-buyback-agreement-20261204",
+      "title": "Legrand | Francouzská společnost uzavřela smlouvu s poskytovatelem investičních služeb na odkup nejvýše 250 000 vlastních akcií (přibližně 0,10 % kapitálu), za maximální cenu 250 EUR za akcii podle pověření valné hromady. Odkup má probíhat od 7. do nejpozději 18. 12. 2026; akcie mají být především použity na vypořádání splatných výkonnostních akciových plánů. Jde o oznámení smlouvy, nikoli dokončený odkup; relevantní pro kapitálovou politiku evropského emitenta.",
+      "importanceScore": 50,
+      "euRelevant": true,
+      "source": "Legrand / Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261204848296/en/",
+      "sourceLinks": [
+        {
+          "label": "Legrand / Business Wire (originál identifikován v tiskové zprávě)",
+          "url": "https://www.businesswire.com/news/home/20261204848296/en/"
+        }
+      ],
+      "time": "04. 12. 2026, 18:00",
+      "publishedAtPrague": "04. 12. 2026, 18:00",
+      "publishedAtUtc": "2026-12-04T17:00:00Z",
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Legrand | Francouzská společnost uzavřela smlouvu s poskytovatelem investičních služeb na odkup nejvýše 250 000 vlastních akcií (přibližně 0,10 % kapitálu), za maximální cenu 250 EUR za akcii podle pověření valné hromady. Odkup má probíhat od 7. do nejpozději 18. 12. 2026; akcie mají být především použity na vypořádání splatných výkonnostních akciových plánů. Jde o oznámení smlouvy, nikoli dokončený odkup; relevantní pro kapitálovou politiku evropského emitenta.",
+          "en": "Legrand | The French company signed an agreement with an investment services provider to repurchase up to 250,000 of its own shares (approximately 0.10% of capital), at a maximum price of EUR 250 per share under the shareholders' authorization. Purchases are expected to run from 7 December until 18 December 2026 at the latest; the shares are mainly intended to settle maturing performance share plans. This is the announcement of an agreement, not a completed buyback; relevant to the European issuer's capital policy."
+        }
+      },
+      "category": "corporate",
+      "kind": "new"
     },
     {
       "eventKey": "eurobattery-minerals-ceo-change-20261204",
@@ -390,5 +390,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-05T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-05T15:03:08Z"
+  "lastAttemptAtUtc": "2026-12-05T15:24:10Z"
 }
