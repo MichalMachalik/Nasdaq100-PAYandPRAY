@@ -246,6 +246,32 @@
       }
     },
     {
+      "eventKey": "argan-exceptional-distribution-20261204",
+      "publishedAtUtc": "2026-12-04T18:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 19:00",
+      "time": "04. 12. 2026, 19:00",
+      "importanceScore": 65,
+      "category": "corporate",
+      "source": "ARGAN / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415797/0/en/argan-announces-the-payment-of-an-exceptional-distribution-of-11-per-share.html",
+      "sourceLinks": [
+        {
+          "label": "ARGAN / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415797/0/en/argan-announces-the-payment-of-an-exceptional-distribution-of-11-per-share.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "title": "ARGAN | V souvislosti s plánovaným sloučením s belgickou WDP francouzská logistická realitní společnost oznámila mimořádnou výplatu 11 EUR na akcii, celkem 283 237 812 EUR. Po schválení akcionáři obou společností bude výplata 16. 12., ex-date 14. 12. a rozhodný den 15. 12. Výplata je vrácením kapitálových vkladů, nikoli běžnou dividendou. Relevantní pro kapitálovou strukturu a konsolidaci evropských logistických nemovitostí.",
+      "translations": {
+        "title": {
+          "cs": "ARGAN | V souvislosti s plánovaným sloučením s belgickou WDP francouzská logistická realitní společnost oznámila mimořádnou výplatu 11 EUR na akcii, celkem 283 237 812 EUR. Po schválení akcionáři obou společností bude výplata 16. 12., ex-date 14. 12. a rozhodný den 15. 12. Výplata je vrácením kapitálových vkladů, nikoli běžnou dividendou. Relevantní pro kapitálovou strukturu a konsolidaci evropských logistických nemovitostí.",
+          "en": "ARGAN | In connection with its planned merger into Belgian WDP, the French logistics property company announced an exceptional distribution of EUR 11 per share, totaling EUR 283,237,812. Following shareholder approval at both companies, payment is scheduled for 16 December, with an ex-date of 14 December and record date of 15 December. The distribution is a repayment of capital contributions, not an ordinary dividend. Relevant to capital structure and consolidation in European logistics real estate."
+        }
+      }
+    },
+    {
       "eventKey": "europe-stoxx600-ai-pressure-20261204",
       "title": "EU | STOXX 600 v 09:00 CET klesal o 0,25 % na 654,91 bodu, technologický sektor o 1,24 % po zprávě WSJ, že anualizované tržby OpenAI na konci listopadu dosáhly 50 mld. USD, téměř 20 % pod interním výhledem pro čtvrtletí. Pokles evropských technologií ukazuje na riziko přecenění očekávané návratnosti investic do AI. Podle dpa-AFX (zpráva z 18:23 CET) uzavřel EURO STOXX 50 na 6 201,54 bodu, denní změna −0,31 %, a ukončil šestidenní růstovou sérii; za týden přidal 1,8 %. Slabší americká zaměstnanost nejprve zmírnila obavy ze sazeb, následně však na evropské akcie opět dolehl tlak na americké technologie. Podle závěrečného přehledu Investing.com uzavřel STOXX 600 bez výrazné denní změny a za týden přidal 2 %; DAX uzavřel s růstem přibližně 0,4 %, CAC 40 klesl o 0,2 % a IBEX 35 o 0,6 %. Později DAX uzavřel na 25 917,05 b. (+0,40 %) a CAC 40 na 8 347,40 b. (−0,22 %), podle RTTNews zveřejněného na Nasdaq v 18:54 CET.",
       "publishedAtUtc": "2026-12-04T08:10:00Z",
@@ -720,5 +746,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-04T06:00:33.282Z",
-  "lastAttemptAtUtc": "2026-12-05T01:20:43Z"
+  "lastAttemptAtUtc": "2026-12-05T02:01:09Z"
 }
