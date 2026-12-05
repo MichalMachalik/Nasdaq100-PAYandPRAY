@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "05. 12. 2026 10:57 CET",
-  "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ.",
+  "updatedAtPrague": "05. 12. 2026 11:57 CET",
+  "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ (Nasdaq zobrazuje rozpornou změnu).",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 47,5 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen."
+    "reason": "MA50 breadth 47,5 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen; FRED zatím k 3. 12."
   },
-  "driver": "Víkend: cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, závěr 4. 12.) znovu potvrzeny. Přetrvává riziko odkladu výkazu NVIDIA a exportních kontrol; zvýšená volatilita zvyšuje nejistotu ohledně sektoru AI. V dostupných zdrojích nebyla potvrzena další zásadní událost s ověřeným původním časem; kontrola zpráv zůstává částečná.",
+  "driver": "Páteční pokles cash NDX o 2,59 % a růst VXN na 30,33 (+14,63 %) byly znovu potvrzeny. Přetrvávají obavy z návratnosti investic do AI a regulatorní rizika NVIDIA. Reuters potvrzuje podporu Francie pro asistované řízení Tesla v EU při hlasování 15. 12.; původní čas publikace nebyl ověřen, proto zpráva není zařazena do rankingu. Kontrola zpráv je částečná.",
   "news": [
     {
       "eventKey": "us-nfp-november-2026",
@@ -250,32 +250,6 @@
           "en": "Alphabet | On 4 December Google and Mozilla announced a move away from certificates using the P-256 elliptic curve following an NSA warning about potential AI-related effects on cryptography. Chrome will display a full-page warning for affected websites after 15 March; Mozilla gave no deadline. Reuters reported that slightly more than half of certificates issued in November contained a public key derived from P-256. This represents potential migration costs and security risk for Alphabet and cloud companies, not confirmation of a practical break of P-256."
         }
       }
-    },
-    {
-      "eventKey": "sp-global-credit-outlook-ai-capex-20261204",
-      "title": "S&P Global Ratings | Výhled úvěrového trhu pro rok 2027 předpokládá celkové kapitálové výdaje hyperscalerů přes 8 bil. USD v letech 2025–2030 a růst globální emise dluhopisů o 2,7 % v roce 2027. Agentura očekává stabilní míru defaultů, ale upozorňuje na rostoucí zadlužení, koncentraci a riziko pomalé monetizace AI. Zpomalení investic by zasáhlo i polovodiče a infrastrukturu; jde o výhled, nikoli změnu ratingu.",
-      "publishedAtUtc": "2026-12-04T10:00:00Z",
-      "publishedAtPrague": "04. 12. 2026, 11:00",
-      "time": "04. 12. 2026, 11:00",
-      "importanceScore": 75,
-      "category": "sector",
-      "source": "S&P Global Ratings / PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html",
-      "sourceLinks": [
-        {
-          "label": "S&P Global Ratings / PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "S&P Global Ratings | Výhled úvěrového trhu pro rok 2027 předpokládá celkové kapitálové výdaje hyperscalerů přes 8 bil. USD v letech 2025–2030 a růst globální emise dluhopisů o 2,7 % v roce 2027. Agentura očekává stabilní míru defaultů, ale upozorňuje na rostoucí zadlužení, koncentraci a riziko pomalé monetizace AI. Zpomalení investic by zasáhlo i polovodiče a infrastrukturu; jde o výhled, nikoli změnu ratingu.",
-          "en": "S&P Global Ratings | Its 2027 credit outlook projects total hyperscaler capital expenditure above USD 8 trillion in 2025–2030 and global bond issuance growth of 2.7% in 2027. It expects stable default rates but warns of rising leverage, concentration and the risk of slow AI monetization. An investment slowdown would also affect semiconductors and infrastructure; this is an outlook, not a rating action."
-        }
-      }
     }
   ],
   "leaders": [
@@ -326,8 +300,8 @@
   },
   "archive": [
     {
-      "time": "05. 12. 2026 10:57 CET",
-      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny, MA50 breadth 47,5 % (48/101) nezávisle potvrzena. Přetrvává riziko NVIDIA; další zásadní novinka s ověřeným časem nepotvrzena. Makro 6/6 ověřeno; kontrola zpráv částečná, RSI a futures nezávisle neověřeny.",
+      "time": "05. 12. 2026 11:57 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny; MA50 breadth 47,5 % (48/101) potvrzena. Makro 6/6, Treasury 3/3 ověřeno; kontrola zpráv částečná, RSI a futures nezávisle neověřeny. Zpráva o Tesla v EU bez potvrzení původního času mimo ranking.",
       "sourceLinks": [
         {
           "label": "WSJ NDX",
@@ -338,14 +312,14 @@
           "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
         },
         {
-          "label": "StockCurry MA50 breadth",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+          "label": "Reuters Tesla",
+          "url": "https://www.reuters.com/world/france-support-authorisation-teslas-assisted-driving-technology-eu-level-2026-12-04/"
         }
       ],
       "translations": {
         "summary": {
-          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny, MA50 breadth 47,5 % (48/101) nezávisle potvrzena. Přetrvává riziko NVIDIA; další zásadní novinka s ověřeným časem nepotvrzena. Makro 6/6 ověřeno; kontrola zpráv částečná, RSI a futures nezávisle neověřeny.",
-          "en": "Weekend: NDX at 26,895.39 points (−2.59%) and VXN at 30.33 (+14.63%) at the 4 December close confirmed; MA50 breadth of 47.5% (48/101) independently confirmed. NVIDIA risk persists; no additional major news with a verified timestamp confirmed. All six macro references verified; news review partial; RSI and futures not independently verified."
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny; MA50 breadth 47,5 % (48/101) potvrzena. Makro 6/6, Treasury 3/3 ověřeno; kontrola zpráv částečná, RSI a futures nezávisle neověřeny. Zpráva o Tesla v EU bez potvrzení původního času mimo ranking.",
+          "en": "Weekend: NDX at 26,895.39 points (−2.59%) and VXN at 30.33 (+14.63%) at the 4 December close confirmed; MA50 breadth of 47.5% (48/101) confirmed. All six macro and all three Treasury references verified; news review partial; RSI and futures not independently verified. Tesla EU report excluded from the ranking without confirmation of the original publication time."
         }
       }
     }
@@ -2886,11 +2860,11 @@
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     }
   ],
-  "reportAtUtc": "2026-12-05T09:57:19Z",
+  "reportAtUtc": "2026-12-05T10:57:56Z",
   "translations": {
     "driver": {
-      "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, závěr 4. 12.) znovu potvrzeny. Přetrvává riziko odkladu výkazu NVIDIA a exportních kontrol; zvýšená volatilita zvyšuje nejistotu ohledně sektoru AI. V dostupných zdrojích nebyla potvrzena další zásadní událost s ověřeným původním časem; kontrola zpráv zůstává částečná.",
-      "en": "Weekend: cash NDX at 26,895.39 points (−2.59%, 4 December close) and VXN at 30.33 (+14.63%, 4 December close) reconfirmed. Risks from NVIDIA's delayed filing and export controls persist; elevated volatility increases uncertainty around the AI sector. No additional major event with a verified original publication time was confirmed in the accessible sources; news review remains partial."
+      "cs": "Páteční pokles cash NDX o 2,59 % a růst VXN na 30,33 (+14,63 %) byly znovu potvrzeny. Přetrvávají obavy z návratnosti investic do AI a regulatorní rizika NVIDIA. Reuters potvrzuje podporu Francie pro asistované řízení Tesla v EU při hlasování 15. 12.; původní čas publikace nebyl ověřen, proto zpráva není zařazena do rankingu. Kontrola zpráv je částečná.",
+      "en": "Friday’s 2.59% drop in cash NDX and rise in VXN to 30.33 (+14.63%) were reconfirmed. Concerns about returns on AI investment and NVIDIA’s regulatory risks persist. Reuters confirms France’s support for Tesla assisted driving in the EU at the 15 December vote; the original publication time was not verified, so the item is excluded from the ranking. News review is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). USA | Listopadové NFP −6 000 proti konsenzu +90 000 (BLS/Reuters, 4. 12.), nezaměstnanost 4,0 % proti očekávaným 4,1 %.",
