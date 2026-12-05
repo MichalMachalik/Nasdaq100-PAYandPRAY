@@ -263,35 +263,6 @@
       }
     },
     {
-      "eventKey": "europe-equity-fund-inflows-week-to-20261202",
-      "title": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
-      "publishedAtUtc": "2026-12-04T10:23:00Z",
-      "publishedAtPrague": "04. 12. 2026, 11:23",
-      "importanceScore": 72,
-      "category": "markets",
-      "source": "Reuters / LSEG Lipper",
-      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/",
-      "time": "04. 12. 2026, 11:23",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/"
-        },
-        {
-          "label": "Reuters / Investing.com – publication time",
-          "url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
-          "en": "EU | According to LSEG Lipper data cited by Reuters, European equity funds recorded net inflows of USD 11.65 billion in the week to 2 December, 81% above the USD 6.43 billion recorded the previous week. Global equity funds attracted USD 17.14 billion, while global bond funds saw USD 4.49 billion in outflows and money market funds attracted USD 115.37 billion. The figures indicate increased demand for European equity funds during that week, not a guarantee of continued inflows."
-        }
-      }
-    },
-    {
       "eventKey": "eurostat-retail-trade-october-2026-20261204",
       "title": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
       "publishedAtUtc": "2026-12-04T10:00:00Z",
@@ -317,6 +288,35 @@
         "title": {
           "cs": "Eurostat | Maloobchodní tržby v říjnu 2026 meziměsíčně vzrostly o 0,4 % v eurozóně a o 0,3 % v EU po zářijovém poklesu o 0,7 % a 0,5 %. Meziročně se objem zvýšil o 0,1 % v eurozóně a 0,7 % v EU. V eurozóně vzrostl meziměsíční prodej nepotravinářského zboží bez pohonných hmot o 0,7 %, zatímco prodej pohonných hmot klesl o 1,2 %. Jde o předběžná data relevantní pro spotřebitelskou poptávku, maloobchod a měnovou politiku ECB.",
           "en": "Eurostat | Retail sales volumes in October 2026 rose by 0.4% month on month in the euro area and 0.3% in the EU, following September declines of 0.7% and 0.5%, respectively. Year on year, volumes increased by 0.1% in the euro area and 0.7% in the EU. In the euro area, monthly sales of non-food products excluding automotive fuel rose 0.7%, while automotive fuel sales fell 1.2%. These preliminary figures are relevant to consumer demand, retail and ECB monetary policy."
+        }
+      }
+    },
+    {
+      "eventKey": "europe-equity-fund-inflows-week-to-20261202",
+      "title": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
+      "publishedAtUtc": "2026-12-04T10:23:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:23",
+      "importanceScore": 72,
+      "category": "markets",
+      "source": "Reuters / LSEG Lipper",
+      "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/",
+      "time": "04. 12. 2026, 11:23",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/global-markets-flows-graphic-2026-12-04/"
+        },
+        {
+          "label": "Reuters / Investing.com – publication time",
+          "url": "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "EU | Podle dat LSEG Lipper citovaných Reuters zaznamenaly evropské akciové fondy v týdnu do 2. 12. čistý příliv 11,65 mld. USD, o 81 % více než 6,43 mld. USD v předchozím týdnu. Globální akciové fondy získaly 17,14 mld. USD, globální dluhopisové fondy naopak ztratily 4,49 mld. USD a fondy peněžního trhu získaly 115,37 mld. USD. Údaje ukazují zvýšenou poptávku po evropských akciových fondech v daném týdnu, nikoli záruku pokračování přílivu.",
+          "en": "EU | According to LSEG Lipper data cited by Reuters, European equity funds recorded net inflows of USD 11.65 billion in the week to 2 December, 81% above the USD 6.43 billion recorded the previous week. Global equity funds attracted USD 17.14 billion, while global bond funds saw USD 4.49 billion in outflows and money market funds attracted USD 115.37 billion. The figures indicate increased demand for European equity funds during that week, not a guarantee of continued inflows."
         }
       }
     },
@@ -587,6 +587,31 @@
       }
     },
     {
+      "eventKey": "ls-telcom-fy2026-preliminary-guidance-20261204",
+      "title": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
+      "publishedAtUtc": "2026-12-04T11:41:00Z",
+      "publishedAtPrague": "04. 12. 2026, 12:41",
+      "time": "04. 12. 2026, 12:41",
+      "importanceScore": 51,
+      "category": "corporate",
+      "source": "LS telcom / EQS",
+      "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "sourceLinks": [
+        {
+          "label": "LS telcom / EQS",
+          "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de"
+        }
+      ],
+      "translations": {
+        "title": {
+          "cs": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
+          "en": "LS telcom | Preliminary FY2025/2026 revenue rose 6.2% to EUR 38.8 million from EUR 36.6 million, and EBIT increased to EUR 813,000 from EUR 722,000, within guidance. Defence and sporting-event projects supported growth; defence's share of revenue rose from 16.4% to 26.2%, with exports accounting for 89%. Secured orders as of 30 September rose to EUR 40.5 million from EUR 36.4 million. For FY2026/2027, the company expects revenue of EUR 38–44 million and EBIT of EUR 0.5–1.4 million. Relevant to German radio-spectrum management technology and defence orders."
+        }
+      }
+    },
+    {
       "eventKey": "aedifica-executive-remuneration-buyback-20261204",
       "title": "Aedifica | Belgický REIT 4. 12. odkoupil na Euronext Brussels 8 300 vlastních akcií za průměrných 67,53 EUR, celkem za 560 464 EUR, v rámci odměňování členů výkonného výboru na základě pověření valné hromady ze 14. 5. 2024. Relevantní pro kapitálové transakce a odměňování vedení; nejde o oznámené zrušení akcií.",
       "publishedAtUtc": "2026-12-04T17:00:00Z",
@@ -617,31 +642,6 @@
       }
     },
     {
-      "eventKey": "ls-telcom-fy2026-preliminary-guidance-20261204",
-      "title": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
-      "publishedAtUtc": "2026-12-04T11:41:00Z",
-      "publishedAtPrague": "04. 12. 2026, 12:41",
-      "time": "04. 12. 2026, 12:41",
-      "importanceScore": 51,
-      "category": "corporate",
-      "source": "LS telcom / EQS",
-      "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "LS telcom / EQS",
-          "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
-          "en": "LS telcom | Preliminary FY2025/2026 revenue rose 6.2% to EUR 38.8 million from EUR 36.6 million, and EBIT increased to EUR 813,000 from EUR 722,000, within guidance. Defence and sporting-event projects supported growth; defence's share of revenue rose from 16.4% to 26.2%, with exports accounting for 89%. Secured orders as of 30 September rose to EUR 40.5 million from EUR 36.4 million. For FY2026/2027, the company expects revenue of EUR 38–44 million and EBIT of EUR 0.5–1.4 million. Relevant to German radio-spectrum management technology and defence orders."
-        }
-      }
-    },
-    {
       "eventKey": "nakiki-convertible-bonds-20261204",
       "title": "Nakiki SE | Německá společnost schválila emisi dvou sérií konvertibilních dluhopisů každou až za 550 tis. EUR, celkem až 1,1 mil. EUR, za 100 % nominálu, s úrokem 2,75 % ročně a počáteční konverzní cenou 2 EUR za akcii. Splatnost je 31. 12. 2029, přednostní úpis akcionářů 8.–22. 12. 2026. Relevantní pro financování emitenta a možné ředění akcií.",
       "publishedAtUtc": "2026-12-04T10:32:00Z",
@@ -665,34 +665,9 @@
           "en": "Nakiki SE | The German company approved the issuance of two series of convertible bonds of up to EUR 550,000 each, totalling up to EUR 1.1 million, at 100% of face value, with annual interest of 2.75% and an initial conversion price of EUR 2 per share. Maturity is 31 December 2029, and shareholders' pre-emptive subscription period runs from 8 to 22 December 2026. Relevant to issuer financing and potential share dilution."
         }
       }
-    },
-    {
-      "eventKey": "dierig-holding-scale-segment-transfer-20261204",
-      "title": "Dierig Holding | Představenstvo a dozorčí rada německé společnosti schválily přechod akcií z regulovaného trhu do segmentu Scale frankfurtské burzy, podmíněný splněním všech požadavků k 23. 12. 2026. Společnost očekává nižší regulatorní a administrativní zátěž a uvolnění zdrojů pro provozní činnost; organizované obchodování ve Frankfurtu má pokračovat. Finanční úspory nebyly vyčísleny. Relevantní pro náklady emitenta a režim obchodování jeho akcií.",
-      "publishedAtUtc": "2026-12-04T09:30:00Z",
-      "publishedAtPrague": "04. 12. 2026, 10:30",
-      "importanceScore": 42,
-      "category": "corporate",
-      "source": "Dierig Holding / EQS",
-      "url": "https://www.eqs-news.com/de/news/ad-hoc/dierig-holding-aktiengesellschaft-beabsichtigt-wechsel-vom-regulierten-markt-in-das-scale-segment-im-freiverkehr-der-frankfurter-wertpapierborse/853daf0c-60b9-4ee4-adf9-34267655cbbb",
-      "time": "04. 12. 2026, 10:30",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "Dierig Holding / EQS",
-          "url": "https://www.eqs-news.com/de/news/ad-hoc/dierig-holding-aktiengesellschaft-beabsichtigt-wechsel-vom-regulierten-markt-in-das-scale-segment-im-freiverkehr-der-frankfurter-wertpapierborse/853daf0c-60b9-4ee4-adf9-34267655cbbb"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "Dierig Holding | Představenstvo a dozorčí rada německé společnosti schválily přechod akcií z regulovaného trhu do segmentu Scale frankfurtské burzy, podmíněný splněním všech požadavků k 23. 12. 2026. Společnost očekává nižší regulatorní a administrativní zátěž a uvolnění zdrojů pro provozní činnost; organizované obchodování ve Frankfurtu má pokračovat. Finanční úspory nebyly vyčísleny. Relevantní pro náklady emitenta a režim obchodování jeho akcií.",
-          "en": "Dierig Holding | The German company's management and supervisory boards approved moving its shares from the regulated market to the Frankfurt Stock Exchange's Scale segment, subject to all requirements being met by 23 December 2026. The company expects a lower regulatory and administrative burden and more resources for operating activities; organized trading in Frankfurt is to continue. Financial savings have not been quantified. Relevant to the issuer's costs and the trading framework for its shares."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-05T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-05T09:16:55Z"
+  "lastAttemptAtUtc": "2026-12-05T09:57:19Z"
 }

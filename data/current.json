@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 09:58 CET",
+  "updatedAtPrague": "05. 12. 2026 10:57 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 47,5 % (48/101), RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru; hodnoty breadth a RSI v tomto běhu nezávisle nepotvrzeny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen."
+    "reason": "MA50 breadth 47,5 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen."
   },
-  "driver": "Víkend: cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) znovu potvrzeny. Tesla podle Reuters 4. 12. oznámila rozšíření asistovaného řízení na vybrané modely v Číně; aktivace má trvat dva až šest týdnů. Nejde o potvrzení plného schválení FSD. Původní čas publikace nebyl ověřen, proto zpráva není v rankingu. Přetrvávají rizika interních kontrol a exportních omezení NVIDIA; kontrola zpráv částečná.",
+  "driver": "Víkend: cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, závěr 4. 12.) znovu potvrzeny. Přetrvává riziko odkladu výkazu NVIDIA a exportních kontrol; zvýšená volatilita zvyšuje nejistotu ohledně sektoru AI. V dostupných zdrojích nebyla potvrzena další zásadní událost s ověřeným původním časem; kontrola zpráv zůstává částečná.",
   "news": [
     {
       "eventKey": "nvda-house-transcript-release-20261204",
@@ -1174,7 +1174,7 @@
       "url": "https://www.reuters.com/markets/asia/singapore-third-quarter-gdp-grows-61-2026-11-24/"
     },
     {
-      "name": "StockCurry – breadth",
+      "name": "StockCurry MA50 breadth",
       "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
     },
     {
@@ -2254,7 +2254,7 @@
       "url": "https://finance.yahoo.com/quote/MU/history/"
     },
     {
-      "name": "WSJ – NDX",
+      "name": "WSJ NDX",
       "url": "https://www.wsj.com/market-data/index/ndx"
     },
     {
@@ -2318,7 +2318,7 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
     },
     {
-      "name": "Investing.com – VXN",
+      "name": "Investing.com VXN",
       "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
     },
     {
@@ -2340,13 +2340,17 @@
     {
       "name": "Reuters – Tesla China",
       "url": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/"
+    },
+    {
+      "name": "Fed December calendar",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     }
   ],
-  "reportAtUtc": "2026-12-05T08:58:56Z",
+  "reportAtUtc": "2026-12-05T09:57:19Z",
   "translations": {
     "driver": {
-      "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) znovu potvrzeny. Tesla podle Reuters 4. 12. oznámila rozšíření asistovaného řízení na vybrané modely v Číně; aktivace má trvat dva až šest týdnů. Nejde o potvrzení plného schválení FSD. Původní čas publikace nebyl ověřen, proto zpráva není v rankingu. Přetrvávají rizika interních kontrol a exportních omezení NVIDIA; kontrola zpráv částečná.",
-      "en": "Weekend: cash NDX at 26,895.39 points (−2.59%, 4 December close) and VXN at 30.33 (+14.63%, 4 December) reconfirmed. Reuters reported on 4 December that Tesla announced an assisted-driving upgrade for selected models in China, with activation expected to take two to six weeks. This does not confirm full FSD approval. The original publication time was not verified, so the story is excluded from the ranking. NVIDIA internal-control and export-restriction risks persist; news checks are partial."
+      "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, závěr 4. 12.) znovu potvrzeny. Přetrvává riziko odkladu výkazu NVIDIA a exportních kontrol; zvýšená volatilita zvyšuje nejistotu ohledně sektoru AI. V dostupných zdrojích nebyla potvrzena další zásadní událost s ověřeným původním časem; kontrola zpráv zůstává částečná.",
+      "en": "Weekend: cash NDX at 26,895.39 points (−2.59%, 4 December close) and VXN at 30.33 (+14.63%, 4 December close) reconfirmed. Risks from NVIDIA's delayed filing and export controls persist; elevated volatility increases uncertainty around the AI sector. No additional major event with a verified original publication time was confirmed in the accessible sources; news review remains partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). USA | Listopadové NFP −6 000 proti konsenzu +90 000 (BLS/Reuters, 4. 12.), nezaměstnanost 4,0 % proti očekávaným 4,1 %.",

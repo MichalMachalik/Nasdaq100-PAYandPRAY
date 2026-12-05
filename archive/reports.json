@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "05. 12. 2026 10:57 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny, MA50 breadth 47,5 % (48/101) nezávisle potvrzena. Přetrvává riziko NVIDIA; další zásadní novinka s ověřeným časem nepotvrzena. Makro 6/6 ověřeno; kontrola zpráv částečná, RSI a futures nezávisle neověřeny.",
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "StockCurry MA50 breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny, MA50 breadth 47,5 % (48/101) nezávisle potvrzena. Přetrvává riziko NVIDIA; další zásadní novinka s ověřeným časem nepotvrzena. Makro 6/6 ověřeno; kontrola zpráv částečná, RSI a futures nezávisle neověřeny.",
+          "en": "Weekend: NDX at 26,895.39 points (−2.59%) and VXN at 30.33 (+14.63%) at the 4 December close confirmed; MA50 breadth of 47.5% (48/101) independently confirmed. NVIDIA risk persists; no additional major news with a verified timestamp confirmed. All six macro references verified; news review partial; RSI and futures not independently verified."
+        }
+      }
+    },
+    {
       "time": "05. 12. 2026 09:58 CET",
       "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) potvrzeny. Tesla rozšiřuje asistované řízení v Číně na vybrané modely; plné schválení FSD nepotvrzeno. Makro 6/6 ověřeno; zprávy částečně, breadth a RSI převzaty z publisheru bez nezávislého potvrzení hodnot v tomto běhu.",
       "sourceLinks": [
