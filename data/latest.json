@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 07:02 CET",
+  "updatedAtPrague": "05. 12. 2026 08:04 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -15,13 +15,13 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 47,5 % (48/101; StockCurry 47,52 %) a RSI14 45,19; NDX 6,30 % pod MA50 k 4. 12. RSI a MA50 převzaty z publisheru bez nezávislého přepočtu. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com)."
+    "reason": "MA50 breadth 47,5 % (48/101; StockCurry 47,52 %) potvrzena k 4. 12.; RSI14 45,19 a NDX 6,30 % pod MA50 převzaty z publisheru bez nezávislého přepočtu. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com)."
   },
-  "driver": "Víkend: cash NDX zůstává na závěru 4. 12. (26 895,39 b., −2,59 %). Riziko AI a polovodičů přetrvává: zveřejněný přepis výpovědi CEO NVIDIA potvrzuje regulatorní tlak a Google s Mozillou připravují migraci od certifikátů P-256. VXN 30,33 (+14,63 %, 4. 12.) signalizuje zvýšenou opční volatilitu. Kontrola novinek je částečná.",
+  "driver": "Víkend: cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) potvrzeny. Reuters doplnil podrobnosti o výpovědi CEO NVIDIA, včetně rutinního mazání zpráv; regulatorní riziko přetrvává. Kontrola novinek je částečná.",
   "news": [
     {
       "eventKey": "nvda-house-transcript-release-20261204",
-      "title": "NVIDIA | Dva výbory Sněmovny reprezentantů USA 4. 12. zveřejnily přepis výpovědi CEO z 1. 12. Huang připustil existenci pašování a důkazy o přesměrování čipů v případu Super Micro, nadále však tvrdí, že NVIDIA dodržovala exportní předpisy. Předsedové výborů požadují přijetí legislativy o vývozních kontrolách do konce roku. Jde o další důkaz regulatorního rizika pro dodávky čipů a vedení společnosti, nikoli nové schválené omezení.",
+      "title": "NVIDIA | Dva výbory Sněmovny reprezentantů USA 4. 12. zveřejnily přepis výpovědi CEO z 1. 12. Huang připustil existenci pašování a důkazy o přesměrování čipů v případu Super Micro, nadále však tvrdí, že NVIDIA dodržovala exportní předpisy. Předsedové výborů požadují přijetí legislativy o vývozních kontrolách do konce roku. Jde o další důkaz regulatorního rizika pro dodávky čipů a vedení společnosti, nikoli nové schválené omezení. Reuters v navazujícím přehledu doplnil, že Huang běžně mazal zprávy a nedokázal si vybavit, zda smazal komunikaci s prezidentem USA nebo ministrem obchodu; zvyšuje to nejistotu ohledně dohledu a dokumentace, nikoli důkaz porušení předpisů.",
       "publishedAtUtc": "2026-12-05T00:00:00Z",
       "publishedAtPrague": "05. 12. 2026, 01:00",
       "time": "05. 12. 2026, 01:00",
@@ -37,6 +37,10 @@
         {
           "label": "US House Foreign Affairs Committee",
           "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0"
+        },
+        {
+          "label": "Reuters – takeaways",
+          "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-huangs-us-house-testimony-2026-12-05/"
         }
       ],
       "publicationTimeVerified": true,
@@ -44,8 +48,8 @@
       "kind": "new",
       "translations": {
         "title": {
-          "cs": "NVIDIA | Dva výbory Sněmovny reprezentantů USA 4. 12. zveřejnily přepis výpovědi CEO z 1. 12. Huang připustil existenci pašování a důkazy o přesměrování čipů v případu Super Micro, nadále však tvrdí, že NVIDIA dodržovala exportní předpisy. Předsedové výborů požadují přijetí legislativy o vývozních kontrolách do konce roku. Jde o další důkaz regulatorního rizika pro dodávky čipů a vedení společnosti, nikoli nové schválené omezení.",
-          "en": "NVIDIA | On 4 December two US House committees released the transcript of the CEO's 1 December testimony. Huang acknowledged smuggling and evidence of chip diversion in a case involving Super Micro, but maintains that NVIDIA complied with export-control laws. The committee chairs called for export-control legislation to be passed by year-end. This is further evidence of regulatory risk to chip supply and company management, not a newly enacted restriction."
+          "cs": "NVIDIA | Dva výbory Sněmovny reprezentantů USA 4. 12. zveřejnily přepis výpovědi CEO z 1. 12. Huang připustil existenci pašování a důkazy o přesměrování čipů v případu Super Micro, nadále však tvrdí, že NVIDIA dodržovala exportní předpisy. Předsedové výborů požadují přijetí legislativy o vývozních kontrolách do konce roku. Jde o další důkaz regulatorního rizika pro dodávky čipů a vedení společnosti, nikoli nové schválené omezení. Reuters v navazujícím přehledu doplnil, že Huang běžně mazal zprávy a nedokázal si vybavit, zda smazal komunikaci s prezidentem USA nebo ministrem obchodu; zvyšuje to nejistotu ohledně dohledu a dokumentace, nikoli důkaz porušení předpisů.",
+          "en": "NVIDIA | On 4 December two US House committees released the transcript of the CEO's 1 December testimony. Huang acknowledged smuggling and evidence of chip diversion in a case involving Super Micro, but maintains that NVIDIA complied with export-control laws. The committee chairs called for export-control legislation to be passed by year-end. This is further evidence of regulatory risk to chip supply and company management, not a newly enacted restriction. In a follow-up analysis, Reuters added that Huang routinely deleted messages and could not recall whether he had deleted communications with the US president or commerce secretary; this adds uncertainty about oversight and recordkeeping, not evidence of a legal violation."
         }
       }
     },
@@ -321,6 +325,30 @@
     }
   },
   "archive": [
+    {
+      "time": "05. 12. 2026 08:04 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 47,5 % potvrzena, RSI14 45,19 z publisheru. Reuters doplnil informace k výpovědi CEO NVIDIA; regulatorní riziko přetrvává. Makro 6/6 ověřeno; kontrola zpráv částečná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/History/NDX"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-huangs-us-house-testimony-2026-12-05/"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 47,5 % potvrzena, RSI14 45,19 z publisheru. Reuters doplnil informace k výpovědi CEO NVIDIA; regulatorní riziko přetrvává. Makro 6/6 ověřeno; kontrola zpráv částečná.",
+          "en": "Weekend: NDX 26,895.39 points (−2.59%, 4 December close), VXN 30.33 (+14.63%, 4 December), MA50 breadth 47.5% confirmed, RSI14 45.19 from the publisher. Reuters added information about NVIDIA's CEO testimony; regulatory risk persists. All six macro references verified; news review partial."
+        }
+      }
+    },
     {
       "time": "05. 12. 2026 07:02 CET",
       "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.). VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 47,5 % potvrzena u poskytovatele, RSI14 45,19 z publisheru bez nezávislého přepočtu. Google a Mozilla připravují ústup od certifikátů P-256. Makro 6/6 ověřeno; kontrola zpráv částečná.",
@@ -654,30 +682,6 @@
         "summary": {
           "cs": "Cash NDX 27 125,70 b. (−1,76 %, 17:58 CET, WSJ) umazal část poklesu. Ribera podpořila navrhovanou 3% digitální daň EU; nejde o schválenou daň. VXN 26,46 k 3. 12. potvrzen FRED. Kontrola zpráv částečná.",
           "en": "Cash NDX 27,125.70 points (−1.76%, 17:58 CET, WSJ) pared part of its decline. Ribera backed the proposed 3% EU digital tax; it has not been approved. VXN 26.46 as of December 3 confirmed by FRED. News checks partial."
-        }
-      }
-    },
-    {
-      "time": "04. 12. 2026 16:55 CET",
-      "summary": "Cash NDX 26 909,54 b. (−2,54 %, 16:40 CET, WSJ). NVIDIA může zmeškat termín podání 10-Q; zatím nepotvrzeno. VXN 26,46 k 3. 12. potvrzen FRED. Kontrola zpráv částečná.",
-      "sourceLinks": [
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/market-data/index/ndx"
-        },
-        {
-          "label": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
-        },
-        {
-          "label": "FRED",
-          "url": "https://fred.stlouisfed.org/series/VXNCLS"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "Cash NDX 26 909,54 b. (−2,54 %, 16:40 CET, WSJ). NVIDIA může zmeškat termín podání 10-Q; zatím nepotvrzeno. VXN 26,46 k 3. 12. potvrzen FRED. Kontrola zpráv částečná.",
-          "en": "Cash NDX 26,909.54 points (−2.54%, 16:40 CET, WSJ). NVIDIA may miss its 10-Q filing deadline; not yet confirmed. VXN 26.46 as of December 3 confirmed by FRED. News checks partial."
         }
       }
     }
@@ -3206,11 +3210,11 @@
       "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0"
     }
   ],
-  "reportAtUtc": "2026-12-05T06:02:35Z",
+  "reportAtUtc": "2026-12-05T07:04:15Z",
   "translations": {
     "driver": {
-      "cs": "Víkend: cash NDX zůstává na závěru 4. 12. (26 895,39 b., −2,59 %). Riziko AI a polovodičů přetrvává: zveřejněný přepis výpovědi CEO NVIDIA potvrzuje regulatorní tlak a Google s Mozillou připravují migraci od certifikátů P-256. VXN 30,33 (+14,63 %, 4. 12.) signalizuje zvýšenou opční volatilitu. Kontrola novinek je částečná.",
-      "en": "Weekend: cash NDX remains at the 4 December close (26,895.39 points, −2.59%). AI and semiconductor risk persists: the released transcript of NVIDIA CEO's testimony confirms regulatory pressure, while Google and Mozilla are preparing to move away from P-256 certificates. VXN at 30.33 (+14.63%, 4 December) signals elevated option-implied volatility. News checks are partial."
+      "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) potvrzeny. Reuters doplnil podrobnosti o výpovědi CEO NVIDIA, včetně rutinního mazání zpráv; regulatorní riziko přetrvává. Kontrola novinek je částečná.",
+      "en": "Weekend: cash NDX at 26,895.39 points (−2.59%, 4 December close) and VXN at 30.33 (+14.63%, 4 December) confirmed. Reuters added details from NVIDIA's CEO testimony, including routine message deletion; regulatory risk persists. News review is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). USA | Listopadové NFP −6 000 proti konsenzu +90 000 (BLS/Reuters, 4. 12.), nezaměstnanost 4,0 % proti očekávaným 4,1 %.",
