@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 05:04 CET",
+  "updatedAtPrague": "05. 12. 2026 06:03 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen historickou řadou Nasdaq a WSJ; denní změna dle WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -15,10 +15,88 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 47,5 % (48/101; StockCurry 47,52 % k 4. 12. nezávisle potvrzeno); RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. dle publisheru; Yahoo denní závěr potvrzen, RSI nezávisle nepřepočten. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com), FRED zatím k 3. 12."
+    "reason": "MA50 breadth 47,5 % (48/101) a RSI14 45,19; NDX 6,30 % pod MA50 k 4. 12. podle dat publisheru. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com). Nezávislé ověření breadth/RSI při tomto běhu neúplné; FRED VXN zatím k 3. 12."
   },
-  "driver": "Cash NDX o víkendu zůstává na závěru 4. 12. (26 895,39 b., −2,59 %). Růst VXN na 30,33 (+14,63 % k závěru 4. 12.) ukazuje zvýšenou opční volatilitu; riziko AI a polovodičů přetrvává. TSMC podle Reuters potvrdila, že plánované investice v Arizoně zůstávají 265 mld. USD, zatímco Bílý dům nadále uvádí 365 mld. USD. Kontrola zpráv je částečná; nové články bez ověřeného původního času nebyly přidány.",
+  "driver": "Cash NDX o víkendu zůstává na ověřeném závěru 4. 12. (26 895,39 b., −2,59 %). Zvýšená opční volatilita VXN 30,33 (+14,63 %, 4. 12.) a odklad výkazu 10-Q NVIDIA udržují riziko polovodičů. Listopadová zaměstnanost USA mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000; slabší poptávka může brzdit zisky, zároveň zmírnit tlak na zpřísňování Fedu. Kontrola novinek je částečná; žádná další zásadní zpráva s nově ověřeným původním časem nebyla přidána.",
   "news": [
+    {
+      "eventKey": "tsmc-arizona-investment-clarification-20261205",
+      "title": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
+      "publishedAtUtc": "2026-12-05T01:46:00Z",
+      "publishedAtPrague": "05. 12. 2026, 02:46",
+      "time": "05. 12. 2026, 02:46",
+      "importanceScore": 77,
+      "category": "sector",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
+          "en": "TSMC | Reuters reported that the company clarified its total planned Arizona investment remains USD 265 billion; USD 100 billion is already included, rather than an increase to USD 365 billion as stated by the White House. The fifth phase broke ground on 4 December; plans encompass 12 fabrication and packaging facilities and a research centre. The clarification is relevant to expected chip supply-chain capacity for Nasdaq-100 companies; it is not a new additional investment commitment."
+        }
+      }
+    },
+    {
+      "eventKey": "nvda-house-intelligence-hearing-20261210",
+      "title": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
+      "publishedAtUtc": "2026-12-04T22:41:00Z",
+      "publishedAtPrague": "04. 12. 2026, 23:41",
+      "time": "04. 12. 2026, 23:41",
+      "importanceScore": 79,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
+          "en": "NVDA | Reuters reported that the US House Intelligence Committee announced NVIDIA CEO Jensen Huang will appear at a classified hearing on 10 December. This will be his third congressional testimony since reports about his relationship with a former Megaspeed executive. Continuing regulatory and reputational risk for NVIDIA; no new export restriction has been announced."
+        }
+      }
+    },
+    {
+      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
+      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+      "publishedAtUtc": "2026-12-04T20:25:00Z",
+      "publishedAtPrague": "04. 12. 2026, 21:25",
+      "time": "04. 12. 2026, 21:25",
+      "importanceScore": 82,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
+        }
+      }
+    },
     {
       "eventKey": "us-nfp-november-2026",
       "title": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
@@ -114,84 +192,6 @@
       }
     },
     {
-      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
-      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-      "publishedAtUtc": "2026-12-04T20:25:00Z",
-      "publishedAtPrague": "04. 12. 2026, 21:25",
-      "time": "04. 12. 2026, 21:25",
-      "importanceScore": 82,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
-        }
-      }
-    },
-    {
-      "eventKey": "tsmc-arizona-investment-clarification-20261205",
-      "title": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
-      "publishedAtUtc": "2026-12-05T01:46:00Z",
-      "publishedAtPrague": "05. 12. 2026, 02:46",
-      "time": "05. 12. 2026, 02:46",
-      "importanceScore": 77,
-      "category": "sector",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
-          "en": "TSMC | Reuters reported that the company clarified its total planned Arizona investment remains USD 265 billion; USD 100 billion is already included, rather than an increase to USD 365 billion as stated by the White House. The fifth phase broke ground on 4 December; plans encompass 12 fabrication and packaging facilities and a research centre. The clarification is relevant to expected chip supply-chain capacity for Nasdaq-100 companies; it is not a new additional investment commitment."
-        }
-      }
-    },
-    {
-      "eventKey": "nvda-house-intelligence-hearing-20261210",
-      "title": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
-      "publishedAtUtc": "2026-12-04T22:41:00Z",
-      "publishedAtPrague": "04. 12. 2026, 23:41",
-      "time": "04. 12. 2026, 23:41",
-      "importanceScore": 79,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
-          "en": "NVDA | Reuters reported that the US House Intelligence Committee announced NVIDIA CEO Jensen Huang will appear at a classified hearing on 10 December. This will be his third congressional testimony since reports about his relationship with a former Megaspeed executive. Continuing regulatory and reputational risk for NVIDIA; no new export restriction has been announced."
-        }
-      }
-    },
-    {
       "eventKey": "sp-global-credit-outlook-ai-capex-20261204",
       "title": "S&P Global Ratings | Výhled úvěrového trhu pro rok 2027 předpokládá celkové kapitálové výdaje hyperscalerů přes 8 bil. USD v letech 2025–2030 a růst globální emise dluhopisů o 2,7 % v roce 2027. Agentura očekává stabilní míru defaultů, ale upozorňuje na rostoucí zadlužení, koncentraci a riziko pomalé monetizace AI. Zpomalení investic by zasáhlo i polovodiče a infrastrukturu; jde o výhled, nikoli změnu ratingu.",
       "publishedAtUtc": "2026-12-04T10:00:00Z",
@@ -232,7 +232,7 @@
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
-  "macro": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). Michigan | 4. 12.: předběžná prosincová důvěra 55,7 vs. 51,5 v listopadu; roční inflační očekávání 3,5 % vs. 3,7 %, dlouhodobá 3,2 % vs. 3,3 %.",
+  "macro": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). USA | Listopadové NFP −6 000 proti konsenzu +90 000 (BLS/Reuters, 4. 12.), nezaměstnanost 4,0 % proti očekávaným 4,1 %.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -266,26 +266,26 @@
   },
   "archive": [
     {
-      "time": "05. 12. 2026 05:04 CET",
-      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.); VXN 30,33 (+14,63 %, 4. 12.). Breadth 47,5 % potvrzen nezávisle, modelový 25. percentil −6,1 až −10,8 %. TSMC uvádí 265 mld. USD plánovaných investic v Arizoně, Bílý dům 365 mld. USD. Makro 6/6 ověřeno; kontrola zpráv částečná.",
+      "time": "05. 12. 2026 06:03 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.). SEC potvrzuje přijetí oznámení NVIDIA o odkladu výkazu 10-Q. Listopadové NFP −6 000 proti konsenzu +90 000. Makro 6/6 ověřeno, kontrola zpráv částečná; breadth a RSI převzaty z publisheru bez nezávislého přepočtu.",
       "sourceLinks": [
         {
           "label": "Nasdaq – NDX",
           "url": "https://indexes.nasdaq.com/index/History/NDX"
         },
         {
-          "label": "Investing.com – VXN",
-          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+          "label": "SEC – NVIDIA NT 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
         },
         {
-          "label": "Reuters – TSMC",
-          "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
+          "label": "BLS – NFP",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
         }
       ],
       "translations": {
         "summary": {
-          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.); VXN 30,33 (+14,63 %, 4. 12.). Breadth 47,5 % potvrzen nezávisle, modelový 25. percentil −6,1 až −10,8 %. TSMC uvádí 265 mld. USD plánovaných investic v Arizoně, Bílý dům 365 mld. USD. Makro 6/6 ověřeno; kontrola zpráv částečná.",
-          "en": "Weekend: NDX 26,895.39 points (−2.59%, 4 December close); VXN 30.33 (+14.63%, 4 December). Breadth of 47.5% independently confirmed, modelled 25th percentile −6.1% to −10.8%. TSMC cites USD 265 billion of planned investment in Arizona, the White House USD 365 billion. All six macro readings verified; news checks partial."
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.). SEC potvrzuje přijetí oznámení NVIDIA o odkladu výkazu 10-Q. Listopadové NFP −6 000 proti konsenzu +90 000. Makro 6/6 ověřeno, kontrola zpráv částečná; breadth a RSI převzaty z publisheru bez nezávislého přepočtu.",
+          "en": "Weekend: NDX 26,895.39 points (−2.59%, 4 December close), VXN 30.33 (+14.63%, 4 December). The SEC confirms receipt of NVIDIA's notice of delayed 10-Q filing. November payrolls −6,000 versus consensus +90,000. All six macro readings verified; news checks partial; breadth and RSI retained from publisher data without independent recalculation."
         }
       }
     }
@@ -2806,15 +2806,15 @@
       "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
     }
   ],
-  "reportAtUtc": "2026-12-05T04:04:47Z",
+  "reportAtUtc": "2026-12-05T05:03:59Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX o víkendu zůstává na závěru 4. 12. (26 895,39 b., −2,59 %). Růst VXN na 30,33 (+14,63 % k závěru 4. 12.) ukazuje zvýšenou opční volatilitu; riziko AI a polovodičů přetrvává. TSMC podle Reuters potvrdila, že plánované investice v Arizoně zůstávají 265 mld. USD, zatímco Bílý dům nadále uvádí 365 mld. USD. Kontrola zpráv je částečná; nové články bez ověřeného původního času nebyly přidány.",
-      "en": "Cash NDX remains at the 4 December close over the weekend (26,895.39 points, −2.59%). The increase in VXN to 30.33 (+14.63% at the 4 December close) indicates heightened implied volatility; AI and semiconductor risks persist. Reuters reported that TSMC confirmed its planned Arizona investment remains USD 265 billion, while the White House continues to cite USD 365 billion. News checks are partial; new articles without verified original publication times were not added."
+      "cs": "Cash NDX o víkendu zůstává na ověřeném závěru 4. 12. (26 895,39 b., −2,59 %). Zvýšená opční volatilita VXN 30,33 (+14,63 %, 4. 12.) a odklad výkazu 10-Q NVIDIA udržují riziko polovodičů. Listopadová zaměstnanost USA mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000; slabší poptávka může brzdit zisky, zároveň zmírnit tlak na zpřísňování Fedu. Kontrola novinek je částečná; žádná další zásadní zpráva s nově ověřeným původním časem nebyla přidána.",
+      "en": "Cash NDX remains at the verified 4 December close over the weekend (26,895.39 points, −2.59%). Elevated implied volatility (VXN 30.33, +14.63% on 4 December) and NVIDIA's delayed 10-Q filing sustain semiconductor-sector risk. US November nonfarm payrolls fell by 6,000 versus Reuters consensus of +90,000; weaker demand could weigh on earnings while easing pressure for Fed tightening. News checks are partial; no additional major news item with a newly verified original publication time was added."
     },
     "macro": {
-      "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). Michigan | 4. 12.: předběžná prosincová důvěra 55,7 vs. 51,5 v listopadu; roční inflační očekávání 3,5 % vs. 3,7 %, dlouhodobá 3,2 % vs. 3,3 %.",
-      "en": "US10Y | 3 Dec: 5.08% | 2 Dec: 5.07% | +1 bp (FRED). Michigan | 4 Dec: preliminary December consumer sentiment 55.7 versus 51.5 in November; one-year inflation expectations 3.5% versus 3.7%, long-run 3.2% versus 3.3%."
+      "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). USA | Listopadové NFP −6 000 proti konsenzu +90 000 (BLS/Reuters, 4. 12.), nezaměstnanost 4,0 % proti očekávaným 4,1 %.",
+      "en": "US10Y | 3 December: 5.08% | 2 December: 5.07% | +1 bp (FRED). USA | November nonfarm payrolls −6,000 versus consensus +90,000 (BLS/Reuters, 4 December), unemployment 4.0% versus expected 4.1%."
     }
   }
 }
