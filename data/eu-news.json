@@ -5,6 +5,32 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "mercedes-german-sites-labour-deal-20261205",
+      "title": "Mercedes-Benz | Automobilka a zástupci zaměstnanců se dohodli na zachování německých výrobních závodů a investicích ve výši 7 mld. EUR výměnou za ústupky zaměstnanců, včetně prodloužení pracovní doby o 2,5 hodiny týdně. Relevantní pro kapitálové výdaje a konkurenceschopnost německého automobilového průmyslu.",
+      "publishedAtUtc": "2026-12-05T16:45:00Z",
+      "publishedAtPrague": "05. 12. 2026, 17:45",
+      "time": "05. 12. 2026, 17:45",
+      "importanceScore": 78,
+      "category": "corporate",
+      "source": "Reuters / Euronext",
+      "url": "https://live.euronext.com/en/financial-news/mercedes-reaches-labour-deal-secure-german-sites-cost-row",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/mercedes-reaches-labour-deal-secure-german-sites-cost-row"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Mercedes-Benz | Automobilka a zástupci zaměstnanců se dohodli na zachování německých výrobních závodů a investicích ve výši 7 mld. EUR výměnou za ústupky zaměstnanců, včetně prodloužení pracovní doby o 2,5 hodiny týdně. Relevantní pro kapitálové výdaje a konkurenceschopnost německého automobilového průmyslu.",
+          "en": "Mercedes-Benz | The carmaker and labour representatives reached an agreement to preserve German production sites and invest EUR 7 billion in exchange for employee concessions, including an additional 2.5 working hours per week. Relevant to capital expenditure and competitiveness of Germany's automotive industry."
+        }
+      }
+    },
+    {
       "eventKey": "belgium-budget-coalition-talks-20261205",
       "title": "Belgie | Premiér svolal koaliční jednání o rozpočtu na 7. 12. ve 14:00 CET; dohodu chce do 31. 12. Podle Reuters požaduje úspory 10 mld. EUR, zatímco socialisté chtějí vyšší zdanění majetku místo části škrtů ve zdravotnictví a sociální oblasti. Evropská komise očekává deficit za rok 2026 ve výši 5,2 % HDP. Rozpočet není schválen; relevantní pro fiskální riziko a belgické státní dluhopisy.",
       "publishedAtUtc": "2026-12-05T11:24:00Z",
@@ -57,6 +83,32 @@
       }
     },
     {
+      "eventKey": "iqm-proqure-fabriq-contract-20261205",
+      "title": "IQM Quantum Computers | Finská společnost byla vybrána do čela devítičlenného konsorcia FabriQ v první fázi britského programu ProQure. Dvouletá zakázka na vývoj programovatelného supravodivého kvantového testovacího systému pro korekci chyb má hodnotu přibližně 14 mil. GBP včetně DPH pro celé konsorcium; částka se rozdělí podle vykonané práce. IQM bude svůj dosud nevyčíslený podíl účtovat jako ostatní provozní výnosy průběžně se vznikem projektových nákladů. Relevantní pro evropský kvantový sektor a financování vývoje.",
+      "publishedAtUtc": "2026-12-05T09:00:00Z",
+      "publishedAtPrague": "05. 12. 2026, 10:00",
+      "time": "05. 12. 2026, 10:00",
+      "importanceScore": 65,
+      "category": "corporate",
+      "source": "IQM Quantum Computers via GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/05/3415932/0/en/inside-information-iqm-selected-to-lead-gbp-14-million-uk-government-quantum-computing-consortium.html",
+      "sourceLinks": [
+        {
+          "label": "IQM / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/05/3415932/0/en/inside-information-iqm-selected-to-lead-gbp-14-million-uk-government-quantum-computing-consortium.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "IQM Quantum Computers | Finská společnost byla vybrána do čela devítičlenného konsorcia FabriQ v první fázi britského programu ProQure. Dvouletá zakázka na vývoj programovatelného supravodivého kvantového testovacího systému pro korekci chyb má hodnotu přibližně 14 mil. GBP včetně DPH pro celé konsorcium; částka se rozdělí podle vykonané práce. IQM bude svůj dosud nevyčíslený podíl účtovat jako ostatní provozní výnosy průběžně se vznikem projektových nákladů. Relevantní pro evropský kvantový sektor a financování vývoje.",
+          "en": "IQM Quantum Computers | The Finnish company was selected to lead the nine-member FabriQ consortium in the first phase of the UK's ProQure programme. The two-year contract to develop a programmable superconducting quantum testbed for error correction is worth approximately GBP 14 million including VAT for the entire consortium, with funds allocated according to work performed. IQM will recognize its as-yet unquantified share as other operating income as project costs are incurred. Relevant to the European quantum sector and development funding."
+        }
+      }
+    },
+    {
       "eventKey": "intesa-mps-government-approval-20261204",
       "title": "Intesa Sanpaolo | Italská vláda 4. 12. bez dalších závazných podmínek schválila převzetí Monte dei Paschi di Siena za 34,5 mld. EUR. Nabídka byla oznámena v červnu a zahájena v listopadu po povolení ECB a italského regulátora kapitálového trhu; antimonopolní úřad ji tento týden schválil podmíněně. Poslední regulatorní překážka byla odstraněna, nikoli však dokončena samotná transakce. Relevantní pro konsolidaci evropského bankovnictví.",
       "publishedAtUtc": "2026-12-04T20:19:00Z",
@@ -83,32 +135,6 @@
         "title": {
           "cs": "Intesa Sanpaolo | Italská vláda 4. 12. bez dalších závazných podmínek schválila převzetí Monte dei Paschi di Siena za 34,5 mld. EUR. Nabídka byla oznámena v červnu a zahájena v listopadu po povolení ECB a italského regulátora kapitálového trhu; antimonopolní úřad ji tento týden schválil podmíněně. Poslední regulatorní překážka byla odstraněna, nikoli však dokončena samotná transakce. Relevantní pro konsolidaci evropského bankovnictví.",
           "en": "Intesa Sanpaolo | On 4 December the Italian government approved the EUR 34.5 billion takeover of Monte dei Paschi di Siena without additional binding conditions. The bid was announced in June and launched in November following approval from the ECB and Italy's securities regulator; the competition authority granted conditional approval this week. The final regulatory hurdle has been cleared, but the transaction itself has not been completed. Relevant to European banking consolidation."
-        }
-      }
-    },
-    {
-      "eventKey": "iqm-proqure-fabriq-contract-20261205",
-      "title": "IQM Quantum Computers | Finská společnost byla vybrána do čela devítičlenného konsorcia FabriQ v první fázi britského programu ProQure. Dvouletá zakázka na vývoj programovatelného supravodivého kvantového testovacího systému pro korekci chyb má hodnotu přibližně 14 mil. GBP včetně DPH pro celé konsorcium; částka se rozdělí podle vykonané práce. IQM bude svůj dosud nevyčíslený podíl účtovat jako ostatní provozní výnosy průběžně se vznikem projektových nákladů. Relevantní pro evropský kvantový sektor a financování vývoje.",
-      "publishedAtUtc": "2026-12-05T09:00:00Z",
-      "publishedAtPrague": "05. 12. 2026, 10:00",
-      "time": "05. 12. 2026, 10:00",
-      "importanceScore": 65,
-      "category": "corporate",
-      "source": "IQM Quantum Computers via GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/05/3415932/0/en/inside-information-iqm-selected-to-lead-gbp-14-million-uk-government-quantum-computing-consortium.html",
-      "sourceLinks": [
-        {
-          "label": "IQM / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/05/3415932/0/en/inside-information-iqm-selected-to-lead-gbp-14-million-uk-government-quantum-computing-consortium.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "IQM Quantum Computers | Finská společnost byla vybrána do čela devítičlenného konsorcia FabriQ v první fázi britského programu ProQure. Dvouletá zakázka na vývoj programovatelného supravodivého kvantového testovacího systému pro korekci chyb má hodnotu přibližně 14 mil. GBP včetně DPH pro celé konsorcium; částka se rozdělí podle vykonané práce. IQM bude svůj dosud nevyčíslený podíl účtovat jako ostatní provozní výnosy průběžně se vznikem projektových nákladů. Relevantní pro evropský kvantový sektor a financování vývoje.",
-          "en": "IQM Quantum Computers | The Finnish company was selected to lead the nine-member FabriQ consortium in the first phase of the UK's ProQure programme. The two-year contract to develop a programmable superconducting quantum testbed for error correction is worth approximately GBP 14 million including VAT for the entire consortium, with funds allocated according to work performed. IQM will recognize its as-yet unquantified share as other operating income as project costs are incurred. Relevant to the European quantum sector and development funding."
         }
       }
     },
@@ -170,5 +196,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-05T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-05T18:20:39Z"
+  "lastAttemptAtUtc": "2026-12-05T19:02:14Z"
 }
