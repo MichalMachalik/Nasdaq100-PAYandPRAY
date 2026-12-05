@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "04. 12. 2026 23:58 CET",
-  "marketStatus": "Cash NDX: uzavřeno, závěr 4. 12. potvrzen Nasdaq a WSJ (WSJ aktualizována 23:15 CET).",
+  "updatedAtPrague": "05. 12. 2026 01:03 CET",
+  "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ.",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -15,61 +15,39 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 47,5 % (48/101, 4. 12.; StockCurry 47,52 %, 3. 12. 48,51 %). Publisher obnovil breadth a RSI14 45,19, NDX 6,30 % pod MA50 k závěru 4. 12.; historii Yahoo nelze nezávisle načíst. VXN 26,46 (3. 12., FRED)."
+    "reason": "MA50 breadth 47,5 % (48/101, StockCurry 47,52 % k 4. 12., 3. 12. 48,51 %); RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. dle publisheru, historie Yahoo nezávisle nedostupná. VXN 26,46 k 3. 12. (FRED)."
   },
-  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %). NVIDIA potvrdila odklad 10-Q a závažné nedostatky v interních kontrolách finančního výkaznictví; podle firmy dosavadní výkazy nebyly zkresleny. Přezkum exportní compliance pokračuje. Reuters ve 23:41 CET informoval o utajovaném slyšení CEO NVIDIA v Kongresu 10. 12. NVDA po závěru řádné seance dále klesala. Kontrola zpráv je částečná.",
+  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ). Po potvrzení odkladu výkazu 10-Q a nedostatků finančních kontrol NVIDIA pokračoval tlak na akcie AI: NVDA po řádné seanci ztrácela dalších 3,43 % v 01:01 CET dne 5. 12. (WSJ). Jde o after-hours akcie, nikoli novou kotaci cash NDX. Kontrola zpráv je částečná.",
   "news": [
     {
-      "eventKey": "nvda-house-intelligence-hearing-20261210",
-      "title": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
-      "publishedAtUtc": "2026-12-04T22:41:00Z",
-      "publishedAtPrague": "04. 12. 2026, 23:41",
-      "time": "04. 12. 2026, 23:41",
-      "importanceScore": 79,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/",
+      "eventKey": "us-nfp-november-2026",
+      "title": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
+      "publishedAtUtc": "2026-12-04T13:30:00Z",
+      "publishedAtPrague": "04. 12. 2026, 14:30",
+      "time": "04. 12. 2026, 14:30",
+      "importanceScore": 95,
+      "category": "macro",
+      "source": "BLS / Reuters",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
       "sourceLinks": [
         {
+          "label": "BLS",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        },
+        {
           "label": "Reuters",
-          "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
+          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
         }
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "new",
       "translations": {
         "title": {
-          "cs": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
-          "en": "NVDA | Reuters reported that the US House Intelligence Committee announced NVIDIA CEO Jensen Huang will appear at a classified hearing on 10 December. This will be his third congressional testimony since reports about his relationship with a former Megaspeed executive. Continuing regulatory and reputational risk for NVIDIA; no new export restriction has been announced."
+          "cs": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
+          "en": "USA | November nonfarm payrolls fell by 6,000 versus the Reuters consensus of +90,000. Unemployment was 4.0% versus the expected 4.1%. Hourly earnings rose 0.2% month on month and 3.0% year on year to $38.10. September and October payrolls were revised down by a combined 78,000 (October +144,000 instead of +165,000). Weaker employment may temper expectations of Fed tightening but also poses risks to demand and corporate earnings."
         }
-      }
-    },
-    {
-      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
-      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-      "publishedAtUtc": "2026-12-04T20:25:00Z",
-      "publishedAtPrague": "04. 12. 2026, 21:25",
-      "time": "04. 12. 2026, 21:25",
-      "importanceScore": 82,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
-        }
-      }
+      },
+      "kind": "new"
     },
     {
       "eventKey": "nvda-10q-filing-deadline-risk-20261204",
@@ -106,36 +84,6 @@
       }
     },
     {
-      "eventKey": "us-nfp-november-2026",
-      "title": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
-      "publishedAtUtc": "2026-12-04T13:30:00Z",
-      "publishedAtPrague": "04. 12. 2026, 14:30",
-      "time": "04. 12. 2026, 14:30",
-      "importanceScore": 95,
-      "category": "macro",
-      "source": "BLS / Reuters",
-      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-      "sourceLinks": [
-        {
-          "label": "BLS",
-          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
-          "en": "USA | November nonfarm payrolls fell by 6,000 versus the Reuters consensus of +90,000. Unemployment was 4.0% versus the expected 4.1%. Hourly earnings rose 0.2% month on month and 3.0% year on year to $38.10. September and October payrolls were revised down by a combined 78,000 (October +144,000 instead of +165,000). Weaker employment may temper expectations of Fed tightening but also poses risks to demand and corporate earnings."
-        }
-      },
-      "kind": "new"
-    },
-    {
       "eventKey": "eu-ribera-digital-tax-20261204",
       "title": "EU | Místopředsedkyně Evropské komise Teresa Ribera podpořila navrhovanou 3% digitální daň pro velké technologické společnosti, kterou v listopadu znovu otevřel předseda Evropské rady António Costa. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie návrh podporuje, Irsko, kde sídlí evropské centrály Apple, Alphabet/Google, Meta a Microsoftu, je proti. Návrh není schválen; pro NDX představuje potenciální dodatečné daňové náklady velkých technologických firem.",
       "publishedAtUtc": "2026-12-04T15:27:00Z",
@@ -166,19 +114,19 @@
       }
     },
     {
-      "eventKey": "sp-global-credit-outlook-ai-capex-20261204",
-      "title": "S&P Global Ratings | Výhled úvěrového trhu pro rok 2027 předpokládá celkové kapitálové výdaje hyperscalerů přes 8 bil. USD v letech 2025–2030 a růst globální emise dluhopisů o 2,7 % v roce 2027. Agentura očekává stabilní míru defaultů, ale upozorňuje na rostoucí zadlužení, koncentraci a riziko pomalé monetizace AI. Zpomalení investic by zasáhlo i polovodiče a infrastrukturu; jde o výhled, nikoli změnu ratingu.",
-      "publishedAtUtc": "2026-12-04T10:00:00Z",
-      "publishedAtPrague": "04. 12. 2026, 11:00",
-      "time": "04. 12. 2026, 11:00",
-      "importanceScore": 75,
-      "category": "sector",
-      "source": "S&P Global Ratings / PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html",
+      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
+      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+      "publishedAtUtc": "2026-12-04T20:25:00Z",
+      "publishedAtPrague": "04. 12. 2026, 21:25",
+      "time": "04. 12. 2026, 21:25",
+      "importanceScore": 82,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
       "sourceLinks": [
         {
-          "label": "S&P Global Ratings / PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
         }
       ],
       "publicationTimeVerified": true,
@@ -186,8 +134,34 @@
       "kind": "new",
       "translations": {
         "title": {
-          "cs": "S&P Global Ratings | Výhled úvěrového trhu pro rok 2027 předpokládá celkové kapitálové výdaje hyperscalerů přes 8 bil. USD v letech 2025–2030 a růst globální emise dluhopisů o 2,7 % v roce 2027. Agentura očekává stabilní míru defaultů, ale upozorňuje na rostoucí zadlužení, koncentraci a riziko pomalé monetizace AI. Zpomalení investic by zasáhlo i polovodiče a infrastrukturu; jde o výhled, nikoli změnu ratingu.",
-          "en": "S&P Global Ratings | Its 2027 credit outlook projects total hyperscaler capital expenditure above USD 8 trillion in 2025–2030 and global bond issuance growth of 2.7% in 2027. It expects stable default rates but warns of rising leverage, concentration and the risk of slow AI monetization. An investment slowdown would also affect semiconductors and infrastructure; this is an outlook, not a rating action."
+          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
+        }
+      }
+    },
+    {
+      "eventKey": "nvda-house-intelligence-hearing-20261210",
+      "title": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
+      "publishedAtUtc": "2026-12-04T22:41:00Z",
+      "publishedAtPrague": "04. 12. 2026, 23:41",
+      "time": "04. 12. 2026, 23:41",
+      "importanceScore": 79,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
+          "en": "NVDA | Reuters reported that the US House Intelligence Committee announced NVIDIA CEO Jensen Huang will appear at a classified hearing on 10 December. This will be his third congressional testimony since reports about his relationship with a former Megaspeed executive. Continuing regulatory and reputational risk for NVIDIA; no new export restriction has been announced."
         }
       }
     },
@@ -222,28 +196,28 @@
       }
     },
     {
-      "eventKey": "dash-ai-cyberattack-disclosure-20261203",
-      "title": "DASH | DoorDash podle Reuters oznámila, že v listopadu neoprávněné osoby využily nástroje AI k získání kontaktních údajů uživatelů (jména, e-maily, telefony a doručovací adresy). Úplné bankovní údaje, údaje platebních karet ani hesla podle firmy kompromitovány nebyly. Firma přístup zastavila, zahájila vyšetřování a informovala dotčené uživatele. Riziko pro náklady na zabezpečení a důvěru zákazníků; finanční dopad nevyčíslen.",
-      "publishedAtUtc": "2026-12-03T23:11:00Z",
-      "publishedAtPrague": "04. 12. 2026 00:11",
-      "time": "04. 12. 2026 00:11",
-      "importanceScore": 65,
-      "category": "corporate",
-      "url": "https://www.reuters.com/business/doordash-says-ai-powered-attack-exposed-user-contact-information-2026-12-03/",
-      "source": "Reuters",
+      "eventKey": "sp-global-credit-outlook-ai-capex-20261204",
+      "title": "S&P Global Ratings | Výhled úvěrového trhu pro rok 2027 předpokládá celkové kapitálové výdaje hyperscalerů přes 8 bil. USD v letech 2025–2030 a růst globální emise dluhopisů o 2,7 % v roce 2027. Agentura očekává stabilní míru defaultů, ale upozorňuje na rostoucí zadlužení, koncentraci a riziko pomalé monetizace AI. Zpomalení investic by zasáhlo i polovodiče a infrastrukturu; jde o výhled, nikoli změnu ratingu.",
+      "publishedAtUtc": "2026-12-04T10:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:00",
+      "time": "04. 12. 2026, 11:00",
+      "importanceScore": 75,
+      "category": "sector",
+      "source": "S&P Global Ratings / PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html",
       "sourceLinks": [
         {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/doordash-says-ai-powered-attack-exposed-user-contact-information-2026-12-03/"
+          "label": "S&P Global Ratings / PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html"
         }
       ],
       "publicationTimeVerified": true,
       "ndxRelevant": true,
-      "kind": "continuing",
+      "kind": "new",
       "translations": {
         "title": {
-          "cs": "DASH | DoorDash podle Reuters oznámila, že v listopadu neoprávněné osoby využily nástroje AI k získání kontaktních údajů uživatelů (jména, e-maily, telefony a doručovací adresy). Úplné bankovní údaje, údaje platebních karet ani hesla podle firmy kompromitovány nebyly. Firma přístup zastavila, zahájila vyšetřování a informovala dotčené uživatele. Riziko pro náklady na zabezpečení a důvěru zákazníků; finanční dopad nevyčíslen.",
-          "en": "DASH | According to Reuters, DoorDash announced that unauthorized parties had used AI tools in November to obtain users' contact details (names, emails, phone numbers and delivery addresses). The company said full bank details, payment card information and passwords had not been compromised. It stopped the access, launched an investigation and notified affected users. Risk to security costs and customer trust; the financial impact has not been quantified."
+          "cs": "S&P Global Ratings | Výhled úvěrového trhu pro rok 2027 předpokládá celkové kapitálové výdaje hyperscalerů přes 8 bil. USD v letech 2025–2030 a růst globální emise dluhopisů o 2,7 % v roce 2027. Agentura očekává stabilní míru defaultů, ale upozorňuje na rostoucí zadlužení, koncentraci a riziko pomalé monetizace AI. Zpomalení investic by zasáhlo i polovodiče a infrastrukturu; jde o výhled, nikoli změnu ratingu.",
+          "en": "S&P Global Ratings | Its 2027 credit outlook projects total hyperscaler capital expenditure above USD 8 trillion in 2025–2030 and global bond issuance growth of 2.7% in 2027. It expects stable default rates but warns of rising leverage, concentration and the risk of slow AI monetization. An investment slowdown would also affect semiconductors and infrastructure; this is an outlook, not a rating action."
         }
       }
     }
@@ -258,7 +232,7 @@
     {
       "ticker": "NVDA",
       "changePercent": -7.81,
-      "impact": "Závěr řádné seance 4. 12. 22:00 CET (WSJ).",
+      "impact": "Závěr řádné seance 4. 12. 22:00 CET (WSJ); after-hours −3,43 % dne 5. 12. v 01:01 CET.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -296,26 +270,26 @@
   },
   "archive": [
     {
-      "time": "04. 12. 2026 23:58 CET",
-      "summary": "NDX závěr 4. 12. 26 895,39 b. (−2,59 %). NVIDIA potvrdila odklad 10-Q a závažné nedostatky finančních kontrol; další slyšení CEO 10. 12. Breadth obnovena na 47,5 %, RSI14 na 45,19 dle publisheru. Kontrola zpráv částečná.",
+      "time": "05. 12. 2026 01:03 CET",
+      "summary": "NDX víkend: potvrzený závěr 4. 12. 26 895,39 b. (−2,59 % dle WSJ). NVDA v after-hours 5. 12. v 01:01 CET −3,43 %. Breadth 47,5 % k 4. 12. potvrzena StockCurry. Kontrola zpráv částečná.",
       "sourceLinks": [
         {
-          "label": "Nasdaq",
+          "label": "Nasdaq – NDX",
           "url": "https://indexes.nasdaq.com/index/Overview/NDX"
         },
         {
-          "label": "Reuters – odklad 10-Q",
-          "url": "https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/"
+          "label": "WSJ – NVDA",
+          "url": "https://www.wsj.com/market-data/stock/nvda"
         },
         {
-          "label": "Reuters – slyšení",
-          "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
+          "label": "StockCurry – breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
         }
       ],
       "translations": {
         "summary": {
-          "cs": "NDX závěr 4. 12. 26 895,39 b. (−2,59 %). NVIDIA potvrdila odklad 10-Q a závažné nedostatky finančních kontrol; další slyšení CEO 10. 12. Breadth obnovena na 47,5 %, RSI14 na 45,19 dle publisheru. Kontrola zpráv částečná.",
-          "en": "NDX closed on 4 December at 26,895.39 points (−2.59%). NVIDIA confirmed a 10-Q delay and material weaknesses in financial controls; another CEO hearing is scheduled for 10 December. Breadth refreshed to 47.5% and RSI14 to 45.19 according to the publisher. News checks partial."
+          "cs": "NDX víkend: potvrzený závěr 4. 12. 26 895,39 b. (−2,59 % dle WSJ). NVDA v after-hours 5. 12. v 01:01 CET −3,43 %. Breadth 47,5 % k 4. 12. potvrzena StockCurry. Kontrola zpráv částečná.",
+          "en": "NDX weekend: confirmed 4 December close of 26,895.39 points (−2.59% according to WSJ). NVDA down 3.43% after hours on 5 December at 01:01 CET. Breadth of 47.5% as of 4 December confirmed by StockCurry. News checks partial."
         }
       }
     }
@@ -964,7 +938,7 @@
       "url": "https://www.census.gov/retail/release_schedule.html"
     },
     {
-      "name": "ndx",
+      "name": "Nasdaq – NDX",
       "url": "https://indexes.nasdaq.com/index/Overview/NDX"
     },
     {
@@ -1684,7 +1658,7 @@
       "url": "https://www.reuters.com/markets/asia/singapore-third-quarter-gdp-grows-61-2026-11-24/"
     },
     {
-      "name": "StockCurry",
+      "name": "StockCurry – breadth",
       "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
     },
     {
@@ -1692,7 +1666,7 @@
       "url": "https://www.cboe.com/data/quotes/VXN/dashboard"
     },
     {
-      "name": "FRED",
+      "name": "FRED – VXN",
       "url": "https://fred.stlouisfed.org/series/VXNCLS"
     },
     {
@@ -2424,7 +2398,7 @@
       "url": "https://adpemploymentreport.com/Default.aspx"
     },
     {
-      "name": "fred",
+      "name": "FRED – US10Y",
       "url": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
@@ -2768,7 +2742,7 @@
       "url": "https://www.wsj.com/market-data/index/ndx"
     },
     {
-      "name": "Fed calendar",
+      "name": "Fed – kalendář",
       "url": "https://www.federalreserve.gov/newsevents/2026-December.htm"
     },
     {
@@ -2806,13 +2780,21 @@
     {
       "name": "Reuters – slyšení 10. 12.",
       "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
+    },
+    {
+      "name": "WSJ – NVDA",
+      "url": "https://www.wsj.com/market-data/stock/nvda"
+    },
+    {
+      "name": "WSJ – MU",
+      "url": "https://www.wsj.com/market-data/stock/mu"
     }
   ],
-  "reportAtUtc": "2026-12-04T22:58:50Z",
+  "reportAtUtc": "2026-12-05T00:03:53Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 %). NVIDIA potvrdila odklad 10-Q a závažné nedostatky v interních kontrolách finančního výkaznictví; podle firmy dosavadní výkazy nebyly zkresleny. Přezkum exportní compliance pokračuje. Reuters ve 23:41 CET informoval o utajovaném slyšení CEO NVIDIA v Kongresu 10. 12. NVDA po závěru řádné seance dále klesala. Kontrola zpráv je částečná.",
-      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59%). NVIDIA confirmed a delay to its 10-Q and material weaknesses in internal control over financial reporting; the company said prior statements were not misstated. The export-compliance review continues. At 23:41 CET Reuters reported a classified congressional hearing for NVIDIA's CEO on 10 December. NVDA fell further after the regular session closed. News checks are partial."
+      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ). Po potvrzení odkladu výkazu 10-Q a nedostatků finančních kontrol NVIDIA pokračoval tlak na akcie AI: NVDA po řádné seanci ztrácela dalších 3,43 % v 01:01 CET dne 5. 12. (WSJ). Jde o after-hours akcie, nikoli novou kotaci cash NDX. Kontrola zpráv je částečná.",
+      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ). Following NVIDIA's confirmation of a delayed 10-Q filing and financial control weaknesses, pressure on AI stocks continued: NVDA was down another 3.43% after the regular session at 01:01 CET on 5 December (WSJ). This is an after-hours stock quote, not a new cash NDX quote. News checks are partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). Michigan | 4. 12.: předběžná prosincová důvěra 55,7 vs. 51,5 v listopadu; roční inflační očekávání 3,5 % vs. 3,7 %, dlouhodobá 3,2 % vs. 3,3 %.",
