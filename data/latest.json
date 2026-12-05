@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "05. 12. 2026 10:57 CET",
-  "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ.",
+  "updatedAtPrague": "05. 12. 2026 11:57 CET",
+  "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ (Nasdaq zobrazuje rozpornou změnu).",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 47,5 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen."
+    "reason": "MA50 breadth 47,5 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen; FRED zatím k 3. 12."
   },
-  "driver": "Víkend: cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, závěr 4. 12.) znovu potvrzeny. Přetrvává riziko odkladu výkazu NVIDIA a exportních kontrol; zvýšená volatilita zvyšuje nejistotu ohledně sektoru AI. V dostupných zdrojích nebyla potvrzena další zásadní událost s ověřeným původním časem; kontrola zpráv zůstává částečná.",
+  "driver": "Páteční pokles cash NDX o 2,59 % a růst VXN na 30,33 (+14,63 %) byly znovu potvrzeny. Přetrvávají obavy z návratnosti investic do AI a regulatorní rizika NVIDIA. Reuters potvrzuje podporu Francie pro asistované řízení Tesla v EU při hlasování 15. 12.; původní čas publikace nebyl ověřen, proto zpráva není zařazena do rankingu. Kontrola zpráv je částečná.",
   "news": [
     {
       "eventKey": "nvda-house-transcript-release-20261204",
@@ -106,32 +106,6 @@
       }
     },
     {
-      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
-      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-      "publishedAtUtc": "2026-12-04T20:25:00Z",
-      "publishedAtPrague": "04. 12. 2026, 21:25",
-      "time": "04. 12. 2026, 21:25",
-      "importanceScore": 82,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
-        }
-      }
-    },
-    {
       "eventKey": "us-nfp-november-2026",
       "title": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
       "publishedAtUtc": "2026-12-04T13:30:00Z",
@@ -160,6 +134,32 @@
         }
       },
       "kind": "new"
+    },
+    {
+      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
+      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+      "publishedAtUtc": "2026-12-04T20:25:00Z",
+      "publishedAtPrague": "04. 12. 2026, 21:25",
+      "time": "04. 12. 2026, 21:25",
+      "importanceScore": 82,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
+        }
+      }
     },
     {
       "eventKey": "nvda-10q-filing-deadline-risk-20261204",
@@ -299,6 +299,30 @@
     }
   },
   "archive": [
+    {
+      "time": "05. 12. 2026 11:57 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny; MA50 breadth 47,5 % (48/101) potvrzena. Makro 6/6, Treasury 3/3 ověřeno; kontrola zpráv částečná, RSI a futures nezávisle neověřeny. Zpráva o Tesla v EU bez potvrzení původního času mimo ranking.",
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        },
+        {
+          "label": "Reuters Tesla",
+          "url": "https://www.reuters.com/world/france-support-authorisation-teslas-assisted-driving-technology-eu-level-2026-12-04/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny; MA50 breadth 47,5 % (48/101) potvrzena. Makro 6/6, Treasury 3/3 ověřeno; kontrola zpráv částečná, RSI a futures nezávisle neověřeny. Zpráva o Tesla v EU bez potvrzení původního času mimo ranking.",
+          "en": "Weekend: NDX at 26,895.39 points (−2.59%) and VXN at 30.33 (+14.63%) at the 4 December close confirmed; MA50 breadth of 47.5% (48/101) confirmed. All six macro and all three Treasury references verified; news review partial; RSI and futures not independently verified. Tesla EU report excluded from the ranking without confirmation of the original publication time."
+        }
+      }
+    },
     {
       "time": "05. 12. 2026 10:57 CET",
       "summary": "Víkend: NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny, MA50 breadth 47,5 % (48/101) nezávisle potvrzena. Přetrvává riziko NVIDIA; další zásadní novinka s ověřeným časem nepotvrzena. Makro 6/6 ověřeno; kontrola zpráv částečná, RSI a futures nezávisle neověřeny.",
@@ -632,30 +656,6 @@
         "summary": {
           "cs": "Cash NDX 26 861,13 b. (−2,72 %, 21:34 CET, WSJ) prohloubil pokles. Tlak na AI a NVIDIA pokračuje; Reuters informuje o slyšení ministra obchodu 17. 12. Kontrola zpráv částečná, breadth vykazuje rozpor.",
           "en": "Cash NDX at 26,861.13 points (−2.72%, 21:34 CET, WSJ) extended its decline. Pressure on AI and NVIDIA continues; Reuters reports on the Commerce Secretary's 17 December hearing. News checks partial, breadth data inconsistent."
-        }
-      }
-    },
-    {
-      "time": "04. 12. 2026 20:57 CET",
-      "summary": "Cash NDX 27 008,14 b. (−2,18 %, 20:34 CET, WSJ) částečně umazal pokles. Tlak na AI a polovodiče přetrvává; VXN 26,46 k 3. 12. Kontrola zpráv částečná, breadth vykazuje rozpor.",
-      "sourceLinks": [
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/market-data/index/ndx"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
-        },
-        {
-          "label": "FRED",
-          "url": "https://fred.stlouisfed.org/series/VXNCLS"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "Cash NDX 27 008,14 b. (−2,18 %, 20:34 CET, WSJ) částečně umazal pokles. Tlak na AI a polovodiče přetrvává; VXN 26,46 k 3. 12. Kontrola zpráv částečná, breadth vykazuje rozpor.",
-          "en": "Cash NDX at 27,008.14 points (−2.18%, 20:34 CET, WSJ) pared part of its decline. Pressure on AI and semiconductors persists; VXN 26.46 as of 3 December. News checks partial, breadth data inconsistent."
         }
       }
     }
@@ -3196,11 +3196,11 @@
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     }
   ],
-  "reportAtUtc": "2026-12-05T09:57:19Z",
+  "reportAtUtc": "2026-12-05T10:57:56Z",
   "translations": {
     "driver": {
-      "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, závěr 4. 12.) znovu potvrzeny. Přetrvává riziko odkladu výkazu NVIDIA a exportních kontrol; zvýšená volatilita zvyšuje nejistotu ohledně sektoru AI. V dostupných zdrojích nebyla potvrzena další zásadní událost s ověřeným původním časem; kontrola zpráv zůstává částečná.",
-      "en": "Weekend: cash NDX at 26,895.39 points (−2.59%, 4 December close) and VXN at 30.33 (+14.63%, 4 December close) reconfirmed. Risks from NVIDIA's delayed filing and export controls persist; elevated volatility increases uncertainty around the AI sector. No additional major event with a verified original publication time was confirmed in the accessible sources; news review remains partial."
+      "cs": "Páteční pokles cash NDX o 2,59 % a růst VXN na 30,33 (+14,63 %) byly znovu potvrzeny. Přetrvávají obavy z návratnosti investic do AI a regulatorní rizika NVIDIA. Reuters potvrzuje podporu Francie pro asistované řízení Tesla v EU při hlasování 15. 12.; původní čas publikace nebyl ověřen, proto zpráva není zařazena do rankingu. Kontrola zpráv je částečná.",
+      "en": "Friday’s 2.59% drop in cash NDX and rise in VXN to 30.33 (+14.63%) were reconfirmed. Concerns about returns on AI investment and NVIDIA’s regulatory risks persist. Reuters confirms France’s support for Tesla assisted driving in the EU at the 15 December vote; the original publication time was not verified, so the item is excluded from the ranking. News review is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). USA | Listopadové NFP −6 000 proti konsenzu +90 000 (BLS/Reuters, 4. 12.), nezaměstnanost 4,0 % proti očekávaným 4,1 %.",

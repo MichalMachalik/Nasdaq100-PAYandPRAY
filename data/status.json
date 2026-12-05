@@ -1,65 +1,65 @@
 {
   "schemaVersion": 1,
-  "generatedAtUtc": "2026-12-05T10:26:46.409770Z",
+  "generatedAtUtc": "2026-12-05T10:58:56.889389Z",
   "blocks": {
     "futures": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-05T10:25:06.164366Z",
-      "lastAttemptAtUtc": "2026-12-05T10:25:06.041848Z",
+      "lastSuccessAtUtc": "2026-12-05T10:58:24.765796Z",
+      "lastAttemptAtUtc": "2026-12-05T10:58:24.644525Z",
       "details": []
     },
     "top10": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-05T09:57:46.037878Z",
-      "lastAttemptAtUtc": "2026-12-05T09:57:42.897738Z",
+      "lastSuccessAtUtc": "2026-12-05T10:58:27.797302Z",
+      "lastAttemptAtUtc": "2026-12-05T10:58:24.832736Z",
       "details": []
     },
     "markets": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-05T09:57:46.171209Z",
-      "lastAttemptAtUtc": "2026-12-05T09:57:46.058268Z",
+      "lastSuccessAtUtc": "2026-12-05T10:58:27.966689Z",
+      "lastAttemptAtUtc": "2026-12-05T10:58:27.820348Z",
       "details": []
     },
     "futures-ath": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-05T09:57:48.279589Z",
-      "lastAttemptAtUtc": "2026-12-05T09:57:48.106177Z",
+      "lastSuccessAtUtc": "2026-12-05T10:58:29.891759Z",
+      "lastAttemptAtUtc": "2026-12-05T10:58:29.764955Z",
       "details": []
     },
     "oversold": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-05T09:57:48.726407Z",
-      "lastAttemptAtUtc": "2026-12-05T09:57:48.404649Z",
+      "lastSuccessAtUtc": "2026-12-05T10:58:30.487044Z",
+      "lastAttemptAtUtc": "2026-12-05T10:58:30.076762Z",
       "details": []
     },
     "breadth": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-05T09:57:49.422633Z",
-      "lastAttemptAtUtc": "2026-12-05T09:57:49.097612Z",
+      "lastSuccessAtUtc": "2026-12-05T10:58:31.266219Z",
+      "lastAttemptAtUtc": "2026-12-05T10:58:30.856360Z",
       "details": []
     },
     "risk-model": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-05T09:57:51.053912Z",
-      "lastAttemptAtUtc": "2026-12-05T09:57:50.937338Z",
+      "lastSuccessAtUtc": "2026-12-05T10:58:33.420909Z",
+      "lastAttemptAtUtc": "2026-12-05T10:58:33.268371Z",
       "details": []
     },
     "report": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-05T09:57:19Z",
+      "lastSuccessAtUtc": "2026-12-05T10:57:56Z",
       "details": []
     },
     "eu-news": {
       "status": "partial",
       "lastSuccessAtUtc": "2026-11-30T02:20:45Z",
       "details": [
-        "legrand-share-buyback-agreement-20261204: unapproved source"
+        "legrand-share-buyback-agreement-20261204: invalid or future publication time"
       ],
-      "lastAttemptAtUtc": "2026-12-05T10:23:08Z"
+      "lastAttemptAtUtc": "2026-12-05T10:57:56Z"
     },
     "economy": {
       "status": "ok",
-      "lastSuccessAtUtc": "2026-12-05T09:57:19Z",
+      "lastSuccessAtUtc": "2026-12-05T10:57:56Z",
       "details": []
     }
   }
