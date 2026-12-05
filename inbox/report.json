@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth k 4. 12. podle aktuální tabulky StockCurry 48,51 % (49/101); publisher uvádí 47,52 % (48/101) a jeho aktualizace selhala. Hodnota 47,52 % je v aktuální tabulce sloupec denní RSI > 50, nikoli > SMA50. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty z publisheru bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu). VXN 30,33 (+14,63 %) a poslední zpožděná kotace NQ 26 937,75 b. (−2,60 %, 4. 12. 22:59:59 CET) potvrzeny. Přetrvávají rizika interních kontrol NVIDIA po odkladu 10-Q a návratnosti investic do AI. Bitcoin 5. 12. ve 14:05 CET klesl dle Reuters o 13,8 % na 41 399,77 USD. Kontrola zpráv je částečná; MA50 breadth u zdroje 48,51 %, v publisheru 47,52 % (rozpor sloupce), percentil oversold rozporný.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu). VXN 30,33 (+14,63 %) potvrzen. Přetrvávají rizika interních kontrol NVIDIA po odkladu 10-Q a návratnosti investic do AI. Bitcoin 5. 12. ve 14:05 CET klesl dle Reuters o 13,8 % na 41 399,77 USD. Kontrola zpráv je částečná; MA50 breadth u zdroje 48,51 %, v publisheru 47,52 % (rozpor sloupce), percentil oversold rozporný.",
   "news": [
     {
       "eventKey": "nvda-sec-nt10q-controls-20261204",
@@ -2950,8 +2950,8 @@
   "reportAtUtc": "2026-12-05T19:57:50Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu). VXN 30,33 (+14,63 %) a poslední zpožděná kotace NQ 26 937,75 b. (−2,60 %, 4. 12. 22:59:59 CET) potvrzeny. Přetrvávají rizika interních kontrol NVIDIA po odkladu 10-Q a návratnosti investic do AI. Bitcoin 5. 12. ve 14:05 CET klesl dle Reuters o 13,8 % na 41 399,77 USD. Kontrola zpráv je částečná; MA50 breadth u zdroje 48,51 %, v publisheru 47,52 % (rozpor sloupce), percentil oversold rozporný.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ; Nasdaq reports a conflicting daily change). VXN of 30.33 (+14.63%) and the last delayed NQ quote of 26,937.75 points (−2.60%, 4 December 22:59:59 CET) were confirmed. NVIDIA internal-control risks following the delayed 10-Q and concerns over returns on AI investments persist. Reuters reports Bitcoin fell 13.8% to USD 41,399.77 on 5 December at 14:05 CET. News checks are partial; source MA50 breadth is 48.51% versus the publisher's 47.52% (column discrepancy), and the oversold percentile is inconsistent."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu). VXN 30,33 (+14,63 %) potvrzen. Přetrvávají rizika interních kontrol NVIDIA po odkladu 10-Q a návratnosti investic do AI. Bitcoin 5. 12. ve 14:05 CET klesl dle Reuters o 13,8 % na 41 399,77 USD. Kontrola zpráv je částečná; MA50 breadth u zdroje 48,51 %, v publisheru 47,52 % (rozpor sloupce), percentil oversold rozporný.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ; Nasdaq reports a conflicting daily change). VXN of 30.33 (+14.63%) was confirmed. NVIDIA internal-control risks following the delayed 10-Q and concerns over returns on AI investments persist. Reuters reports Bitcoin fell 13.8% to USD 41,399.77 on 5 December at 14:05 CET. News checks are partial; source MA50 breadth is 48.51% versus the publisher's 47.52% (column discrepancy), and the oversold percentile is inconsistent."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
