@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 16:03 CET",
+  "updatedAtPrague": "05. 12. 2026 17:02 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ (Nasdaq zobrazuje rozpornou změnu).",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 47,52 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen."
   },
-  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu); VXN uzavřel na 30,33 (+14,63 %). Riziko návratnosti investic do AI přetrvává, současně Foxconn 5. 12. vykázal listopadový růst tržeb o 49,3 % y/y, podporovaný poptávkou po infrastruktuře AI; nejde o přímé tržby NVIDIA. NHTSA zamítla žádost o svolání přibližně 2,2 mil. vozidel Tesla. Kontrola zpráv je částečná; percentil pětidenního výnosu v oversold zůstává rozporný.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Reuters spojuje páteční pokles technologických akcií s obavami z návratnosti investic do AI a zprávou o možném odkladu čtvrtletního výkazu NVIDIA. Foxconn 5. 12. vykázal listopadový růst tržeb o 49,3 % y/y, podporovaný poptávkou po infrastruktuře AI; nejde o přímé tržby NVIDIA. Kontrola zpráv je částečná; percentil pětidenního výnosu v oversold zůstává rozporný.",
   "news": [
     {
       "eventKey": "foxconn-november-revenue-20261205",
@@ -237,36 +237,6 @@
           "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions. For Nasdaq-100, this represents potential investment in security and cloud services."
         }
       }
-    },
-    {
-      "eventKey": "eu-ribera-digital-tax-20261204",
-      "title": "EU | Místopředsedkyně Evropské komise Teresa Ribera podpořila navrhovanou 3% digitální daň pro velké technologické společnosti, kterou v listopadu znovu otevřel předseda Evropské rady António Costa. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie návrh podporuje, Irsko, kde sídlí evropské centrály Apple, Alphabet/Google, Meta a Microsoftu, je proti. Návrh není schválen; pro NDX představuje potenciální dodatečné daňové náklady velkých technologických firem.",
-      "publishedAtUtc": "2026-12-04T15:27:00Z",
-      "publishedAtPrague": "04. 12. 2026, 16:27",
-      "time": "04. 12. 2026, 16:27",
-      "importanceScore": 86,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/"
-        },
-        {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "EU | Místopředsedkyně Evropské komise Teresa Ribera podpořila navrhovanou 3% digitální daň pro velké technologické společnosti, kterou v listopadu znovu otevřel předseda Evropské rady António Costa. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie návrh podporuje, Irsko, kde sídlí evropské centrály Apple, Alphabet/Google, Meta a Microsoftu, je proti. Návrh není schválen; pro NDX představuje potenciální dodatečné daňové náklady velkých technologických firem.",
-          "en": "EU | European Commission Executive Vice-President Teresa Ribera backed the proposed 3% digital tax on large technology companies, revived in November by European Council President António Costa. Estimated annual proceeds of EUR 5.9 billion (USD 6.45 billion) could fund European cloud computing, AI and skills development. France supports the proposal, while Ireland, home to the European headquarters of Apple, Alphabet/Google, Meta and Microsoft, opposes it. The proposal has not been approved; for NDX it represents potential additional tax costs for major technology companies."
-        }
-      }
     }
   ],
   "leaders": [
@@ -316,6 +286,30 @@
     }
   },
   "archive": [
+    {
+      "time": "05. 12. 2026 17:02 CET",
+      "summary": "NDX 26 895,39 b. (−2,59 % dle WSJ), VXN 30,33 (+14,63 %) a MA50 breadth 47,52 % k závěru 4. 12. potvrzeny. Přetrvává riziko návratnosti investic do AI; Foxconn vykázal listopadový růst tržeb o 49,3 % y/y. Makro 6/6 beze změny. Kontrola zpráv částečná; NQ a RSI nezávisle nepotvrzeny, percentil oversold rozporný.",
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Investing.com Foxconn",
+          "url": "https://www.investing.com/news/company-news/foxconn-november-revenue-jumps-49-as-ai-demand-drives-record-sales-5068802"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX 26 895,39 b. (−2,59 % dle WSJ), VXN 30,33 (+14,63 %) a MA50 breadth 47,52 % k závěru 4. 12. potvrzeny. Přetrvává riziko návratnosti investic do AI; Foxconn vykázal listopadový růst tržeb o 49,3 % y/y. Makro 6/6 beze změny. Kontrola zpráv částečná; NQ a RSI nezávisle nepotvrzeny, percentil oversold rozporný.",
+          "en": "NDX at 26,895.39 points (−2.59% according to WSJ), VXN at 30.33 (+14.63%) and MA50 breadth of 47.52% confirmed for the 4 December close. Risks to returns on AI investment persist; Foxconn reported November revenue growth of 49.3% y/y. All six macro references unchanged. News review partial; NQ and RSI not independently confirmed, oversold percentile inconsistent."
+        }
+      }
+    },
     {
       "time": "05. 12. 2026 16:03 CET",
       "summary": "NDX 26 895,39 b. (−2,59 % dle WSJ) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny. Foxconn oznámil růst listopadových tržeb o 49,3 % y/y; poptávka po AI infrastruktuře trvá, riziko návratnosti investic nezmizelo. MA50 breadth 47,52 % potvrzena; makro 6/6 a Treasury 3/3 k 3. 12. beze změny. Kontrola zpráv částečná, NQ a RSI nezávisle nepotvrzeny, percentil oversold rozporný.",
@@ -649,30 +643,6 @@
         "summary": {
           "cs": "NDX víkend: závěr 4. 12. 26 895,39 b. (−2,59 %). VXN 30,33 (+14,63 %, závěr 4. 12.), modelový 25. percentil −6,1 až −10,8 %. TSMC upřesnila, že arizonské investice zůstávají 265 mld. USD. Kontrola zpráv částečná; makro 6/6.",
           "en": "NDX weekend: 4 December close 26,895.39 points (−2.59%). VXN 30.33 (+14.63%, 4 December close), modelled 25th percentile −6.1% to −10.8%. TSMC clarified Arizona investment remains USD 265 billion. News checks partial; all six official macro readings checked."
-        }
-      }
-    },
-    {
-      "time": "05. 12. 2026 03:01 CET",
-      "sourceLinks": [
-        {
-          "label": "WSJ – NDX",
-          "url": "https://www.wsj.com/market-data/index/ndx"
-        },
-        {
-          "label": "WSJ – NVDA",
-          "url": "https://www.wsj.com/market-data/stock/nvda"
-        },
-        {
-          "label": "SEC – NVIDIA 12b-25",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
-        }
-      ],
-      "summary": "NDX víkend: závěr 4. 12. 26 895,39 b. (−2,59 %). SEC potvrzuje oznámení odkladu 10-Q NVIDIA; NVDA after-hours −3,74 % a MU −2,34 % (5. 12. 02:59 CET). Zprávy částečně ověřeny; makro 6/6.",
-      "translations": {
-        "summary": {
-          "cs": "NDX víkend: závěr 4. 12. 26 895,39 b. (−2,59 %). SEC potvrzuje oznámení odkladu 10-Q NVIDIA; NVDA after-hours −3,74 % a MU −2,34 % (5. 12. 02:59 CET). Zprávy částečně ověřeny; makro 6/6.",
-          "en": "NDX weekend: 4 December close of 26,895.39 points (−2.59%). SEC filing confirms NVIDIA's 10-Q delay notice; NVDA −3.74% and MU −2.34% after hours (5 December 02:59 CET). News partially verified; all six official macro readings checked."
         }
       }
     }
@@ -3233,11 +3203,11 @@
       "url": "https://pl.investing.com/news/company-news/przychody-foxconn-w-listopadzie-wzrosly-o-49-dzieki-popytowi-na-ai-1677981"
     }
   ],
-  "reportAtUtc": "2026-12-05T15:03:08Z",
+  "reportAtUtc": "2026-12-05T16:02:29Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu); VXN uzavřel na 30,33 (+14,63 %). Riziko návratnosti investic do AI přetrvává, současně Foxconn 5. 12. vykázal listopadový růst tržeb o 49,3 % y/y, podporovaný poptávkou po infrastruktuře AI; nejde o přímé tržby NVIDIA. NHTSA zamítla žádost o svolání přibližně 2,2 mil. vozidel Tesla. Kontrola zpráv je částečná; percentil pětidenního výnosu v oversold zůstává rozporný.",
-      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ; Nasdaq shows a conflicting daily change); VXN closed at 30.33 (+14.63%). Risks to returns on AI investment persist, while Foxconn reported on 5 December that November revenue grew 49.3% y/y, supported by demand for AI infrastructure; this is not NVIDIA revenue. NHTSA rejected a petition seeking a recall of approximately 2.2 million Tesla vehicles. News review is partial; the five-session return percentile in the oversold score remains inconsistent."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Reuters spojuje páteční pokles technologických akcií s obavami z návratnosti investic do AI a zprávou o možném odkladu čtvrtletního výkazu NVIDIA. Foxconn 5. 12. vykázal listopadový růst tržeb o 49,3 % y/y, podporovaný poptávkou po infrastruktuře AI; nejde o přímé tržby NVIDIA. Kontrola zpráv je částečná; percentil pětidenního výnosu v oversold zůstává rozporný.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ; Nasdaq shows a conflicting daily change). VXN rose to 30.33 (+14.63%). Reuters links Friday's decline in technology shares to concerns over returns on AI investment and a report of a possible delay in NVIDIA's quarterly filing. On 5 December Foxconn reported November revenue growth of 49.3% y/y, supported by demand for AI infrastructure; this is not NVIDIA revenue. News review is partial; the five-session return percentile in the oversold score remains inconsistent."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; údaje za 4. 12. se v tomto běhu nepodařilo potvrdit v oficiální řadě CMT). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",

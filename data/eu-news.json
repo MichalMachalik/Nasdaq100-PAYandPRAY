@@ -31,32 +31,6 @@
       }
     },
     {
-      "eventKey": "italy-encryption-migration-acn-20261205",
-      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
-      "publishedAtUtc": "2026-12-05T08:57:00Z",
-      "publishedAtPrague": "05. 12. 2026, 09:57",
-      "time": "05. 12. 2026, 09:57",
-      "importanceScore": 66,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
-          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions."
-        }
-      }
-    },
-    {
       "eventKey": "iqm-proqure-fabriq-contract-20261205",
       "title": "IQM Quantum Computers | Finská společnost byla vybrána do čela devítičlenného konsorcia FabriQ v první fázi britského programu ProQure. Dvouletá zakázka na vývoj programovatelného supravodivého kvantového testovacího systému pro korekci chyb má hodnotu přibližně 14 mil. GBP včetně DPH pro celé konsorcium; částka se rozdělí podle vykonané práce. IQM bude svůj dosud nevyčíslený podíl účtovat jako ostatní provozní výnosy průběžně se vznikem projektových nákladů. Relevantní pro evropský kvantový sektor a financování vývoje.",
       "publishedAtUtc": "2026-12-05T09:00:00Z",
@@ -79,6 +53,32 @@
         "title": {
           "cs": "IQM Quantum Computers | Finská společnost byla vybrána do čela devítičlenného konsorcia FabriQ v první fázi britského programu ProQure. Dvouletá zakázka na vývoj programovatelného supravodivého kvantového testovacího systému pro korekci chyb má hodnotu přibližně 14 mil. GBP včetně DPH pro celé konsorcium; částka se rozdělí podle vykonané práce. IQM bude svůj dosud nevyčíslený podíl účtovat jako ostatní provozní výnosy průběžně se vznikem projektových nákladů. Relevantní pro evropský kvantový sektor a financování vývoje.",
           "en": "IQM Quantum Computers | The Finnish company was selected to lead the nine-member FabriQ consortium in the first phase of the UK's ProQure programme. The two-year contract to develop a programmable superconducting quantum testbed for error correction is worth approximately GBP 14 million including VAT for the entire consortium, with funds allocated according to work performed. IQM will recognize its as-yet unquantified share as other operating income as project costs are incurred. Relevant to the European quantum sector and development funding."
+        }
+      }
+    },
+    {
+      "eventKey": "italy-encryption-migration-acn-20261205",
+      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
+      "publishedAtUtc": "2026-12-05T08:57:00Z",
+      "publishedAtPrague": "05. 12. 2026, 09:57",
+      "time": "05. 12. 2026, 09:57",
+      "importanceScore": 66,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
+          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions."
         }
       }
     },
@@ -109,36 +109,6 @@
         "title": {
           "cs": "Intesa Sanpaolo | Italská vláda 4. 12. bez dalších závazných podmínek schválila převzetí Monte dei Paschi di Siena za 34,5 mld. EUR. Nabídka byla oznámena v červnu a zahájena v listopadu po povolení ECB a italského regulátora kapitálového trhu; antimonopolní úřad ji tento týden schválil podmíněně. Poslední regulatorní překážka byla odstraněna, nikoli však dokončena samotná transakce. Relevantní pro konsolidaci evropského bankovnictví.",
           "en": "Intesa Sanpaolo | On 4 December the Italian government approved the EUR 34.5 billion takeover of Monte dei Paschi di Siena without additional binding conditions. The bid was announced in June and launched in November following approval from the ECB and Italy's securities regulator; the competition authority granted conditional approval this week. The final regulatory hurdle has been cleared, but the transaction itself has not been completed. Relevant to European banking consolidation."
-        }
-      }
-    },
-    {
-      "eventKey": "eu-ribera-digital-tax-20261204",
-      "title": "EU | Podle Reuters podpořila místopředsedkyně Evropské komise Teresa Ribera návrh 3% digitální daně pro velké technologické společnosti, který předseda Evropské rady António Costa znovu otevřel v listopadu. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie daň podporuje, Irsko, kde sídlí evropské centrály Apple, Google, Meta a Microsoftu, je proti. Návrh vlády EU teprve projednávají; nejde o schválenou daň. Relevantní pro evropské investice a potenciální daňové náklady technologických firem.",
-      "publishedAtUtc": "2026-12-04T15:27:00Z",
-      "publishedAtPrague": "04. 12. 2026, 16:27",
-      "importanceScore": 86,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/"
-        },
-        {
-          "label": "Doplňující zdroj",
-          "url": "https://ca.investing.com/news/stock-market-news/eu-antitrust-chief-ribera-backs-digital-tax-on-big-tech-calls-it-peanuts-4996336"
-        }
-      ],
-      "time": "04. 12. 2026, 16:27",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "EU | Podle Reuters podpořila místopředsedkyně Evropské komise Teresa Ribera návrh 3% digitální daně pro velké technologické společnosti, který předseda Evropské rady António Costa znovu otevřel v listopadu. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie daň podporuje, Irsko, kde sídlí evropské centrály Apple, Google, Meta a Microsoftu, je proti. Návrh vlády EU teprve projednávají; nejde o schválenou daň. Relevantní pro evropské investice a potenciální daňové náklady technologických firem.",
-          "en": "EU | According to Reuters, European Commission Executive Vice-President Teresa Ribera backed a proposed 3% digital tax on large technology companies, revived in November by European Council President António Costa. Estimated annual proceeds of EUR 5.9 billion (USD 6.45 billion) could fund European cloud computing, AI and skills development. France supports the tax, while Ireland, home to the European headquarters of Apple, Google, Meta and Microsoft, opposes it. EU governments are still considering the proposal; the tax has not been approved. Relevant to European investment and potential tax costs for technology companies."
         }
       }
     },
@@ -280,32 +250,6 @@
       }
     },
     {
-      "eventKey": "ev-digital-invest-insolvency-plan-20261204",
-      "title": "EV Digital Invest | Německý emitent podal insolvenční plán k soudu v Berlíně-Charlottenburgu. Plán počítá s převzetím všech akcií společností MERIDIANA Capital Markets SE nebo jí určenými investory; financování má zlepšit uspokojení nepodřízených věřitelů oproti likvidaci, nestačí však na plné pokrytí jejich pohledávek. Stávající akcionáři neobdrží žádnou platbu ani při schválení plánu. O plánu budou hlasovat věřitelé v termínu stanoveném soudem. Relevantní pro hodnotu akcií německého emitenta a úvěrové riziko.",
-      "publishedAtUtc": "2026-12-04T15:56:00Z",
-      "publishedAtPrague": "04. 12. 2026, 16:56",
-      "importanceScore": 52,
-      "category": "corporate",
-      "source": "EV Digital Invest / EQS News",
-      "url": "https://www.eqs-news.com/news/ad-hoc/einreichung-eines-insolvenzplans-ubernahme-durch-meridiana-capital-markets-se-als-alleinige-investorin/b1399ef6-93ec-49e9-8be8-e5c24508ffe1_de",
-      "sourceLinks": [
-        {
-          "label": "EV Digital Invest / EQS News",
-          "url": "https://www.eqs-news.com/news/ad-hoc/einreichung-eines-insolvenzplans-ubernahme-durch-meridiana-capital-markets-se-als-alleinige-investorin/b1399ef6-93ec-49e9-8be8-e5c24508ffe1_de"
-        }
-      ],
-      "time": "04. 12. 2026, 16:56",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "EV Digital Invest | Německý emitent podal insolvenční plán k soudu v Berlíně-Charlottenburgu. Plán počítá s převzetím všech akcií společností MERIDIANA Capital Markets SE nebo jí určenými investory; financování má zlepšit uspokojení nepodřízených věřitelů oproti likvidaci, nestačí však na plné pokrytí jejich pohledávek. Stávající akcionáři neobdrží žádnou platbu ani při schválení plánu. O plánu budou hlasovat věřitelé v termínu stanoveném soudem. Relevantní pro hodnotu akcií německého emitenta a úvěrové riziko.",
-          "en": "EV Digital Invest | The German issuer filed an insolvency plan with the Berlin-Charlottenburg court. The plan envisages the acquisition of all shares by MERIDIANA Capital Markets SE or investors designated by it; funding is intended to improve recoveries for non-subordinated creditors compared with liquidation but will not fully cover their claims. Existing shareholders will receive no payment even if the plan is approved. Creditors will vote on the plan on a date set by the court. Relevant to the German issuer's equity value and credit risk."
-        }
-      }
-    },
-    {
       "eventKey": "legrand-share-buyback-agreement-20261204",
       "title": "Legrand | Francouzská společnost uzavřela smlouvu s poskytovatelem investičních služeb na odkup nejvýše 250 000 vlastních akcií (přibližně 0,10 % kapitálu), za maximální cenu 250 EUR za akcii podle pověření valné hromady. Odkup má probíhat od 7. do nejpozději 18. 12. 2026; akcie mají být především použity na vypořádání splatných výkonnostních akciových plánů. Jde o oznámení smlouvy, nikoli dokončený odkup; relevantní pro kapitálovou politiku evropského emitenta.",
       "importanceScore": 50,
@@ -390,5 +334,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-05T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-05T15:24:10Z"
+  "lastAttemptAtUtc": "2026-12-05T16:02:29Z"
 }
