@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "05. 12. 2026 22:57 CET",
-  "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq, WSJ a historickými daty Yahoo; denní změna −2,59 % dle WSJ a Yahoo.",
+  "updatedAtPrague": "06. 12. 2026 00:00 CET",
+  "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny WSJ.",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. potvrzena ve sloupci > SMA50 StockCurry; publisher uvádí 47,52 % ze sloupce RSI_D > 50 a jeho updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ a Yahoo); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry potvrzuje MA50 breadth 48,51 % (49/101); updater breadth selhal a publisher stále zobrazuje 47,52 % z jiného sloupce. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry potvrzuje MA50 breadth 48,51 % (49/101); updater breadth selhal a publisher uvádí 47,52 % z jiného sloupce. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
   "news": [
     {
       "eventKey": "foxconn-november-revenue-20261205",
@@ -169,32 +169,6 @@
       }
     },
     {
-      "eventKey": "nvda-house-intelligence-hearing-20261210",
-      "title": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
-      "publishedAtUtc": "2026-12-04T22:41:00Z",
-      "publishedAtPrague": "04. 12. 2026, 23:41",
-      "time": "04. 12. 2026, 23:41",
-      "importanceScore": 79,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
-          "en": "NVDA | Reuters reported that the US House Intelligence Committee announced NVIDIA CEO Jensen Huang will appear at a classified hearing on 10 December. This will be his third congressional testimony since reports about his relationship with a former Megaspeed executive. Continuing regulatory and reputational risk for NVIDIA; no new export restriction has been announced."
-        }
-      }
-    },
-    {
       "eventKey": "alphabet-mozilla-p256-migration-20261204",
       "title": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
       "publishedAtUtc": "2026-12-05T00:02:00Z",
@@ -294,6 +268,30 @@
     }
   },
   "archive": [
+    {
+      "time": "06. 12. 2026 00:00 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. Makro 6/6 a Treasury 3/3 ověřeny, zprávy částečně, NQ 26 937,75 b. k 4. 12. potvrzeno pro prosincový kontrakt; kontrola futures zastaralá, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "StockCurry breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. Makro 6/6 a Treasury 3/3 ověřeny, zprávy částečně, NQ 26 937,75 b. k 4. 12. potvrzeno pro prosincový kontrakt; kontrola futures zastaralá, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
+          "en": "Weekend: NDX at 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% confirmed; updater failed. All six macro references and all three Treasury maturities verified, news partially verified, NQ at 26,937.75 points on 4 December confirmed for the December contract; futures check stale, RSI not recalculated, five-day return percentile inconsistent, FX, commodities and Top 10 not fully independently verified."
+        }
+      }
+    },
     {
       "time": "05. 12. 2026 22:57 CET",
       "summary": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. Makro 6/6 beze změny, Treasury 3/3, zprávy částečně ověřeny, NQ závěr potvrzen, kontrola futures zastaralá, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
@@ -627,30 +625,6 @@
         "summary": {
           "cs": "Víkend: NDX 26 895,39 b. (−2,59 %) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny, MA50 breadth 47,5 % (48/101) nezávisle potvrzena. Přetrvává riziko NVIDIA; další zásadní novinka s ověřeným časem nepotvrzena. Makro 6/6 ověřeno; kontrola zpráv částečná, RSI a futures nezávisle neověřeny.",
           "en": "Weekend: NDX at 26,895.39 points (−2.59%) and VXN at 30.33 (+14.63%) at the 4 December close confirmed; MA50 breadth of 47.5% (48/101) independently confirmed. NVIDIA risk persists; no additional major news with a verified timestamp confirmed. All six macro references verified; news review partial; RSI and futures not independently verified."
-        }
-      }
-    },
-    {
-      "time": "05. 12. 2026 09:58 CET",
-      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) potvrzeny. Tesla rozšiřuje asistované řízení v Číně na vybrané modely; plné schválení FSD nepotvrzeno. Makro 6/6 ověřeno; zprávy částečně, breadth a RSI převzaty z publisheru bez nezávislého potvrzení hodnot v tomto běhu.",
-      "sourceLinks": [
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/market-data/index/ndx"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/"
-        },
-        {
-          "label": "Investing.com VXN",
-          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) potvrzeny. Tesla rozšiřuje asistované řízení v Číně na vybrané modely; plné schválení FSD nepotvrzeno. Makro 6/6 ověřeno; zprávy částečně, breadth a RSI převzaty z publisheru bez nezávislého potvrzení hodnot v tomto běhu.",
-          "en": "Weekend: NDX at 26,895.39 points (−2.59%, 4 December close) and VXN at 30.33 (+14.63%, 4 December) confirmed. Tesla is expanding assisted driving in China to selected models; full FSD approval is unconfirmed. All six macro references verified; news review partial; breadth and RSI taken from the publisher without independent confirmation of the values in this run."
         }
       }
     }
@@ -1170,6 +1144,10 @@
     },
     {
       "time": "05. 12. 2026 22:57 CET",
+      "ndx": 26895.39
+    },
+    {
+      "time": "06. 12. 2026 00:00 CET",
       "ndx": 26895.39
     }
   ],
@@ -3239,11 +3217,11 @@
       "url": "https://finance.yahoo.com/quote/NQ%3DF/history/?p=NQ%3DF"
     }
   ],
-  "reportAtUtc": "2026-12-05T21:57:24Z",
+  "reportAtUtc": "2026-12-05T23:00:10Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ a Yahoo); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry potvrzuje MA50 breadth 48,51 % (49/101); updater breadth selhal a publisher stále zobrazuje 47,52 % z jiného sloupce. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ and Yahoo); VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q and uncertainty about returns on AI investment continue to weigh on sentiment. StockCurry confirms MA50 breadth of 48.51% (49/101); the breadth updater failed and the publisher still displays 47.52% from a different column. No additional major news with verified original publication time; news review partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry potvrzuje MA50 breadth 48,51 % (49/101); updater breadth selhal a publisher uvádí 47,52 % z jiného sloupce. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ); VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q and uncertainty about returns on AI investment continue to weigh on sentiment. StockCurry confirms MA50 breadth of 48.51% (49/101); the breadth updater failed and the publisher reports 47.52% from a different column. No additional major news with verified original publication time; news review partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
