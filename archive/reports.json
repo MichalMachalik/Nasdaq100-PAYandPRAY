@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "05. 12. 2026 01:57 CET",
+      "summary": "NDX víkend: potvrzený závěr 4. 12. 26 895,39 b. (−2,59 %). NVDA after-hours −3,56 % (5. 12. 01:35 CET), MU −2,23 % (01:55 CET). Reuters informoval o zveřejnění přepisu výpovědi CEO NVIDIA; původní čas zprávy neověřen. Kontrola zpráv částečná.",
+      "sourceLinks": [
+        {
+          "label": "WSJ – NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "WSJ – NVDA",
+          "url": "https://www.wsj.com/market-data/stock/nvda"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX víkend: potvrzený závěr 4. 12. 26 895,39 b. (−2,59 %). NVDA after-hours −3,56 % (5. 12. 01:35 CET), MU −2,23 % (01:55 CET). Reuters informoval o zveřejnění přepisu výpovědi CEO NVIDIA; původní čas zprávy neověřen. Kontrola zpráv částečná.",
+          "en": "NDX weekend: confirmed 4 December close of 26,895.39 points (−2.59%). NVDA down 3.56% after hours (5 December 01:35 CET), MU down 2.23% (01:55 CET). Reuters reported the release of the NVIDIA CEO testimony transcript; original publication time unverified. News checks partial."
+        }
+      }
+    },
+    {
       "time": "05. 12. 2026 01:03 CET",
       "summary": "NDX víkend: potvrzený závěr 4. 12. 26 895,39 b. (−2,59 % dle WSJ). NVDA v after-hours 5. 12. v 01:01 CET −3,43 %. Breadth 47,5 % k 4. 12. potvrzena StockCurry. Kontrola zpráv částečná.",
       "sourceLinks": [
