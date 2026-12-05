@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "05. 12. 2026 16:03 CET",
+      "summary": "NDX 26 895,39 b. (−2,59 % dle WSJ) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny. Foxconn oznámil růst listopadových tržeb o 49,3 % y/y; poptávka po AI infrastruktuře trvá, riziko návratnosti investic nezmizelo. MA50 breadth 47,52 % potvrzena; makro 6/6 a Treasury 3/3 k 3. 12. beze změny. Kontrola zpráv částečná, NQ a RSI nezávisle nepotvrzeny, percentil oversold rozporný.",
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Investing.com Foxconn",
+          "url": "https://www.investing.com/news/company-news/foxconn-november-revenue-jumps-49-as-ai-demand-drives-record-sales-5068802"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX 26 895,39 b. (−2,59 % dle WSJ) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny. Foxconn oznámil růst listopadových tržeb o 49,3 % y/y; poptávka po AI infrastruktuře trvá, riziko návratnosti investic nezmizelo. MA50 breadth 47,52 % potvrzena; makro 6/6 a Treasury 3/3 k 3. 12. beze změny. Kontrola zpráv částečná, NQ a RSI nezávisle nepotvrzeny, percentil oversold rozporný.",
+          "en": "NDX at 26,895.39 points (−2.59% according to WSJ) and VXN at 30.33 (+14.63%) confirmed for the 4 December close. Foxconn reported November revenue growth of 49.3% y/y; demand for AI infrastructure persists but investment-return risk has not disappeared. MA50 breadth of 47.52% confirmed; all six macro references and all three Treasury yields for 3 December unchanged. News review partial, NQ and RSI not independently confirmed, oversold percentile inconsistent."
+        }
+      }
+    },
+    {
       "time": "05. 12. 2026 15:01 CET",
       "summary": "NDX 26 895,39 b. (−2,59 % dle WSJ) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny. NHTSA zamítla žádost o svolání přibližně 2,2 mil. vozidel Tesla; přetrvává riziko financování AI. MA50 breadth 47,52 % potvrzena; makro 6/6 a Treasury 3/3 k 3. 12. beze změny. Kontrola zpráv částečná, NQ a RSI nezávisle nepotvrzeny, percentil oversold rozporný.",
       "sourceLinks": [

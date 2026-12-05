@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 15:01 CET",
+  "updatedAtPrague": "05. 12. 2026 16:03 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ (Nasdaq zobrazuje rozpornou změnu).",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 47,52 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen."
   },
-  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu); VXN uzavřel na 30,33 (+14,63 %). Riziko financování AI přetrvává: Reuters 4. 12. uvedl rekordní pětiletý CDS Oracle 384,87 bb (+21,27 bb). NHTSA zamítla žádost o svolání přibližně 2,2 mil. vozidel Tesla kvůli tvrzené neúmyslné akceleraci, což snižuje konkrétní riziko svolávacích nákladů. Kontrola zpráv je částečná; původní čas zprávy Oracle se nepodařilo potvrdit. Percentil pětidenního výnosu v oversold je rozporný.",
+  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu); VXN uzavřel na 30,33 (+14,63 %). Riziko návratnosti investic do AI přetrvává, současně Foxconn 5. 12. vykázal listopadový růst tržeb o 49,3 % y/y, podporovaný poptávkou po infrastruktuře AI; nejde o přímé tržby NVIDIA. NHTSA zamítla žádost o svolání přibližně 2,2 mil. vozidel Tesla. Kontrola zpráv je částečná; percentil pětidenního výnosu v oversold zůstává rozporný.",
   "news": [
     {
       "eventKey": "tesla-nhtsa-acceleration-petition-denied-20261205",
@@ -43,6 +43,36 @@
           "en": "Tesla | US regulator NHTSA rejected a June 2023 petition seeking a recall of approximately 2.2 million Model S, 3, X and Y vehicles manufactured from 2013 to 2023 over alleged unintended acceleration. The agency found no basis for the electronic-defect theory and identified driver error as the likely cause of the cited incidents. Tesla did not immediately respond to Reuters' request for comment. The decision reduces this specific recall-cost risk, not all of the company's safety or legal risks."
         }
       }
+    },
+    {
+      "eventKey": "foxconn-november-revenue-20261205",
+      "title": "Foxconn | Podle Investing.com vzrostly listopadové tržby tchajwanského výrobce elektroniky o 49,3 % meziročně na přibližně 1,2 bil. TWD (38,2 mld. USD), meziměsíčně klesly o 3,4 %. Za prvních 11 měsíců dosáhly 10,24 bil. TWD (+41,4 % y/y). Nejlépe se dařilo cloudovým a síťovým produktům díky poptávce po infrastruktuře AI; firma očekává silný mezikvartální i meziroční růst tržeb ve Q4 v souladu s očekáváním trhu, bez číselného konsenzu. Relevantní jako indikátor poptávky v dodavatelském řetězci NVIDIA, nikoli přímý údaj o tržbách NVIDIA.",
+      "publishedAtUtc": "2026-12-05T10:29:00Z",
+      "publishedAtPrague": "05. 12. 2026, 11:29",
+      "time": "05. 12. 2026, 11:29",
+      "importanceScore": 77,
+      "category": "corporate",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/company-news/foxconn-november-revenue-jumps-49-as-ai-demand-drives-record-sales-5068802",
+      "sourceLinks": [
+        {
+          "label": "Investing.com",
+          "url": "https://www.investing.com/news/company-news/foxconn-november-revenue-jumps-49-as-ai-demand-drives-record-sales-5068802"
+        },
+        {
+          "label": "Investing.com – čas CET",
+          "url": "https://pl.investing.com/news/company-news/przychody-foxconn-w-listopadzie-wzrosly-o-49-dzieki-popytowi-na-ai-1677981"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Foxconn | Podle Investing.com vzrostly listopadové tržby tchajwanského výrobce elektroniky o 49,3 % meziročně na přibližně 1,2 bil. TWD (38,2 mld. USD), meziměsíčně klesly o 3,4 %. Za prvních 11 měsíců dosáhly 10,24 bil. TWD (+41,4 % y/y). Nejlépe se dařilo cloudovým a síťovým produktům díky poptávce po infrastruktuře AI; firma očekává silný mezikvartální i meziroční růst tržeb ve Q4 v souladu s očekáváním trhu, bez číselného konsenzu. Relevantní jako indikátor poptávky v dodavatelském řetězci NVIDIA, nikoli přímý údaj o tržbách NVIDIA.",
+          "en": "Foxconn | According to Investing.com, the Taiwanese electronics manufacturer's November revenue rose 49.3% year on year to approximately TWD 1.2 trillion (USD 38.2 billion), down 3.4% month on month. Revenue for the first 11 months reached TWD 10.24 trillion (+41.4% y/y). Cloud and networking products performed best on demand for AI infrastructure; the company expects strong sequential and annual revenue growth in Q4, in line with market expectations, with no numerical consensus cited. Relevant as an indicator of demand in NVIDIA's supply chain, not a direct measure of NVIDIA revenue."
+        }
+      },
+      "kind": "new"
     },
     {
       "eventKey": "nvda-house-transcript-release-20261204",
@@ -153,40 +183,6 @@
         "title": {
           "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
           "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
-        }
-      }
-    },
-    {
-      "eventKey": "nvda-10q-filing-deadline-risk-20261204",
-      "title": "NVDA | NVIDIA 4. 12. potvrdila, že nestihne termín podání formuláře 10-Q za kvartál končící 25. 10. kvůli probíhajícímu šetření správní rady týkajícímu se CEO a možného porušení exportních pravidel. Firma odhalila závažné nedostatky v interních kontrolách finančního výkaznictví, včetně selhání vedení při oznamování možných střetů zájmů; dosavadní účetní výkazy podle firmy nebyly v důsledku těchto nedostatků zkresleny, dřívější závěry o účinnosti kontrol však již nelze považovat za spolehlivé. Přezkoumává také dodávky regulovaných produktů na Tchaj-wanu a související účetní dopady. Výsledky zveřejnila 17. 11.; 10-Q chce podat v rámci prodloužené lhůty, nikoli garantovaného termínu. Akcie v řádné seanci 4. 12. uzavřely o 7,81 % níže. Zvýšené riziko pro důvěru investorů, účetní transparentnost a ocenění polovodičů. Podle formuláře přijatého SEC 4. 12. ve 22:45:13 CET již nelze spoléhat ani na část zprávy auditora PwC o účinnosti interních kontrol k 25. 1. 2026; společnost hodlá výkaz podat během pětidenní prodloužené lhůty.",
-      "publishedAtUtc": "2026-12-04T14:59:00Z",
-      "publishedAtPrague": "04. 12. 2026, 15:59",
-      "time": "04. 12. 2026, 15:59",
-      "importanceScore": 90,
-      "category": "corporate",
-      "source": "MarketWatch / SEC",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f",
-      "sourceLinks": [
-        {
-          "label": "SEC – Form 12b-25",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
-        },
-        {
-          "label": "SEC – čas přijetí",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
-        },
-        {
-          "label": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "NVDA | NVIDIA 4. 12. potvrdila, že nestihne termín podání formuláře 10-Q za kvartál končící 25. 10. kvůli probíhajícímu šetření správní rady týkajícímu se CEO a možného porušení exportních pravidel. Firma odhalila závažné nedostatky v interních kontrolách finančního výkaznictví, včetně selhání vedení při oznamování možných střetů zájmů; dosavadní účetní výkazy podle firmy nebyly v důsledku těchto nedostatků zkresleny, dřívější závěry o účinnosti kontrol však již nelze považovat za spolehlivé. Přezkoumává také dodávky regulovaných produktů na Tchaj-wanu a související účetní dopady. Výsledky zveřejnila 17. 11.; 10-Q chce podat v rámci prodloužené lhůty, nikoli garantovaného termínu. Akcie v řádné seanci 4. 12. uzavřely o 7,81 % níže. Zvýšené riziko pro důvěru investorů, účetní transparentnost a ocenění polovodičů. Podle formuláře přijatého SEC 4. 12. ve 22:45:13 CET již nelze spoléhat ani na část zprávy auditora PwC o účinnosti interních kontrol k 25. 1. 2026; společnost hodlá výkaz podat během pětidenní prodloužené lhůty.",
-          "en": "NVDA | On 4 December NVIDIA confirmed it would miss the deadline for filing its Form 10-Q for the quarter ended 25 October because of the board's ongoing investigation involving its CEO and potential export-control violations. It identified material weaknesses in internal control over financial reporting, including management's failure to disclose potential conflicts of interest; according to the company these weaknesses had not misstated prior financial statements, but earlier conclusions on control effectiveness can no longer be relied upon. It is also reviewing shipments of controlled products in Taiwan and related accounting implications. It released results on 17 November and intends to file the 10-Q within the extension period, not a guaranteed date. Shares closed down 7.81% in the regular session on 4 December. Heightened risks to investor confidence, accounting transparency and semiconductor valuations. According to the form accepted by the SEC on 4 December at 22:45:13 CET, the portion of PwC's audit report concerning internal control effectiveness as of 25 January 2026 can no longer be relied upon either; the company intends to file within the five-day extension period."
         }
       }
     },
@@ -2351,13 +2347,21 @@
     {
       "name": "Reuters Tesla",
       "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/"
+    },
+    {
+      "name": "Investing.com Foxconn",
+      "url": "https://www.investing.com/news/company-news/foxconn-november-revenue-jumps-49-as-ai-demand-drives-record-sales-5068802"
+    },
+    {
+      "name": "Investing.com Foxconn – čas CET",
+      "url": "https://pl.investing.com/news/company-news/przychody-foxconn-w-listopadzie-wzrosly-o-49-dzieki-popytowi-na-ai-1677981"
     }
   ],
-  "reportAtUtc": "2026-12-05T14:01:52Z",
+  "reportAtUtc": "2026-12-05T15:03:08Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu); VXN uzavřel na 30,33 (+14,63 %). Riziko financování AI přetrvává: Reuters 4. 12. uvedl rekordní pětiletý CDS Oracle 384,87 bb (+21,27 bb). NHTSA zamítla žádost o svolání přibližně 2,2 mil. vozidel Tesla kvůli tvrzené neúmyslné akceleraci, což snižuje konkrétní riziko svolávacích nákladů. Kontrola zpráv je částečná; původní čas zprávy Oracle se nepodařilo potvrdit. Percentil pětidenního výnosu v oversold je rozporný.",
-      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ; Nasdaq shows a conflicting daily change); VXN closed at 30.33 (+14.63%). AI funding risk persists: on 4 December Reuters reported a record five-year Oracle CDS of 384.87 bp (+21.27 bp). NHTSA rejected a petition seeking a recall of approximately 2.2 million Tesla vehicles over alleged unintended acceleration, reducing this specific recall-cost risk. News review is partial; the original publication time of the Oracle story could not be confirmed. The five-session return percentile in the oversold score is inconsistent."
+      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu); VXN uzavřel na 30,33 (+14,63 %). Riziko návratnosti investic do AI přetrvává, současně Foxconn 5. 12. vykázal listopadový růst tržeb o 49,3 % y/y, podporovaný poptávkou po infrastruktuře AI; nejde o přímé tržby NVIDIA. NHTSA zamítla žádost o svolání přibližně 2,2 mil. vozidel Tesla. Kontrola zpráv je částečná; percentil pětidenního výnosu v oversold zůstává rozporný.",
+      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ; Nasdaq shows a conflicting daily change); VXN closed at 30.33 (+14.63%). Risks to returns on AI investment persist, while Foxconn reported on 5 December that November revenue grew 49.3% y/y, supported by demand for AI infrastructure; this is not NVIDIA revenue. NHTSA rejected a petition seeking a recall of approximately 2.2 million Tesla vehicles. News review is partial; the five-session return percentile in the oversold score remains inconsistent."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; údaje za 4. 12. se v tomto běhu nepodařilo potvrdit v oficiální řadě CMT). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
