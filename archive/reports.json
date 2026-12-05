@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "05. 12. 2026 07:02 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.). VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 47,5 % potvrzena u poskytovatele, RSI14 45,19 z publisheru bez nezávislého přepočtu. Google a Mozilla připravují ústup od certifikátů P-256. Makro 6/6 ověřeno; kontrola zpráv částečná.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq",
+          "url": "https://indexes.nasdaq.com/index/History/NDX"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.). VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 47,5 % potvrzena u poskytovatele, RSI14 45,19 z publisheru bez nezávislého přepočtu. Google a Mozilla připravují ústup od certifikátů P-256. Makro 6/6 ověřeno; kontrola zpráv částečná.",
+          "en": "Weekend: NDX 26,895.39 points (−2.59%, 4 December close). VXN 30.33 (+14.63%, 4 December), MA50 breadth 47.5% confirmed at the provider, RSI14 45.19 from the publisher without independent recalculation. Google and Mozilla are preparing to move away from P-256 certificates. All six macro readings verified; news checks partial."
+        }
+      }
+    },
+    {
       "time": "05. 12. 2026 06:03 CET",
       "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.). SEC potvrzuje přijetí oznámení NVIDIA o odkladu výkazu 10-Q. Listopadové NFP −6 000 proti konsenzu +90 000. Makro 6/6 ověřeno, kontrola zpráv částečná; breadth a RSI převzaty z publisheru bez nezávislého přepočtu.",
       "sourceLinks": [
