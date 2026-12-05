@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 20:57 CET",
+  "updatedAtPrague": "05. 12. 2026 22:01 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ (Nasdaq zobrazuje rozpornou změnu).",
   "ndx": {
     "value": 26895.39,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth k 4. 12. podle aktuální tabulky StockCurry 48,51 % (49/101); publisher uvádí 47,52 % (48/101) a jeho aktualizace selhala. Hodnota 47,52 % je v aktuální tabulce sloupec denní RSI > 50, nikoli > SMA50. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty z publisheru bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
+    "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. nezávisle potvrzena ve sloupci > SMA50 StockCurry; publisher uvádí chybných 47,52 % a jeho updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty bez přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu). VXN 30,33 (+14,63 %) potvrzen. Přetrvávají rizika interních kontrol NVIDIA po odkladu 10-Q a návratnosti investic do AI. Bitcoin 5. 12. ve 14:05 CET klesl dle Reuters o 13,8 % na 41 399,77 USD. Kontrola zpráv je částečná; MA50 breadth u zdroje 48,51 %, v publisheru 47,52 % (rozpor sloupce), percentil oversold rozporný.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry uvádí MA50 breadth 48,51 % (49/101), nikoli 47,52 % z publisheru; updater breadth selhal. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
   "news": [
     {
       "eventKey": "tesla-nhtsa-acceleration-petition-denied-20261205",
@@ -225,32 +225,6 @@
       }
     },
     {
-      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
-      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-      "publishedAtUtc": "2026-12-04T20:25:00Z",
-      "publishedAtPrague": "04. 12. 2026, 21:25",
-      "time": "04. 12. 2026, 21:25",
-      "importanceScore": 82,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
-        }
-      }
-    },
-    {
       "eventKey": "alphabet-mozilla-p256-migration-20261204",
       "title": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
       "publishedAtUtc": "2026-12-05T00:02:00Z",
@@ -350,6 +324,30 @@
     }
   },
   "archive": [
+    {
+      "time": "05. 12. 2026 22:01 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 % dle WSJ), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % dle StockCurry; publisher 47,52 % a updater selhal. Makro 6/6 beze změny, Treasury 3/3, zprávy částečně ověřeny, RSI nepřepočteno, kontrola futures zastaralá, FX, komodity a TOP10 neúplně ověřeny.",
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "StockCurry breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 % dle WSJ), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % dle StockCurry; publisher 47,52 % a updater selhal. Makro 6/6 beze změny, Treasury 3/3, zprávy částečně ověřeny, RSI nepřepočteno, kontrola futures zastaralá, FX, komodity a TOP10 neúplně ověřeny.",
+          "en": "Weekend: NDX at 26,895.39 points (−2.59% according to WSJ), VXN 30.33 (+14.63%), 4 December close. MA50 breadth 48.51% according to StockCurry; publisher 47.52% and updater failed. All six macro references unchanged, all three Treasury maturities verified, news partially verified, RSI not recalculated, futures check stale, FX, commodities and Top 10 not fully verified."
+        }
+      }
+    },
     {
       "time": "05. 12. 2026 20:57 CET",
       "summary": "NDX 26 895,39 b. (−2,59 % dle WSJ), VXN 30,33 (+14,63 %), závěr 4. 12. StockCurry > SMA50 48,51 % (49/101), publisher 47,52 % a jeho aktualizace selhala. Makro 6/6 beze změny, kontrola zpráv částečná; NQ poslední kotace potvrzena, RSI nepřepočteno, percentil oversold rozporný.",
@@ -683,30 +681,6 @@
         "summary": {
           "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a breadth 47,5 % potvrzeny. Francie podporuje schválení asistovaného řízení Tesla v EU, hlasování možné 15. 12.; zatím neschváleno. Makro 6/6 ověřeno, zprávy částečně, RSI bez nezávislého přepočtu.",
           "en": "Weekend: NDX at 26,895.39 points (−2.59%, 4 December close), VXN at 30.33 (+14.63%, 4 December) and breadth of 47.5% confirmed. France supports EU approval of Tesla's assisted-driving system, with a possible vote on 15 December; approval has not yet been granted. All six macro references verified, news review partial, RSI not independently recalculated."
-        }
-      }
-    },
-    {
-      "time": "05. 12. 2026 08:04 CET",
-      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 47,5 % potvrzena, RSI14 45,19 z publisheru. Reuters doplnil informace k výpovědi CEO NVIDIA; regulatorní riziko přetrvává. Makro 6/6 ověřeno; kontrola zpráv částečná.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq",
-          "url": "https://indexes.nasdaq.com/index/History/NDX"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-huangs-us-house-testimony-2026-12-05/"
-        },
-        {
-          "label": "Investing.com VXN",
-          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 47,5 % potvrzena, RSI14 45,19 z publisheru. Reuters doplnil informace k výpovědi CEO NVIDIA; regulatorní riziko přetrvává. Makro 6/6 ověřeno; kontrola zpráv částečná.",
-          "en": "Weekend: NDX 26,895.39 points (−2.59%, 4 December close), VXN 30.33 (+14.63%, 4 December), MA50 breadth 47.5% confirmed, RSI14 45.19 from the publisher. Reuters added information about NVIDIA's CEO testimony; regulatory risk persists. All six macro references verified; news review partial."
         }
       }
     }
@@ -3283,11 +3257,11 @@
       "url": "https://ca.finance.yahoo.com/quote/NQ%3DF/"
     }
   ],
-  "reportAtUtc": "2026-12-05T19:57:50Z",
+  "reportAtUtc": "2026-12-05T21:01:35.475000Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu). VXN 30,33 (+14,63 %) potvrzen. Přetrvávají rizika interních kontrol NVIDIA po odkladu 10-Q a návratnosti investic do AI. Bitcoin 5. 12. ve 14:05 CET klesl dle Reuters o 13,8 % na 41 399,77 USD. Kontrola zpráv je částečná; MA50 breadth u zdroje 48,51 %, v publisheru 47,52 % (rozpor sloupce), percentil oversold rozporný.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ; Nasdaq reports a conflicting daily change). VXN of 30.33 (+14.63%) was confirmed. NVIDIA internal-control risks following the delayed 10-Q and concerns over returns on AI investments persist. Reuters reports Bitcoin fell 13.8% to USD 41,399.77 on 5 December at 14:05 CET. News checks are partial; source MA50 breadth is 48.51% versus the publisher's 47.52% (column discrepancy), and the oversold percentile is inconsistent."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry uvádí MA50 breadth 48,51 % (49/101), nikoli 47,52 % z publisheru; updater breadth selhal. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ); VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q and uncertainty about returns on AI investment continue to weigh on sentiment. StockCurry reports MA50 breadth of 48.51% (49/101), not the publisher's 47.52%; the breadth updater failed. No additional major news with verified original publication time; news review partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
