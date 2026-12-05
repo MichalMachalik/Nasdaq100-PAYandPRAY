@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "05. 12. 2026 22:57 CET",
-  "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq, WSJ a historickými daty Yahoo; denní změna −2,59 % dle WSJ a Yahoo.",
+  "updatedAtPrague": "06. 12. 2026 00:00 CET",
+  "marketStatus": "Cash NDX: víkend, závěr 4. 12. a denní změna −2,59 % ověřeny WSJ.",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. potvrzena ve sloupci > SMA50 StockCurry; publisher uvádí 47,52 % ze sloupce RSI_D > 50 a jeho updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ a Yahoo); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry potvrzuje MA50 breadth 48,51 % (49/101); updater breadth selhal a publisher stále zobrazuje 47,52 % z jiného sloupce. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry potvrzuje MA50 breadth 48,51 % (49/101); updater breadth selhal a publisher uvádí 47,52 % z jiného sloupce. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
   "news": [
     {
       "eventKey": "foxconn-november-revenue-20261205",
@@ -131,32 +131,6 @@
         "title": {
           "cs": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
           "en": "TSMC | Reuters reported that the company clarified its total planned Arizona investment remains USD 265 billion; USD 100 billion is already included, rather than an increase to USD 365 billion as stated by the White House. The fifth phase broke ground on 4 December; plans encompass 12 fabrication and packaging facilities and a research centre. The clarification is relevant to expected chip supply-chain capacity for Nasdaq-100 companies; it is not a new additional investment commitment."
-        }
-      }
-    },
-    {
-      "eventKey": "nvda-house-intelligence-hearing-20261210",
-      "title": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
-      "publishedAtUtc": "2026-12-04T22:41:00Z",
-      "publishedAtPrague": "04. 12. 2026, 23:41",
-      "time": "04. 12. 2026, 23:41",
-      "importanceScore": 79,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
-          "en": "NVDA | Reuters reported that the US House Intelligence Committee announced NVIDIA CEO Jensen Huang will appear at a classified hearing on 10 December. This will be his third congressional testimony since reports about his relationship with a former Megaspeed executive. Continuing regulatory and reputational risk for NVIDIA; no new export restriction has been announced."
         }
       }
     },
@@ -295,8 +269,8 @@
   },
   "archive": [
     {
-      "time": "05. 12. 2026 22:57 CET",
-      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. Makro 6/6 beze změny, Treasury 3/3, zprávy částečně ověřeny, NQ závěr potvrzen, kontrola futures zastaralá, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
+      "time": "06. 12. 2026 00:00 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. Makro 6/6 a Treasury 3/3 ověřeny, zprávy částečně, NQ 26 937,75 b. k 4. 12. potvrzeno pro prosincový kontrakt; kontrola futures zastaralá, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
       "sourceLinks": [
         {
           "label": "WSJ NDX",
@@ -313,8 +287,8 @@
       ],
       "translations": {
         "summary": {
-          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. Makro 6/6 beze změny, Treasury 3/3, zprávy částečně ověřeny, NQ závěr potvrzen, kontrola futures zastaralá, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
-          "en": "Weekend: NDX at 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% confirmed; updater failed. All six macro references unchanged, all three Treasury maturities verified, news partially verified, NQ close confirmed, futures check stale, RSI not recalculated, five-day return percentile inconsistent, FX, commodities and Top 10 not fully independently verified."
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. Makro 6/6 a Treasury 3/3 ověřeny, zprávy částečně, NQ 26 937,75 b. k 4. 12. potvrzeno pro prosincový kontrakt; kontrola futures zastaralá, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
+          "en": "Weekend: NDX at 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% confirmed; updater failed. All six macro references and all three Treasury maturities verified, news partially verified, NQ at 26,937.75 points on 4 December confirmed for the December contract; futures check stale, RSI not recalculated, five-day return percentile inconsistent, FX, commodities and Top 10 not fully independently verified."
         }
       }
     }
@@ -834,6 +808,10 @@
     },
     {
       "time": "05. 12. 2026 22:57 CET",
+      "ndx": 26895.39
+    },
+    {
+      "time": "06. 12. 2026 00:00 CET",
       "ndx": 26895.39
     }
   ],
@@ -2903,11 +2881,11 @@
       "url": "https://finance.yahoo.com/quote/NQ%3DF/history/?p=NQ%3DF"
     }
   ],
-  "reportAtUtc": "2026-12-05T21:57:24Z",
+  "reportAtUtc": "2026-12-05T23:00:10Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ a Yahoo); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry potvrzuje MA50 breadth 48,51 % (49/101); updater breadth selhal a publisher stále zobrazuje 47,52 % z jiného sloupce. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ and Yahoo); VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q and uncertainty about returns on AI investment continue to weigh on sentiment. StockCurry confirms MA50 breadth of 48.51% (49/101); the breadth updater failed and the publisher still displays 47.52% from a different column. No additional major news with verified original publication time; news review partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry potvrzuje MA50 breadth 48,51 % (49/101); updater breadth selhal a publisher uvádí 47,52 % z jiného sloupce. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ); VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q and uncertainty about returns on AI investment continue to weigh on sentiment. StockCurry confirms MA50 breadth of 48.51% (49/101); the breadth updater failed and the publisher reports 47.52% from a different column. No additional major news with verified original publication time; news review partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
