@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "05. 12. 2026 06:03 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.). SEC potvrzuje přijetí oznámení NVIDIA o odkladu výkazu 10-Q. Listopadové NFP −6 000 proti konsenzu +90 000. Makro 6/6 ověřeno, kontrola zpráv částečná; breadth a RSI převzaty z publisheru bez nezávislého přepočtu.",
+      "sourceLinks": [
+        {
+          "label": "Nasdaq – NDX",
+          "url": "https://indexes.nasdaq.com/index/History/NDX"
+        },
+        {
+          "label": "SEC – NVIDIA NT 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
+        },
+        {
+          "label": "BLS – NFP",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.). SEC potvrzuje přijetí oznámení NVIDIA o odkladu výkazu 10-Q. Listopadové NFP −6 000 proti konsenzu +90 000. Makro 6/6 ověřeno, kontrola zpráv částečná; breadth a RSI převzaty z publisheru bez nezávislého přepočtu.",
+          "en": "Weekend: NDX 26,895.39 points (−2.59%, 4 December close), VXN 30.33 (+14.63%, 4 December). The SEC confirms receipt of NVIDIA's notice of delayed 10-Q filing. November payrolls −6,000 versus consensus +90,000. All six macro readings verified; news checks partial; breadth and RSI retained from publisher data without independent recalculation."
+        }
+      }
+    },
+    {
       "time": "05. 12. 2026 05:04 CET",
       "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.); VXN 30,33 (+14,63 %, 4. 12.). Breadth 47,5 % potvrzen nezávisle, modelový 25. percentil −6,1 až −10,8 %. TSMC uvádí 265 mld. USD plánovaných investic v Arizoně, Bílý dům 365 mld. USD. Makro 6/6 ověřeno; kontrola zpráv částečná.",
       "sourceLinks": [

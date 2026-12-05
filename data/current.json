@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 05:04 CET",
+  "updatedAtPrague": "05. 12. 2026 06:03 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen historickou řadou Nasdaq a WSJ; denní změna dle WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 47,5 % (48/101; StockCurry 47,52 % k 4. 12. nezávisle potvrzeno); RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. dle publisheru; Yahoo denní závěr potvrzen, RSI nezávisle nepřepočten. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com), FRED zatím k 3. 12."
+    "reason": "MA50 breadth 47,5 % (48/101) a RSI14 45,19; NDX 6,30 % pod MA50 k 4. 12. podle dat publisheru. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com). Nezávislé ověření breadth/RSI při tomto běhu neúplné; FRED VXN zatím k 3. 12."
   },
-  "driver": "Cash NDX o víkendu zůstává na závěru 4. 12. (26 895,39 b., −2,59 %). Růst VXN na 30,33 (+14,63 % k závěru 4. 12.) ukazuje zvýšenou opční volatilitu; riziko AI a polovodičů přetrvává. TSMC podle Reuters potvrdila, že plánované investice v Arizoně zůstávají 265 mld. USD, zatímco Bílý dům nadále uvádí 365 mld. USD. Kontrola zpráv je částečná; nové články bez ověřeného původního času nebyly přidány.",
+  "driver": "Cash NDX o víkendu zůstává na ověřeném závěru 4. 12. (26 895,39 b., −2,59 %). Zvýšená opční volatilita VXN 30,33 (+14,63 %, 4. 12.) a odklad výkazu 10-Q NVIDIA udržují riziko polovodičů. Listopadová zaměstnanost USA mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000; slabší poptávka může brzdit zisky, zároveň zmírnit tlak na zpřísňování Fedu. Kontrola novinek je částečná; žádná další zásadní zpráva s nově ověřeným původním časem nebyla přidána.",
   "news": [
     {
       "eventKey": "tsmc-arizona-investment-clarification-20261205",
@@ -232,7 +232,7 @@
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
-  "macro": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). Michigan | 4. 12.: předběžná prosincová důvěra 55,7 vs. 51,5 v listopadu; roční inflační očekávání 3,5 % vs. 3,7 %, dlouhodobá 3,2 % vs. 3,3 %.",
+  "macro": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). USA | Listopadové NFP −6 000 proti konsenzu +90 000 (BLS/Reuters, 4. 12.), nezaměstnanost 4,0 % proti očekávaným 4,1 %.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -2266,15 +2266,15 @@
       "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
     }
   ],
-  "reportAtUtc": "2026-12-05T04:04:47Z",
+  "reportAtUtc": "2026-12-05T05:03:59Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX o víkendu zůstává na závěru 4. 12. (26 895,39 b., −2,59 %). Růst VXN na 30,33 (+14,63 % k závěru 4. 12.) ukazuje zvýšenou opční volatilitu; riziko AI a polovodičů přetrvává. TSMC podle Reuters potvrdila, že plánované investice v Arizoně zůstávají 265 mld. USD, zatímco Bílý dům nadále uvádí 365 mld. USD. Kontrola zpráv je částečná; nové články bez ověřeného původního času nebyly přidány.",
-      "en": "Cash NDX remains at the 4 December close over the weekend (26,895.39 points, −2.59%). The increase in VXN to 30.33 (+14.63% at the 4 December close) indicates heightened implied volatility; AI and semiconductor risks persist. Reuters reported that TSMC confirmed its planned Arizona investment remains USD 265 billion, while the White House continues to cite USD 365 billion. News checks are partial; new articles without verified original publication times were not added."
+      "cs": "Cash NDX o víkendu zůstává na ověřeném závěru 4. 12. (26 895,39 b., −2,59 %). Zvýšená opční volatilita VXN 30,33 (+14,63 %, 4. 12.) a odklad výkazu 10-Q NVIDIA udržují riziko polovodičů. Listopadová zaměstnanost USA mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000; slabší poptávka může brzdit zisky, zároveň zmírnit tlak na zpřísňování Fedu. Kontrola novinek je částečná; žádná další zásadní zpráva s nově ověřeným původním časem nebyla přidána.",
+      "en": "Cash NDX remains at the verified 4 December close over the weekend (26,895.39 points, −2.59%). Elevated implied volatility (VXN 30.33, +14.63% on 4 December) and NVIDIA's delayed 10-Q filing sustain semiconductor-sector risk. US November nonfarm payrolls fell by 6,000 versus Reuters consensus of +90,000; weaker demand could weigh on earnings while easing pressure for Fed tightening. News checks are partial; no additional major news item with a newly verified original publication time was added."
     },
     "macro": {
-      "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). Michigan | 4. 12.: předběžná prosincová důvěra 55,7 vs. 51,5 v listopadu; roční inflační očekávání 3,5 % vs. 3,7 %, dlouhodobá 3,2 % vs. 3,3 %.",
-      "en": "US10Y | 3 Dec: 5.08% | 2 Dec: 5.07% | +1 bp (FRED). Michigan | 4 Dec: preliminary December consumer sentiment 55.7 versus 51.5 in November; one-year inflation expectations 3.5% versus 3.7%, long-run 3.2% versus 3.3%."
+      "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). USA | Listopadové NFP −6 000 proti konsenzu +90 000 (BLS/Reuters, 4. 12.), nezaměstnanost 4,0 % proti očekávaným 4,1 %.",
+      "en": "US10Y | 3 December: 5.08% | 2 December: 5.07% | +1 bp (FRED). USA | November nonfarm payrolls −6,000 versus consensus +90,000 (BLS/Reuters, 4 December), unemployment 4.0% versus expected 4.1%."
     }
   }
 }
