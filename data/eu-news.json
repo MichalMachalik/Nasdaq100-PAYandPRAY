@@ -18,6 +18,10 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/sustainability/climate-energy/ireland-makes-new-proposals-car-co2-emissions-made-europe-2026-12-05/"
+        },
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/ireland-makes-new-proposals-car-co2-emissions-made-europe"
         }
       ],
       "publicationTimeVerified": true,
@@ -44,6 +48,10 @@
         {
           "label": "Reuters",
           "url": "https://www.reuters.com/business/world-at-work/mercedes-reaches-labour-deal-secure-german-sites-cost-row-2026-12-05/"
+        },
+        {
+          "label": "Financial Times",
+          "url": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a"
         }
       ],
       "publicationTimeVerified": true,
@@ -222,5 +230,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-05T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-05T19:57:50Z"
+  "lastAttemptAtUtc": "2026-12-05T20:19:07Z"
 }
