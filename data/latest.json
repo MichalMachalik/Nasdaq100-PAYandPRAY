@@ -106,36 +106,6 @@
       }
     },
     {
-      "eventKey": "us-nfp-november-2026",
-      "title": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
-      "publishedAtUtc": "2026-12-04T13:30:00Z",
-      "publishedAtPrague": "04. 12. 2026, 14:30",
-      "time": "04. 12. 2026, 14:30",
-      "importanceScore": 95,
-      "category": "macro",
-      "source": "BLS / Reuters",
-      "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-      "sourceLinks": [
-        {
-          "label": "BLS",
-          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/wall-st-futures-retreat-openai-report-rekindles-ai-concerns-2026-12-04/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
-          "en": "USA | November nonfarm payrolls fell by 6,000 versus the Reuters consensus of +90,000. Unemployment was 4.0% versus the expected 4.1%. Hourly earnings rose 0.2% month on month and 3.0% year on year to $38.10. September and October payrolls were revised down by a combined 78,000 (October +144,000 instead of +165,000). Weaker employment may temper expectations of Fed tightening but also poses risks to demand and corporate earnings."
-        }
-      },
-      "kind": "new"
-    },
-    {
       "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
       "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
       "publishedAtUtc": "2026-12-04T20:25:00Z",
