@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 14:26 CET",
+  "updatedAtPrague": "05. 12. 2026 14:36 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ (Nasdaq zobrazuje rozpornou změnu).",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 47,5 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen."
   },
-  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq uvádí rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Přetrvávají obavy z návratnosti investic do AI a regulatorní rizika NVIDIA. Kontrola zpráv je částečná; v tomto běhu nebyla nalezena další událost s ověřeným původním časem a relevancí. Technické skóre oversold není plně ověřené kvůli rozporu v percentilu pětidenního výnosu.",
+  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ a Yahoo; Nasdaq uvádí rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Reuters 4. 12. uvedl růst pětiletého CDS Oracle o 21,27 bb na rekordních 384,87 bb v souvislosti s obavami z expozice vůči OpenAI; jde o signál rizika financování infrastruktury AI. Regulatorní rizika NVIDIA přetrvávají. Kontrola zpráv je částečná; bez ověřeného původního času nebyla nová zpráva zařazena do poolu NDX. Technické skóre oversold není plně ověřené kvůli rozporu v percentilu pětidenního výnosu.",
   "news": [
     {
       "eventKey": "nvda-house-transcript-release-20261204",
@@ -166,32 +166,6 @@
       }
     },
     {
-      "eventKey": "alphabet-mozilla-p256-migration-20261204",
-      "title": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
-      "publishedAtUtc": "2026-12-05T00:02:00Z",
-      "publishedAtPrague": "05. 12. 2026, 01:02",
-      "time": "05. 12. 2026, 01:02",
-      "importanceScore": 73,
-      "category": "sector",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
-          "en": "Alphabet | On 4 December Google and Mozilla announced a move away from certificates using the P-256 elliptic curve following an NSA warning about potential AI-related effects on cryptography. Chrome will display a full-page warning for affected websites after 15 March; Mozilla gave no deadline. Reuters reported that slightly more than half of certificates issued in November contained a public key derived from P-256. This represents potential migration costs and security risk for Alphabet and cloud companies, not confirmation of a practical break of P-256."
-        }
-      }
-    },
-    {
       "eventKey": "italy-encryption-migration-acn-20261205",
       "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních. Pro Nasdaq-100 jde o potenciální investice do bezpečnostních a cloudových služeb.",
       "publishedAtUtc": "2026-12-05T08:57:00Z",
@@ -214,6 +188,32 @@
         "title": {
           "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních. Pro Nasdaq-100 jde o potenciální investice do bezpečnostních a cloudových služeb.",
           "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions. For Nasdaq-100, this represents potential investment in security and cloud services."
+        }
+      }
+    },
+    {
+      "eventKey": "alphabet-mozilla-p256-migration-20261204",
+      "title": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
+      "publishedAtUtc": "2026-12-05T00:02:00Z",
+      "publishedAtPrague": "05. 12. 2026, 01:02",
+      "time": "05. 12. 2026, 01:02",
+      "importanceScore": 73,
+      "category": "sector",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
+          "en": "Alphabet | On 4 December Google and Mozilla announced a move away from certificates using the P-256 elliptic curve following an NSA warning about potential AI-related effects on cryptography. Chrome will display a full-page warning for affected websites after 15 March; Mozilla gave no deadline. Reuters reported that slightly more than half of certificates issued in November contained a public key derived from P-256. This represents potential migration costs and security risk for Alphabet and cloud companies, not confirmation of a practical break of P-256."
         }
       }
     },
@@ -2318,13 +2318,17 @@
     {
       "name": "Reuters",
       "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
+    },
+    {
+      "name": "Reuters Oracle",
+      "url": "https://www.reuters.com/business/oracles-five-year-cds-widens-new-peak-bond-yield-hits-record-high-2026-12-04/"
     }
   ],
-  "reportAtUtc": "2026-12-05T13:26:22Z",
+  "reportAtUtc": "2026-12-05T13:36:24Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq uvádí rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Přetrvávají obavy z návratnosti investic do AI a regulatorní rizika NVIDIA. Kontrola zpráv je částečná; v tomto běhu nebyla nalezena další událost s ověřeným původním časem a relevancí. Technické skóre oversold není plně ověřené kvůli rozporu v percentilu pětidenního výnosu.",
-      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ; Nasdaq displays a conflicting daily change). VXN rose to 30.33 (+14.63%). Concerns about returns on AI investment and NVIDIA regulatory risks persist. News review is partial; no additional event with verified original publication time and relevance was found during this check. The technical oversold score is not fully verified because of an inconsistency in the five-session return percentile."
+      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ a Yahoo; Nasdaq uvádí rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Reuters 4. 12. uvedl růst pětiletého CDS Oracle o 21,27 bb na rekordních 384,87 bb v souvislosti s obavami z expozice vůči OpenAI; jde o signál rizika financování infrastruktury AI. Regulatorní rizika NVIDIA přetrvávají. Kontrola zpráv je částečná; bez ověřeného původního času nebyla nová zpráva zařazena do poolu NDX. Technické skóre oversold není plně ověřené kvůli rozporu v percentilu pětidenního výnosu.",
+      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ and Yahoo; Nasdaq displays a conflicting daily change). VXN rose to 30.33 (+14.63%). On 4 December Reuters reported that Oracle's five-year CDS rose by 21.27 bp to a record 384.87 bp amid concerns about exposure to OpenAI, a sign of AI infrastructure funding risk. NVIDIA regulatory risks persist. News review is partial; no new story was added to the NDX pool without a verified original publication time. The technical oversold score is not fully verified because of an inconsistency in the five-session return percentile."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; údaje za 4. 12. se v tomto běhu nepodařilo potvrdit v oficiální řadě CMT). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",

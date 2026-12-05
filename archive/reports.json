@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "05. 12. 2026 14:36 CET",
+      "summary": "Cash NDX 26 895,39 b. (−2,59 % dle WSJ a Yahoo) a VXN 30,33 (+14,63 %) k 4. 12. potvrzeny. Reuters 4. 12. uvedl rekordní pětiletý CDS Oracle 384,87 bb (+21,27 bb), riziko financování AI. MA50 breadth 47,52 % potvrzena, makro 6/6 beze změny a Treasury 3/3 k 3. 12. Kontrola zpráv částečná, NQ a RSI nezávisle nepotvrzeny, pětidenní percentil oversold rozporný.",
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Reuters Oracle",
+          "url": "https://www.reuters.com/business/oracles-five-year-cds-widens-new-peak-bond-yield-hits-record-high-2026-12-04/"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Cash NDX 26 895,39 b. (−2,59 % dle WSJ a Yahoo) a VXN 30,33 (+14,63 %) k 4. 12. potvrzeny. Reuters 4. 12. uvedl rekordní pětiletý CDS Oracle 384,87 bb (+21,27 bb), riziko financování AI. MA50 breadth 47,52 % potvrzena, makro 6/6 beze změny a Treasury 3/3 k 3. 12. Kontrola zpráv částečná, NQ a RSI nezávisle nepotvrzeny, pětidenní percentil oversold rozporný.",
+          "en": "Cash NDX at 26,895.39 points (−2.59% according to WSJ and Yahoo) and VXN at 30.33 (+14.63%) for 4 December confirmed. On 4 December Reuters reported a record five-year Oracle CDS of 384.87 bp (+21.27 bp), indicating AI funding risk. MA50 breadth of 47.52% confirmed, all six macro references unchanged and all three Treasury yields verified for 3 December. News review partial, NQ and RSI not independently confirmed, five-session oversold percentile inconsistent."
+        }
+      }
+    },
+    {
       "time": "05. 12. 2026 14:26 CET",
       "summary": "Záložní kontrola: cash NDX 26 895,39 b. (−2,59 % dle WSJ), VXN 30,33 (+14,63 %) a MA50 breadth 47,52 % k 4. 12. potvrzeny. Makro 6/6 beze změny. FRED potvrzuje Treasury k 3. 12.; novější oficiální CMT hodnoty nedostupné. Kontrola zpráv částečná, RSI a futures nezávisle nepotvrzeny, pětidenní percentil oversold rozporný.",
       "sourceLinks": [
