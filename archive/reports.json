@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "05. 12. 2026 19:00 CET",
+      "summary": "NDX 26 895,39 b. (−2,59 % dle WSJ), VXN 30,33 (+14,63 %) a MA50 breadth 47,52 % k závěru 4. 12. potvrzeny. SEC potvrzuje odklad výkazu NVIDIA. Makro 6/6 beze změny; kontrola zpráv částečná, NQ a RSI nezávisle nepotvrzeny, percentil oversold rozporný.",
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "SEC NVIDIA",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX 26 895,39 b. (−2,59 % dle WSJ), VXN 30,33 (+14,63 %) a MA50 breadth 47,52 % k závěru 4. 12. potvrzeny. SEC potvrzuje odklad výkazu NVIDIA. Makro 6/6 beze změny; kontrola zpráv částečná, NQ a RSI nezávisle nepotvrzeny, percentil oversold rozporný.",
+          "en": "NDX at 26,895.39 points (−2.59% according to WSJ), VXN at 30.33 (+14.63%) and MA50 breadth of 47.52% confirmed for the 4 December close. The SEC filing confirms NVIDIA's delayed report. All six macro references unchanged; news review partial, NQ and RSI not independently confirmed, oversold percentile inconsistent."
+        }
+      }
+    },
+    {
       "time": "05. 12. 2026 18:03 CET",
       "summary": "NDX 26 895,39 b. (−2,59 % dle WSJ), VXN 30,33 (+14,63 %) a MA50 breadth 47,52 % k závěru 4. 12. potvrzeny. SEC potvrzuje odklad výkazu NVIDIA a závažné nedostatky interních kontrol. Makro 6/6 beze změny. Kontrola zpráv částečná; NQ a RSI nezávisle nepotvrzeny, percentil oversold rozporný.",
       "sourceLinks": [

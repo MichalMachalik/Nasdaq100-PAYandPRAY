@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 18:03 CET",
+  "updatedAtPrague": "05. 12. 2026 19:00 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ (Nasdaq zobrazuje rozpornou změnu).",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 47,52 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q je potvrzen formulářem SEC 12b-25 ze 4. 12.; společnost identifikovala závažné nedostatky interních kontrol finančního výkaznictví a přezkoumává dodávky kontrolovaných produktů na Tchaj-wanu. Neuvádí nesprávnosti v dřívějších výkazech. Kontrola zpráv je částečná; percentil pětidenního výnosu v oversold zůstává rozporný.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a závažné nedostatky interních kontrol potvrzuje formulář SEC 12b-25 ze 4. 12. Podle společnosti nedostatky nezpůsobily nesprávnosti v dřívějších výkazech. Přetrvávají obavy z návratnosti investic do AI. Při částečné kontrole nebyla nalezena další zásadní zpráva s ověřeným původním časem; percentil pětidenního výnosu v oversold zůstává rozporný.",
   "news": [
     {
       "eventKey": "tesla-nhtsa-acceleration-petition-denied-20261205",
@@ -316,6 +316,30 @@
     }
   },
   "archive": [
+    {
+      "time": "05. 12. 2026 19:00 CET",
+      "summary": "NDX 26 895,39 b. (−2,59 % dle WSJ), VXN 30,33 (+14,63 %) a MA50 breadth 47,52 % k závěru 4. 12. potvrzeny. SEC potvrzuje odklad výkazu NVIDIA. Makro 6/6 beze změny; kontrola zpráv částečná, NQ a RSI nezávisle nepotvrzeny, percentil oversold rozporný.",
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "SEC NVIDIA",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "NDX 26 895,39 b. (−2,59 % dle WSJ), VXN 30,33 (+14,63 %) a MA50 breadth 47,52 % k závěru 4. 12. potvrzeny. SEC potvrzuje odklad výkazu NVIDIA. Makro 6/6 beze změny; kontrola zpráv částečná, NQ a RSI nezávisle nepotvrzeny, percentil oversold rozporný.",
+          "en": "NDX at 26,895.39 points (−2.59% according to WSJ), VXN at 30.33 (+14.63%) and MA50 breadth of 47.52% confirmed for the 4 December close. The SEC filing confirms NVIDIA's delayed report. All six macro references unchanged; news review partial, NQ and RSI not independently confirmed, oversold percentile inconsistent."
+        }
+      }
+    },
     {
       "time": "05. 12. 2026 18:03 CET",
       "summary": "NDX 26 895,39 b. (−2,59 % dle WSJ), VXN 30,33 (+14,63 %) a MA50 breadth 47,52 % k závěru 4. 12. potvrzeny. SEC potvrzuje odklad výkazu NVIDIA a závažné nedostatky interních kontrol. Makro 6/6 beze změny. Kontrola zpráv částečná; NQ a RSI nezávisle nepotvrzeny, percentil oversold rozporný.",
@@ -649,30 +673,6 @@
         "summary": {
           "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.). SEC potvrzuje přijetí oznámení NVIDIA o odkladu výkazu 10-Q. Listopadové NFP −6 000 proti konsenzu +90 000. Makro 6/6 ověřeno, kontrola zpráv částečná; breadth a RSI převzaty z publisheru bez nezávislého přepočtu.",
           "en": "Weekend: NDX 26,895.39 points (−2.59%, 4 December close), VXN 30.33 (+14.63%, 4 December). The SEC confirms receipt of NVIDIA's notice of delayed 10-Q filing. November payrolls −6,000 versus consensus +90,000. All six macro readings verified; news checks partial; breadth and RSI retained from publisher data without independent recalculation."
-        }
-      }
-    },
-    {
-      "time": "05. 12. 2026 05:04 CET",
-      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.); VXN 30,33 (+14,63 %, 4. 12.). Breadth 47,5 % potvrzen nezávisle, modelový 25. percentil −6,1 až −10,8 %. TSMC uvádí 265 mld. USD plánovaných investic v Arizoně, Bílý dům 365 mld. USD. Makro 6/6 ověřeno; kontrola zpráv částečná.",
-      "sourceLinks": [
-        {
-          "label": "Nasdaq – NDX",
-          "url": "https://indexes.nasdaq.com/index/History/NDX"
-        },
-        {
-          "label": "Investing.com – VXN",
-          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
-        },
-        {
-          "label": "Reuters – TSMC",
-          "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.); VXN 30,33 (+14,63 %, 4. 12.). Breadth 47,5 % potvrzen nezávisle, modelový 25. percentil −6,1 až −10,8 %. TSMC uvádí 265 mld. USD plánovaných investic v Arizoně, Bílý dům 365 mld. USD. Makro 6/6 ověřeno; kontrola zpráv částečná.",
-          "en": "Weekend: NDX 26,895.39 points (−2.59%, 4 December close); VXN 30.33 (+14.63%, 4 December). Breadth of 47.5% independently confirmed, modelled 25th percentile −6.1% to −10.8%. TSMC cites USD 265 billion of planned investment in Arizona, the White House USD 365 billion. All six macro readings verified; news checks partial."
         }
       }
     }
@@ -3233,11 +3233,11 @@
       "url": "https://pl.investing.com/news/company-news/przychody-foxconn-w-listopadzie-wzrosly-o-49-dzieki-popytowi-na-ai-1677981"
     }
   ],
-  "reportAtUtc": "2026-12-05T17:03:11.240000Z",
+  "reportAtUtc": "2026-12-05T18:00:54Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q je potvrzen formulářem SEC 12b-25 ze 4. 12.; společnost identifikovala závažné nedostatky interních kontrol finančního výkaznictví a přezkoumává dodávky kontrolovaných produktů na Tchaj-wanu. Neuvádí nesprávnosti v dřívějších výkazech. Kontrola zpráv je částečná; percentil pětidenního výnosu v oversold zůstává rozporný.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ; Nasdaq shows a conflicting daily change). VXN rose to 30.33 (+14.63%). NVIDIA's 10-Q delay is confirmed by its SEC Form 12b-25 dated 4 December; the company identified material weaknesses in internal control over financial reporting and is reviewing shipments of controlled products in Taiwan. It reports no misstatements in prior financial statements. News review is partial; the five-session return percentile in the oversold score remains inconsistent."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a závažné nedostatky interních kontrol potvrzuje formulář SEC 12b-25 ze 4. 12. Podle společnosti nedostatky nezpůsobily nesprávnosti v dřívějších výkazech. Přetrvávají obavy z návratnosti investic do AI. Při částečné kontrole nebyla nalezena další zásadní zpráva s ověřeným původním časem; percentil pětidenního výnosu v oversold zůstává rozporný.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ; Nasdaq shows a conflicting daily change). VXN rose to 30.33 (+14.63%). NVIDIA's delayed 10-Q and material weaknesses in internal controls are confirmed by its SEC Form 12b-25 dated 4 December. According to the company, the weaknesses did not cause misstatements in prior financial statements. Concerns over returns on AI investment persist. The partial review found no further major news with a verified original publication time; the five-session return percentile in the oversold score remains inconsistent."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; údaje za 4. 12. se v tomto běhu nepodařilo potvrdit v oficiální řadě CMT). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
