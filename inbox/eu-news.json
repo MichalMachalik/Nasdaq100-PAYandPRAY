@@ -5,6 +5,32 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "mercedes-german-sites-labour-deal-20261205",
+      "title": "Mercedes-Benz | Automobilka a zástupci zaměstnanců se dohodli na zachování německých výrobních závodů a investicích ve výši 7 mld. EUR výměnou za ústupky zaměstnanců, včetně prodloužení pracovní doby o 2,5 hodiny týdně. Relevantní pro kapitálové výdaje a konkurenceschopnost německého automobilového průmyslu.",
+      "publishedAtUtc": "2026-12-05T16:45:00Z",
+      "publishedAtPrague": "05. 12. 2026, 17:45",
+      "time": "05. 12. 2026, 17:45",
+      "importanceScore": 78,
+      "category": "corporate",
+      "source": "Reuters / Euronext",
+      "url": "https://live.euronext.com/en/financial-news/mercedes-reaches-labour-deal-secure-german-sites-cost-row",
+      "sourceLinks": [
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/mercedes-reaches-labour-deal-secure-german-sites-cost-row"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Mercedes-Benz | Automobilka a zástupci zaměstnanců se dohodli na zachování německých výrobních závodů a investicích ve výši 7 mld. EUR výměnou za ústupky zaměstnanců, včetně prodloužení pracovní doby o 2,5 hodiny týdně. Relevantní pro kapitálové výdaje a konkurenceschopnost německého automobilového průmyslu.",
+          "en": "Mercedes-Benz | The carmaker and labour representatives reached an agreement to preserve German production sites and invest EUR 7 billion in exchange for employee concessions, including an additional 2.5 working hours per week. Relevant to capital expenditure and competitiveness of Germany's automotive industry."
+        }
+      }
+    },
+    {
       "eventKey": "belgium-budget-coalition-talks-20261205",
       "title": "Belgie | Premiér svolal koaliční jednání o rozpočtu na 7. 12. ve 14:00 CET; dohodu chce do 31. 12. Podle Reuters požaduje úspory 10 mld. EUR, zatímco socialisté chtějí vyšší zdanění majetku místo části škrtů ve zdravotnictví a sociální oblasti. Evropská komise očekává deficit za rok 2026 ve výši 5,2 % HDP. Rozpočet není schválen; relevantní pro fiskální riziko a belgické státní dluhopisy.",
       "publishedAtUtc": "2026-12-05T11:24:00Z",
@@ -27,36 +53,6 @@
         "title": {
           "cs": "Belgie | Premiér svolal koaliční jednání o rozpočtu na 7. 12. ve 14:00 CET; dohodu chce do 31. 12. Podle Reuters požaduje úspory 10 mld. EUR, zatímco socialisté chtějí vyšší zdanění majetku místo části škrtů ve zdravotnictví a sociální oblasti. Evropská komise očekává deficit za rok 2026 ve výši 5,2 % HDP. Rozpočet není schválen; relevantní pro fiskální riziko a belgické státní dluhopisy.",
           "en": "Belgium | The prime minister called coalition budget talks for 7 December at 14:00 CET and seeks an agreement by 31 December. According to Reuters, he seeks EUR 10 billion in savings, while the socialists want higher wealth taxes instead of some healthcare and welfare cuts. The European Commission forecasts a 2026 deficit of 5.2% of GDP. The budget has not been approved; relevant to fiscal risk and Belgian government bonds."
-        }
-      }
-    },
-    {
-      "eventKey": "intesa-mps-government-approval-20261204",
-      "title": "Intesa Sanpaolo | Italská vláda 4. 12. bez dalších závazných podmínek schválila převzetí Monte dei Paschi di Siena za 34,5 mld. EUR. Nabídka byla oznámena v červnu a zahájena v listopadu po povolení ECB a italského regulátora kapitálového trhu; antimonopolní úřad ji tento týden schválil podmíněně. Poslední regulatorní překážka byla odstraněna, nikoli však dokončena samotná transakce. Relevantní pro konsolidaci evropského bankovnictví.",
-      "publishedAtUtc": "2026-12-04T20:19:00Z",
-      "publishedAtPrague": "04. 12. 2026, 21:19",
-      "time": "04. 12. 2026, 21:19",
-      "importanceScore": 84,
-      "category": "corporate",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/finance/intesa-clears-last-regulatory-hurdle-monte-dei-paschi-takeover-bid-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/finance/intesa-clears-last-regulatory-hurdle-monte-dei-paschi-takeover-bid-2026-12-04/"
-        },
-        {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/intesa-clears-last-regulatory-hurdle-monte-dei-paschi-takeover-bid"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Intesa Sanpaolo | Italská vláda 4. 12. bez dalších závazných podmínek schválila převzetí Monte dei Paschi di Siena za 34,5 mld. EUR. Nabídka byla oznámena v červnu a zahájena v listopadu po povolení ECB a italského regulátora kapitálového trhu; antimonopolní úřad ji tento týden schválil podmíněně. Poslední regulatorní překážka byla odstraněna, nikoli však dokončena samotná transakce. Relevantní pro konsolidaci evropského bankovnictví.",
-          "en": "Intesa Sanpaolo | On 4 December the Italian government approved the EUR 34.5 billion takeover of Monte dei Paschi di Siena without additional binding conditions. The bid was announced in June and launched in November following approval from the ECB and Italy's securities regulator; the competition authority granted conditional approval this week. The final regulatory hurdle has been cleared, but the transaction itself has not been completed. Relevant to European banking consolidation."
         }
       }
     },
@@ -143,23 +139,23 @@
       }
     },
     {
-      "eventKey": "shelly-group-2026-guidance-cut-20261204",
-      "title": "Shelly Group | Bulharská společnost ze segmentu IoT a chytrých budov, obchodovaná ve Frankfurtu a zahrnutá v SDAX, snížila výhled tržeb pro rok 2026 z 195–205 mil. EUR na 180–190 mil. EUR a výhled EBIT z 47–52 mil. EUR na 42–48 mil. EUR. Důvodem jsou odložené uvedení kamer, miniaturních jističů a základních chytrých dveřních zámků, chybějící komponenty zdržující dodávky některých nejprodávanějších produktů a slabá ekonomika Německa, Rakouska a Švýcarska. Relevantní pro očekávané zisky evropského technologického emitenta a poptávku v regionu DACH. Tržby během akce Black Friday přitom vzrostly téměř o 20 % na přibližně 43 mil. EUR, zejména díky vlastnímu e-shopu a trhům Polska, Pyrenejského poloostrova, Beneluxu a USA.",
-      "publishedAtUtc": "2026-12-04T18:50:00Z",
-      "publishedAtPrague": "04. 12. 2026, 19:50",
-      "time": "04. 12. 2026, 19:50",
-      "importanceScore": 65,
+      "eventKey": "intesa-mps-government-approval-20261204",
+      "title": "Intesa Sanpaolo | Italská vláda 4. 12. bez dalších závazných podmínek schválila převzetí Monte dei Paschi di Siena za 34,5 mld. EUR. Nabídka byla oznámena v červnu a zahájena v listopadu po povolení ECB a italského regulátora kapitálového trhu; antimonopolní úřad ji tento týden schválil podmíněně. Poslední regulatorní překážka byla odstraněna, nikoli však dokončena samotná transakce. Relevantní pro konsolidaci evropského bankovnictví.",
+      "publishedAtUtc": "2026-12-04T20:19:00Z",
+      "publishedAtPrague": "04. 12. 2026, 21:19",
+      "time": "04. 12. 2026, 21:19",
+      "importanceScore": 84,
       "category": "corporate",
-      "source": "Shelly Group / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-guidance-for-financial-year-2026-adjusted/a6c0f940-4e55-4dfc-bb51-e340d27284b3_en",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/intesa-clears-last-regulatory-hurdle-monte-dei-paschi-takeover-bid-2026-12-04/",
       "sourceLinks": [
         {
-          "label": "Shelly Group / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-guidance-for-financial-year-2026-adjusted/a6c0f940-4e55-4dfc-bb51-e340d27284b3_en"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/intesa-clears-last-regulatory-hurdle-monte-dei-paschi-takeover-bid-2026-12-04/"
         },
         {
-          "label": "Shelly Group / EQS – detailed sales release",
-          "url": "https://www.eqs-news.com/news/corporate/shelly-group-grows-on-black-friday-but-lowers-2026-guidance-due-to-delayed-product-launches-and-delivery-delays/422dc07c-c5e8-4cb0-ae05-42a6c26e5a61_en"
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/intesa-clears-last-regulatory-hurdle-monte-dei-paschi-takeover-bid"
         }
       ],
       "publicationTimeVerified": true,
@@ -167,8 +163,8 @@
       "kind": "new",
       "translations": {
         "title": {
-          "cs": "Shelly Group | Bulharská společnost ze segmentu IoT a chytrých budov, obchodovaná ve Frankfurtu a zahrnutá v SDAX, snížila výhled tržeb pro rok 2026 z 195–205 mil. EUR na 180–190 mil. EUR a výhled EBIT z 47–52 mil. EUR na 42–48 mil. EUR. Důvodem jsou odložené uvedení kamer, miniaturních jističů a základních chytrých dveřních zámků, chybějící komponenty zdržující dodávky některých nejprodávanějších produktů a slabá ekonomika Německa, Rakouska a Švýcarska. Relevantní pro očekávané zisky evropského technologického emitenta a poptávku v regionu DACH. Tržby během akce Black Friday přitom vzrostly téměř o 20 % na přibližně 43 mil. EUR, zejména díky vlastnímu e-shopu a trhům Polska, Pyrenejského poloostrova, Beneluxu a USA.",
-          "en": "Shelly Group | The Bulgarian IoT and smart-building company, listed in Frankfurt and included in the SDAX, lowered its 2026 revenue guidance from EUR 195–205 million to EUR 180–190 million and its EBIT guidance from EUR 47–52 million to EUR 42–48 million. The reasons are delayed launches of cameras, miniature circuit breakers and entry-level smart door locks, component shortages delaying deliveries of some best-selling products, and economic weakness in Germany, Austria and Switzerland. Relevant to expected earnings of a European technology issuer and demand in the DACH region. Black Friday sales nevertheless rose nearly 20% to approximately EUR 43 million, led by its own online store and the markets of Poland, Iberia, Benelux and the United States."
+          "cs": "Intesa Sanpaolo | Italská vláda 4. 12. bez dalších závazných podmínek schválila převzetí Monte dei Paschi di Siena za 34,5 mld. EUR. Nabídka byla oznámena v červnu a zahájena v listopadu po povolení ECB a italského regulátora kapitálového trhu; antimonopolní úřad ji tento týden schválil podmíněně. Poslední regulatorní překážka byla odstraněna, nikoli však dokončena samotná transakce. Relevantní pro konsolidaci evropského bankovnictví.",
+          "en": "Intesa Sanpaolo | On 4 December the Italian government approved the EUR 34.5 billion takeover of Monte dei Paschi di Siena without additional binding conditions. The bid was announced in June and launched in November following approval from the ECB and Italy's securities regulator; the competition authority granted conditional approval this week. The final regulatory hurdle has been cleared, but the transaction itself has not been completed. Relevant to European banking consolidation."
         }
       }
     },
@@ -200,5 +196,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-05T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-05T18:20:39Z"
+  "lastAttemptAtUtc": "2026-12-05T19:02:14Z"
 }
