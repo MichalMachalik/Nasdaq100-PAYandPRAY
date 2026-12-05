@@ -106,6 +106,32 @@
       }
     },
     {
+      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
+      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+      "publishedAtUtc": "2026-12-04T20:25:00Z",
+      "publishedAtPrague": "04. 12. 2026, 21:25",
+      "time": "04. 12. 2026, 21:25",
+      "importanceScore": 82,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
+        }
+      }
+    },
+    {
       "eventKey": "us-nfp-november-2026",
       "title": "USA | Listopadová zaměstnanost mimo zemědělství klesla o 6 000 míst proti konsenzu Reuters +90 000. Nezaměstnanost dosáhla 4,0 % proti očekávaným 4,1 %. Hodinové mzdy vzrostly o 0,2 % m/m a 3,0 % y/y na 38,10 USD. Zářijová a říjnová zaměstnanost byla dohromady revidována o 78 000 míst dolů (říjen +144 000 místo +165 000). Slabší zaměstnanost může zmírnit očekávání zpřísňování Fedu, ale představuje i riziko pro poptávku a zisky firem.",
       "publishedAtUtc": "2026-12-04T13:30:00Z",
@@ -134,32 +160,6 @@
         }
       },
       "kind": "new"
-    },
-    {
-      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
-      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-      "publishedAtUtc": "2026-12-04T20:25:00Z",
-      "publishedAtPrague": "04. 12. 2026, 21:25",
-      "time": "04. 12. 2026, 21:25",
-      "importanceScore": 82,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
-        }
-      }
     },
     {
       "eventKey": "nvda-10q-filing-deadline-risk-20261204",
@@ -248,32 +248,6 @@
         "title": {
           "cs": "EU | Místopředsedkyně Evropské komise Teresa Ribera podpořila navrhovanou 3% digitální daň pro velké technologické společnosti, kterou v listopadu znovu otevřel předseda Evropské rady António Costa. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie návrh podporuje, Irsko, kde sídlí evropské centrály Apple, Alphabet/Google, Meta a Microsoftu, je proti. Návrh není schválen; pro NDX představuje potenciální dodatečné daňové náklady velkých technologických firem.",
           "en": "EU | European Commission Executive Vice-President Teresa Ribera backed the proposed 3% digital tax on large technology companies, revived in November by European Council President António Costa. Estimated annual proceeds of EUR 5.9 billion (USD 6.45 billion) could fund European cloud computing, AI and skills development. France supports the proposal, while Ireland, home to the European headquarters of Apple, Alphabet/Google, Meta and Microsoft, opposes it. The proposal has not been approved; for NDX it represents potential additional tax costs for major technology companies."
-        }
-      }
-    },
-    {
-      "eventKey": "sp-global-credit-outlook-ai-capex-20261204",
-      "title": "S&P Global Ratings | Výhled úvěrového trhu pro rok 2027 předpokládá celkové kapitálové výdaje hyperscalerů přes 8 bil. USD v letech 2025–2030 a růst globální emise dluhopisů o 2,7 % v roce 2027. Agentura očekává stabilní míru defaultů, ale upozorňuje na rostoucí zadlužení, koncentraci a riziko pomalé monetizace AI. Zpomalení investic by zasáhlo i polovodiče a infrastrukturu; jde o výhled, nikoli změnu ratingu.",
-      "publishedAtUtc": "2026-12-04T10:00:00Z",
-      "publishedAtPrague": "04. 12. 2026, 11:00",
-      "time": "04. 12. 2026, 11:00",
-      "importanceScore": 75,
-      "category": "sector",
-      "source": "S&P Global Ratings / PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html",
-      "sourceLinks": [
-        {
-          "label": "S&P Global Ratings / PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "S&P Global Ratings | Výhled úvěrového trhu pro rok 2027 předpokládá celkové kapitálové výdaje hyperscalerů přes 8 bil. USD v letech 2025–2030 a růst globální emise dluhopisů o 2,7 % v roce 2027. Agentura očekává stabilní míru defaultů, ale upozorňuje na rostoucí zadlužení, koncentraci a riziko pomalé monetizace AI. Zpomalení investic by zasáhlo i polovodiče a infrastrukturu; jde o výhled, nikoli změnu ratingu.",
-          "en": "S&P Global Ratings | Its 2027 credit outlook projects total hyperscaler capital expenditure above USD 8 trillion in 2025–2030 and global bond issuance growth of 2.7% in 2027. It expects stable default rates but warns of rising leverage, concentration and the risk of slow AI monetization. An investment slowdown would also affect semiconductors and infrastructure; this is an outlook, not a rating action."
         }
       }
     }
