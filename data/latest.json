@@ -1,6 +1,6 @@
 {
-  "updatedAtPrague": "05. 12. 2026 22:01 CET",
-  "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ (Nasdaq zobrazuje rozpornou změnu).",
+  "updatedAtPrague": "05. 12. 2026 22:57 CET",
+  "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq, WSJ a historickými daty Yahoo; denní změna −2,59 % dle WSJ a Yahoo.",
   "ndx": {
     "value": 26895.39,
     "changePercent": -2.59,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. nezávisle potvrzena ve sloupci > SMA50 StockCurry; publisher uvádí chybných 47,52 % a jeho updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty bez přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
+    "reason": "MA50 breadth 48,51 % (49/101) k 4. 12. potvrzena ve sloupci > SMA50 StockCurry; publisher uvádí 47,52 % ze sloupce RSI_D > 50 a jeho updater selhal. RSI14 45,19 a NDX 6,30 % pod MA50 převzaty bez nezávislého přepočtu. VXN 30,33 (+14,63 %, 4. 12.) potvrzen."
   },
-  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry uvádí MA50 breadth 48,51 % (49/101), nikoli 47,52 % z publisheru; updater breadth selhal. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
+  "driver": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ a Yahoo); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry potvrzuje MA50 breadth 48,51 % (49/101); updater breadth selhal a publisher stále zobrazuje 47,52 % z jiného sloupce. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
   "news": [
     {
       "eventKey": "foxconn-november-revenue-20261205",
@@ -73,36 +73,6 @@
           "en": "Tesla | US regulator NHTSA rejected a June 2023 petition seeking a recall of approximately 2.2 million Model S, 3, X and Y vehicles manufactured from 2013 to 2023 over alleged unintended acceleration. The agency found no basis for the electronic-defect theory and identified driver error as the likely cause of the cited incidents. Tesla did not immediately respond to Reuters' request for comment. The decision reduces this specific recall-cost risk, not all of the company's safety or legal risks."
         }
       }
-    },
-    {
-      "eventKey": "nvda-sec-nt10q-controls-20261204",
-      "title": "NVIDIA | Formulář 12b-25 přijatý SEC 4. 12. ve 22:45 CET potvrzuje odklad výkazu 10-Q za čtvrtletí končící 25. 10. Společnost identifikovala závažné nedostatky v interních kontrolách finančního výkaznictví; dřívější závěry vedení a auditora PwC o účinnosti vybraných kontrol již nejsou spolehlivé. Podle společnosti nedostatky nezpůsobily nesprávnosti v dříve zveřejněných účetních výkazech, mohou však vést k budoucím nezjištěným významným nesprávnostem. Probíhá nezávislé vyšetřování možných porušení pravidel a přezkum dodávek kontrolovaných produktů na Tchaj-wanu i zveřejněných informací po slyšeních v Kongresu. NVIDIA hodlá podat výkaz v prodloužené lhůtě. Relevantní pro regulatorní, účetní a reputační riziko významné složky NDX.",
-      "publishedAtUtc": "2026-12-04T21:45:13Z",
-      "publishedAtPrague": "04. 12. 2026, 22:45",
-      "time": "04. 12. 2026, 22:45",
-      "importanceScore": 94,
-      "category": "corporate",
-      "source": "SEC / NVIDIA",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-      "sourceLinks": [
-        {
-          "label": "SEC Form 12b-25",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
-        },
-        {
-          "label": "SEC acceptance",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
-        }
-      ],
-      "ndxRelevant": true,
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "NVIDIA | Formulář 12b-25 přijatý SEC 4. 12. ve 22:45 CET potvrzuje odklad výkazu 10-Q za čtvrtletí končící 25. 10. Společnost identifikovala závažné nedostatky v interních kontrolách finančního výkaznictví; dřívější závěry vedení a auditora PwC o účinnosti vybraných kontrol již nejsou spolehlivé. Podle společnosti nedostatky nezpůsobily nesprávnosti v dříve zveřejněných účetních výkazech, mohou však vést k budoucím nezjištěným významným nesprávnostem. Probíhá nezávislé vyšetřování možných porušení pravidel a přezkum dodávek kontrolovaných produktů na Tchaj-wanu i zveřejněných informací po slyšeních v Kongresu. NVIDIA hodlá podat výkaz v prodloužené lhůtě. Relevantní pro regulatorní, účetní a reputační riziko významné složky NDX.",
-          "en": "NVIDIA | Form 12b-25 accepted by the SEC on 4 December at 22:45 CET confirms the delay of the 10-Q for the quarter ended 25 October. The company identified material weaknesses in internal control over financial reporting; prior conclusions by management and auditor PwC on the effectiveness of selected controls should no longer be relied upon. According to the company, the weaknesses did not cause misstatements in previously issued financial statements but could allow future material misstatements to go undetected. An independent investigation into possible violations is ongoing, as are reviews of shipments of controlled products in Taiwan and disclosures following congressional hearings. NVIDIA intends to file within the extension period. Relevant to regulatory, accounting and reputational risks of a major NDX constituent."
-        }
-      },
-      "kind": "new"
     },
     {
       "eventKey": "bitcoin-weekend-selloff-20261205",
@@ -324,6 +294,30 @@
     }
   },
   "archive": [
+    {
+      "time": "05. 12. 2026 22:57 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. Makro 6/6 beze změny, Treasury 3/3, zprávy částečně ověřeny, NQ závěr potvrzen, kontrola futures zastaralá, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
+      "sourceLinks": [
+        {
+          "label": "WSJ NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "StockCurry breadth",
+          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % potvrzena, updater selhal. Makro 6/6 beze změny, Treasury 3/3, zprávy částečně ověřeny, NQ závěr potvrzen, kontrola futures zastaralá, RSI nepřepočteno, percentil 5denního výnosu rozporný, FX, komodity a TOP10 neúplně nezávisle ověřeny.",
+          "en": "Weekend: NDX at 26,895.39 points (−2.59%), VXN 30.33 (+14.63%), 4 December close. MA50 breadth of 48.51% confirmed; updater failed. All six macro references unchanged, all three Treasury maturities verified, news partially verified, NQ close confirmed, futures check stale, RSI not recalculated, five-day return percentile inconsistent, FX, commodities and Top 10 not fully independently verified."
+        }
+      }
+    },
     {
       "time": "05. 12. 2026 22:01 CET",
       "summary": "Víkend: NDX 26 895,39 b. (−2,59 % dle WSJ), VXN 30,33 (+14,63 %), závěr 4. 12. MA50 breadth 48,51 % dle StockCurry; publisher 47,52 % a updater selhal. Makro 6/6 beze změny, Treasury 3/3, zprávy částečně ověřeny, RSI nepřepočteno, kontrola futures zastaralá, FX, komodity a TOP10 neúplně ověřeny.",
@@ -657,30 +651,6 @@
         "summary": {
           "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) potvrzeny. Tesla rozšiřuje asistované řízení v Číně na vybrané modely; plné schválení FSD nepotvrzeno. Makro 6/6 ověřeno; zprávy částečně, breadth a RSI převzaty z publisheru bez nezávislého potvrzení hodnot v tomto běhu.",
           "en": "Weekend: NDX at 26,895.39 points (−2.59%, 4 December close) and VXN at 30.33 (+14.63%, 4 December) confirmed. Tesla is expanding assisted driving in China to selected models; full FSD approval is unconfirmed. All six macro references verified; news review partial; breadth and RSI taken from the publisher without independent confirmation of the values in this run."
-        }
-      }
-    },
-    {
-      "time": "05. 12. 2026 09:03 CET",
-      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a breadth 47,5 % potvrzeny. Francie podporuje schválení asistovaného řízení Tesla v EU, hlasování možné 15. 12.; zatím neschváleno. Makro 6/6 ověřeno, zprávy částečně, RSI bez nezávislého přepočtu.",
-      "sourceLinks": [
-        {
-          "label": "WSJ",
-          "url": "https://www.wsj.com/market-data/index/ndx"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/world/france-support-authorisation-teslas-assisted-driving-technology-eu-level-2026-12-04/"
-        },
-        {
-          "label": "Investing.com VXN",
-          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
-        }
-      ],
-      "translations": {
-        "summary": {
-          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a breadth 47,5 % potvrzeny. Francie podporuje schválení asistovaného řízení Tesla v EU, hlasování možné 15. 12.; zatím neschváleno. Makro 6/6 ověřeno, zprávy částečně, RSI bez nezávislého přepočtu.",
-          "en": "Weekend: NDX at 26,895.39 points (−2.59%, 4 December close), VXN at 30.33 (+14.63%, 4 December) and breadth of 47.5% confirmed. France supports EU approval of Tesla's assisted-driving system, with a possible vote on 15 December; approval has not yet been granted. All six macro references verified, news review partial, RSI not independently recalculated."
         }
       }
     }
@@ -1197,6 +1167,10 @@
     {
       "time": "04. 12. 2026 16:55 CET",
       "ndx": 26909.54
+    },
+    {
+      "time": "05. 12. 2026 22:57 CET",
+      "ndx": 26895.39
     }
   ],
   "sources": [
@@ -3255,13 +3229,21 @@
     {
       "name": "Yahoo Finance NQ",
       "url": "https://ca.finance.yahoo.com/quote/NQ%3DF/"
+    },
+    {
+      "name": "Yahoo Finance NDX daily",
+      "url": "https://finance.yahoo.com/quote/%5ENDX/history/?p=%5ENDX"
+    },
+    {
+      "name": "Yahoo Finance NQ daily",
+      "url": "https://finance.yahoo.com/quote/NQ%3DF/history/?p=NQ%3DF"
     }
   ],
-  "reportAtUtc": "2026-12-05T21:01:35.475000Z",
+  "reportAtUtc": "2026-12-05T21:57:24Z",
   "translations": {
     "driver": {
-      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry uvádí MA50 breadth 48,51 % (49/101), nikoli 47,52 % z publisheru; updater breadth selhal. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
-      "en": "NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ); VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q and uncertainty about returns on AI investment continue to weigh on sentiment. StockCurry reports MA50 breadth of 48.51% (49/101), not the publisher's 47.52%; the breadth updater failed. No additional major news with verified original publication time; news review partial."
+      "cs": "NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ a Yahoo); VXN 30,33 (+14,63 %). Odklad výkazu NVIDIA 10-Q a nejistá návratnost investic do AI nadále zatěžují sentiment. StockCurry potvrzuje MA50 breadth 48,51 % (49/101); updater breadth selhal a publisher stále zobrazuje 47,52 % z jiného sloupce. Bez další zásadní novinky s ověřeným původním časem; kontrola zpráv částečná.",
+      "en": "NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ and Yahoo); VXN 30.33 (+14.63%). NVIDIA's delayed 10-Q and uncertainty about returns on AI investment continue to weigh on sentiment. StockCurry confirms MA50 breadth of 48.51% (49/101); the breadth updater failed and the publisher still displays 47.52% from a different column. No additional major news with verified original publication time; news review partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; poslední společné datum 2Y/10Y/30Y 3. 12.). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
