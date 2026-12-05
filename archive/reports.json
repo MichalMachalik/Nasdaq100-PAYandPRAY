@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "archive": [
     {
+      "time": "05. 12. 2026 09:03 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a breadth 47,5 % potvrzeny. Francie podporuje schválení asistovaného řízení Tesla v EU, hlasování možné 15. 12.; zatím neschváleno. Makro 6/6 ověřeno, zprávy částečně, RSI bez nezávislého přepočtu.",
+      "sourceLinks": [
+        {
+          "label": "WSJ",
+          "url": "https://www.wsj.com/market-data/index/ndx"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/france-support-authorisation-teslas-assisted-driving-technology-eu-level-2026-12-04/"
+        },
+        {
+          "label": "Investing.com VXN",
+          "url": "https://ng.investing.com/indices/cboe-nasdaq-100-voltility-historical-data"
+        }
+      ],
+      "translations": {
+        "summary": {
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a breadth 47,5 % potvrzeny. Francie podporuje schválení asistovaného řízení Tesla v EU, hlasování možné 15. 12.; zatím neschváleno. Makro 6/6 ověřeno, zprávy částečně, RSI bez nezávislého přepočtu.",
+          "en": "Weekend: NDX at 26,895.39 points (−2.59%, 4 December close), VXN at 30.33 (+14.63%, 4 December) and breadth of 47.5% confirmed. France supports EU approval of Tesla's assisted-driving system, with a possible vote on 15 December; approval has not yet been granted. All six macro references verified, news review partial, RSI not independently recalculated."
+        }
+      }
+    },
+    {
       "time": "05. 12. 2026 08:04 CET",
       "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 47,5 % potvrzena, RSI14 45,19 z publisheru. Reuters doplnil informace k výpovědi CEO NVIDIA; regulatorní riziko přetrvává. Makro 6/6 ověřeno; kontrola zpráv částečná.",
       "sourceLinks": [
