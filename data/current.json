@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 11:57 CET",
+  "updatedAtPrague": "05. 12. 2026 13:03 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ (Nasdaq zobrazuje rozpornou změnu).",
   "ndx": {
     "value": 26895.39,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 47,5 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen; FRED zatím k 3. 12."
+    "reason": "MA50 breadth 47,5 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen."
   },
-  "driver": "Páteční pokles cash NDX o 2,59 % a růst VXN na 30,33 (+14,63 %) byly znovu potvrzeny. Přetrvávají obavy z návratnosti investic do AI a regulatorní rizika NVIDIA. Reuters potvrzuje podporu Francie pro asistované řízení Tesla v EU při hlasování 15. 12.; původní čas publikace nebyl ověřen, proto zpráva není zařazena do rankingu. Kontrola zpráv je částečná.",
+  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq uvádí rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Přetrvávají obavy z návratnosti investic do AI a regulatorní rizika NVIDIA. Italská kybernetická agentura vyzvala k přípravě migrace šifrování; nejde o nové závazné lhůty. Kontrola zpráv je částečná.",
   "news": [
     {
       "eventKey": "nvda-house-transcript-release-20261204",
@@ -196,6 +196,32 @@
       }
     },
     {
+      "eventKey": "italy-encryption-migration-acn-20261205",
+      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních. Pro Nasdaq-100 jde o potenciální investice do bezpečnostních a cloudových služeb.",
+      "publishedAtUtc": "2026-12-05T08:57:00Z",
+      "publishedAtPrague": "05. 12. 2026, 09:57",
+      "time": "05. 12. 2026, 09:57",
+      "importanceScore": 60,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních. Pro Nasdaq-100 jde o potenciální investice do bezpečnostních a cloudových služeb.",
+          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions. For Nasdaq-100, this represents potential investment in security and cloud services."
+        }
+      }
+    },
+    {
       "eventKey": "alphabet-mozilla-p256-migration-20261204",
       "title": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
       "publishedAtUtc": "2026-12-05T00:02:00Z",
@@ -266,7 +292,7 @@
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
-  "macro": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). USA | Listopadové NFP −6 000 proti konsenzu +90 000 (BLS/Reuters, 4. 12.), nezaměstnanost 4,0 % proti očekávaným 4,1 %.",
+  "macro": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
   "regulation": null,
   "technical": {
     "support": null,
@@ -2318,17 +2344,21 @@
     {
       "name": "Fed December calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
     }
   ],
-  "reportAtUtc": "2026-12-05T10:57:56Z",
+  "reportAtUtc": "2026-12-05T12:03:14Z",
   "translations": {
     "driver": {
-      "cs": "Páteční pokles cash NDX o 2,59 % a růst VXN na 30,33 (+14,63 %) byly znovu potvrzeny. Přetrvávají obavy z návratnosti investic do AI a regulatorní rizika NVIDIA. Reuters potvrzuje podporu Francie pro asistované řízení Tesla v EU při hlasování 15. 12.; původní čas publikace nebyl ověřen, proto zpráva není zařazena do rankingu. Kontrola zpráv je částečná.",
-      "en": "Friday’s 2.59% drop in cash NDX and rise in VXN to 30.33 (+14.63%) were reconfirmed. Concerns about returns on AI investment and NVIDIA’s regulatory risks persist. Reuters confirms France’s support for Tesla assisted driving in the EU at the 15 December vote; the original publication time was not verified, so the item is excluded from the ranking. News review is partial."
+      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq uvádí rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Přetrvávají obavy z návratnosti investic do AI a regulatorní rizika NVIDIA. Italská kybernetická agentura vyzvala k přípravě migrace šifrování; nejde o nové závazné lhůty. Kontrola zpráv je částečná.",
+      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ; Nasdaq reports an inconsistent daily change). VXN rose to 30.33 (+14.63%). Concerns about returns on AI investment and NVIDIA’s regulatory risks persist. Italy’s cybersecurity agency urged preparations for encryption migration; these are not new binding deadlines. News review is partial."
     },
     "macro": {
-      "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). USA | Listopadové NFP −6 000 proti konsenzu +90 000 (BLS/Reuters, 4. 12.), nezaměstnanost 4,0 % proti očekávaným 4,1 %.",
-      "en": "US10Y | 3 December: 5.08% | 2 December: 5.07% | +1 bp (FRED). USA | November nonfarm payrolls −6,000 versus consensus +90,000 (BLS/Reuters, 4 December), unemployment 4.0% versus expected 4.1%."
+      "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
+      "en": "US10Y | 3 December: 5.08% | 2 December: 5.07% | +1 bp (FRED). Official policy rates: Fed 3.75–4.00%, ECB 2.50%, CNB 4.00%; real GDP Q3 2026 year on year: USA +2.3%, EU +1.5%, Czechia +1.7%."
     }
   }
 }

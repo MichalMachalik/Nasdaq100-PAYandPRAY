@@ -5,6 +5,58 @@
   "sourcePolicy": "Primary EU institutions, central banks, statistics offices, official investor relations and reputable financial news. Original publication time only; separate EU relevance.",
   "news": [
     {
+      "eventKey": "belgium-budget-coalition-talks-20261205",
+      "title": "Belgie | Premiér svolal koaliční jednání o rozpočtu na 7. 12. ve 14:00 CET; dohodu chce do 31. 12. Podle Reuters požaduje úspory 10 mld. EUR, zatímco socialisté chtějí vyšší zdanění majetku místo části škrtů ve zdravotnictví a sociální oblasti. Evropská komise očekává deficit za rok 2026 ve výši 5,2 % HDP. Rozpočet není schválen; relevantní pro fiskální riziko a belgické státní dluhopisy.",
+      "publishedAtUtc": "2026-12-05T11:24:00Z",
+      "publishedAtPrague": "05. 12. 2026, 12:24",
+      "time": "05. 12. 2026, 12:24",
+      "importanceScore": 75,
+      "category": "macro",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/finance/belgiums-pm-calls-coalition-budget-talks-monday-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/finance/belgiums-pm-calls-coalition-budget-talks-monday-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Belgie | Premiér svolal koaliční jednání o rozpočtu na 7. 12. ve 14:00 CET; dohodu chce do 31. 12. Podle Reuters požaduje úspory 10 mld. EUR, zatímco socialisté chtějí vyšší zdanění majetku místo části škrtů ve zdravotnictví a sociální oblasti. Evropská komise očekává deficit za rok 2026 ve výši 5,2 % HDP. Rozpočet není schválen; relevantní pro fiskální riziko a belgické státní dluhopisy.",
+          "en": "Belgium | The prime minister called coalition budget talks for 7 December at 14:00 CET and seeks an agreement by 31 December. According to Reuters, he seeks EUR 10 billion in savings, while the socialists want higher wealth taxes instead of some healthcare and welfare cuts. The European Commission forecasts a 2026 deficit of 5.2% of GDP. The budget has not been approved; relevant to fiscal risk and Belgian government bonds."
+        }
+      }
+    },
+    {
+      "eventKey": "italy-encryption-migration-acn-20261205",
+      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
+      "publishedAtUtc": "2026-12-05T08:57:00Z",
+      "publishedAtPrague": "05. 12. 2026, 09:57",
+      "time": "05. 12. 2026, 09:57",
+      "importanceScore": 66,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
+          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions."
+        }
+      }
+    },
+    {
       "eventKey": "intesa-mps-government-approval-20261204",
       "title": "Intesa Sanpaolo | Italská vláda 4. 12. bez dalších závazných podmínek schválila převzetí Monte dei Paschi di Siena za 34,5 mld. EUR. Nabídka byla oznámena v červnu a zahájena v listopadu po povolení ECB a italského regulátora kapitálového trhu; antimonopolní úřad ji tento týden schválil podmíněně. Poslední regulatorní překážka byla odstraněna, nikoli však dokončena samotná transakce. Relevantní pro konsolidaci evropského bankovnictví.",
       "publishedAtUtc": "2026-12-04T20:19:00Z",
@@ -362,6 +414,32 @@
       }
     },
     {
+      "eventKey": "legrand-share-buyback-agreement-20261204",
+      "title": "Legrand | Francouzská společnost uzavřela smlouvu s poskytovatelem investičních služeb na odkup nejvýše 250 000 vlastních akcií (přibližně 0,10 % kapitálu), za maximální cenu 250 EUR za akcii podle pověření valné hromady. Odkup má probíhat od 7. do nejpozději 18. 12. 2026; akcie mají být především použity na vypořádání splatných výkonnostních akciových plánů. Jde o oznámení smlouvy, nikoli dokončený odkup; relevantní pro kapitálovou politiku evropského emitenta.",
+      "importanceScore": 50,
+      "euRelevant": true,
+      "source": "Legrand / Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261204848296/en/",
+      "sourceLinks": [
+        {
+          "label": "Legrand / Business Wire (originál identifikován v tiskové zprávě)",
+          "url": "https://www.businesswire.com/news/home/20261204848296/en/"
+        }
+      ],
+      "time": "04. 12. 2026, 18:00",
+      "publishedAtPrague": "04. 12. 2026, 18:00",
+      "publishedAtUtc": "2026-12-04T17:00:00Z",
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Legrand | Francouzská společnost uzavřela smlouvu s poskytovatelem investičních služeb na odkup nejvýše 250 000 vlastních akcií (přibližně 0,10 % kapitálu), za maximální cenu 250 EUR za akcii podle pověření valné hromady. Odkup má probíhat od 7. do nejpozději 18. 12. 2026; akcie mají být především použity na vypořádání splatných výkonnostních akciových plánů. Jde o oznámení smlouvy, nikoli dokončený odkup; relevantní pro kapitálovou politiku evropského emitenta.",
+          "en": "Legrand | The French company signed an agreement with an investment services provider to repurchase up to 250,000 of its own shares (approximately 0.10% of capital), at a maximum price of EUR 250 per share under the shareholders' authorization. Purchases are expected to run from 7 December until 18 December 2026 at the latest; the shares are mainly intended to settle maturing performance share plans. This is the announcement of an agreement, not a completed buyback; relevant to the European issuer's capital policy."
+        }
+      },
+      "category": "corporate",
+      "kind": "new"
+    },
+    {
       "eventKey": "eurobattery-minerals-ceo-change-20261204",
       "title": "Eurobattery Minerals | Švédská těžební společnost s okamžitou účinností odvolala CEO Roberta Garcíu Martíneze a nahradila jej Ilari Kinnunenem, dosavadním jednatelem FinnCobalt Oy. Mimořádná valná hromada 4. 12. odvolala Martíneze také z představenstva, zvolila Ville Salonen a Jakob Fauser jako nové členy a Markuse Ekberga jako předsedu. Relevantní pro kontinuitu řízení evropských projektů těžby kritických surovin; finanční dopad nebyl vyčíslen.",
       "publishedAtUtc": "2026-12-04T17:30:00Z",
@@ -472,34 +550,9 @@
           "en": "Aedifica | On 4 December the Belgian REIT repurchased 8,300 of its own shares on Euronext Brussels at an average of EUR 67.53, for a total of EUR 560,464, in connection with executive committee remuneration under the shareholder authorization of 14 May 2024. Relevant to capital transactions and executive remuneration; no cancellation of the shares was announced."
         }
       }
-    },
-    {
-      "eventKey": "ls-telcom-fy2026-preliminary-guidance-20261204",
-      "title": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
-      "publishedAtUtc": "2026-12-04T11:41:00Z",
-      "publishedAtPrague": "04. 12. 2026, 12:41",
-      "time": "04. 12. 2026, 12:41",
-      "importanceScore": 51,
-      "category": "corporate",
-      "source": "LS telcom / EQS",
-      "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "sourceLinks": [
-        {
-          "label": "LS telcom / EQS",
-          "url": "https://www.eqs-news.com/de/news/corporate/ls-telcom-mit-umsatzwachstum-von-6-und-moderatem-ergebnisanstieg-im-geschaeftsjahr-2025-2026/649b7d72-9ba7-434e-863c-5acb36c2d6cd_de"
-        }
-      ],
-      "translations": {
-        "title": {
-          "cs": "LS telcom | Předběžné tržby za 2025/2026 vzrostly o 6,2 % na 38,8 mil. EUR z 36,6 mil. EUR, EBIT na 813 tis. EUR ze 722 tis. EUR, v rámci výhledu. Obranné a sportovní projekty podpořily růst; podíl obrany na tržbách stoupl z 16,4 % na 26,2 %, export činil 89 %. Zajištěné zakázky k 30. 9. vzrostly na 40,5 mil. EUR z 36,4 mil. EUR. Pro 2026/2027 firma čeká tržby 38–44 mil. EUR a EBIT 0,5–1,4 mil. EUR. Relevantní pro německé technologie správy rádiového spektra a obranné zakázky.",
-          "en": "LS telcom | Preliminary FY2025/2026 revenue rose 6.2% to EUR 38.8 million from EUR 36.6 million, and EBIT increased to EUR 813,000 from EUR 722,000, within guidance. Defence and sporting-event projects supported growth; defence's share of revenue rose from 16.4% to 26.2%, with exports accounting for 89%. Secured orders as of 30 September rose to EUR 40.5 million from EUR 36.4 million. For FY2026/2027, the company expects revenue of EUR 38–44 million and EBIT of EUR 0.5–1.4 million. Relevant to German radio-spectrum management technology and defence orders."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-05T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-05T11:19:37Z"
+  "lastAttemptAtUtc": "2026-12-05T12:03:14Z"
 }
