@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 01:03 CET",
+  "updatedAtPrague": "05. 12. 2026 01:57 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 47,5 % (48/101, StockCurry 47,52 % k 4. 12., 3. 12. 48,51 %); RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. dle publisheru, historie Yahoo nezávisle nedostupná. VXN 26,46 k 3. 12. (FRED)."
   },
-  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ). Po potvrzení odkladu výkazu 10-Q a nedostatků finančních kontrol NVIDIA pokračoval tlak na akcie AI: NVDA po řádné seanci ztrácela dalších 3,43 % v 01:01 CET dne 5. 12. (WSJ). Jde o after-hours akcie, nikoli novou kotaci cash NDX. Kontrola zpráv je částečná.",
+  "driver": "Cash NDX zůstává o víkendu na ověřeném závěru 4. 12. (26 895,39 b., −2,59 % dle WSJ). Po odkladu výkazu 10-Q NVIDIA pokračoval tlak na polovodiče: NVDA v after-hours ztrácela 3,56 % dne 5. 12. v 01:35 CET, MU 2,23 % v 01:55 CET. Nejde o nové kotace cash NDX. Reuters informoval o zveřejnění přepisu výpovědi CEO NVIDIA Kongresem; regulatorní riziko přetrvává. Původní čas této zprávy nebyl jednoznačně ověřen, proto není přidána do rankingu. Kontrola zpráv je částečná.",
   "news": [
     {
       "eventKey": "us-nfp-november-2026",
@@ -226,13 +226,13 @@
     {
       "ticker": "MU",
       "changePercent": -4.47,
-      "impact": "Závěr řádné seance 4. 12. 22:00 CET (WSJ).",
+      "impact": "Závěr řádné seance 4. 12. 22:00 CET (WSJ); after-hours −2,23 % dne 5. 12. v 01:55 CET.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/mu"
     },
     {
       "ticker": "NVDA",
       "changePercent": -7.81,
-      "impact": "Závěr řádné seance 4. 12. 22:00 CET (WSJ); after-hours −3,43 % dne 5. 12. v 01:01 CET.",
+      "impact": "Závěr řádné seance 4. 12. 22:00 CET (WSJ); after-hours −3,56 % dne 5. 12. v 01:35 CET.",
       "sourceUrl": "https://www.wsj.com/market-data/stock/nvda"
     }
   ],
@@ -270,26 +270,26 @@
   },
   "archive": [
     {
-      "time": "05. 12. 2026 01:03 CET",
-      "summary": "NDX víkend: potvrzený závěr 4. 12. 26 895,39 b. (−2,59 % dle WSJ). NVDA v after-hours 5. 12. v 01:01 CET −3,43 %. Breadth 47,5 % k 4. 12. potvrzena StockCurry. Kontrola zpráv částečná.",
+      "time": "05. 12. 2026 01:57 CET",
+      "summary": "NDX víkend: potvrzený závěr 4. 12. 26 895,39 b. (−2,59 %). NVDA after-hours −3,56 % (5. 12. 01:35 CET), MU −2,23 % (01:55 CET). Reuters informoval o zveřejnění přepisu výpovědi CEO NVIDIA; původní čas zprávy neověřen. Kontrola zpráv částečná.",
       "sourceLinks": [
         {
-          "label": "Nasdaq – NDX",
-          "url": "https://indexes.nasdaq.com/index/Overview/NDX"
+          "label": "WSJ – NDX",
+          "url": "https://www.wsj.com/market-data/index/ndx"
         },
         {
           "label": "WSJ – NVDA",
           "url": "https://www.wsj.com/market-data/stock/nvda"
         },
         {
-          "label": "StockCurry – breadth",
-          "url": "https://stockcurry.com/index_timeline.php?index=Nasdaq100&view=percent"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/"
         }
       ],
       "translations": {
         "summary": {
-          "cs": "NDX víkend: potvrzený závěr 4. 12. 26 895,39 b. (−2,59 % dle WSJ). NVDA v after-hours 5. 12. v 01:01 CET −3,43 %. Breadth 47,5 % k 4. 12. potvrzena StockCurry. Kontrola zpráv částečná.",
-          "en": "NDX weekend: confirmed 4 December close of 26,895.39 points (−2.59% according to WSJ). NVDA down 3.43% after hours on 5 December at 01:01 CET. Breadth of 47.5% as of 4 December confirmed by StockCurry. News checks partial."
+          "cs": "NDX víkend: potvrzený závěr 4. 12. 26 895,39 b. (−2,59 %). NVDA after-hours −3,56 % (5. 12. 01:35 CET), MU −2,23 % (01:55 CET). Reuters informoval o zveřejnění přepisu výpovědi CEO NVIDIA; původní čas zprávy neověřen. Kontrola zpráv částečná.",
+          "en": "NDX weekend: confirmed 4 December close of 26,895.39 points (−2.59%). NVDA down 3.56% after hours (5 December 01:35 CET), MU down 2.23% (01:55 CET). Reuters reported the release of the NVIDIA CEO testimony transcript; original publication time unverified. News checks partial."
         }
       }
     }
@@ -2738,7 +2738,7 @@
       "url": "https://finance.yahoo.com/quote/MU/history/"
     },
     {
-      "name": "WSJ NDX",
+      "name": "WSJ – NDX",
       "url": "https://www.wsj.com/market-data/index/ndx"
     },
     {
@@ -2788,13 +2788,17 @@
     {
       "name": "WSJ – MU",
       "url": "https://www.wsj.com/market-data/stock/mu"
+    },
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/"
     }
   ],
-  "reportAtUtc": "2026-12-05T00:03:53Z",
+  "reportAtUtc": "2026-12-05T00:57:28Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ). Po potvrzení odkladu výkazu 10-Q a nedostatků finančních kontrol NVIDIA pokračoval tlak na akcie AI: NVDA po řádné seanci ztrácela dalších 3,43 % v 01:01 CET dne 5. 12. (WSJ). Jde o after-hours akcie, nikoli novou kotaci cash NDX. Kontrola zpráv je částečná.",
-      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ). Following NVIDIA's confirmation of a delayed 10-Q filing and financial control weaknesses, pressure on AI stocks continued: NVDA was down another 3.43% after the regular session at 01:01 CET on 5 December (WSJ). This is an after-hours stock quote, not a new cash NDX quote. News checks are partial."
+      "cs": "Cash NDX zůstává o víkendu na ověřeném závěru 4. 12. (26 895,39 b., −2,59 % dle WSJ). Po odkladu výkazu 10-Q NVIDIA pokračoval tlak na polovodiče: NVDA v after-hours ztrácela 3,56 % dne 5. 12. v 01:35 CET, MU 2,23 % v 01:55 CET. Nejde o nové kotace cash NDX. Reuters informoval o zveřejnění přepisu výpovědi CEO NVIDIA Kongresem; regulatorní riziko přetrvává. Původní čas této zprávy nebyl jednoznačně ověřen, proto není přidána do rankingu. Kontrola zpráv je částečná.",
+      "en": "Cash NDX remains at the verified 4 December close over the weekend (26,895.39 points, −2.59% according to WSJ). Semiconductor stocks remained under pressure following NVIDIA's delayed 10-Q filing: NVDA was down 3.56% after hours on 5 December at 01:35 CET, and MU was down 2.23% at 01:55 CET. These are not new cash NDX quotes. Reuters reported that Congress released the transcript of NVIDIA's CEO testimony; regulatory risk persists. The original publication time of this report could not be verified unambiguously, so it has not been added to the ranking. News checks are partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). Michigan | 4. 12.: předběžná prosincová důvěra 55,7 vs. 51,5 v listopadu; roční inflační očekávání 3,5 % vs. 3,7 %, dlouhodobá 3,2 % vs. 3,3 %.",
