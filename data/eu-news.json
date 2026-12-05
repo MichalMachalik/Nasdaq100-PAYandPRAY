@@ -121,6 +121,32 @@
       }
     },
     {
+      "eventKey": "argan-exceptional-distribution-20261204",
+      "publishedAtUtc": "2026-12-04T18:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 19:00",
+      "time": "04. 12. 2026, 19:00",
+      "importanceScore": 65,
+      "category": "corporate",
+      "source": "ARGAN / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415797/0/en/argan-announces-the-payment-of-an-exceptional-distribution-of-11-per-share.html",
+      "sourceLinks": [
+        {
+          "label": "ARGAN / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415797/0/en/argan-announces-the-payment-of-an-exceptional-distribution-of-11-per-share.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "title": "ARGAN | V souvislosti s plánovaným sloučením s belgickou WDP francouzská logistická realitní společnost oznámila mimořádnou výplatu 11 EUR na akcii, celkem 283 237 812 EUR. Po schválení akcionáři obou společností bude výplata 16. 12., ex-date 14. 12. a rozhodný den 15. 12. Výplata je vrácením kapitálových vkladů, nikoli běžnou dividendou. Relevantní pro kapitálovou strukturu a konsolidaci evropských logistických nemovitostí.",
+      "translations": {
+        "title": {
+          "cs": "ARGAN | V souvislosti s plánovaným sloučením s belgickou WDP francouzská logistická realitní společnost oznámila mimořádnou výplatu 11 EUR na akcii, celkem 283 237 812 EUR. Po schválení akcionáři obou společností bude výplata 16. 12., ex-date 14. 12. a rozhodný den 15. 12. Výplata je vrácením kapitálových vkladů, nikoli běžnou dividendou. Relevantní pro kapitálovou strukturu a konsolidaci evropských logistických nemovitostí.",
+          "en": "ARGAN | In connection with its planned merger into Belgian WDP, the French logistics property company announced an exceptional distribution of EUR 11 per share, totaling EUR 283,237,812. Following shareholder approval at both companies, payment is scheduled for 16 December, with an ex-date of 14 December and record date of 15 December. The distribution is a repayment of capital contributions, not an ordinary dividend. Relevant to capital structure and consolidation in European logistics real estate."
+        }
+      }
+    },
+    {
       "eventKey": "ecb-vujcic-ai-productivity-20261204",
       "title": "ECB | Viceprezident Boris Vujčić uvedl, že podle odhadu pracovníků ECB může rychlé a široké zavádění AI v příštím desetiletí zvýšit roční růst produktivity eurozóny o 0,3–0,4 procentního bodu. V uplynulém desetiletí růst produktivity činil přibližně 0,5–0,6 % ročně. AI v práci využívá více než polovina pracovníků eurozóny, dvojnásobný podíl proti roku 2024; reálné digitální investice od roku 2014 stouply o 73 %, z 2,3 % HDP na 3,3 % v prvním pololetí 2026. Závislost na amerických a čínských technologiích zároveň zvyšuje náklady na duševní vlastnictví a riziko omezení přístupu. Jde o podmíněný odhad, nikoli realizovaný růst; relevantní pro potenciální produkt evropské ekonomiky a investice do digitální infrastruktury.",
       "publishedAtUtc": "2026-12-04T08:20:00Z",
@@ -720,5 +746,5 @@
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-04T06:00:33.282Z",
-  "lastAttemptAtUtc": "2026-12-05T01:20:43Z"
+  "lastAttemptAtUtc": "2026-12-05T02:01:09Z"
 }
