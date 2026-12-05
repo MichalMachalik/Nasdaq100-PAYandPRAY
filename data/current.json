@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 09:03 CET",
+  "updatedAtPrague": "05. 12. 2026 09:58 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -15,9 +15,9 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 47,5 % (48/101; StockCurry 47,52 %) potvrzena k 4. 12.; RSI14 45,19 a NDX 6,30 % pod MA50 převzaty z publisheru bez nezávislého přepočtu. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com)."
+    "reason": "MA50 breadth 47,5 % (48/101), RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru; hodnoty breadth a RSI v tomto běhu nezávisle nepotvrzeny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen."
   },
-  "driver": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) potvrzeny. Francie podle Reuters 4. 12. oznámila podporu schválení asistovaného řízení Tesla v EU při jednání 15. 12.; rozhodnutí dosud nepadlo. Původní čas článku nebyl nezávisle potvrzen, proto není v rankingu. Přetrvává regulatorní riziko NVIDIA; kontrola novinek částečná.",
+  "driver": "Víkend: cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) znovu potvrzeny. Tesla podle Reuters 4. 12. oznámila rozšíření asistovaného řízení na vybrané modely v Číně; aktivace má trvat dva až šest týdnů. Nejde o potvrzení plného schválení FSD. Původní čas publikace nebyl ověřen, proto zpráva není v rankingu. Přetrvávají rizika interních kontrol a exportních omezení NVIDIA; kontrola zpráv částečná.",
   "news": [
     {
       "eventKey": "nvda-house-transcript-release-20261204",
@@ -2336,13 +2336,17 @@
     {
       "name": "Reuters – Tesla EU",
       "url": "https://www.reuters.com/world/france-support-authorisation-teslas-assisted-driving-technology-eu-level-2026-12-04/"
+    },
+    {
+      "name": "Reuters – Tesla China",
+      "url": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/"
     }
   ],
-  "reportAtUtc": "2026-12-05T08:03:33Z",
+  "reportAtUtc": "2026-12-05T08:58:56Z",
   "translations": {
     "driver": {
-      "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) potvrzeny. Francie podle Reuters 4. 12. oznámila podporu schválení asistovaného řízení Tesla v EU při jednání 15. 12.; rozhodnutí dosud nepadlo. Původní čas článku nebyl nezávisle potvrzen, proto není v rankingu. Přetrvává regulatorní riziko NVIDIA; kontrola novinek částečná.",
-      "en": "Weekend: NDX at 26,895.39 points (−2.59%, 4 December close) and VXN at 30.33 (+14.63%, 4 December) confirmed. Reuters reported on 4 December that France announced support for EU approval of Tesla's assisted-driving system at the 15 December meeting; no decision has been made yet. The article's original publication time was not independently confirmed, so it is excluded from the ranking. NVIDIA regulatory risk persists; news review is partial."
+      "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) znovu potvrzeny. Tesla podle Reuters 4. 12. oznámila rozšíření asistovaného řízení na vybrané modely v Číně; aktivace má trvat dva až šest týdnů. Nejde o potvrzení plného schválení FSD. Původní čas publikace nebyl ověřen, proto zpráva není v rankingu. Přetrvávají rizika interních kontrol a exportních omezení NVIDIA; kontrola zpráv částečná.",
+      "en": "Weekend: cash NDX at 26,895.39 points (−2.59%, 4 December close) and VXN at 30.33 (+14.63%, 4 December) reconfirmed. Reuters reported on 4 December that Tesla announced an assisted-driving upgrade for selected models in China, with activation expected to take two to six weeks. This does not confirm full FSD approval. The original publication time was not verified, so the story is excluded from the ranking. NVIDIA internal-control and export-restriction risks persist; news checks are partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). USA | Listopadové NFP −6 000 proti konsenzu +90 000 (BLS/Reuters, 4. 12.), nezaměstnanost 4,0 % proti očekávaným 4,1 %.",
