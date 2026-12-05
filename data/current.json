@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 14:36 CET",
+  "updatedAtPrague": "05. 12. 2026 15:01 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ (Nasdaq zobrazuje rozpornou změnu).",
   "ndx": {
     "value": 26895.39,
@@ -15,10 +15,35 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 47,5 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen."
+    "reason": "MA50 breadth 47,52 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen."
   },
-  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ a Yahoo; Nasdaq uvádí rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Reuters 4. 12. uvedl růst pětiletého CDS Oracle o 21,27 bb na rekordních 384,87 bb v souvislosti s obavami z expozice vůči OpenAI; jde o signál rizika financování infrastruktury AI. Regulatorní rizika NVIDIA přetrvávají. Kontrola zpráv je částečná; bez ověřeného původního času nebyla nová zpráva zařazena do poolu NDX. Technické skóre oversold není plně ověřené kvůli rozporu v percentilu pětidenního výnosu.",
+  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu); VXN uzavřel na 30,33 (+14,63 %). Riziko financování AI přetrvává: Reuters 4. 12. uvedl rekordní pětiletý CDS Oracle 384,87 bb (+21,27 bb). NHTSA zamítla žádost o svolání přibližně 2,2 mil. vozidel Tesla kvůli tvrzené neúmyslné akceleraci, což snižuje konkrétní riziko svolávacích nákladů. Kontrola zpráv je částečná; původní čas zprávy Oracle se nepodařilo potvrdit. Percentil pětidenního výnosu v oversold je rozporný.",
   "news": [
+    {
+      "eventKey": "tesla-nhtsa-acceleration-petition-denied-20261205",
+      "title": "Tesla | Americký úřad NHTSA zamítl žádost z června 2023 o svolání přibližně 2,2 mil. vozidel Model S, 3, X a Y vyrobených v letech 2013–2023 kvůli tvrzené neúmyslné akceleraci. Úřad nenašel oporu pro teorii elektronické závady a označil chybu řidiče za pravděpodobnou příčinu uvedených případů. Tesla na žádost Reuters o komentář bezprostředně nereagovala. Rozhodnutí snižuje konkrétní riziko nákladů na svolávací akci, nikoli všechna bezpečnostní či právní rizika společnosti.",
+      "publishedAtUtc": "2026-12-05T12:33:00Z",
+      "publishedAtPrague": "05. 12. 2026, 13:33",
+      "time": "05. 12. 2026, 13:33",
+      "importanceScore": 73,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Tesla | Americký úřad NHTSA zamítl žádost z června 2023 o svolání přibližně 2,2 mil. vozidel Model S, 3, X a Y vyrobených v letech 2013–2023 kvůli tvrzené neúmyslné akceleraci. Úřad nenašel oporu pro teorii elektronické závady a označil chybu řidiče za pravděpodobnou příčinu uvedených případů. Tesla na žádost Reuters o komentář bezprostředně nereagovala. Rozhodnutí snižuje konkrétní riziko nákladů na svolávací akci, nikoli všechna bezpečnostní či právní rizika společnosti.",
+          "en": "Tesla | US regulator NHTSA rejected a June 2023 petition seeking a recall of approximately 2.2 million Model S, 3, X and Y vehicles manufactured from 2013 to 2023 over alleged unintended acceleration. The agency found no basis for the electronic-defect theory and identified driver error as the likely cause of the cited incidents. Tesla did not immediately respond to Reuters' request for comment. The decision reduces this specific recall-cost risk, not all of the company's safety or legal risks."
+        }
+      }
+    },
     {
       "eventKey": "nvda-house-transcript-release-20261204",
       "title": "NVIDIA | Dva výbory Sněmovny reprezentantů USA 4. 12. zveřejnily přepis výpovědi CEO z 1. 12. Huang připustil existenci pašování a důkazy o přesměrování čipů v případu Super Micro, nadále však tvrdí, že NVIDIA dodržovala exportní předpisy. Předsedové výborů požadují přijetí legislativy o vývozních kontrolách do konce roku. Jde o další důkaz regulatorního rizika pro dodávky čipů a vedení společnosti, nikoli nové schválené omezení. Reuters v navazujícím přehledu doplnil, že Huang běžně mazal zprávy a nedokázal si vybavit, zda smazal komunikaci s prezidentem USA nebo ministrem obchodu; zvyšuje to nejistotu ohledně dohledu a dokumentace, nikoli důkaz porušení předpisů.",
@@ -2312,7 +2337,7 @@
       "url": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/"
     },
     {
-      "name": "Fed December calendar",
+      "name": "Fed calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     },
     {
@@ -2322,13 +2347,17 @@
     {
       "name": "Reuters Oracle",
       "url": "https://www.reuters.com/business/oracles-five-year-cds-widens-new-peak-bond-yield-hits-record-high-2026-12-04/"
+    },
+    {
+      "name": "Reuters Tesla",
+      "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/"
     }
   ],
-  "reportAtUtc": "2026-12-05T13:36:24Z",
+  "reportAtUtc": "2026-12-05T14:01:52Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ a Yahoo; Nasdaq uvádí rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Reuters 4. 12. uvedl růst pětiletého CDS Oracle o 21,27 bb na rekordních 384,87 bb v souvislosti s obavami z expozice vůči OpenAI; jde o signál rizika financování infrastruktury AI. Regulatorní rizika NVIDIA přetrvávají. Kontrola zpráv je částečná; bez ověřeného původního času nebyla nová zpráva zařazena do poolu NDX. Technické skóre oversold není plně ověřené kvůli rozporu v percentilu pětidenního výnosu.",
-      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ and Yahoo; Nasdaq displays a conflicting daily change). VXN rose to 30.33 (+14.63%). On 4 December Reuters reported that Oracle's five-year CDS rose by 21.27 bp to a record 384.87 bp amid concerns about exposure to OpenAI, a sign of AI infrastructure funding risk. NVIDIA regulatory risks persist. News review is partial; no new story was added to the NDX pool without a verified original publication time. The technical oversold score is not fully verified because of an inconsistency in the five-session return percentile."
+      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu); VXN uzavřel na 30,33 (+14,63 %). Riziko financování AI přetrvává: Reuters 4. 12. uvedl rekordní pětiletý CDS Oracle 384,87 bb (+21,27 bb). NHTSA zamítla žádost o svolání přibližně 2,2 mil. vozidel Tesla kvůli tvrzené neúmyslné akceleraci, což snižuje konkrétní riziko svolávacích nákladů. Kontrola zpráv je částečná; původní čas zprávy Oracle se nepodařilo potvrdit. Percentil pětidenního výnosu v oversold je rozporný.",
+      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ; Nasdaq shows a conflicting daily change); VXN closed at 30.33 (+14.63%). AI funding risk persists: on 4 December Reuters reported a record five-year Oracle CDS of 384.87 bp (+21.27 bp). NHTSA rejected a petition seeking a recall of approximately 2.2 million Tesla vehicles over alleged unintended acceleration, reducing this specific recall-cost risk. News review is partial; the original publication time of the Oracle story could not be confirmed. The five-session return percentile in the oversold score is inconsistent."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; údaje za 4. 12. se v tomto běhu nepodařilo potvrdit v oficiální řadě CMT). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
