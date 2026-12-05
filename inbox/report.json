@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 14:36 CET",
+  "updatedAtPrague": "05. 12. 2026 15:01 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ (Nasdaq zobrazuje rozpornou změnu).",
   "ndx": {
     "value": 26895.39,
@@ -15,32 +15,49 @@
   "sentiment": {
     "label": "Medvědí",
     "trend": "→",
-    "reason": "MA50 breadth 47,5 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen."
+    "reason": "MA50 breadth 47,52 % (48/101, StockCurry, 4. 12.) nezávisle potvrzena. RSI14 45,19 a NDX 6,30 % pod MA50 k 4. 12. převzaty z publisheru, nezávisle nepřepočteny. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com) potvrzen."
   },
-  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ a Yahoo; Nasdaq uvádí rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Reuters 4. 12. uvedl růst pětiletého CDS Oracle o 21,27 bb na rekordních 384,87 bb v souvislosti s obavami z expozice vůči OpenAI; jde o signál rizika financování infrastruktury AI. Regulatorní rizika NVIDIA přetrvávají. Kontrola zpráv je částečná; bez ověřeného původního času nebyla nová zpráva zařazena do poolu NDX. Technické skóre oversold není plně ověřené kvůli rozporu v percentilu pětidenního výnosu.",
+  "driver": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu); VXN uzavřel na 30,33 (+14,63 %). Riziko financování AI přetrvává: Reuters 4. 12. uvedl rekordní pětiletý CDS Oracle 384,87 bb (+21,27 bb). NHTSA zamítla žádost o svolání přibližně 2,2 mil. vozidel Tesla kvůli tvrzené neúmyslné akceleraci, což snižuje konkrétní riziko svolávacích nákladů. Kontrola zpráv je částečná; původní čas zprávy Oracle se nepodařilo potvrdit. Percentil pětidenního výnosu v oversold je rozporný.",
   "news": [
     {
-      "eventKey": "nvda-10q-filing-deadline-risk-20261204",
-      "title": "NVDA | NVIDIA 4. 12. potvrdila, že nestihne termín podání formuláře 10-Q za kvartál končící 25. 10. kvůli probíhajícímu šetření správní rady týkajícímu se CEO a možného porušení exportních pravidel. Firma odhalila závažné nedostatky v interních kontrolách finančního výkaznictví, včetně selhání vedení při oznamování možných střetů zájmů; dosavadní účetní výkazy podle firmy nebyly v důsledku těchto nedostatků zkresleny, dřívější závěry o účinnosti kontrol však již nelze považovat za spolehlivé. Přezkoumává také dodávky regulovaných produktů na Tchaj-wanu a související účetní dopady. Výsledky zveřejnila 17. 11.; 10-Q chce podat v rámci prodloužené lhůty, nikoli garantovaného termínu. Akcie v řádné seanci 4. 12. uzavřely o 7,81 % níže. Zvýšené riziko pro důvěru investorů, účetní transparentnost a ocenění polovodičů. Podle formuláře přijatého SEC 4. 12. ve 22:45:13 CET již nelze spoléhat ani na část zprávy auditora PwC o účinnosti interních kontrol k 25. 1. 2026; společnost hodlá výkaz podat během pětidenní prodloužené lhůty.",
-      "publishedAtUtc": "2026-12-04T14:59:00Z",
-      "publishedAtPrague": "04. 12. 2026, 15:59",
-      "time": "04. 12. 2026, 15:59",
-      "importanceScore": 90,
-      "category": "corporate",
-      "source": "MarketWatch / SEC",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f",
+      "eventKey": "tesla-nhtsa-acceleration-petition-denied-20261205",
+      "title": "Tesla | Americký úřad NHTSA zamítl žádost z června 2023 o svolání přibližně 2,2 mil. vozidel Model S, 3, X a Y vyrobených v letech 2013–2023 kvůli tvrzené neúmyslné akceleraci. Úřad nenašel oporu pro teorii elektronické závady a označil chybu řidiče za pravděpodobnou příčinu uvedených případů. Tesla na žádost Reuters o komentář bezprostředně nereagovala. Rozhodnutí snižuje konkrétní riziko nákladů na svolávací akci, nikoli všechna bezpečnostní či právní rizika společnosti.",
+      "publishedAtUtc": "2026-12-05T12:33:00Z",
+      "publishedAtPrague": "05. 12. 2026, 13:33",
+      "time": "05. 12. 2026, 13:33",
+      "importanceScore": 73,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/",
       "sourceLinks": [
         {
-          "label": "SEC – Form 12b-25",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
-        },
+          "label": "Reuters",
+          "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/"
+        }
+      ],
+      "ndxRelevant": true,
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Tesla | Americký úřad NHTSA zamítl žádost z června 2023 o svolání přibližně 2,2 mil. vozidel Model S, 3, X a Y vyrobených v letech 2013–2023 kvůli tvrzené neúmyslné akceleraci. Úřad nenašel oporu pro teorii elektronické závady a označil chybu řidiče za pravděpodobnou příčinu uvedených případů. Tesla na žádost Reuters o komentář bezprostředně nereagovala. Rozhodnutí snižuje konkrétní riziko nákladů na svolávací akci, nikoli všechna bezpečnostní či právní rizika společnosti.",
+          "en": "Tesla | US regulator NHTSA rejected a June 2023 petition seeking a recall of approximately 2.2 million Model S, 3, X and Y vehicles manufactured from 2013 to 2023 over alleged unintended acceleration. The agency found no basis for the electronic-defect theory and identified driver error as the likely cause of the cited incidents. Tesla did not immediately respond to Reuters' request for comment. The decision reduces this specific recall-cost risk, not all of the company's safety or legal risks."
+        }
+      }
+    },
+    {
+      "eventKey": "italy-encryption-migration-acn-20261205",
+      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních. Pro Nasdaq-100 jde o potenciální investice do bezpečnostních a cloudových služeb.",
+      "publishedAtUtc": "2026-12-05T08:57:00Z",
+      "publishedAtPrague": "05. 12. 2026, 09:57",
+      "time": "05. 12. 2026, 09:57",
+      "importanceScore": 60,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
+      "sourceLinks": [
         {
-          "label": "SEC – čas přijetí",
-          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
-        },
-        {
-          "label": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
         }
       ],
       "publicationTimeVerified": true,
@@ -48,8 +65,34 @@
       "kind": "new",
       "translations": {
         "title": {
-          "cs": "NVDA | NVIDIA 4. 12. potvrdila, že nestihne termín podání formuláře 10-Q za kvartál končící 25. 10. kvůli probíhajícímu šetření správní rady týkajícímu se CEO a možného porušení exportních pravidel. Firma odhalila závažné nedostatky v interních kontrolách finančního výkaznictví, včetně selhání vedení při oznamování možných střetů zájmů; dosavadní účetní výkazy podle firmy nebyly v důsledku těchto nedostatků zkresleny, dřívější závěry o účinnosti kontrol však již nelze považovat za spolehlivé. Přezkoumává také dodávky regulovaných produktů na Tchaj-wanu a související účetní dopady. Výsledky zveřejnila 17. 11.; 10-Q chce podat v rámci prodloužené lhůty, nikoli garantovaného termínu. Akcie v řádné seanci 4. 12. uzavřely o 7,81 % níže. Zvýšené riziko pro důvěru investorů, účetní transparentnost a ocenění polovodičů. Podle formuláře přijatého SEC 4. 12. ve 22:45:13 CET již nelze spoléhat ani na část zprávy auditora PwC o účinnosti interních kontrol k 25. 1. 2026; společnost hodlá výkaz podat během pětidenní prodloužené lhůty.",
-          "en": "NVDA | On 4 December NVIDIA confirmed it would miss the deadline for filing its Form 10-Q for the quarter ended 25 October because of the board's ongoing investigation involving its CEO and potential export-control violations. It identified material weaknesses in internal control over financial reporting, including management's failure to disclose potential conflicts of interest; according to the company these weaknesses had not misstated prior financial statements, but earlier conclusions on control effectiveness can no longer be relied upon. It is also reviewing shipments of controlled products in Taiwan and related accounting implications. It released results on 17 November and intends to file the 10-Q within the extension period, not a guaranteed date. Shares closed down 7.81% in the regular session on 4 December. Heightened risks to investor confidence, accounting transparency and semiconductor valuations. According to the form accepted by the SEC on 4 December at 22:45:13 CET, the portion of PwC's audit report concerning internal control effectiveness as of 25 January 2026 can no longer be relied upon either; the company intends to file within the five-day extension period."
+          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních. Pro Nasdaq-100 jde o potenciální investice do bezpečnostních a cloudových služeb.",
+          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions. For Nasdaq-100, this represents potential investment in security and cloud services."
+        }
+      }
+    },
+    {
+      "eventKey": "tsmc-arizona-investment-clarification-20261205",
+      "title": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
+      "publishedAtUtc": "2026-12-05T01:46:00Z",
+      "publishedAtPrague": "05. 12. 2026, 02:46",
+      "time": "05. 12. 2026, 02:46",
+      "importanceScore": 77,
+      "category": "sector",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
+          "en": "TSMC | Reuters reported that the company clarified its total planned Arizona investment remains USD 265 billion; USD 100 billion is already included, rather than an increase to USD 365 billion as stated by the White House. The fifth phase broke ground on 4 December; plans encompass 12 fabrication and packaging facilities and a research centre. The clarification is relevant to expected chip supply-chain capacity for Nasdaq-100 companies; it is not a new additional investment commitment."
         }
       }
     },
@@ -88,75 +131,19 @@
       }
     },
     {
-      "eventKey": "eu-ribera-digital-tax-20261204",
-      "title": "EU | Místopředsedkyně Evropské komise Teresa Ribera podpořila navrhovanou 3% digitální daň pro velké technologické společnosti, kterou v listopadu znovu otevřel předseda Evropské rady António Costa. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie návrh podporuje, Irsko, kde sídlí evropské centrály Apple, Alphabet/Google, Meta a Microsoftu, je proti. Návrh není schválen; pro NDX představuje potenciální dodatečné daňové náklady velkých technologických firem.",
-      "publishedAtUtc": "2026-12-04T15:27:00Z",
-      "publishedAtPrague": "04. 12. 2026, 16:27",
-      "time": "04. 12. 2026, 16:27",
-      "importanceScore": 86,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/"
-        },
-        {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "EU | Místopředsedkyně Evropské komise Teresa Ribera podpořila navrhovanou 3% digitální daň pro velké technologické společnosti, kterou v listopadu znovu otevřel předseda Evropské rady António Costa. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie návrh podporuje, Irsko, kde sídlí evropské centrály Apple, Alphabet/Google, Meta a Microsoftu, je proti. Návrh není schválen; pro NDX představuje potenciální dodatečné daňové náklady velkých technologických firem.",
-          "en": "EU | European Commission Executive Vice-President Teresa Ribera backed the proposed 3% digital tax on large technology companies, revived in November by European Council President António Costa. Estimated annual proceeds of EUR 5.9 billion (USD 6.45 billion) could fund European cloud computing, AI and skills development. France supports the proposal, while Ireland, home to the European headquarters of Apple, Alphabet/Google, Meta and Microsoft, opposes it. The proposal has not been approved; for NDX it represents potential additional tax costs for major technology companies."
-        }
-      }
-    },
-    {
-      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
-      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-      "publishedAtUtc": "2026-12-04T20:25:00Z",
-      "publishedAtPrague": "04. 12. 2026, 21:25",
-      "time": "04. 12. 2026, 21:25",
-      "importanceScore": 82,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
-        }
-      }
-    },
-    {
-      "eventKey": "tsmc-arizona-investment-clarification-20261205",
-      "title": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
-      "publishedAtUtc": "2026-12-05T01:46:00Z",
-      "publishedAtPrague": "05. 12. 2026, 02:46",
-      "time": "05. 12. 2026, 02:46",
-      "importanceScore": 77,
+      "eventKey": "alphabet-mozilla-p256-migration-20261204",
+      "title": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
+      "publishedAtUtc": "2026-12-05T00:02:00Z",
+      "publishedAtPrague": "05. 12. 2026, 01:02",
+      "time": "05. 12. 2026, 01:02",
+      "importanceScore": 73,
       "category": "sector",
       "source": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/",
+      "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
+          "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/"
         }
       ],
       "publicationTimeVerified": true,
@@ -164,8 +151,8 @@
       "kind": "new",
       "translations": {
         "title": {
-          "cs": "TSMC | Podle Reuters společnost upřesnila, že její celkové plánované investice v Arizoně zůstávají 265 mld. USD; částka 100 mld. USD je již zahrnuta, nejde o navýšení na 365 mld. USD, které uvedl Bílý dům. Pátá fáze projektu byla zahájena 4. 12.; plán zahrnuje 12 výrobních a pouzdřicích provozů a výzkumné centrum. Vyjasnění je relevantní pro očekávanou kapacitu dodavatelského řetězce čipů pro firmy Nasdaq-100, nejde o nový příslib dodatečných investic.",
-          "en": "TSMC | Reuters reported that the company clarified its total planned Arizona investment remains USD 265 billion; USD 100 billion is already included, rather than an increase to USD 365 billion as stated by the White House. The fifth phase broke ground on 4 December; plans encompass 12 fabrication and packaging facilities and a research centre. The clarification is relevant to expected chip supply-chain capacity for Nasdaq-100 companies; it is not a new additional investment commitment."
+          "cs": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
+          "en": "Alphabet | On 4 December Google and Mozilla announced a move away from certificates using the P-256 elliptic curve following an NSA warning about potential AI-related effects on cryptography. Chrome will display a full-page warning for affected websites after 15 March; Mozilla gave no deadline. Reuters reported that slightly more than half of certificates issued in November contained a public key derived from P-256. This represents potential migration costs and security risk for Alphabet and cloud companies, not confirmation of a practical break of P-256."
         }
       }
     },
@@ -196,19 +183,19 @@
       }
     },
     {
-      "eventKey": "alphabet-mozilla-p256-migration-20261204",
-      "title": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
-      "publishedAtUtc": "2026-12-05T00:02:00Z",
-      "publishedAtPrague": "05. 12. 2026, 01:02",
-      "time": "05. 12. 2026, 01:02",
-      "importanceScore": 73,
-      "category": "sector",
+      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
+      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+      "publishedAtUtc": "2026-12-04T20:25:00Z",
+      "publishedAtPrague": "04. 12. 2026, 21:25",
+      "time": "04. 12. 2026, 21:25",
+      "importanceScore": 82,
+      "category": "regulation",
       "source": "Reuters",
-      "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/",
+      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/"
+          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
         }
       ],
       "publicationTimeVerified": true,
@@ -216,25 +203,29 @@
       "kind": "new",
       "translations": {
         "title": {
-          "cs": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
-          "en": "Alphabet | On 4 December Google and Mozilla announced a move away from certificates using the P-256 elliptic curve following an NSA warning about potential AI-related effects on cryptography. Chrome will display a full-page warning for affected websites after 15 March; Mozilla gave no deadline. Reuters reported that slightly more than half of certificates issued in November contained a public key derived from P-256. This represents potential migration costs and security risk for Alphabet and cloud companies, not confirmation of a practical break of P-256."
+          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
         }
       }
     },
     {
-      "eventKey": "italy-encryption-migration-acn-20261205",
-      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních. Pro Nasdaq-100 jde o potenciální investice do bezpečnostních a cloudových služeb.",
-      "publishedAtUtc": "2026-12-05T08:57:00Z",
-      "publishedAtPrague": "05. 12. 2026, 09:57",
-      "time": "05. 12. 2026, 09:57",
-      "importanceScore": 60,
+      "eventKey": "eu-ribera-digital-tax-20261204",
+      "title": "EU | Místopředsedkyně Evropské komise Teresa Ribera podpořila navrhovanou 3% digitální daň pro velké technologické společnosti, kterou v listopadu znovu otevřel předseda Evropské rady António Costa. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie návrh podporuje, Irsko, kde sídlí evropské centrály Apple, Alphabet/Google, Meta a Microsoftu, je proti. Návrh není schválen; pro NDX představuje potenciální dodatečné daňové náklady velkých technologických firem.",
+      "publishedAtUtc": "2026-12-04T15:27:00Z",
+      "publishedAtPrague": "04. 12. 2026, 16:27",
+      "time": "04. 12. 2026, 16:27",
+      "importanceScore": 86,
       "category": "regulation",
       "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
+      "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
+          "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/"
+        },
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts"
         }
       ],
       "publicationTimeVerified": true,
@@ -242,8 +233,42 @@
       "kind": "new",
       "translations": {
         "title": {
-          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních. Pro Nasdaq-100 jde o potenciální investice do bezpečnostních a cloudových služeb.",
-          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions. For Nasdaq-100, this represents potential investment in security and cloud services."
+          "cs": "EU | Místopředsedkyně Evropské komise Teresa Ribera podpořila navrhovanou 3% digitální daň pro velké technologické společnosti, kterou v listopadu znovu otevřel předseda Evropské rady António Costa. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie návrh podporuje, Irsko, kde sídlí evropské centrály Apple, Alphabet/Google, Meta a Microsoftu, je proti. Návrh není schválen; pro NDX představuje potenciální dodatečné daňové náklady velkých technologických firem.",
+          "en": "EU | European Commission Executive Vice-President Teresa Ribera backed the proposed 3% digital tax on large technology companies, revived in November by European Council President António Costa. Estimated annual proceeds of EUR 5.9 billion (USD 6.45 billion) could fund European cloud computing, AI and skills development. France supports the proposal, while Ireland, home to the European headquarters of Apple, Alphabet/Google, Meta and Microsoft, opposes it. The proposal has not been approved; for NDX it represents potential additional tax costs for major technology companies."
+        }
+      }
+    },
+    {
+      "eventKey": "nvda-10q-filing-deadline-risk-20261204",
+      "title": "NVDA | NVIDIA 4. 12. potvrdila, že nestihne termín podání formuláře 10-Q za kvartál končící 25. 10. kvůli probíhajícímu šetření správní rady týkajícímu se CEO a možného porušení exportních pravidel. Firma odhalila závažné nedostatky v interních kontrolách finančního výkaznictví, včetně selhání vedení při oznamování možných střetů zájmů; dosavadní účetní výkazy podle firmy nebyly v důsledku těchto nedostatků zkresleny, dřívější závěry o účinnosti kontrol však již nelze považovat za spolehlivé. Přezkoumává také dodávky regulovaných produktů na Tchaj-wanu a související účetní dopady. Výsledky zveřejnila 17. 11.; 10-Q chce podat v rámci prodloužené lhůty, nikoli garantovaného termínu. Akcie v řádné seanci 4. 12. uzavřely o 7,81 % níže. Zvýšené riziko pro důvěru investorů, účetní transparentnost a ocenění polovodičů. Podle formuláře přijatého SEC 4. 12. ve 22:45:13 CET již nelze spoléhat ani na část zprávy auditora PwC o účinnosti interních kontrol k 25. 1. 2026; společnost hodlá výkaz podat během pětidenní prodloužené lhůty.",
+      "publishedAtUtc": "2026-12-04T14:59:00Z",
+      "publishedAtPrague": "04. 12. 2026, 15:59",
+      "time": "04. 12. 2026, 15:59",
+      "importanceScore": 90,
+      "category": "corporate",
+      "source": "MarketWatch / SEC",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f",
+      "sourceLinks": [
+        {
+          "label": "SEC – Form 12b-25",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+        },
+        {
+          "label": "SEC – čas přijetí",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/0001045810-26-000095-index.htm"
+        },
+        {
+          "label": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "NVDA | NVIDIA 4. 12. potvrdila, že nestihne termín podání formuláře 10-Q za kvartál končící 25. 10. kvůli probíhajícímu šetření správní rady týkajícímu se CEO a možného porušení exportních pravidel. Firma odhalila závažné nedostatky v interních kontrolách finančního výkaznictví, včetně selhání vedení při oznamování možných střetů zájmů; dosavadní účetní výkazy podle firmy nebyly v důsledku těchto nedostatků zkresleny, dřívější závěry o účinnosti kontrol však již nelze považovat za spolehlivé. Přezkoumává také dodávky regulovaných produktů na Tchaj-wanu a související účetní dopady. Výsledky zveřejnila 17. 11.; 10-Q chce podat v rámci prodloužené lhůty, nikoli garantovaného termínu. Akcie v řádné seanci 4. 12. uzavřely o 7,81 % níže. Zvýšené riziko pro důvěru investorů, účetní transparentnost a ocenění polovodičů. Podle formuláře přijatého SEC 4. 12. ve 22:45:13 CET již nelze spoléhat ani na část zprávy auditora PwC o účinnosti interních kontrol k 25. 1. 2026; společnost hodlá výkaz podat během pětidenní prodloužené lhůty.",
+          "en": "NVDA | On 4 December NVIDIA confirmed it would miss the deadline for filing its Form 10-Q for the quarter ended 25 October because of the board's ongoing investigation involving its CEO and potential export-control violations. It identified material weaknesses in internal control over financial reporting, including management's failure to disclose potential conflicts of interest; according to the company these weaknesses had not misstated prior financial statements, but earlier conclusions on control effectiveness can no longer be relied upon. It is also reviewing shipments of controlled products in Taiwan and related accounting implications. It released results on 17 November and intends to file the 10-Q within the extension period, not a guaranteed date. Shares closed down 7.81% in the regular session on 4 December. Heightened risks to investor confidence, accounting transparency and semiconductor valuations. According to the form accepted by the SEC on 4 December at 22:45:13 CET, the portion of PwC's audit report concerning internal control effectiveness as of 25 January 2026 can no longer be relied upon either; the company intends to file within the five-day extension period."
         }
       }
     }
@@ -296,16 +321,16 @@
   },
   "archive": [
     {
-      "time": "05. 12. 2026 14:36 CET",
-      "summary": "Cash NDX 26 895,39 b. (−2,59 % dle WSJ a Yahoo) a VXN 30,33 (+14,63 %) k 4. 12. potvrzeny. Reuters 4. 12. uvedl rekordní pětiletý CDS Oracle 384,87 bb (+21,27 bb), riziko financování AI. MA50 breadth 47,52 % potvrzena, makro 6/6 beze změny a Treasury 3/3 k 3. 12. Kontrola zpráv částečná, NQ a RSI nezávisle nepotvrzeny, pětidenní percentil oversold rozporný.",
+      "time": "05. 12. 2026 15:01 CET",
+      "summary": "NDX 26 895,39 b. (−2,59 % dle WSJ) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny. NHTSA zamítla žádost o svolání přibližně 2,2 mil. vozidel Tesla; přetrvává riziko financování AI. MA50 breadth 47,52 % potvrzena; makro 6/6 a Treasury 3/3 k 3. 12. beze změny. Kontrola zpráv částečná, NQ a RSI nezávisle nepotvrzeny, percentil oversold rozporný.",
       "sourceLinks": [
         {
           "label": "WSJ NDX",
           "url": "https://www.wsj.com/market-data/index/ndx"
         },
         {
-          "label": "Reuters Oracle",
-          "url": "https://www.reuters.com/business/oracles-five-year-cds-widens-new-peak-bond-yield-hits-record-high-2026-12-04/"
+          "label": "Reuters Tesla",
+          "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/"
         },
         {
           "label": "Investing.com VXN",
@@ -314,8 +339,8 @@
       ],
       "translations": {
         "summary": {
-          "cs": "Cash NDX 26 895,39 b. (−2,59 % dle WSJ a Yahoo) a VXN 30,33 (+14,63 %) k 4. 12. potvrzeny. Reuters 4. 12. uvedl rekordní pětiletý CDS Oracle 384,87 bb (+21,27 bb), riziko financování AI. MA50 breadth 47,52 % potvrzena, makro 6/6 beze změny a Treasury 3/3 k 3. 12. Kontrola zpráv částečná, NQ a RSI nezávisle nepotvrzeny, pětidenní percentil oversold rozporný.",
-          "en": "Cash NDX at 26,895.39 points (−2.59% according to WSJ and Yahoo) and VXN at 30.33 (+14.63%) for 4 December confirmed. On 4 December Reuters reported a record five-year Oracle CDS of 384.87 bp (+21.27 bp), indicating AI funding risk. MA50 breadth of 47.52% confirmed, all six macro references unchanged and all three Treasury yields verified for 3 December. News review partial, NQ and RSI not independently confirmed, five-session oversold percentile inconsistent."
+          "cs": "NDX 26 895,39 b. (−2,59 % dle WSJ) a VXN 30,33 (+14,63 %) k závěru 4. 12. potvrzeny. NHTSA zamítla žádost o svolání přibližně 2,2 mil. vozidel Tesla; přetrvává riziko financování AI. MA50 breadth 47,52 % potvrzena; makro 6/6 a Treasury 3/3 k 3. 12. beze změny. Kontrola zpráv částečná, NQ a RSI nezávisle nepotvrzeny, percentil oversold rozporný.",
+          "en": "NDX at 26,895.39 points (−2.59% according to WSJ) and VXN at 30.33 (+14.63%) confirmed for the 4 December close. NHTSA rejected a petition seeking a recall of approximately 2.2 million Tesla vehicles; AI funding risk persists. MA50 breadth of 47.52% confirmed; all six macro references and all three Treasury yields for 3 December unchanged. News review partial, NQ and RSI not independently confirmed, oversold percentile inconsistent."
         }
       }
     }
@@ -2852,7 +2877,7 @@
       "url": "https://www.reuters.com/technology/tesla-deliver-assisted-driving-upgrade-china-2026-12-04/"
     },
     {
-      "name": "Fed December calendar",
+      "name": "Fed calendar",
       "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
     },
     {
@@ -2862,13 +2887,17 @@
     {
       "name": "Reuters Oracle",
       "url": "https://www.reuters.com/business/oracles-five-year-cds-widens-new-peak-bond-yield-hits-record-high-2026-12-04/"
+    },
+    {
+      "name": "Reuters Tesla",
+      "url": "https://www.reuters.com/business/autos-transportation/us-rejects-petition-seeking-recall-22-million-tesla-vehicles-over-acceleration-2026-12-05/"
     }
   ],
-  "reportAtUtc": "2026-12-05T13:36:24Z",
+  "reportAtUtc": "2026-12-05T14:01:52Z",
   "translations": {
     "driver": {
-      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ a Yahoo; Nasdaq uvádí rozpornou denní změnu). VXN vzrostl na 30,33 (+14,63 %). Reuters 4. 12. uvedl růst pětiletého CDS Oracle o 21,27 bb na rekordních 384,87 bb v souvislosti s obavami z expozice vůči OpenAI; jde o signál rizika financování infrastruktury AI. Regulatorní rizika NVIDIA přetrvávají. Kontrola zpráv je částečná; bez ověřeného původního času nebyla nová zpráva zařazena do poolu NDX. Technické skóre oversold není plně ověřené kvůli rozporu v percentilu pětidenního výnosu.",
-      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ and Yahoo; Nasdaq displays a conflicting daily change). VXN rose to 30.33 (+14.63%). On 4 December Reuters reported that Oracle's five-year CDS rose by 21.27 bp to a record 384.87 bp amid concerns about exposure to OpenAI, a sign of AI infrastructure funding risk. NVIDIA regulatory risks persist. News review is partial; no new story was added to the NDX pool without a verified original publication time. The technical oversold score is not fully verified because of an inconsistency in the five-session return percentile."
+      "cs": "Cash NDX uzavřel 4. 12. na 26 895,39 b. (−2,59 % dle WSJ; Nasdaq vykazuje rozpornou denní změnu); VXN uzavřel na 30,33 (+14,63 %). Riziko financování AI přetrvává: Reuters 4. 12. uvedl rekordní pětiletý CDS Oracle 384,87 bb (+21,27 bb). NHTSA zamítla žádost o svolání přibližně 2,2 mil. vozidel Tesla kvůli tvrzené neúmyslné akceleraci, což snižuje konkrétní riziko svolávacích nákladů. Kontrola zpráv je částečná; původní čas zprávy Oracle se nepodařilo potvrdit. Percentil pětidenního výnosu v oversold je rozporný.",
+      "en": "Cash NDX closed on 4 December at 26,895.39 points (−2.59% according to WSJ; Nasdaq shows a conflicting daily change); VXN closed at 30.33 (+14.63%). AI funding risk persists: on 4 December Reuters reported a record five-year Oracle CDS of 384.87 bp (+21.27 bp). NHTSA rejected a petition seeking a recall of approximately 2.2 million Tesla vehicles over alleged unintended acceleration, reducing this specific recall-cost risk. News review is partial; the original publication time of the Oracle story could not be confirmed. The five-session return percentile in the oversold score is inconsistent."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED; údaje za 4. 12. se v tomto běhu nepodařilo potvrdit v oficiální řadě CMT). Oficiální sazby FED 3,75–4,00 %, ECB 2,50 %, ČNB 4,00 %; reálný HDP Q3 2026 y/y USA +2,3 %, EU +1,5 %, ČR +1,7 %.",
