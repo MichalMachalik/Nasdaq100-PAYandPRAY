@@ -31,32 +31,6 @@
       }
     },
     {
-      "eventKey": "italy-encryption-migration-acn-20261205",
-      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
-      "publishedAtUtc": "2026-12-05T08:57:00Z",
-      "publishedAtPrague": "05. 12. 2026, 09:57",
-      "time": "05. 12. 2026, 09:57",
-      "importanceScore": 66,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
-          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions."
-        }
-      }
-    },
-    {
       "eventKey": "intesa-mps-government-approval-20261204",
       "title": "Intesa Sanpaolo | Italská vláda 4. 12. bez dalších závazných podmínek schválila převzetí Monte dei Paschi di Siena za 34,5 mld. EUR. Nabídka byla oznámena v červnu a zahájena v listopadu po povolení ECB a italského regulátora kapitálového trhu; antimonopolní úřad ji tento týden schválil podmíněně. Poslední regulatorní překážka byla odstraněna, nikoli však dokončena samotná transakce. Relevantní pro konsolidaci evropského bankovnictví.",
       "publishedAtUtc": "2026-12-04T20:19:00Z",
@@ -117,6 +91,58 @@
       }
     },
     {
+      "eventKey": "italy-encryption-migration-acn-20261205",
+      "title": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
+      "publishedAtUtc": "2026-12-05T08:57:00Z",
+      "publishedAtPrague": "05. 12. 2026, 09:57",
+      "time": "05. 12. 2026, 09:57",
+      "importanceScore": 66,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/litigation/italy-urges-firms-map-encryption-systems-ai-quantum-threats-grow-2026-12-05/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Itálie | Národní agentura pro kybernetickou bezpečnost 5. 12. vyzvala podniky a veřejné instituce k inventarizaci šifrování, posouzení slabin, přednostní modernizaci kritické infrastruktury a zahájení přechodu na postkvantovou kryptografii s flexibilní výměnou bezpečnostních nástrojů. Pokrok AI může urychlit evropské termíny migrace; nejde o nové závazné lhůty. Relevantní pro náklady na kybernetickou bezpečnost a poptávku po bezpečnostních řešeních.",
+          "en": "Italy | On 5 December the national cybersecurity agency urged businesses and public bodies to inventory encryption, assess weaknesses, prioritise upgrades to critical infrastructure and begin migrating to post-quantum cryptography with flexible replacement of security tools. AI advances may accelerate European migration deadlines; these are not new binding deadlines. Relevant to cybersecurity costs and demand for security solutions."
+        }
+      }
+    },
+    {
+      "eventKey": "iqm-proqure-fabriq-contract-20261205",
+      "title": "IQM Quantum Computers | Finská společnost byla vybrána do čela devítičlenného konsorcia FabriQ v první fázi britského programu ProQure. Dvouletá zakázka na vývoj programovatelného supravodivého kvantového testovacího systému pro korekci chyb má hodnotu přibližně 14 mil. GBP včetně DPH pro celé konsorcium; částka se rozdělí podle vykonané práce. IQM bude svůj dosud nevyčíslený podíl účtovat jako ostatní provozní výnosy průběžně se vznikem projektových nákladů. Relevantní pro evropský kvantový sektor a financování vývoje.",
+      "publishedAtUtc": "2026-12-05T09:00:00Z",
+      "publishedAtPrague": "05. 12. 2026, 10:00",
+      "time": "05. 12. 2026, 10:00",
+      "importanceScore": 65,
+      "category": "corporate",
+      "source": "IQM Quantum Computers via GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/05/3415932/0/en/inside-information-iqm-selected-to-lead-gbp-14-million-uk-government-quantum-computing-consortium.html",
+      "sourceLinks": [
+        {
+          "label": "IQM / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/05/3415932/0/en/inside-information-iqm-selected-to-lead-gbp-14-million-uk-government-quantum-computing-consortium.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "IQM Quantum Computers | Finská společnost byla vybrána do čela devítičlenného konsorcia FabriQ v první fázi britského programu ProQure. Dvouletá zakázka na vývoj programovatelného supravodivého kvantového testovacího systému pro korekci chyb má hodnotu přibližně 14 mil. GBP včetně DPH pro celé konsorcium; částka se rozdělí podle vykonané práce. IQM bude svůj dosud nevyčíslený podíl účtovat jako ostatní provozní výnosy průběžně se vznikem projektových nákladů. Relevantní pro evropský kvantový sektor a financování vývoje.",
+          "en": "IQM Quantum Computers | The Finnish company was selected to lead the nine-member FabriQ consortium in the first phase of the UK's ProQure programme. The two-year contract to develop a programmable superconducting quantum testbed for error correction is worth approximately GBP 14 million including VAT for the entire consortium, with funds allocated according to work performed. IQM will recognize its as-yet unquantified share as other operating income as project costs are incurred. Relevant to the European quantum sector and development funding."
+        }
+      }
+    },
+    {
       "eventKey": "eu-merger-guidelines-press-conference-20261204",
       "title": "EU | Evropská komise oznámila tiskovou konferenci komisařky pro hospodářskou soutěž Teresy Ribery k fúzím na 7. 12. v 10:00 CET. Reuters očekává první rozsáhlou revizi pravidel pro posuzování fúzí od roku 2004: firmy by mohly více argumentovat přínosy pro udržitelnost, odolnost, investice a inovace. Komise podrobnosti zatím nezveřejnila; nejde o přijatá pravidla. Relevantní pro konsolidaci evropských podniků a posuzování transakcí.",
       "publishedAtUtc": "2026-12-04T17:25:00Z",
@@ -139,87 +165,6 @@
         "title": {
           "cs": "EU | Evropská komise oznámila tiskovou konferenci komisařky pro hospodářskou soutěž Teresy Ribery k fúzím na 7. 12. v 10:00 CET. Reuters očekává první rozsáhlou revizi pravidel pro posuzování fúzí od roku 2004: firmy by mohly více argumentovat přínosy pro udržitelnost, odolnost, investice a inovace. Komise podrobnosti zatím nezveřejnila; nejde o přijatá pravidla. Relevantní pro konsolidaci evropských podniků a posuzování transakcí.",
           "en": "EU | The European Commission announced a press conference by competition commissioner Teresa Ribera on mergers for 7 December at 10:00 CET. Reuters expects the first major overhaul of merger assessment rules since 2004, potentially giving companies more scope to argue benefits for sustainability, resilience, investment and innovation. The Commission has not yet released details; these are not adopted rules. Relevant to European corporate consolidation and transaction review."
-        }
-      }
-    },
-    {
-      "eventKey": "shelly-group-2026-guidance-cut-20261204",
-      "title": "Shelly Group | Bulharská společnost ze segmentu IoT a chytrých budov, obchodovaná ve Frankfurtu a zahrnutá v SDAX, snížila výhled tržeb pro rok 2026 z 195–205 mil. EUR na 180–190 mil. EUR a výhled EBIT z 47–52 mil. EUR na 42–48 mil. EUR. Důvodem jsou odložené uvedení kamer, miniaturních jističů a základních chytrých dveřních zámků, chybějící komponenty zdržující dodávky některých nejprodávanějších produktů a slabá ekonomika Německa, Rakouska a Švýcarska. Relevantní pro očekávané zisky evropského technologického emitenta a poptávku v regionu DACH. Tržby během akce Black Friday přitom vzrostly téměř o 20 % na přibližně 43 mil. EUR, zejména díky vlastnímu e-shopu a trhům Polska, Pyrenejského poloostrova, Beneluxu a USA.",
-      "publishedAtUtc": "2026-12-04T18:50:00Z",
-      "publishedAtPrague": "04. 12. 2026, 19:50",
-      "time": "04. 12. 2026, 19:50",
-      "importanceScore": 65,
-      "category": "corporate",
-      "source": "Shelly Group / EQS",
-      "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-guidance-for-financial-year-2026-adjusted/a6c0f940-4e55-4dfc-bb51-e340d27284b3_en",
-      "sourceLinks": [
-        {
-          "label": "Shelly Group / EQS",
-          "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-guidance-for-financial-year-2026-adjusted/a6c0f940-4e55-4dfc-bb51-e340d27284b3_en"
-        },
-        {
-          "label": "Shelly Group / EQS – detailed sales release",
-          "url": "https://www.eqs-news.com/news/corporate/shelly-group-grows-on-black-friday-but-lowers-2026-guidance-due-to-delayed-product-launches-and-delivery-delays/422dc07c-c5e8-4cb0-ae05-42a6c26e5a61_en"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Shelly Group | Bulharská společnost ze segmentu IoT a chytrých budov, obchodovaná ve Frankfurtu a zahrnutá v SDAX, snížila výhled tržeb pro rok 2026 z 195–205 mil. EUR na 180–190 mil. EUR a výhled EBIT z 47–52 mil. EUR na 42–48 mil. EUR. Důvodem jsou odložené uvedení kamer, miniaturních jističů a základních chytrých dveřních zámků, chybějící komponenty zdržující dodávky některých nejprodávanějších produktů a slabá ekonomika Německa, Rakouska a Švýcarska. Relevantní pro očekávané zisky evropského technologického emitenta a poptávku v regionu DACH. Tržby během akce Black Friday přitom vzrostly téměř o 20 % na přibližně 43 mil. EUR, zejména díky vlastnímu e-shopu a trhům Polska, Pyrenejského poloostrova, Beneluxu a USA.",
-          "en": "Shelly Group | The Bulgarian IoT and smart-building company, listed in Frankfurt and included in the SDAX, lowered its 2026 revenue guidance from EUR 195–205 million to EUR 180–190 million and its EBIT guidance from EUR 47–52 million to EUR 42–48 million. The reasons are delayed launches of cameras, miniature circuit breakers and entry-level smart door locks, component shortages delaying deliveries of some best-selling products, and economic weakness in Germany, Austria and Switzerland. Relevant to expected earnings of a European technology issuer and demand in the DACH region. Black Friday sales nevertheless rose nearly 20% to approximately EUR 43 million, led by its own online store and the markets of Poland, Iberia, Benelux and the United States."
-        }
-      }
-    },
-    {
-      "eventKey": "argan-exceptional-distribution-20261204",
-      "publishedAtUtc": "2026-12-04T18:00:00Z",
-      "publishedAtPrague": "04. 12. 2026, 19:00",
-      "time": "04. 12. 2026, 19:00",
-      "importanceScore": 65,
-      "category": "corporate",
-      "source": "ARGAN / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415797/0/en/argan-announces-the-payment-of-an-exceptional-distribution-of-11-per-share.html",
-      "sourceLinks": [
-        {
-          "label": "ARGAN / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415797/0/en/argan-announces-the-payment-of-an-exceptional-distribution-of-11-per-share.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "title": "ARGAN | V souvislosti s plánovaným sloučením s belgickou WDP francouzská logistická realitní společnost oznámila mimořádnou výplatu 11 EUR na akcii, celkem 283 237 812 EUR. Po schválení akcionáři obou společností bude výplata 16. 12., ex-date 14. 12. a rozhodný den 15. 12. Výplata je vrácením kapitálových vkladů, nikoli běžnou dividendou. Relevantní pro kapitálovou strukturu a konsolidaci evropských logistických nemovitostí.",
-      "translations": {
-        "title": {
-          "cs": "ARGAN | V souvislosti s plánovaným sloučením s belgickou WDP francouzská logistická realitní společnost oznámila mimořádnou výplatu 11 EUR na akcii, celkem 283 237 812 EUR. Po schválení akcionáři obou společností bude výplata 16. 12., ex-date 14. 12. a rozhodný den 15. 12. Výplata je vrácením kapitálových vkladů, nikoli běžnou dividendou. Relevantní pro kapitálovou strukturu a konsolidaci evropských logistických nemovitostí.",
-          "en": "ARGAN | In connection with its planned merger into Belgian WDP, the French logistics property company announced an exceptional distribution of EUR 11 per share, totaling EUR 283,237,812. Following shareholder approval at both companies, payment is scheduled for 16 December, with an ex-date of 14 December and record date of 15 December. The distribution is a repayment of capital contributions, not an ordinary dividend. Relevant to capital structure and consolidation in European logistics real estate."
-        }
-      }
-    },
-    {
-      "eventKey": "nyxoah-nasdaq-minimum-bid-notice-20261204",
-      "title": "Nyxoah | Belgická zdravotnicko-technologická společnost obchodovaná na Euronext Brussels a Nasdaq oznámila, že 3. 12. obdržela upozornění Nasdaq kvůli nedodržení minimální nabídkové ceny 1 USD za akcii po 30 po sobě jdoucích obchodních dnů. Do 1. 6. 2027 má 180 kalendářních dnů na nápravu; závěrečná nabídková cena musí dosáhnout alespoň 1 USD po nejméně 10 po sobě jdoucích obchodních dnů. Při splnění dalších podmínek může získat dodatečných 180 dnů; jinak hrozí vyřazení z Nasdaq. Relevantní pro likviditu a přístup ke kapitálu belgického emitenta.",
-      "publishedAtUtc": "2026-12-04T21:30:00Z",
-      "publishedAtPrague": "04. 12. 2026, 22:30",
-      "time": "04. 12. 2026, 22:30",
-      "importanceScore": 53,
-      "category": "corporate",
-      "source": "Nyxoah / GlobeNewswire",
-      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415882/0/en/nyxoah-receives-nasdaq-notification-regarding-minimum-bid-price-deficiency.html",
-      "sourceLinks": [
-        {
-          "label": "Nyxoah / GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415882/0/en/nyxoah-receives-nasdaq-notification-regarding-minimum-bid-price-deficiency.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "translations": {
-        "title": {
-          "cs": "Nyxoah | Belgická zdravotnicko-technologická společnost obchodovaná na Euronext Brussels a Nasdaq oznámila, že 3. 12. obdržela upozornění Nasdaq kvůli nedodržení minimální nabídkové ceny 1 USD za akcii po 30 po sobě jdoucích obchodních dnů. Do 1. 6. 2027 má 180 kalendářních dnů na nápravu; závěrečná nabídková cena musí dosáhnout alespoň 1 USD po nejméně 10 po sobě jdoucích obchodních dnů. Při splnění dalších podmínek může získat dodatečných 180 dnů; jinak hrozí vyřazení z Nasdaq. Relevantní pro likviditu a přístup ke kapitálu belgického emitenta.",
-          "en": "Nyxoah | The Belgian medical technology company listed on Euronext Brussels and Nasdaq announced that on 3 December it received a Nasdaq notice for failing to meet the $1 minimum bid price for 30 consecutive business days. It has 180 calendar days, until 1 June 2027, to regain compliance; its closing bid price must be at least $1 for at least 10 consecutive business days. It may qualify for an additional 180 days if it meets further requirements; otherwise it faces Nasdaq delisting. Relevant to the Belgian issuer's liquidity and access to capital."
         }
       }
     },
@@ -280,6 +225,62 @@
       }
     },
     {
+      "eventKey": "shelly-group-2026-guidance-cut-20261204",
+      "title": "Shelly Group | Bulharská společnost ze segmentu IoT a chytrých budov, obchodovaná ve Frankfurtu a zahrnutá v SDAX, snížila výhled tržeb pro rok 2026 z 195–205 mil. EUR na 180–190 mil. EUR a výhled EBIT z 47–52 mil. EUR na 42–48 mil. EUR. Důvodem jsou odložené uvedení kamer, miniaturních jističů a základních chytrých dveřních zámků, chybějící komponenty zdržující dodávky některých nejprodávanějších produktů a slabá ekonomika Německa, Rakouska a Švýcarska. Relevantní pro očekávané zisky evropského technologického emitenta a poptávku v regionu DACH. Tržby během akce Black Friday přitom vzrostly téměř o 20 % na přibližně 43 mil. EUR, zejména díky vlastnímu e-shopu a trhům Polska, Pyrenejského poloostrova, Beneluxu a USA.",
+      "publishedAtUtc": "2026-12-04T18:50:00Z",
+      "publishedAtPrague": "04. 12. 2026, 19:50",
+      "time": "04. 12. 2026, 19:50",
+      "importanceScore": 65,
+      "category": "corporate",
+      "source": "Shelly Group / EQS",
+      "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-guidance-for-financial-year-2026-adjusted/a6c0f940-4e55-4dfc-bb51-e340d27284b3_en",
+      "sourceLinks": [
+        {
+          "label": "Shelly Group / EQS",
+          "url": "https://www.eqs-news.com/news/corporate/shelly-group-se-guidance-for-financial-year-2026-adjusted/a6c0f940-4e55-4dfc-bb51-e340d27284b3_en"
+        },
+        {
+          "label": "Shelly Group / EQS – detailed sales release",
+          "url": "https://www.eqs-news.com/news/corporate/shelly-group-grows-on-black-friday-but-lowers-2026-guidance-due-to-delayed-product-launches-and-delivery-delays/422dc07c-c5e8-4cb0-ae05-42a6c26e5a61_en"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Shelly Group | Bulharská společnost ze segmentu IoT a chytrých budov, obchodovaná ve Frankfurtu a zahrnutá v SDAX, snížila výhled tržeb pro rok 2026 z 195–205 mil. EUR na 180–190 mil. EUR a výhled EBIT z 47–52 mil. EUR na 42–48 mil. EUR. Důvodem jsou odložené uvedení kamer, miniaturních jističů a základních chytrých dveřních zámků, chybějící komponenty zdržující dodávky některých nejprodávanějších produktů a slabá ekonomika Německa, Rakouska a Švýcarska. Relevantní pro očekávané zisky evropského technologického emitenta a poptávku v regionu DACH. Tržby během akce Black Friday přitom vzrostly téměř o 20 % na přibližně 43 mil. EUR, zejména díky vlastnímu e-shopu a trhům Polska, Pyrenejského poloostrova, Beneluxu a USA.",
+          "en": "Shelly Group | The Bulgarian IoT and smart-building company, listed in Frankfurt and included in the SDAX, lowered its 2026 revenue guidance from EUR 195–205 million to EUR 180–190 million and its EBIT guidance from EUR 47–52 million to EUR 42–48 million. The reasons are delayed launches of cameras, miniature circuit breakers and entry-level smart door locks, component shortages delaying deliveries of some best-selling products, and economic weakness in Germany, Austria and Switzerland. Relevant to expected earnings of a European technology issuer and demand in the DACH region. Black Friday sales nevertheless rose nearly 20% to approximately EUR 43 million, led by its own online store and the markets of Poland, Iberia, Benelux and the United States."
+        }
+      }
+    },
+    {
+      "eventKey": "argan-exceptional-distribution-20261204",
+      "publishedAtUtc": "2026-12-04T18:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 19:00",
+      "time": "04. 12. 2026, 19:00",
+      "importanceScore": 65,
+      "category": "corporate",
+      "source": "ARGAN / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415797/0/en/argan-announces-the-payment-of-an-exceptional-distribution-of-11-per-share.html",
+      "sourceLinks": [
+        {
+          "label": "ARGAN / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415797/0/en/argan-announces-the-payment-of-an-exceptional-distribution-of-11-per-share.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "title": "ARGAN | V souvislosti s plánovaným sloučením s belgickou WDP francouzská logistická realitní společnost oznámila mimořádnou výplatu 11 EUR na akcii, celkem 283 237 812 EUR. Po schválení akcionáři obou společností bude výplata 16. 12., ex-date 14. 12. a rozhodný den 15. 12. Výplata je vrácením kapitálových vkladů, nikoli běžnou dividendou. Relevantní pro kapitálovou strukturu a konsolidaci evropských logistických nemovitostí.",
+      "translations": {
+        "title": {
+          "cs": "ARGAN | V souvislosti s plánovaným sloučením s belgickou WDP francouzská logistická realitní společnost oznámila mimořádnou výplatu 11 EUR na akcii, celkem 283 237 812 EUR. Po schválení akcionáři obou společností bude výplata 16. 12., ex-date 14. 12. a rozhodný den 15. 12. Výplata je vrácením kapitálových vkladů, nikoli běžnou dividendou. Relevantní pro kapitálovou strukturu a konsolidaci evropských logistických nemovitostí.",
+          "en": "ARGAN | In connection with its planned merger into Belgian WDP, the French logistics property company announced an exceptional distribution of EUR 11 per share, totaling EUR 283,237,812. Following shareholder approval at both companies, payment is scheduled for 16 December, with an ex-date of 14 December and record date of 15 December. The distribution is a repayment of capital contributions, not an ordinary dividend. Relevant to capital structure and consolidation in European logistics real estate."
+        }
+      }
+    },
+    {
       "eventKey": "aedifica-amsterdam-delisting-20261204",
       "title": "Aedifica | Belgická realitní společnost oznámila ukončení kotace na Euronext Amsterdam s očekávaným posledním obchodním dnem 31. 12. 2026 a vyřazením od 4. 1. 2027. Akcie zůstanou obchodované v centrální knize objednávek Euronext a na Euronext Brussels; podle emitenta se nemění finanční výkaznictví, strategie ani provoz. Relevantní pro strukturu obchodování a přístup investorů k akciím evropského REIT.",
       "publishedAtUtc": "2026-12-04T16:40:00Z",
@@ -306,84 +307,6 @@
         "title": {
           "cs": "Aedifica | Belgická realitní společnost oznámila ukončení kotace na Euronext Amsterdam s očekávaným posledním obchodním dnem 31. 12. 2026 a vyřazením od 4. 1. 2027. Akcie zůstanou obchodované v centrální knize objednávek Euronext a na Euronext Brussels; podle emitenta se nemění finanční výkaznictví, strategie ani provoz. Relevantní pro strukturu obchodování a přístup investorů k akciím evropského REIT.",
           "en": "Aedifica | The Belgian real estate company announced its delisting from Euronext Amsterdam, with the last trading day expected on 31 December 2026 and delisting effective from 4 January 2027. The shares will remain traded in Euronext's central order book and on Euronext Brussels; according to the issuer, financial reporting, strategy and operations are unaffected. Relevant to the trading structure and investor access to the European REIT's shares."
-        }
-      }
-    },
-    {
-      "eventKey": "legrand-share-buyback-agreement-20261204",
-      "title": "Legrand | Francouzská společnost uzavřela smlouvu s poskytovatelem investičních služeb na odkup nejvýše 250 000 vlastních akcií (přibližně 0,10 % kapitálu), za maximální cenu 250 EUR za akcii podle pověření valné hromady. Odkup má probíhat od 7. do nejpozději 18. 12. 2026; akcie mají být především použity na vypořádání splatných výkonnostních akciových plánů. Jde o oznámení smlouvy, nikoli dokončený odkup; relevantní pro kapitálovou politiku evropského emitenta.",
-      "importanceScore": 50,
-      "euRelevant": true,
-      "source": "Legrand / Business Wire",
-      "url": "https://www.businesswire.com/news/home/20261204848296/en/",
-      "sourceLinks": [
-        {
-          "label": "Legrand / Business Wire (originál identifikován v tiskové zprávě)",
-          "url": "https://www.businesswire.com/news/home/20261204848296/en/"
-        }
-      ],
-      "time": "04. 12. 2026, 18:00",
-      "publishedAtPrague": "04. 12. 2026, 18:00",
-      "publishedAtUtc": "2026-12-04T17:00:00Z",
-      "publicationTimeVerified": true,
-      "translations": {
-        "title": {
-          "cs": "Legrand | Francouzská společnost uzavřela smlouvu s poskytovatelem investičních služeb na odkup nejvýše 250 000 vlastních akcií (přibližně 0,10 % kapitálu), za maximální cenu 250 EUR za akcii podle pověření valné hromady. Odkup má probíhat od 7. do nejpozději 18. 12. 2026; akcie mají být především použity na vypořádání splatných výkonnostních akciových plánů. Jde o oznámení smlouvy, nikoli dokončený odkup; relevantní pro kapitálovou politiku evropského emitenta.",
-          "en": "Legrand | The French company signed an agreement with an investment services provider to repurchase up to 250,000 of its own shares (approximately 0.10% of capital), at a maximum price of EUR 250 per share under the shareholders' authorization. Purchases are expected to run from 7 December until 18 December 2026 at the latest; the shares are mainly intended to settle maturing performance share plans. This is the announcement of an agreement, not a completed buyback; relevant to the European issuer's capital policy."
-        }
-      },
-      "category": "corporate",
-      "kind": "new"
-    },
-    {
-      "eventKey": "eurobattery-minerals-ceo-change-20261204",
-      "title": "Eurobattery Minerals | Švédská těžební společnost s okamžitou účinností odvolala CEO Roberta Garcíu Martíneze a nahradila jej Ilari Kinnunenem, dosavadním jednatelem FinnCobalt Oy. Mimořádná valná hromada 4. 12. odvolala Martíneze také z představenstva, zvolila Ville Salonen a Jakob Fauser jako nové členy a Markuse Ekberga jako předsedu. Relevantní pro kontinuitu řízení evropských projektů těžby kritických surovin; finanční dopad nebyl vyčíslen.",
-      "publishedAtUtc": "2026-12-04T17:30:00Z",
-      "publishedAtPrague": "04. 12. 2026, 18:30",
-      "importanceScore": 48,
-      "category": "corporate",
-      "source": "Eurobattery Minerals / EQS",
-      "url": "https://www.eqs-news.com/news/media/eurobattery-minerals-appoints-ilari-kinnunen-as-new-ceo/1b12389c-ebc9-48bd-b8fc-e11a0e1c5276_en",
-      "sourceLinks": [
-        {
-          "label": "Eurobattery Minerals / EQS",
-          "url": "https://www.eqs-news.com/news/media/eurobattery-minerals-appoints-ilari-kinnunen-as-new-ceo/1b12389c-ebc9-48bd-b8fc-e11a0e1c5276_en"
-        }
-      ],
-      "time": "04. 12. 2026, 18:30",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Eurobattery Minerals | Švédská těžební společnost s okamžitou účinností odvolala CEO Roberta Garcíu Martíneze a nahradila jej Ilari Kinnunenem, dosavadním jednatelem FinnCobalt Oy. Mimořádná valná hromada 4. 12. odvolala Martíneze také z představenstva, zvolila Ville Salonen a Jakob Fauser jako nové členy a Markuse Ekberga jako předsedu. Relevantní pro kontinuitu řízení evropských projektů těžby kritických surovin; finanční dopad nebyl vyčíslen.",
-          "en": "Eurobattery Minerals | The Swedish mining company dismissed CEO Roberto García Martínez with immediate effect and replaced him with Ilari Kinnunen, managing director of FinnCobalt Oy. The extraordinary general meeting on 4 December also removed Martínez from the board, elected Ville Salonen and Jakob Fauser as new members and Markus Ekberg as chairman. Relevant to management continuity at European critical raw materials mining projects; the financial impact was not quantified."
-        }
-      }
-    },
-    {
-      "eventKey": "ev-digital-invest-insolvency-plan-20261204",
-      "title": "EV Digital Invest | Německý emitent podal insolvenční plán k soudu v Berlíně-Charlottenburgu. Plán počítá s převzetím všech akcií společností MERIDIANA Capital Markets SE nebo jí určenými investory; financování má zlepšit uspokojení nepodřízených věřitelů oproti likvidaci, nestačí však na plné pokrytí jejich pohledávek. Stávající akcionáři neobdrží žádnou platbu ani při schválení plánu. O plánu budou hlasovat věřitelé v termínu stanoveném soudem. Relevantní pro hodnotu akcií německého emitenta a úvěrové riziko.",
-      "publishedAtUtc": "2026-12-04T15:56:00Z",
-      "publishedAtPrague": "04. 12. 2026, 16:56",
-      "importanceScore": 52,
-      "category": "corporate",
-      "source": "EV Digital Invest / EQS News",
-      "url": "https://www.eqs-news.com/news/ad-hoc/einreichung-eines-insolvenzplans-ubernahme-durch-meridiana-capital-markets-se-als-alleinige-investorin/b1399ef6-93ec-49e9-8be8-e5c24508ffe1_de",
-      "sourceLinks": [
-        {
-          "label": "EV Digital Invest / EQS News",
-          "url": "https://www.eqs-news.com/news/ad-hoc/einreichung-eines-insolvenzplans-ubernahme-durch-meridiana-capital-markets-se-als-alleinige-investorin/b1399ef6-93ec-49e9-8be8-e5c24508ffe1_de"
-        }
-      ],
-      "time": "04. 12. 2026, 16:56",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "EV Digital Invest | Německý emitent podal insolvenční plán k soudu v Berlíně-Charlottenburgu. Plán počítá s převzetím všech akcií společností MERIDIANA Capital Markets SE nebo jí určenými investory; financování má zlepšit uspokojení nepodřízených věřitelů oproti likvidaci, nestačí však na plné pokrytí jejich pohledávek. Stávající akcionáři neobdrží žádnou platbu ani při schválení plánu. O plánu budou hlasovat věřitelé v termínu stanoveném soudem. Relevantní pro hodnotu akcií německého emitenta a úvěrové riziko.",
-          "en": "EV Digital Invest | The German issuer filed an insolvency plan with the Berlin-Charlottenburg court. The plan envisages the acquisition of all shares by MERIDIANA Capital Markets SE or investors designated by it; funding is intended to improve recoveries for non-subordinated creditors compared with liquidation but will not fully cover their claims. Existing shareholders will receive no payment even if the plan is approved. Creditors will vote on the plan on a date set by the court. Relevant to the German issuer's equity value and credit risk."
         }
       }
     },
@@ -440,6 +363,31 @@
       }
     },
     {
+      "eventKey": "nyxoah-nasdaq-minimum-bid-notice-20261204",
+      "title": "Nyxoah | Belgická zdravotnicko-technologická společnost obchodovaná na Euronext Brussels a Nasdaq oznámila, že 3. 12. obdržela upozornění Nasdaq kvůli nedodržení minimální nabídkové ceny 1 USD za akcii po 30 po sobě jdoucích obchodních dnů. Do 1. 6. 2027 má 180 kalendářních dnů na nápravu; závěrečná nabídková cena musí dosáhnout alespoň 1 USD po nejméně 10 po sobě jdoucích obchodních dnů. Při splnění dalších podmínek může získat dodatečných 180 dnů; jinak hrozí vyřazení z Nasdaq. Relevantní pro likviditu a přístup ke kapitálu belgického emitenta.",
+      "publishedAtUtc": "2026-12-04T21:30:00Z",
+      "publishedAtPrague": "04. 12. 2026, 22:30",
+      "time": "04. 12. 2026, 22:30",
+      "importanceScore": 53,
+      "category": "corporate",
+      "source": "Nyxoah / GlobeNewswire",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415882/0/en/nyxoah-receives-nasdaq-notification-regarding-minimum-bid-price-deficiency.html",
+      "sourceLinks": [
+        {
+          "label": "Nyxoah / GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415882/0/en/nyxoah-receives-nasdaq-notification-regarding-minimum-bid-price-deficiency.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "translations": {
+        "title": {
+          "cs": "Nyxoah | Belgická zdravotnicko-technologická společnost obchodovaná na Euronext Brussels a Nasdaq oznámila, že 3. 12. obdržela upozornění Nasdaq kvůli nedodržení minimální nabídkové ceny 1 USD za akcii po 30 po sobě jdoucích obchodních dnů. Do 1. 6. 2027 má 180 kalendářních dnů na nápravu; závěrečná nabídková cena musí dosáhnout alespoň 1 USD po nejméně 10 po sobě jdoucích obchodních dnů. Při splnění dalších podmínek může získat dodatečných 180 dnů; jinak hrozí vyřazení z Nasdaq. Relevantní pro likviditu a přístup ke kapitálu belgického emitenta.",
+          "en": "Nyxoah | The Belgian medical technology company listed on Euronext Brussels and Nasdaq announced that on 3 December it received a Nasdaq notice for failing to meet the $1 minimum bid price for 30 consecutive business days. It has 180 calendar days, until 1 June 2027, to regain compliance; its closing bid price must be at least $1 for at least 10 consecutive business days. It may qualify for an additional 180 days if it meets further requirements; otherwise it faces Nasdaq delisting. Relevant to the Belgian issuer's liquidity and access to capital."
+        }
+      }
+    },
+    {
       "eventKey": "pne-chery-wind-sale-20261204",
       "title": "PNE | Německý developer dokončil prodej francouzského projektu větrné elektrárny Chéry společnosti JP Energie Environnement. Dvě turbíny mají celkový výkon 10 MW; upravené povolení zvyšuje očekávanou výrobu o 22 %. Projekt získal podporu ve francouzské aukci PPE2 v listopadu 2025. Cena transakce nezveřejněna. K 30. 9. měla skupina projekty o celkovém výkonu přibližně 21 GW. Relevantní pro evropské investice do obnovitelné energie.",
       "publishedAtUtc": "2026-12-04T13:19:00Z",
@@ -462,6 +410,140 @@
         "title": {
           "cs": "PNE | Německý developer dokončil prodej francouzského projektu větrné elektrárny Chéry společnosti JP Energie Environnement. Dvě turbíny mají celkový výkon 10 MW; upravené povolení zvyšuje očekávanou výrobu o 22 %. Projekt získal podporu ve francouzské aukci PPE2 v listopadu 2025. Cena transakce nezveřejněna. K 30. 9. měla skupina projekty o celkovém výkonu přibližně 21 GW. Relevantní pro evropské investice do obnovitelné energie.",
           "en": "PNE | The German developer completed the sale of its French Chéry wind farm project to JP Energie Environnement. Two turbines have a combined capacity of 10 MW; the revised permit increases projected output by 22%. The project secured support in France's PPE2 auction in November 2025. Transaction price undisclosed. At 30 September the group's project pipeline totaled approximately 21 GW. Relevant to European renewable energy investment."
+        }
+      }
+    },
+    {
+      "eventKey": "ev-digital-invest-insolvency-plan-20261204",
+      "title": "EV Digital Invest | Německý emitent podal insolvenční plán k soudu v Berlíně-Charlottenburgu. Plán počítá s převzetím všech akcií společností MERIDIANA Capital Markets SE nebo jí určenými investory; financování má zlepšit uspokojení nepodřízených věřitelů oproti likvidaci, nestačí však na plné pokrytí jejich pohledávek. Stávající akcionáři neobdrží žádnou platbu ani při schválení plánu. O plánu budou hlasovat věřitelé v termínu stanoveném soudem. Relevantní pro hodnotu akcií německého emitenta a úvěrové riziko.",
+      "publishedAtUtc": "2026-12-04T15:56:00Z",
+      "publishedAtPrague": "04. 12. 2026, 16:56",
+      "importanceScore": 52,
+      "category": "corporate",
+      "source": "EV Digital Invest / EQS News",
+      "url": "https://www.eqs-news.com/news/ad-hoc/einreichung-eines-insolvenzplans-ubernahme-durch-meridiana-capital-markets-se-als-alleinige-investorin/b1399ef6-93ec-49e9-8be8-e5c24508ffe1_de",
+      "sourceLinks": [
+        {
+          "label": "EV Digital Invest / EQS News",
+          "url": "https://www.eqs-news.com/news/ad-hoc/einreichung-eines-insolvenzplans-ubernahme-durch-meridiana-capital-markets-se-als-alleinige-investorin/b1399ef6-93ec-49e9-8be8-e5c24508ffe1_de"
+        }
+      ],
+      "time": "04. 12. 2026, 16:56",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "EV Digital Invest | Německý emitent podal insolvenční plán k soudu v Berlíně-Charlottenburgu. Plán počítá s převzetím všech akcií společností MERIDIANA Capital Markets SE nebo jí určenými investory; financování má zlepšit uspokojení nepodřízených věřitelů oproti likvidaci, nestačí však na plné pokrytí jejich pohledávek. Stávající akcionáři neobdrží žádnou platbu ani při schválení plánu. O plánu budou hlasovat věřitelé v termínu stanoveném soudem. Relevantní pro hodnotu akcií německého emitenta a úvěrové riziko.",
+          "en": "EV Digital Invest | The German issuer filed an insolvency plan with the Berlin-Charlottenburg court. The plan envisages the acquisition of all shares by MERIDIANA Capital Markets SE or investors designated by it; funding is intended to improve recoveries for non-subordinated creditors compared with liquidation but will not fully cover their claims. Existing shareholders will receive no payment even if the plan is approved. Creditors will vote on the plan on a date set by the court. Relevant to the German issuer's equity value and credit risk."
+        }
+      }
+    },
+    {
+      "eventKey": "legrand-share-buyback-agreement-20261204",
+      "title": "Legrand | Francouzská společnost uzavřela smlouvu s poskytovatelem investičních služeb na odkup nejvýše 250 000 vlastních akcií (přibližně 0,10 % kapitálu), za maximální cenu 250 EUR za akcii podle pověření valné hromady. Odkup má probíhat od 7. do nejpozději 18. 12. 2026; akcie mají být především použity na vypořádání splatných výkonnostních akciových plánů. Jde o oznámení smlouvy, nikoli dokončený odkup; relevantní pro kapitálovou politiku evropského emitenta.",
+      "importanceScore": 50,
+      "euRelevant": true,
+      "source": "Legrand / Business Wire",
+      "url": "https://www.businesswire.com/news/home/20261204848296/en/",
+      "sourceLinks": [
+        {
+          "label": "Legrand / Business Wire (originál identifikován v tiskové zprávě)",
+          "url": "https://www.businesswire.com/news/home/20261204848296/en/"
+        }
+      ],
+      "time": "04. 12. 2026, 18:00",
+      "publishedAtPrague": "04. 12. 2026, 18:00",
+      "publishedAtUtc": "2026-12-04T17:00:00Z",
+      "publicationTimeVerified": true,
+      "translations": {
+        "title": {
+          "cs": "Legrand | Francouzská společnost uzavřela smlouvu s poskytovatelem investičních služeb na odkup nejvýše 250 000 vlastních akcií (přibližně 0,10 % kapitálu), za maximální cenu 250 EUR za akcii podle pověření valné hromady. Odkup má probíhat od 7. do nejpozději 18. 12. 2026; akcie mají být především použity na vypořádání splatných výkonnostních akciových plánů. Jde o oznámení smlouvy, nikoli dokončený odkup; relevantní pro kapitálovou politiku evropského emitenta.",
+          "en": "Legrand | The French company signed an agreement with an investment services provider to repurchase up to 250,000 of its own shares (approximately 0.10% of capital), at a maximum price of EUR 250 per share under the shareholders' authorization. Purchases are expected to run from 7 December until 18 December 2026 at the latest; the shares are mainly intended to settle maturing performance share plans. This is the announcement of an agreement, not a completed buyback; relevant to the European issuer's capital policy."
+        }
+      },
+      "category": "corporate",
+      "kind": "new"
+    },
+    {
+      "eventKey": "adven-battery-waste-bped-pilot-20261204",
+      "title": "Adven | Finská energetická skupina s Finnish Minerals Group oznámila výsledky pilotního provozu technologie bipolární membránové elektrodialýzy, která téměř šest měsíců zpracovává odpadní vody z výroby bateriových materiálů. Z tuny síranu sodného lze teoreticky získat přibližně 690 kg kyseliny sírové a 560 kg hydroxidu sodného; skutečná výtěžnost závisí na procesu. Technologie by mohla snížit nákup chemikálií a náklady na odpad v evropském bateriovém a kovozpracujícím průmyslu. Komerční nasazení ani finanční úspory zatím nebyly potvrzeny.",
+      "publishedAtUtc": "2026-12-04T12:19:00Z",
+      "publishedAtPrague": "04. 12. 2026, 13:19",
+      "importanceScore": 53,
+      "category": "corporate",
+      "source": "Adven / PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/advens-bped-pilot-successfully-converts-battery-manufacturing-waste-into-valuable-chemicals-302957949.html",
+      "sourceLinks": [
+        {
+          "label": "Adven / PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/advens-bped-pilot-successfully-converts-battery-manufacturing-waste-into-valuable-chemicals-302957949.html"
+        },
+        {
+          "label": "Doplňující zdroj",
+          "url": "https://www.eqs-news.com/news/corporate/advens-bped-pilot-successfully-converts-battery-manufacturing-waste-into-valuable-chemicals/08d1180f-0b37-45b0-bc26-1605bdb9c7ca_en"
+        }
+      ],
+      "time": "04. 12. 2026, 13:19",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Adven | Finská energetická skupina s Finnish Minerals Group oznámila výsledky pilotního provozu technologie bipolární membránové elektrodialýzy, která téměř šest měsíců zpracovává odpadní vody z výroby bateriových materiálů. Z tuny síranu sodného lze teoreticky získat přibližně 690 kg kyseliny sírové a 560 kg hydroxidu sodného; skutečná výtěžnost závisí na procesu. Technologie by mohla snížit nákup chemikálií a náklady na odpad v evropském bateriovém a kovozpracujícím průmyslu. Komerční nasazení ani finanční úspory zatím nebyly potvrzeny.",
+          "en": "Adven | The Finnish energy group, working with Finnish Minerals Group, announced results from a bipolar membrane electrodialysis pilot that has been treating battery-material production wastewater for almost six months. One tonne of sodium sulphate could theoretically yield approximately 690 kg of sulphuric acid and 560 kg of sodium hydroxide; actual recovery depends on the process. The technology could reduce chemical purchases and waste-management costs in the European battery and metals industries. Commercial deployment and financial savings have not yet been confirmed."
+        }
+      }
+    },
+    {
+      "eventKey": "lr-health-beauty-bond-delisting-20261204",
+      "title": "LR Health & Beauty | Německá společnost zahájila písemné hlasování držitelů dluhopisů 2024/2030 o změnách podmínek umožňujících stažení dluhopisů z burzy a poskytování finančních výkazů a dalších povinných informací pouze držitelům a agentovi, nikoli veřejnosti. Držitelé přibližně 59 % upraveného nominálu oznámili záměr hlasovat pro; rozhodný den je 8. 12. a hlasování končí 21. 12. Stažení z burzy je podmíněno schválením změn. Relevantní pro transparentnost a likviditu evropského podnikového dluhu.",
+      "publishedAtUtc": "2026-12-04T13:08:00Z",
+      "publishedAtPrague": "04. 12. 2026, 14:08",
+      "importanceScore": 52,
+      "category": "corporate",
+      "source": "LR Health & Beauty / EQS",
+      "url": "https://www.eqs-news.com/news/ad-hoc/lr-health-beauty-gmbh-initiates-a-written-procedure-under-its-outstanding-bond-loan-in-respect-of-certain-amendments-to-among-other-things-enable-the-delisting-of-the-bonds/38f0265a-bd2f-43f1-b659-81b9c4cbbe84_en",
+      "sourceLinks": [
+        {
+          "label": "LR Health & Beauty / EQS",
+          "url": "https://www.eqs-news.com/news/ad-hoc/lr-health-beauty-gmbh-initiates-a-written-procedure-under-its-outstanding-bond-loan-in-respect-of-certain-amendments-to-among-other-things-enable-the-delisting-of-the-bonds/38f0265a-bd2f-43f1-b659-81b9c4cbbe84_en"
+        }
+      ],
+      "time": "04. 12. 2026, 14:08",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "LR Health & Beauty | Německá společnost zahájila písemné hlasování držitelů dluhopisů 2024/2030 o změnách podmínek umožňujících stažení dluhopisů z burzy a poskytování finančních výkazů a dalších povinných informací pouze držitelům a agentovi, nikoli veřejnosti. Držitelé přibližně 59 % upraveného nominálu oznámili záměr hlasovat pro; rozhodný den je 8. 12. a hlasování končí 21. 12. Stažení z burzy je podmíněno schválením změn. Relevantní pro transparentnost a likviditu evropského podnikového dluhu.",
+          "en": "LR Health & Beauty | The German company initiated a written vote among holders of its 2024/2030 bonds on amendments allowing the bonds to be delisted and financial reports and other required information to be supplied only to bondholders and the agent rather than the public. Holders representing approximately 59% of the adjusted nominal amount indicated their intention to vote in favour; the record date is 8 December and voting closes on 21 December. Delisting is subject to approval of the amendments. Relevant to the transparency and liquidity of European corporate debt."
+        }
+      }
+    },
+    {
+      "eventKey": "eurobattery-minerals-ceo-change-20261204",
+      "title": "Eurobattery Minerals | Švédská těžební společnost s okamžitou účinností odvolala CEO Roberta Garcíu Martíneze a nahradila jej Ilari Kinnunenem, dosavadním jednatelem FinnCobalt Oy. Mimořádná valná hromada 4. 12. odvolala Martíneze také z představenstva, zvolila Ville Salonen a Jakob Fauser jako nové členy a Markuse Ekberga jako předsedu. Relevantní pro kontinuitu řízení evropských projektů těžby kritických surovin; finanční dopad nebyl vyčíslen.",
+      "publishedAtUtc": "2026-12-04T17:30:00Z",
+      "publishedAtPrague": "04. 12. 2026, 18:30",
+      "importanceScore": 48,
+      "category": "corporate",
+      "source": "Eurobattery Minerals / EQS",
+      "url": "https://www.eqs-news.com/news/media/eurobattery-minerals-appoints-ilari-kinnunen-as-new-ceo/1b12389c-ebc9-48bd-b8fc-e11a0e1c5276_en",
+      "sourceLinks": [
+        {
+          "label": "Eurobattery Minerals / EQS",
+          "url": "https://www.eqs-news.com/news/media/eurobattery-minerals-appoints-ilari-kinnunen-as-new-ceo/1b12389c-ebc9-48bd-b8fc-e11a0e1c5276_en"
+        }
+      ],
+      "time": "04. 12. 2026, 18:30",
+      "publicationTimeVerified": true,
+      "euRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "Eurobattery Minerals | Švédská těžební společnost s okamžitou účinností odvolala CEO Roberta Garcíu Martíneze a nahradila jej Ilari Kinnunenem, dosavadním jednatelem FinnCobalt Oy. Mimořádná valná hromada 4. 12. odvolala Martíneze také z představenstva, zvolila Ville Salonen a Jakob Fauser jako nové členy a Markuse Ekberga jako předsedu. Relevantní pro kontinuitu řízení evropských projektů těžby kritických surovin; finanční dopad nebyl vyčíslen.",
+          "en": "Eurobattery Minerals | The Swedish mining company dismissed CEO Roberto García Martínez with immediate effect and replaced him with Ilari Kinnunen, managing director of FinnCobalt Oy. The extraordinary general meeting on 4 December also removed Martínez from the board, elected Ville Salonen and Jakob Fauser as new members and Markus Ekberg as chairman. Relevant to management continuity at European critical raw materials mining projects; the financial impact was not quantified."
         }
       }
     },
@@ -494,65 +576,9 @@
           "en": "Aedifica | On 4 December the Belgian REIT repurchased 8,300 of its own shares on Euronext Brussels at an average of EUR 67.53, for a total of EUR 560,464, in connection with executive committee remuneration under the shareholder authorization of 14 May 2024. Relevant to capital transactions and executive remuneration; no cancellation of the shares was announced."
         }
       }
-    },
-    {
-      "eventKey": "lr-health-beauty-bond-delisting-20261204",
-      "title": "LR Health & Beauty | Německá společnost zahájila písemné hlasování držitelů dluhopisů 2024/2030 o změnách podmínek umožňujících stažení dluhopisů z burzy a poskytování finančních výkazů a dalších povinných informací pouze držitelům a agentovi, nikoli veřejnosti. Držitelé přibližně 59 % upraveného nominálu oznámili záměr hlasovat pro; rozhodný den je 8. 12. a hlasování končí 21. 12. Stažení z burzy je podmíněno schválením změn. Relevantní pro transparentnost a likviditu evropského podnikového dluhu.",
-      "publishedAtUtc": "2026-12-04T13:08:00Z",
-      "publishedAtPrague": "04. 12. 2026, 14:08",
-      "importanceScore": 52,
-      "category": "corporate",
-      "source": "LR Health & Beauty / EQS",
-      "url": "https://www.eqs-news.com/news/ad-hoc/lr-health-beauty-gmbh-initiates-a-written-procedure-under-its-outstanding-bond-loan-in-respect-of-certain-amendments-to-among-other-things-enable-the-delisting-of-the-bonds/38f0265a-bd2f-43f1-b659-81b9c4cbbe84_en",
-      "sourceLinks": [
-        {
-          "label": "LR Health & Beauty / EQS",
-          "url": "https://www.eqs-news.com/news/ad-hoc/lr-health-beauty-gmbh-initiates-a-written-procedure-under-its-outstanding-bond-loan-in-respect-of-certain-amendments-to-among-other-things-enable-the-delisting-of-the-bonds/38f0265a-bd2f-43f1-b659-81b9c4cbbe84_en"
-        }
-      ],
-      "time": "04. 12. 2026, 14:08",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "LR Health & Beauty | Německá společnost zahájila písemné hlasování držitelů dluhopisů 2024/2030 o změnách podmínek umožňujících stažení dluhopisů z burzy a poskytování finančních výkazů a dalších povinných informací pouze držitelům a agentovi, nikoli veřejnosti. Držitelé přibližně 59 % upraveného nominálu oznámili záměr hlasovat pro; rozhodný den je 8. 12. a hlasování končí 21. 12. Stažení z burzy je podmíněno schválením změn. Relevantní pro transparentnost a likviditu evropského podnikového dluhu.",
-          "en": "LR Health & Beauty | The German company initiated a written vote among holders of its 2024/2030 bonds on amendments allowing the bonds to be delisted and financial reports and other required information to be supplied only to bondholders and the agent rather than the public. Holders representing approximately 59% of the adjusted nominal amount indicated their intention to vote in favour; the record date is 8 December and voting closes on 21 December. Delisting is subject to approval of the amendments. Relevant to the transparency and liquidity of European corporate debt."
-        }
-      }
-    },
-    {
-      "eventKey": "adven-battery-waste-bped-pilot-20261204",
-      "title": "Adven | Finská energetická skupina s Finnish Minerals Group oznámila výsledky pilotního provozu technologie bipolární membránové elektrodialýzy, která téměř šest měsíců zpracovává odpadní vody z výroby bateriových materiálů. Z tuny síranu sodného lze teoreticky získat přibližně 690 kg kyseliny sírové a 560 kg hydroxidu sodného; skutečná výtěžnost závisí na procesu. Technologie by mohla snížit nákup chemikálií a náklady na odpad v evropském bateriovém a kovozpracujícím průmyslu. Komerční nasazení ani finanční úspory zatím nebyly potvrzeny.",
-      "publishedAtUtc": "2026-12-04T12:19:00Z",
-      "publishedAtPrague": "04. 12. 2026, 13:19",
-      "importanceScore": 53,
-      "category": "corporate",
-      "source": "Adven / PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/advens-bped-pilot-successfully-converts-battery-manufacturing-waste-into-valuable-chemicals-302957949.html",
-      "sourceLinks": [
-        {
-          "label": "Adven / PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/advens-bped-pilot-successfully-converts-battery-manufacturing-waste-into-valuable-chemicals-302957949.html"
-        },
-        {
-          "label": "Doplňující zdroj",
-          "url": "https://www.eqs-news.com/news/corporate/advens-bped-pilot-successfully-converts-battery-manufacturing-waste-into-valuable-chemicals/08d1180f-0b37-45b0-bc26-1605bdb9c7ca_en"
-        }
-      ],
-      "time": "04. 12. 2026, 13:19",
-      "publicationTimeVerified": true,
-      "euRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "Adven | Finská energetická skupina s Finnish Minerals Group oznámila výsledky pilotního provozu technologie bipolární membránové elektrodialýzy, která téměř šest měsíců zpracovává odpadní vody z výroby bateriových materiálů. Z tuny síranu sodného lze teoreticky získat přibližně 690 kg kyseliny sírové a 560 kg hydroxidu sodného; skutečná výtěžnost závisí na procesu. Technologie by mohla snížit nákup chemikálií a náklady na odpad v evropském bateriovém a kovozpracujícím průmyslu. Komerční nasazení ani finanční úspory zatím nebyly potvrzeny.",
-          "en": "Adven | The Finnish energy group, working with Finnish Minerals Group, announced results from a bipolar membrane electrodialysis pilot that has been treating battery-material production wastewater for almost six months. One tonne of sodium sulphate could theoretically yield approximately 690 kg of sulphuric acid and 560 kg of sodium hydroxide; actual recovery depends on the process. The technology could reduce chemical purchases and waste-management costs in the European battery and metals industries. Commercial deployment and financial savings have not yet been confirmed."
-        }
-      }
     }
   ],
   "checkStatus": "partial",
   "contentCommittedAtUtc": "2026-12-05T04:22:40Z",
-  "lastAttemptAtUtc": "2026-12-05T12:03:14Z"
+  "lastAttemptAtUtc": "2026-12-05T12:17:56Z"
 }
