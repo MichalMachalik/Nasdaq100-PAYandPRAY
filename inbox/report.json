@@ -1,5 +1,5 @@
 {
-  "updatedAtPrague": "05. 12. 2026 08:04 CET",
+  "updatedAtPrague": "05. 12. 2026 09:03 CET",
   "marketStatus": "Cash NDX: víkend, závěr 4. 12. potvrzen Nasdaq a WSJ; denní změna dle WSJ.",
   "ndx": {
     "value": 26895.39,
@@ -17,7 +17,7 @@
     "trend": "→",
     "reason": "MA50 breadth 47,5 % (48/101; StockCurry 47,52 %) potvrzena k 4. 12.; RSI14 45,19 a NDX 6,30 % pod MA50 převzaty z publisheru bez nezávislého přepočtu. VXN 30,33 (+14,63 %, závěr 4. 12., Investing.com)."
   },
-  "driver": "Víkend: cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) potvrzeny. Reuters doplnil podrobnosti o výpovědi CEO NVIDIA, včetně rutinního mazání zpráv; regulatorní riziko přetrvává. Kontrola novinek je částečná.",
+  "driver": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) potvrzeny. Francie podle Reuters 4. 12. oznámila podporu schválení asistovaného řízení Tesla v EU při jednání 15. 12.; rozhodnutí dosud nepadlo. Původní čas článku nebyl nezávisle potvrzen, proto není v rankingu. Přetrvává regulatorní riziko NVIDIA; kontrola novinek částečná.",
   "news": [
     {
       "eventKey": "us-nfp-november-2026",
@@ -84,88 +84,6 @@
       }
     },
     {
-      "eventKey": "eu-ribera-digital-tax-20261204",
-      "title": "EU | Místopředsedkyně Evropské komise Teresa Ribera podpořila navrhovanou 3% digitální daň pro velké technologické společnosti, kterou v listopadu znovu otevřel předseda Evropské rady António Costa. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie návrh podporuje, Irsko, kde sídlí evropské centrály Apple, Alphabet/Google, Meta a Microsoftu, je proti. Návrh není schválen; pro NDX představuje potenciální dodatečné daňové náklady velkých technologických firem.",
-      "publishedAtUtc": "2026-12-04T15:27:00Z",
-      "publishedAtPrague": "04. 12. 2026, 16:27",
-      "time": "04. 12. 2026, 16:27",
-      "importanceScore": 86,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/"
-        },
-        {
-          "label": "Reuters / Euronext",
-          "url": "https://live.euronext.com/en/financial-news/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "EU | Místopředsedkyně Evropské komise Teresa Ribera podpořila navrhovanou 3% digitální daň pro velké technologické společnosti, kterou v listopadu znovu otevřel předseda Evropské rady António Costa. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie návrh podporuje, Irsko, kde sídlí evropské centrály Apple, Alphabet/Google, Meta a Microsoftu, je proti. Návrh není schválen; pro NDX představuje potenciální dodatečné daňové náklady velkých technologických firem.",
-          "en": "EU | European Commission Executive Vice-President Teresa Ribera backed the proposed 3% digital tax on large technology companies, revived in November by European Council President António Costa. Estimated annual proceeds of EUR 5.9 billion (USD 6.45 billion) could fund European cloud computing, AI and skills development. France supports the proposal, while Ireland, home to the European headquarters of Apple, Alphabet/Google, Meta and Microsoft, opposes it. The proposal has not been approved; for NDX it represents potential additional tax costs for major technology companies."
-        }
-      }
-    },
-    {
-      "eventKey": "sp-global-credit-outlook-ai-capex-20261204",
-      "title": "S&P Global Ratings | Výhled úvěrového trhu pro rok 2027 předpokládá celkové kapitálové výdaje hyperscalerů přes 8 bil. USD v letech 2025–2030 a růst globální emise dluhopisů o 2,7 % v roce 2027. Agentura očekává stabilní míru defaultů, ale upozorňuje na rostoucí zadlužení, koncentraci a riziko pomalé monetizace AI. Zpomalení investic by zasáhlo i polovodiče a infrastrukturu; jde o výhled, nikoli změnu ratingu.",
-      "publishedAtUtc": "2026-12-04T10:00:00Z",
-      "publishedAtPrague": "04. 12. 2026, 11:00",
-      "time": "04. 12. 2026, 11:00",
-      "importanceScore": 75,
-      "category": "sector",
-      "source": "S&P Global Ratings / PR Newswire",
-      "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html",
-      "sourceLinks": [
-        {
-          "label": "S&P Global Ratings / PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "S&P Global Ratings | Výhled úvěrového trhu pro rok 2027 předpokládá celkové kapitálové výdaje hyperscalerů přes 8 bil. USD v letech 2025–2030 a růst globální emise dluhopisů o 2,7 % v roce 2027. Agentura očekává stabilní míru defaultů, ale upozorňuje na rostoucí zadlužení, koncentraci a riziko pomalé monetizace AI. Zpomalení investic by zasáhlo i polovodiče a infrastrukturu; jde o výhled, nikoli změnu ratingu.",
-          "en": "S&P Global Ratings | Its 2027 credit outlook projects total hyperscaler capital expenditure above USD 8 trillion in 2025–2030 and global bond issuance growth of 2.7% in 2027. It expects stable default rates but warns of rising leverage, concentration and the risk of slow AI monetization. An investment slowdown would also affect semiconductors and infrastructure; this is an outlook, not a rating action."
-        }
-      }
-    },
-    {
-      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
-      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-      "publishedAtUtc": "2026-12-04T20:25:00Z",
-      "publishedAtPrague": "04. 12. 2026, 21:25",
-      "time": "04. 12. 2026, 21:25",
-      "importanceScore": 82,
-      "category": "regulation",
-      "source": "Reuters",
-      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
-      "sourceLinks": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
-        }
-      ],
-      "publicationTimeVerified": true,
-      "ndxRelevant": true,
-      "kind": "new",
-      "translations": {
-        "title": {
-          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
-          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
-        }
-      }
-    },
-    {
       "eventKey": "nvda-house-transcript-release-20261204",
       "title": "NVIDIA | Dva výbory Sněmovny reprezentantů USA 4. 12. zveřejnily přepis výpovědi CEO z 1. 12. Huang připustil existenci pašování a důkazy o přesměrování čipů v případu Super Micro, nadále však tvrdí, že NVIDIA dodržovala exportní předpisy. Předsedové výborů požadují přijetí legislativy o vývozních kontrolách do konce roku. Jde o další důkaz regulatorního rizika pro dodávky čipů a vedení společnosti, nikoli nové schválené omezení. Reuters v navazujícím přehledu doplnil, že Huang běžně mazal zprávy a nedokázal si vybavit, zda smazal komunikaci s prezidentem USA nebo ministrem obchodu; zvyšuje to nejistotu ohledně dohledu a dokumentace, nikoli důkaz porušení předpisů.",
       "publishedAtUtc": "2026-12-05T00:00:00Z",
@@ -200,19 +118,23 @@
       }
     },
     {
-      "eventKey": "nvda-house-intelligence-hearing-20261210",
-      "title": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
-      "publishedAtUtc": "2026-12-04T22:41:00Z",
-      "publishedAtPrague": "04. 12. 2026, 23:41",
-      "time": "04. 12. 2026, 23:41",
-      "importanceScore": 79,
+      "eventKey": "eu-ribera-digital-tax-20261204",
+      "title": "EU | Místopředsedkyně Evropské komise Teresa Ribera podpořila navrhovanou 3% digitální daň pro velké technologické společnosti, kterou v listopadu znovu otevřel předseda Evropské rady António Costa. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie návrh podporuje, Irsko, kde sídlí evropské centrály Apple, Alphabet/Google, Meta a Microsoftu, je proti. Návrh není schválen; pro NDX představuje potenciální dodatečné daňové náklady velkých technologických firem.",
+      "publishedAtUtc": "2026-12-04T15:27:00Z",
+      "publishedAtPrague": "04. 12. 2026, 16:27",
+      "time": "04. 12. 2026, 16:27",
+      "importanceScore": 86,
       "category": "regulation",
       "source": "Reuters",
-      "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/",
+      "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/",
       "sourceLinks": [
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
+          "url": "https://www.reuters.com/business/retail-consumer/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts-2026-12-04/"
+        },
+        {
+          "label": "Reuters / Euronext",
+          "url": "https://live.euronext.com/en/financial-news/eu-antitrust-chief-ribera-backs-digital-tax-big-tech-calls-it-peanuts"
         }
       ],
       "publicationTimeVerified": true,
@@ -220,8 +142,34 @@
       "kind": "new",
       "translations": {
         "title": {
-          "cs": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
-          "en": "NVDA | Reuters reported that the US House Intelligence Committee announced NVIDIA CEO Jensen Huang will appear at a classified hearing on 10 December. This will be his third congressional testimony since reports about his relationship with a former Megaspeed executive. Continuing regulatory and reputational risk for NVIDIA; no new export restriction has been announced."
+          "cs": "EU | Místopředsedkyně Evropské komise Teresa Ribera podpořila navrhovanou 3% digitální daň pro velké technologické společnosti, kterou v listopadu znovu otevřel předseda Evropské rady António Costa. Odhadovaný roční výnos 5,9 mld. EUR (6,45 mld. USD) by mohl financovat evropský cloud, AI a rozvoj dovedností. Francie návrh podporuje, Irsko, kde sídlí evropské centrály Apple, Alphabet/Google, Meta a Microsoftu, je proti. Návrh není schválen; pro NDX představuje potenciální dodatečné daňové náklady velkých technologických firem.",
+          "en": "EU | European Commission Executive Vice-President Teresa Ribera backed the proposed 3% digital tax on large technology companies, revived in November by European Council President António Costa. Estimated annual proceeds of EUR 5.9 billion (USD 6.45 billion) could fund European cloud computing, AI and skills development. France supports the proposal, while Ireland, home to the European headquarters of Apple, Alphabet/Google, Meta and Microsoft, opposes it. The proposal has not been approved; for NDX it represents potential additional tax costs for major technology companies."
+        }
+      }
+    },
+    {
+      "eventKey": "us-lutnick-nvidia-export-hearing-20261204",
+      "title": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+      "publishedAtUtc": "2026-12-04T20:25:00Z",
+      "publishedAtPrague": "04. 12. 2026, 21:25",
+      "time": "04. 12. 2026, 21:25",
+      "importanceScore": 82,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "USA/NVDA | Podle Reuters senátní bankovní výbor schválil možnost předvolat ministra obchodu Howarda Lutnicka, pokud se dobrovolně nedostaví na slyšení 17. 12. Zákonodárci obou stran chtějí vysvětlení kontroly vývozu pokročilých čipů NVIDIA do Číny; demokraté tvrdí, že ministerstvo oslabilo ochranná opatření. Reuters tento týden informoval o kontraktech Megaspeed na hardware NVIDIA podléhající exportním kontrolám za 13,3 mld. USD, včetně transakcí s dceřinou společností Alibaba. Jde o regulatorní riziko pro odbyt čipů, nikoli nové potvrzené omezení exportu.",
+          "en": "USA/NVDA | According to Reuters, the Senate Banking Committee authorized a subpoena for Commerce Secretary Howard Lutnick if he does not voluntarily attend the hearing on 17 December. Lawmakers from both parties seek explanations about controls on exports of advanced NVIDIA chips to China; Democrats allege that the department weakened safeguards. Reuters reported this week that Megaspeed had $13.3 billion in contracts for NVIDIA hardware subject to export controls, including transactions with an Alibaba subsidiary. This is a regulatory risk to chip sales, not a newly confirmed export restriction."
         }
       }
     },
@@ -252,6 +200,32 @@
       }
     },
     {
+      "eventKey": "nvda-house-intelligence-hearing-20261210",
+      "title": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
+      "publishedAtUtc": "2026-12-04T22:41:00Z",
+      "publishedAtPrague": "04. 12. 2026, 23:41",
+      "time": "04. 12. 2026, 23:41",
+      "importanceScore": 79,
+      "category": "regulation",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/",
+      "sourceLinks": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/technology/nvidias-huang-appear-before-us-house-intelligence-panel-december-10-2026-12-04/"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "NVDA | Podle Reuters oznámil zpravodajský výbor Sněmovny reprezentantů USA, že CEO NVIDIA Jensen Huang vystoupí 10. 12. na neveřejném slyšení s utajovanými informacemi. Jde o třetí výpověď před Kongresem od zpráv o jeho vztahu s bývalou manažerkou Megaspeed. Pokračující regulatorní a reputační riziko pro NVIDIA; žádné nové omezení exportu nebylo oznámeno.",
+          "en": "NVDA | Reuters reported that the US House Intelligence Committee announced NVIDIA CEO Jensen Huang will appear at a classified hearing on 10 December. This will be his third congressional testimony since reports about his relationship with a former Megaspeed executive. Continuing regulatory and reputational risk for NVIDIA; no new export restriction has been announced."
+        }
+      }
+    },
+    {
       "eventKey": "alphabet-mozilla-p256-migration-20261204",
       "title": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
       "publishedAtUtc": "2026-12-05T00:02:00Z",
@@ -274,6 +248,32 @@
         "title": {
           "cs": "Alphabet | Google a Mozilla 4. 12. oznámily ústup od certifikátů využívajících eliptickou křivku P-256 po varování NSA před možnými dopady AI na kryptografii. Chrome bude po 15. 3. zobrazovat celostránkové varování u dotčených webů; Mozilla termín neuvedla. Podle Reuters obsahovala něco přes polovinu certifikátů vydaných v listopadu veřejný klíč odvozený z P-256. Jde o potenciální náklady na migraci a bezpečnostní riziko pro Alphabet a cloudové firmy, nikoli potvrzení praktického prolomení P-256.",
           "en": "Alphabet | On 4 December Google and Mozilla announced a move away from certificates using the P-256 elliptic curve following an NSA warning about potential AI-related effects on cryptography. Chrome will display a full-page warning for affected websites after 15 March; Mozilla gave no deadline. Reuters reported that slightly more than half of certificates issued in November contained a public key derived from P-256. This represents potential migration costs and security risk for Alphabet and cloud companies, not confirmation of a practical break of P-256."
+        }
+      }
+    },
+    {
+      "eventKey": "sp-global-credit-outlook-ai-capex-20261204",
+      "title": "S&P Global Ratings | Výhled úvěrového trhu pro rok 2027 předpokládá celkové kapitálové výdaje hyperscalerů přes 8 bil. USD v letech 2025–2030 a růst globální emise dluhopisů o 2,7 % v roce 2027. Agentura očekává stabilní míru defaultů, ale upozorňuje na rostoucí zadlužení, koncentraci a riziko pomalé monetizace AI. Zpomalení investic by zasáhlo i polovodiče a infrastrukturu; jde o výhled, nikoli změnu ratingu.",
+      "publishedAtUtc": "2026-12-04T10:00:00Z",
+      "publishedAtPrague": "04. 12. 2026, 11:00",
+      "time": "04. 12. 2026, 11:00",
+      "importanceScore": 75,
+      "category": "sector",
+      "source": "S&P Global Ratings / PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html",
+      "sourceLinks": [
+        {
+          "label": "S&P Global Ratings / PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html"
+        }
+      ],
+      "publicationTimeVerified": true,
+      "ndxRelevant": true,
+      "kind": "new",
+      "translations": {
+        "title": {
+          "cs": "S&P Global Ratings | Výhled úvěrového trhu pro rok 2027 předpokládá celkové kapitálové výdaje hyperscalerů přes 8 bil. USD v letech 2025–2030 a růst globální emise dluhopisů o 2,7 % v roce 2027. Agentura očekává stabilní míru defaultů, ale upozorňuje na rostoucí zadlužení, koncentraci a riziko pomalé monetizace AI. Zpomalení investic by zasáhlo i polovodiče a infrastrukturu; jde o výhled, nikoli změnu ratingu.",
+          "en": "S&P Global Ratings | Its 2027 credit outlook projects total hyperscaler capital expenditure above USD 8 trillion in 2025–2030 and global bond issuance growth of 2.7% in 2027. It expects stable default rates but warns of rising leverage, concentration and the risk of slow AI monetization. An investment slowdown would also affect semiconductors and infrastructure; this is an outlook, not a rating action."
         }
       }
     }
@@ -326,16 +326,16 @@
   },
   "archive": [
     {
-      "time": "05. 12. 2026 08:04 CET",
-      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 47,5 % potvrzena, RSI14 45,19 z publisheru. Reuters doplnil informace k výpovědi CEO NVIDIA; regulatorní riziko přetrvává. Makro 6/6 ověřeno; kontrola zpráv částečná.",
+      "time": "05. 12. 2026 09:03 CET",
+      "summary": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a breadth 47,5 % potvrzeny. Francie podporuje schválení asistovaného řízení Tesla v EU, hlasování možné 15. 12.; zatím neschváleno. Makro 6/6 ověřeno, zprávy částečně, RSI bez nezávislého přepočtu.",
       "sourceLinks": [
         {
-          "label": "Nasdaq",
-          "url": "https://indexes.nasdaq.com/index/History/NDX"
+          "label": "WSJ",
+          "url": "https://www.wsj.com/market-data/index/ndx"
         },
         {
           "label": "Reuters",
-          "url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-huangs-us-house-testimony-2026-12-05/"
+          "url": "https://www.reuters.com/world/france-support-authorisation-teslas-assisted-driving-technology-eu-level-2026-12-04/"
         },
         {
           "label": "Investing.com VXN",
@@ -344,8 +344,8 @@
       ],
       "translations": {
         "summary": {
-          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.), MA50 breadth 47,5 % potvrzena, RSI14 45,19 z publisheru. Reuters doplnil informace k výpovědi CEO NVIDIA; regulatorní riziko přetrvává. Makro 6/6 ověřeno; kontrola zpráv částečná.",
-          "en": "Weekend: NDX 26,895.39 points (−2.59%, 4 December close), VXN 30.33 (+14.63%, 4 December), MA50 breadth 47.5% confirmed, RSI14 45.19 from the publisher. Reuters added information about NVIDIA's CEO testimony; regulatory risk persists. All six macro references verified; news review partial."
+          "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.), VXN 30,33 (+14,63 %, 4. 12.) a breadth 47,5 % potvrzeny. Francie podporuje schválení asistovaného řízení Tesla v EU, hlasování možné 15. 12.; zatím neschváleno. Makro 6/6 ověřeno, zprávy částečně, RSI bez nezávislého přepočtu.",
+          "en": "Weekend: NDX at 26,895.39 points (−2.59%, 4 December close), VXN at 30.33 (+14.63%, 4 December) and breadth of 47.5% confirmed. France supports EU approval of Tesla's assisted-driving system, with a possible vote on 15 December; approval has not yet been granted. All six macro references verified, news review partial, RSI not independently recalculated."
         }
       }
     }
@@ -2872,13 +2872,17 @@
     {
       "name": "US House Foreign Affairs Committee",
       "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0"
+    },
+    {
+      "name": "Reuters – Tesla EU",
+      "url": "https://www.reuters.com/world/france-support-authorisation-teslas-assisted-driving-technology-eu-level-2026-12-04/"
     }
   ],
-  "reportAtUtc": "2026-12-05T07:04:15Z",
+  "reportAtUtc": "2026-12-05T08:03:33Z",
   "translations": {
     "driver": {
-      "cs": "Víkend: cash NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) potvrzeny. Reuters doplnil podrobnosti o výpovědi CEO NVIDIA, včetně rutinního mazání zpráv; regulatorní riziko přetrvává. Kontrola novinek je částečná.",
-      "en": "Weekend: cash NDX at 26,895.39 points (−2.59%, 4 December close) and VXN at 30.33 (+14.63%, 4 December) confirmed. Reuters added details from NVIDIA's CEO testimony, including routine message deletion; regulatory risk persists. News review is partial."
+      "cs": "Víkend: NDX 26 895,39 b. (−2,59 %, závěr 4. 12.) a VXN 30,33 (+14,63 %, 4. 12.) potvrzeny. Francie podle Reuters 4. 12. oznámila podporu schválení asistovaného řízení Tesla v EU při jednání 15. 12.; rozhodnutí dosud nepadlo. Původní čas článku nebyl nezávisle potvrzen, proto není v rankingu. Přetrvává regulatorní riziko NVIDIA; kontrola novinek částečná.",
+      "en": "Weekend: NDX at 26,895.39 points (−2.59%, 4 December close) and VXN at 30.33 (+14.63%, 4 December) confirmed. Reuters reported on 4 December that France announced support for EU approval of Tesla's assisted-driving system at the 15 December meeting; no decision has been made yet. The article's original publication time was not independently confirmed, so it is excluded from the ranking. NVIDIA regulatory risk persists; news review is partial."
     },
     "macro": {
       "cs": "US10Y | 3. 12.: 5,08 % | 2. 12.: 5,07 % | +1 bb (FRED). USA | Listopadové NFP −6 000 proti konsenzu +90 000 (BLS/Reuters, 4. 12.), nezaměstnanost 4,0 % proti očekávaným 4,1 %.",
